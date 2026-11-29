@@ -2699,4 +2699,410 @@
       }
     ]
   }
+,
+  {
+    "slug": "pepper-spray",
+    "name": "Pepper Spray (Mace)",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "NO",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "No, pepper spray is strictly prohibited in carry-on bags, but one container up to 4 oz is allowed in checked luggage.",
+    "tsaRuleDetail": "TSA bans all self-defense sprays, including pepper spray and mace, from carry-on luggage. You may pack one 4 fl oz (118 ml) container in your checked bag provided it has a safety mechanism to prevent accidental discharge. Self-defense sprays containing more than 2% by mass of tear gas (CS or CN) are prohibited in both carry-on and checked bags.",
+    "packingTip": "Place your pepper spray inside a small hard-shell case or wrapped in clothing in the center of your checked suitcase, and always verify your destination state or country laws since some regions restrict carrying it.",
+    "amazonKeyword": "personal safety alarm keychain tsa approved travel",
+    "relatedSlugs": ["pocket-knife", "tsa-cable-lock", "padlock-luggage", "lighters"],
+    "faqs": [
+      {
+        "question": "Can I bring keychain pepper spray in my carry-on?",
+        "answer": "No, even mini keychain pepper sprays are confiscated at TSA checkpoints and must go in checked luggage."
+      },
+      {
+        "question": "What is the maximum size of pepper spray allowed in checked bags?",
+        "answer": "TSA allows one container up to 4 fluid ounces (118 ml) per passenger in checked luggage."
+      },
+      {
+        "question": "What is a TSA-approved alternative to pepper spray for carry-on?",
+        "answer": "A personal safety alarm keychain or a compact tactical flashlight under 7 inches is allowed in carry-on bags."
+      }
+    ]
+  },
+  {
+    "slug": "knitting-needles",
+    "name": "Knitting Needles & Crochet Hooks",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, knitting needles and crochet hooks are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA permits bamboo, wooden, plastic, and metal knitting needles and crochet hooks in both carry-on and checked bags. However, circular thread cutters or any cutter containing a blade must be placed in checked luggage. Final approval always rests with the TSA officer at the checkpoint.",
+    "packingTip": "Use bamboo or plastic circular knitting needles for flights instead of sharp metal ones, and pack them in a zippered project pouch so they do not snag on other items during inspection.",
+    "amazonKeyword": "bamboo knitting needles travel set zippered case",
+    "relatedSlugs": ["scissors", "nail-clippers", "tweezers", "inflatable-neck-pillow"],
+    "faqs": [
+      {
+        "question": "Are metal knitting needles allowed on a plane?",
+        "answer": "Yes, metal knitting needles are allowed by TSA, though wooden or bamboo needles are less likely to draw extra screening."
+      },
+      {
+        "question": "Can I bring yarn scissors with my knitting project?",
+        "answer": "Yes, small scissors with blades shorter than 4 inches from the pivot point are allowed in carry-on bags."
+      },
+      {
+        "question": "Are crochet hooks allowed in carry-on luggage?",
+        "answer": "Yes, crochet hooks of all standard materials are permitted in both carry-on and checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "matches",
+    "name": "Matches (Safety & Strike-Anywhere)",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "NO",
+    "shortAnswer": "Yes, one book of safety matches is allowed in your carry-on bag, but all matches are banned in checked luggage.",
+    "tsaRuleDetail": "TSA and FAA regulations allow passengers to carry one book of safety (non-strike anywhere) matches in their carry-on bag or on their person. Strike-anywhere matches are strictly prohibited in both carry-on and checked luggage due to fire hazards.",
+    "packingTip": "Keep your single book of safety matches in an easily accessible pocket of your personal item, and leave strike-anywhere camping matches at home.",
+    "amazonKeyword": "waterproof travel match case camping",
+    "relatedSlugs": ["lighters", "camping-stove", "vape-e-cigarette", "hiking-poles"],
+    "faqs": [
+      {
+        "question": "Can I pack matches in my checked suitcase?",
+        "answer": "No, all types of matches are strictly prohibited in checked baggage."
+      },
+      {
+        "question": "Are strike-anywhere matches allowed on flights?",
+        "answer": "No, strike-anywhere matches are banned from both carry-on and checked luggage."
+      },
+      {
+        "question": "How many books of safety matches can I bring in my carry-on?",
+        "answer": "TSA limits passengers to one book of safety matches in carry-on luggage."
+      }
+    ]
+  },
+  {
+    "slug": "breast-milk",
+    "name": "Breast Milk & Breast Pump",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, breast milk and breast pumps are allowed in carry-on bags in reasonable quantities and are exempt from the 3.4 oz liquid rule.",
+    "tsaRuleDetail": "TSA considers breast milk medically necessary, meaning you can bring it through security in quantities greater than 3.4 ounces (100 ml), even if you are traveling without your baby. Ice packs, freezer packs, and gel packs used to keep breast milk cool are also allowed regardless of whether they are frozen solid or partially melted.",
+    "packingTip": "Pack breast milk in clear, translucent bottles or storage bags inside an insulated cooler bag and inform the TSA officer at the beginning of the screening process so they can screen it separately without opening containers.",
+    "amazonKeyword": "insulated breast milk cooler bag travel ice pack",
+    "relatedSlugs": ["baby-formula", "ice-packs", "baby-wipes", "stroller"],
+    "faqs": [
+      {
+        "question": "Can I fly with breast milk without my baby?",
+        "answer": "Yes, TSA allows you to carry breast milk and a breast pump in your carry-on even when traveling without your child."
+      },
+      {
+        "question": "Does a breast pump count as a carry-on bag?",
+        "answer": "Most major US airlines classify a breast pump as a medical device, meaning it does not count toward your carry-on limit."
+      },
+      {
+        "question": "Does breast milk have to go through the X-ray machine?",
+        "answer": "No, you can request alternative screening by informing the TSA officer before placing your bags on the belt."
+      }
+    ]
+  },
+  {
+    "slug": "aerosol-spray",
+    "name": "Aerosol Spray & Hairspray",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, toiletry aerosols up to 3.4 oz are allowed in carry-on bags, and larger cans up to 18 oz are permitted in checked luggage.",
+    "tsaRuleDetail": "Personal care aerosols such as hairspray, spray deodorant, and dry shampoo must follow the TSA 3-1-1 liquids rule in carry-on bags (containers of 3.4 oz / 100 ml or less inside a single quart-sized bag). In checked luggage, FAA limits medicinal and toiletry aerosols to 18 oz (500 ml) per container and 70 oz (2 liters) total per passenger.",
+    "packingTip": "Make sure the protective cap is firmly snapped onto every aerosol can in your checked luggage to prevent accidental spraying during transit.",
+    "amazonKeyword": "travel size hairspray tsa approved 3oz",
+    "relatedSlugs": ["dry-shampoo", "deodorant", "sunscreen", "shampoo"],
+    "faqs": [
+      {
+        "question": "Can I bring a full-size hairspray can in my carry-on?",
+        "answer": "No, any aerosol container larger than 3.4 oz (100 ml) must be packed in checked luggage, even if it is almost empty."
+      },
+      {
+        "question": "Are cooking spray or spray paint allowed in checked luggage?",
+        "answer": "No, flammable non-toiletry aerosols like spray paint and aerosol cooking oil are prohibited in both carry-on and checked bags."
+      },
+      {
+        "question": "Do travel-size aerosols need to go in my quart-sized liquids bag?",
+        "answer": "Yes, all carry-on aerosols count toward your 3-1-1 liquids allowance."
+      }
+    ]
+  },
+  {
+    "slug": "gaming-console",
+    "name": "Gaming Console (PS5, Xbox, Switch)",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, gaming consoles like PlayStation, Xbox, and Nintendo Switch are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA permits full-size gaming consoles and handheld systems in both carry-on and checked bags. Because consoles are larger than a cell phone, you will typically need to remove them from your carry-on bag and place them in a separate bin at standard security lanes. Handheld consoles with built-in lithium batteries should always be kept in your carry-on.",
+    "packingTip": "Use a padded travel carrying case for your console and controllers, and keep it in your carry-on bag to protect it from baggage handling damage or theft.",
+    "amazonKeyword": "padded travel carrying case gaming console",
+    "relatedSlugs": ["laptop", "hdmi-cables", "power-bank", "earbuds-headphones"],
+    "faqs": [
+      {
+        "question": "Do I have to take my Nintendo Switch out at TSA?",
+        "answer": "Yes, at standard TSA lanes without 3D CT scanners, handheld gaming consoles larger than a phone must be placed in a separate bin."
+      },
+      {
+        "question": "Can I bring extra wireless controllers in my carry-on?",
+        "answer": "Yes, wireless controllers are allowed in carry-on bags and should be packed there due to their rechargeable lithium batteries."
+      },
+      {
+        "question": "Is it safe to put a PS5 or Xbox in checked luggage?",
+        "answer": "While allowed by TSA, airlines do not cover electronics for damage or loss in checked bags, so carry-on is strongly recommended."
+      }
+    ]
+  },
+  {
+    "slug": "tweezers",
+    "name": "Tweezers",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, standard grooming tweezers are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA allows standard metal and slant-tip tweezers in carry-on and checked bags without blade-length restrictions. Sharp, pointed, or oversized specialty tools may be subject to officer discretion, so standard cosmetic tweezers are the safest choice for cabin baggage.",
+    "packingTip": "Slip the small plastic tip cover back onto your tweezers and store them inside your toiletry pouch so they do not poke through fabric linings.",
+    "amazonKeyword": "stainless steel travel tweezers set case",
+    "relatedSlugs": ["nail-clippers", "scissors", "razor", "mascara"],
+    "faqs": [
+      {
+        "question": "Can I bring sharp pointed tweezers in my carry-on?",
+        "answer": "Standard cosmetic pointed tweezers are generally permitted, though slant-tip tweezers are less likely to be questioned at security."
+      },
+      {
+        "question": "Do tweezers need to be removed at TSA?",
+        "answer": "No, tweezers can stay inside your toiletry bag during X-ray screening."
+      },
+      {
+        "question": "Are eyelash curlers also allowed with tweezers?",
+        "answer": "Yes, eyelash curlers are permitted in both carry-on and checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "glow-sticks",
+    "name": "Glow Sticks",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Glow sticks are allowed in checked bags, while carry-on glow sticks must comply with the 3.4 oz liquid rule.",
+    "tsaRuleDetail": "Because glow sticks contain liquid chemicals sealed inside plastic tubes, TSA treats them as liquids in carry-on luggage. Small glow sticks containing 3.4 oz (100 ml) or less may pass if they fit inside your quart-sized liquids bag, but larger packs or oversized glow sticks are often confiscated and should be packed in checked luggage.",
+    "packingTip": "Pack glow sticks in their original rigid cardboard tube inside your checked suitcase so they do not bend and accidentally activate during your flight.",
+    "amazonKeyword": "led reusable glow sticks battery travel",
+    "relatedSlugs": ["camping-stove", "hiking-poles", "action-camera", "water-bottle"],
+    "faqs": [
+      {
+        "question": "Why does TSA confiscate glow sticks in carry-on bags?",
+        "answer": "Glow sticks contain liquid chemicals, so if they are not inside your quart-sized liquids bag or exceed size limits, TSA may remove them."
+      },
+      {
+        "question": "Are LED battery-powered glow sticks allowed in carry-on?",
+        "answer": "Yes, LED glow sticks contain no liquid and are easily permitted in carry-on luggage."
+      },
+      {
+        "question": "Will glow sticks leak in checked luggage?",
+        "answer": "They rarely leak unless bent or crushed, so packing them inside a hard tube prevents accidental activation."
+      }
+    ]
+  },
+  {
+    "slug": "tennis-racket",
+    "name": "Tennis Racket",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, tennis rackets are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "Unlike baseball bats or golf clubs, TSA allows tennis, squash, and pickleball rackets in carry-on bags. However, you must still follow your airline's carry-on size limits, as some airlines require rackets to fit inside the overhead bin or count a racket bag as your primary carry-on item.",
+    "packingTip": "Carry your tennis racket in a padded sleeve or backpack that fits overhead bin dimensions so gate agents do not force you to check it at the last minute.",
+    "amazonKeyword": "tennis racket travel backpack carry on",
+    "relatedSlugs": ["golf-clubs", "baseball-bat", "yoga-mat", "water-bottle"],
+    "faqs": [
+      {
+        "question": "Are pickleball paddles allowed in carry-on bags?",
+        "answer": "Yes, pickleball paddles are permitted in both carry-on and checked luggage."
+      },
+      {
+        "question": "Can I bring a can of tennis balls on a plane?",
+        "answer": "Yes, sealed cans of tennis balls are allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Does a tennis racket count as a personal item?",
+        "answer": "Most airlines count a tennis racket bag as your main carry-on item rather than a personal item due to its length."
+      }
+    ]
+  },
+  {
+    "slug": "heating-pad",
+    "name": "Heating Pad (Electric & Gel)",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, electric plug-in heating pads are allowed in carry-on and checked bags, while gel heating pads must go in checked luggage.",
+    "tsaRuleDetail": "TSA allows standard plug-in electric heating pads and disposable air-activated heat patches (like ThermaCare) in both carry-on and checked luggage. However, microwaveable gel heating pads over 3.4 oz are considered gels and must be packed in checked bags unless they are declared as medically necessary. Cordless heating pads with lithium batteries must travel in carry-on luggage.",
+    "packingTip": "For flights, pack disposable air-activated heat wraps or a compact USB-powered heating pad in your carry-on so you avoid gel restrictions at security.",
+    "amazonKeyword": "portable usb travel heating pad back pain",
+    "relatedSlugs": ["ice-packs", "prescription-medication", "first-aid-kit", "inflatable-neck-pillow"],
+    "faqs": [
+      {
+        "question": "Can I bring disposable hand warmers or heat patches in my carry-on?",
+        "answer": "Yes, air-activated disposable heat patches and hand warmers are permitted in both carry-on and checked luggage."
+      },
+      {
+        "question": "Are microwaveable rice or flaxseed heating pads allowed in carry-on?",
+        "answer": "Yes, dry grain heating pads are allowed, though TSA may inspect them separately because dense organic fillings can look unusual on X-ray."
+      },
+      {
+        "question": "Can I bring a cordless battery-powered heating pad in checked luggage?",
+        "answer": "No, heating pads with rechargeable lithium-ion batteries must be packed in your carry-on bag."
+      }
+    ]
+  },
+  {
+    "slug": "e-reader",
+    "name": "E-Reader (Kindle & Tablet)",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, e-readers like Kindle and Kobo are allowed in both carry-on and checked luggage, though carry-on is strongly recommended.",
+    "tsaRuleDetail": "TSA permits e-readers and tablets in both carry-on and checked bags. At standard airport security lanes, devices larger than a standard smartphone usually need to be removed from your bag and placed flat in a bin. Keeping your e-reader in your carry-on protects its screen and lithium battery.",
+    "packingTip": "Download your books before leaving home and store your e-reader in a slim magnetic cover inside your personal item for easy access during the flight.",
+    "amazonKeyword": "slim protective travel sleeve kindle e-reader",
+    "relatedSlugs": ["laptop", "power-bank", "earbuds-headphones", "blackout-sleep-mask"],
+    "faqs": [
+      {
+        "question": "Do I need to take my Kindle out of my bag at TSA?",
+        "answer": "At standard checkpoints without TSA PreCheck or 3D scanners, you should remove your Kindle and place it in a bin."
+      },
+      {
+        "question": "Can I use my e-reader during takeoff and landing?",
+        "answer": "Yes, lightweight e-readers in Airplane Mode are permitted during takeoff and landing on US flights."
+      },
+      {
+        "question": "Can I pack a Kindle in my checked luggage?",
+        "answer": "Yes, it is allowed, but airlines recommend keeping all electronics with lithium batteries in your carry-on."
+      }
+    ]
+  },
+  {
+    "slug": "bluetooth-speaker",
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, portable Bluetooth speakers are allowed in carry-on luggage, and carry-on is strongly preferred due to lithium-ion batteries.",
+    "tsaRuleDetail": "TSA allows portable Bluetooth speakers in carry-on bags as long as the internal lithium-ion battery does not exceed 100 watt-hours (Wh), which covers virtually all standard travel speakers. While devices with installed lithium batteries are technically allowed in checked luggage if completely powered off, FAA strongly advises keeping them in the cabin.",
+    "packingTip": "Pack your Bluetooth speaker in a hard EVA travel case in your carry-on so the power button cannot be pressed accidentally during transit.",
+    "amazonKeyword": "compact waterproof travel bluetooth speaker",
+    "relatedSlugs": ["earbuds-headphones", "power-bank", "travel-adapter", "action-camera"],
+    "faqs": [
+      {
+        "question": "Can I put a JBL Bluetooth speaker in my checked bag?",
+        "answer": "It is allowed if completely powered off and protected from accidental activation, but keeping it in your carry-on is much safer."
+      },
+      {
+        "question": "Do I have to take a Bluetooth speaker out at TSA security?",
+        "answer": "Larger Bluetooth speakers may need to be placed in a separate bin, while pocket-sized speakers can usually stay in your bag."
+      },
+      {
+        "question": "Are Bluetooth speakers with built-in power banks allowed in checked bags?",
+        "answer": "No, any device that functions as a power bank is treated as a spare lithium battery and must go in carry-on luggage only."
+      }
+    ]
+  },
+  {
+    "slug": "baby-wipes",
+    "name": "Baby Wipes & Wet Wipes",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, baby wipes and sanitizing wet wipes are allowed in both carry-on and checked luggage with no liquid limit.",
+    "tsaRuleDetail": "TSA classifies baby wipes, facial cleansing wipes, and disinfectant wipes as solid items rather than liquids. You can bring full-size packs in your carry-on bag without placing them inside your quart-sized 3-1-1 liquids bag.",
+    "packingTip": "Use a refillable travel wipe pouch with a snap lid to save space in your personal item and keep wipes from drying out mid-trip.",
+    "amazonKeyword": "refillable travel baby wipes dispenser pouch",
+    "relatedSlugs": ["baby-formula", "breast-milk", "hand-sanitizer", "makeup-remover"],
+    "faqs": [
+      {
+        "question": "Do baby wipes count as a liquid for TSA?",
+        "answer": "No, wet wipes and baby wipes are not subject to the 3.4 oz TSA liquid rule."
+      },
+      {
+        "question": "Can I bring Clorox or Lysol disinfecting wipes on a plane?",
+        "answer": "Yes, disinfecting wipes are allowed in unlimited reasonable quantities in carry-on and checked bags."
+      },
+      {
+        "question": "Do I need to put makeup remover wipes in my liquids bag?",
+        "answer": "No, pre-moistened makeup wipes can stay outside your quart-sized liquids bag."
+      }
+    ]
+  },
+  {
+    "slug": "chocolate",
+    "name": "Chocolate & Candy",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, solid chocolate bars and candy are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA permits solid food items including chocolate bars, truffles, and bagged candy in both carry-on and checked bags. However, spreadable chocolate products like Nutella, chocolate syrup, or liquid-filled chocolates over 3.4 oz must follow the 3-1-1 liquids rule in carry-on luggage.",
+    "packingTip": "Keep chocolate in your climate-controlled carry-on bag rather than checked luggage so it does not melt on hot airport tarmacs.",
+    "amazonKeyword": "insulated snack pouch travel carry on",
+    "relatedSlugs": ["snacks-solid-food", "peanut-butter", "protein-bars", "coffee-beans"],
+    "faqs": [
+      {
+        "question": "Can I bring Nutella in my carry-on bag?",
+        "answer": "Only if the jar is 3.4 oz (100 ml) or smaller and fits in your quart-sized liquids bag, since TSA treats spreads as liquids."
+      },
+      {
+        "question": "Can I bring boxed chocolates as gifts through TSA?",
+        "answer": "Yes, boxed chocolates are allowed, though TSA recommends leaving gifts unwrapped in case they need visual inspection."
+      },
+      {
+        "question": "Are liquid-filled chocolate liqueurs allowed in carry-on?",
+        "answer": "Small quantities of alcohol-filled chocolates are generally allowed in carry-on, provided they do not contain large liquid volumes."
+      }
+    ]
+  },
+  {
+    "slug": "tripod",
+    "name": "Camera Tripod & Selfie Stick",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, compact camera tripods and selfie sticks are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA permits camera tripods, monopods, and selfie sticks in carry-on bags, provided they are not heavy enough to be considered a bludgeoning weapon. Lightweight carbon-fiber or aluminum travel tripods under 18 inches collapsed rarely face issues, while large heavy-duty studio tripods are best placed in checked luggage.",
+    "packingTip": "Collapse your travel tripod completely and strap it inside your carry-on backpack rather than hanging it outside, and remove any spiked metal feet before going through security.",
+    "amazonKeyword": "lightweight compact travel tripod carry on",
+    "relatedSlugs": ["camera-lens", "action-camera", "drone", "sd-memory-card"],
+    "faqs": [
+      {
+        "question": "Can I bring a selfie stick in my carry-on bag?",
+        "answer": "Yes, collapsible selfie sticks are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Are heavy metal tripods allowed on a plane?",
+        "answer": "Heavy-duty tripods may be flagged at the TSA officer's discretion, so packing large tripods in checked bags is recommended."
+      },
+      {
+        "question": "Do I need to remove a tripod from my bag at TSA?",
+        "answer": "Usually no, unless the TSA officer asks for additional screening of dense metal components."
+      }
+    ]
+  }
 ]
