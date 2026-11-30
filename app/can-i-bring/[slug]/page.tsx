@@ -90,10 +90,8 @@ export default async function ItemPage({
 
   const relatedItems = getRelatedItems(item.relatedSlugs);
   const amazonUrl = `https://www.amazon.com/s?k=${encodeURIComponent(
-  item.amazonKeyword
-)}&tag=${AMAZON_TAG}`;
-    
-  
+    item.amazonKeyword
+  )}&tag=${AMAZON_TAG}`;
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -173,14 +171,6 @@ export default async function ItemPage({
         <StatusCard title="Carry-On Bag" status={item.carryOnStatus} />
         <StatusCard title="Checked Bag" status={item.checkedStatus} />
       </section>
-
-      {/* Fixed-height AdSense slot (zero CLS) */}
-      <div
-        aria-label="Advertisement"
-        className="w-full h-[250px] bg-slate-100 border border-dashed border-slate-300 rounded-xl flex items-center justify-center text-xs text-slate-400"
-      >
-        Advertisement
-      </div>
 
       <section className="bg-white border border-slate-200 rounded-xl p-6 space-y-3">
         <h2 className="text-xl font-bold text-slate-900">
