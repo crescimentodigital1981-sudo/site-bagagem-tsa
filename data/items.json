@@ -6878,5 +6878,3205 @@
         "answer": "Liquid gel click warmers follow the 3.4 oz (100 ml) carry-on liquid rule; pack larger gel warmers in checked luggage."
       }
     ]
+  },
+  {
+    "slug": "kindle-e-reader-charger",
+    "name": "E-Reader Charger, Cable & Cover",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, charging cables, wall adapters, and protective cases for e-readers are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA permits USB charging cables, wall power bricks, and folio covers for Kindle, Kobo, and other e-readers in both carry-on and checked luggage with no restrictions. Standard charging accessories do not contain high-capacity lithium batteries or hazardous liquids. Packing chargers and cables inside your carry-on bag keeps your reading device powered throughout flights and layovers.",
+    "packingTip": "Keep your USB-C charging cable and compact wall plug inside a slim pouch attached to your e-reader cover so you can top up battery life at airport gates without hunting through pockets.",
+    "amazonKeyword": "usb c fast charger adapter kindle e-reader travel pouch",
+    "relatedSlugs": [
+      "e-reader",
+      "hdmi-cables",
+      "travel-adapter",
+      "power-bank"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need to remove an e-reader cable from my bag at TSA?",
+        "answer": "No, charging cables and wall adapters can remain inside your bag during standard X-ray screening."
+      },
+      {
+        "question": "Can I pack a charging brick in my checked suitcase?",
+        "answer": "Yes, standard USB wall adapters are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Are magnetic e-reader cases allowed through airport security?",
+        "answer": "Yes, magnetic folio cases are permitted in both carry-on and checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "camera-battery-charger",
+    "name": "Camera Battery Charger & Dual Dock",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, camera battery chargers and USB charging docks are allowed in both carry-on and checked bags, while spare lithium batteries must stay in carry-on.",
+    "tsaRuleDetail": "TSA allows standalone camera battery chargers, dual USB docks, and AC charging adapters in both carry-on and checked luggage. However, any spare lithium-ion camera batteries themselves must be packed in your carry-on bag rather than checked luggage, with terminals protected against short-circuiting. Carrying the charger in your cabin bag ensures you can recharge between shoots on location.",
+    "packingTip": "Store your dual camera battery charger, USB cable, and spare batteries in a padded divider inside your camera bag so charging gear stays organized and protected.",
+    "amazonKeyword": "dual usb camera battery charger travel case",
+    "relatedSlugs": [
+      "camera-lens",
+      "battery-pack-aa-aaa",
+      "sd-memory-card",
+      "action-camera"
+    ],
+    "faqs": [
+      {
+        "question": "Can I put my camera battery charger in checked luggage?",
+        "answer": "Yes, the charger unit itself is allowed in checked bags, though spare lithium batteries must travel in carry-on."
+      },
+      {
+        "question": "Do I need to take a camera charger out at TSA?",
+        "answer": "Usually no, small battery chargers can stay inside your bag during X-ray screening."
+      },
+      {
+        "question": "Are USB-powered camera chargers allowed on international flights?",
+        "answer": "Yes, check voltage compatibility (100-240V) for wall adapters when traveling abroad."
+      }
+    ]
+  },
+  {
+    "slug": "gimbal-stabilizer",
+    "name": "Phone & Camera Gimbal Stabilizer",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, handheld phone and camera gimbals are allowed in carry-on bags, and carry-on is recommended because most models include a lithium battery.",
+    "tsaRuleDetail": "TSA permits smartphone gimbals, action camera stabilizers, and compact mirrorless gimbals in carry-on and checked luggage. Because most motorized gimbals contain a built-in rechargeable lithium-ion battery (well under 100 Wh), FAA guidance recommends keeping them in your carry-on bag. Any gimbal packed in checked luggage must be completely powered off with gimbal motors locked or secured against accidental activation.",
+    "packingTip": "Lock the pan/tilt/roll axes on your gimbal, power it off completely, and pack it inside its molded carrying case in your carry-on backpack so delicate motors are never strained.",
+    "amazonKeyword": "hard carrying case portable smartphone gimbal stabilizer",
+    "relatedSlugs": [
+      "action-camera",
+      "tripod",
+      "camera-lens",
+      "power-bank"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a DJI Osmo or Insta360 gimbal in my carry-on?",
+        "answer": "Yes, handheld gimbals are allowed in carry-on bags and are safest there due to their internal lithium battery."
+      },
+      {
+        "question": "Do I need to remove a gimbal from my bag at TSA?",
+        "answer": "Usually no, though officers may ask to inspect a hard case if the motorized arm looks dense on X-ray."
+      },
+      {
+        "question": "Can I pack a gimbal in checked luggage?",
+        "answer": "It is allowed if completely turned off and protected from accidental power-on, though carry-on is safer."
+      }
+    ]
+  },
+  {
+    "slug": "dashcam-car-camera",
+    "name": "Dashcam & Car Mount Camera",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, dashcams, suction mounts, and power cables are allowed in both carry-on and checked bags, with carry-on preferred if it has a battery.",
+    "tsaRuleDetail": "TSA allows compact dashcams, dual-channel car cameras, GPS mounts, and 12V/USB power cables in both carry-on and checked luggage. Models with supercapacitors or small internal lithium/coin batteries under 100 Wh pose no aviation hazard. Keeping a dashcam in your carry-on bag protects its lens and memory card if you plan to rent a car or drive on a road trip.",
+    "packingTip": "Pack your dashcam, suction or adhesive mount, and long routing cable inside a padded pouch in your carry-on so you can set it up quickly in a rental car.",
+    "amazonKeyword": "compact dash cam travel carrying case mount kit",
+    "relatedSlugs": [
+      "sd-memory-card",
+      "hdmi-cables",
+      "gps-device",
+      "action-camera"
+    ],
+    "faqs": [
+      {
+        "question": "Are dashcams allowed through TSA security?",
+        "answer": "Yes, dashcams and car mounts are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to remove a dashcam from my bag at TSA?",
+        "answer": "Usually no, small dashcams can remain inside your bag during X-ray screening."
+      },
+      {
+        "question": "Can I bring a microSD card for a dashcam on a plane?",
+        "answer": "Yes, microSD cards are allowed in carry-on and checked bags without harming data."
+      }
+    ]
+  },
+  {
+    "slug": "vr-headset",
+    "name": "VR Headset & Controllers",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, VR headsets and motion controllers are allowed in carry-on bags, and carry-on is strongly recommended due to lithium batteries and lenses.",
+    "tsaRuleDetail": "TSA permits standalone VR headsets (like Meta Quest), PC VR headsets, and handheld controllers in both carry-on and checked luggage. Because headsets use rechargeable lithium-ion batteries and feature delicate optical lenses, FAA guidance strongly favors keeping them in your cabin bag. Any battery-powered device placed in checked luggage must be completely turned off and protected from accidental activation.",
+    "packingTip": "Cover the VR lenses with a lens protector pad and store the headset and controllers inside a rigid molded travel case in your carry-on so lenses never scratch or fog in transit.",
+    "amazonKeyword": "hard carrying case vr headset controllers lens cover",
+    "relatedSlugs": [
+      "gaming-console",
+      "earbuds-headphones",
+      "power-bank",
+      "hdmi-cables"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a Meta Quest VR headset in my carry-on bag?",
+        "answer": "Yes, VR headsets are allowed in carry-on luggage and are strongly recommended there over checked bags."
+      },
+      {
+        "question": "Do I have to take a VR headset out at TSA?",
+        "answer": "At standard checkpoints without 3D CT scanners, officers may ask you to place larger electronics in a bin for clearer imaging."
+      },
+      {
+        "question": "Can I bring a battery head strap for a VR headset on a plane?",
+        "answer": "Yes, as long as the lithium battery capacity complies with the 100 Wh carry-on guideline."
+      }
+    ]
+  },
+  {
+    "slug": "wireless-charger-stand",
+    "name": "3-in-1 Wireless Charging Stand",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, foldable 3-in-1 wireless charging stands and Qi pads are allowed in both carry-on and checked luggage with no restrictions.",
+    "tsaRuleDetail": "TSA allows inductive wireless charging pads, folding travel charging stands, and MagSafe desk docks in both carry-on and checked bags. Because passive wireless charging stands plug into a wall adapter and do not store high-capacity lithium energy themselves, there are no battery restrictions. Folded stands pack flat and rarely require special screening.",
+    "packingTip": "Choose a slim foldable travel charging stand that powers your phone, watch, and earbuds from a single USB-C cable so you only need one outlet on overnight trips.",
+    "amazonKeyword": "foldable 3 in 1 travel wireless charging stand usb c",
+    "relatedSlugs": [
+      "portable-charger-magnetic",
+      "smartwatch",
+      "earbuds-headphones",
+      "travel-adapter"
+    ],
+    "faqs": [
+      {
+        "question": "Are wireless charging pads allowed in carry-on bags?",
+        "answer": "Yes, wireless charging stands and pads are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to take a charging stand out at TSA?",
+        "answer": "No, compact charging stands can stay inside your tech bag during X-ray screening."
+      },
+      {
+        "question": "Can I bring a wireless charger with a built-in battery in checked bags?",
+        "answer": "Any unit acting as a lithium power bank should stay in your carry-on bag."
+      }
+    ]
+  },
+  {
+    "slug": "usb-hub-dock",
+    "name": "USB-C Hub & Laptop Docking Station",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, USB-C hubs, SD/HDMI dongles, and compact laptop docks are allowed in both carry-on and checked luggage with no restrictions.",
+    "tsaRuleDetail": "TSA allows multi-port USB-C hubs, Thunderbolt docks, Ethernet dongles, and card-reader adapters in both carry-on and checked bags on all flights. These compact accessories contain no lithium batteries or liquids, so there are no quantity or size caps beyond your bag's dimensions. Keeping your hub inside your carry-on ensures your ports are ready for hotel desks or coworking spaces.",
+    "packingTip": "Store your USB-C hub alongside short braided cables inside a zippered tech pouch so connectors stay clean and protected from bending.",
+    "amazonKeyword": "compact aluminum usb c hub hdmi travel tech pouch",
+    "relatedSlugs": [
+      "hdmi-cables",
+      "laptop",
+      "portable-monitor",
+      "sd-memory-card"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a USB-C hub in my carry-on bag?",
+        "answer": "Yes, USB hubs and docking adapters are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to take a dongle or hub out at TSA?",
+        "answer": "No, hubs and adapters can stay inside your bag during X-ray screening."
+      },
+      {
+        "question": "Are powered laptop docks allowed on planes?",
+        "answer": "Yes, USB docks and power bricks are permitted in carry-on and checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "electric-shaver-foil",
+    "name": "Foil Shaver & Travel Mini Razor",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, electric foil shavers and pocket travel shavers are allowed in both carry-on and checked bags, with carry-on preferred for battery models.",
+    "tsaRuleDetail": "TSA allows electric foil shavers, travel mini shavers, and replacement foil/cutter heads in both carry-on and checked luggage. Because the cutting blades sit behind protective metal foil screens, they are permitted through security checkpoints. If your shaver has a built-in rechargeable lithium-ion battery, keep it in your carry-on when possible or ensure any checked unit is turned off and protected from accidental activation.",
+    "packingTip": "Snap the protective foil cap over the shaver head and engage any travel lock so the foil screen does not dent or turn on inside your toiletry bag.",
+    "amazonKeyword": "portable rechargeable foil shaver travel case usb c",
+    "relatedSlugs": [
+      "electric-razor",
+      "razor",
+      "shaving-cream",
+      "electric-toothbrush"
+    ],
+    "faqs": [
+      {
+        "question": "Are electric foil shavers allowed in carry-on luggage?",
+        "answer": "Yes, foil shavers are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring a spare foil head in my carry-on?",
+        "answer": "Yes, replacement shaver foils and cutter blocks are permitted in both bags."
+      },
+      {
+        "question": "Do I need to remove a mini shaver at TSA?",
+        "answer": "No, small shavers can stay inside your toiletry bag during X-ray screening."
+      }
+    ]
+  },
+  {
+    "slug": "portable-fan-stroller",
+    "name": "Stroller Fan & Clip-On Mini Fan",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, clip-on stroller fans and mini tripod fans are allowed in carry-on bags, while battery models are safest in the cabin.",
+    "tsaRuleDetail": "TSA permits clip-on stroller fans, flexible tripod fans, and desk mini fans in carry-on and checked luggage. Most models run on small rechargeable lithium-ion batteries or AA batteries well below FAA safety limits. FAA guidance recommends keeping lithium battery devices in your carry-on bag, and any checked battery device must be completely powered off and protected against accidental activation.",
+    "packingTip": "Turn off the fan switch and wrap the flexible legs or clip securely inside a pouch so blades never spin or catch on straps during transit.",
+    "amazonKeyword": "flexible tripod stroller fan rechargeable travel",
+    "relatedSlugs": [
+      "portable-fan-handheld",
+      "stroller",
+      "baby-wipes",
+      "power-bank"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a clip-on stroller fan in my carry-on bag?",
+        "answer": "Yes, clip-on and tripod travel fans are allowed in carry-on luggage."
+      },
+      {
+        "question": "Do I need to take a stroller fan out at TSA?",
+        "answer": "Usually no, small fans can stay inside your bag during X-ray screening."
+      },
+      {
+        "question": "Are misting stroller fans allowed through security?",
+        "answer": "Yes, if any water in the reservoir is 3.4 oz (100 ml) or less or completely emptied before screening."
+      }
+    ]
+  },
+  {
+    "slug": "car-jump-starter-lithium",
+    "name": "Lithium Car Jump Starter Pack",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "NO",
+    "shortAnswer": "Lithium car jump starters are allowed in carry-on bags only if rated at 100 Wh or less (or up to 160 Wh with airline approval); never pack them in checked luggage.",
+    "tsaRuleDetail": "TSA and FAA treat portable lithium-ion car jump starters as large spare lithium batteries/power banks. Jump starters rated at 100 watt-hours (Wh) or less are permitted in your carry-on bag without special approval, units between 101 Wh and 160 Wh require explicit airline approval and count toward the two-spare-battery limit, and any jump starter exceeding 160 Wh is strictly banned on passenger aircraft. Lithium jump starters are never allowed in checked luggage.",
+    "packingTip": "Check the watt-hour (Wh) rating printed on your jump starter before flying—many compact 12V jump starters are under 100 Wh, while high-capacity truck models can exceed limits or require airline approval.",
+    "amazonKeyword": "compact lithium car battery jump starter travel case",
+    "relatedSlugs": [
+      "power-bank",
+      "battery-pack-aa-aaa",
+      "tools-screwdriver-wrench",
+      "luggage-scale"
+    ],
+    "faqs": [
+      {
+        "question": "Can I put a lithium car jump starter in my checked bag?",
+        "answer": "No. Lithium jump starters are prohibited in checked luggage and must travel in your carry-on bag if permitted."
+      },
+      {
+        "question": "What watt-hour limit applies to a jump starter on a plane?",
+        "answer": "Up to 100 Wh is generally allowed in carry-on; 101–160 Wh requires airline approval; over 160 Wh is banned."
+      },
+      {
+        "question": "Do I need to tell TSA about a jump starter in my carry-on?",
+        "answer": "Keep its Wh label visible and pack it in an accessible spot in case TSA officers inspect battery ratings."
+      }
+    ]
+  },
+  {
+    "slug": "digital-voice-recorder",
+    "name": "Digital Voice Recorder & Dictaphone",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, digital voice recorders and pocket audio recorders are allowed in both carry-on and checked bags, with carry-on preferred.",
+    "tsaRuleDetail": "TSA permits handheld digital voice recorders, interview recorders, and microSD audio recorders in both carry-on and checked luggage. Whether powered by AAA batteries or an internal rechargeable lithium-ion battery, standard pocket recorders comply easily with aviation safety guidelines. Carrying the recorder in your cabin bag protects your recordings and delicate microphones.",
+    "packingTip": "Enable the hold/lock switch on your voice recorder and store it in a small padded pouch in your carry-on bag alongside spare memory cards.",
+    "amazonKeyword": "digital voice recorder travel carrying case pouch",
+    "relatedSlugs": [
+      "microphone-podcast",
+      "sd-memory-card",
+      "earbuds-headphones",
+      "books-magazines"
+    ],
+    "faqs": [
+      {
+        "question": "Are digital voice recorders allowed through TSA?",
+        "answer": "Yes, voice recorders are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to remove a voice recorder at security?",
+        "answer": "No, pocket recorders can remain inside your bag during X-ray screening."
+      },
+      {
+        "question": "Will airport X-ray machines erase voice recordings?",
+        "answer": "No, standard X-ray scanners do not erase internal flash memory or microSD cards."
+      }
+    ]
+  },
+  {
+    "slug": "smart-plug-timer",
+    "name": "Smart Plug & Travel Outlet Timer",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, Wi-Fi smart plugs, mechanical outlet timers, and night-light plugs are allowed in both carry-on and checked luggage with no restrictions.",
+    "tsaRuleDetail": "TSA allows smart plugs, programmable outlet timers, and plug-in night lights in both carry-on and checked bags on domestic and international flights. Because these devices plug into outlets without high-capacity lithium batteries or liquids, there are no aviation restrictions. Note that wall voltage and plug types differ outside the US, so verify compatibility abroad.",
+    "packingTip": "Pack a compact plug-in night light or smart plug in your carry-on if you want gentle hallway lighting in unfamiliar hotels or vacation rentals.",
+    "amazonKeyword": "compact smart plug night light travel adapter",
+    "relatedSlugs": [
+      "travel-adapter",
+      "power-strip",
+      "hdmi-cables",
+      "blackout-sleep-mask"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring smart plugs in my carry-on bag?",
+        "answer": "Yes, smart plugs and outlet timers are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to take smart plugs out at TSA?",
+        "answer": "No, they can stay inside your bag during standard X-ray screening."
+      },
+      {
+        "question": "Do US smart plugs work on 220V outlets overseas?",
+        "answer": "Check the input rating printed on the plug—many smart plugs are rated 100–240V, though plug shapes vary by country."
+      }
+    ]
+  },
+  {
+    "slug": "alarm-clock-travel",
+    "name": "Digital Travel Alarm Clock",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, battery-powered and plug-in travel alarm clocks are allowed in both carry-on and checked luggage with no restrictions.",
+    "tsaRuleDetail": "TSA permits compact travel alarm clocks—whether powered by AA/AAA batteries, a coin cell, a small rechargeable battery, or wall power—in both carry-on and checked bags. Small batteries in travel clocks easily comply with FAA safety rules. Turning off alarms or using a travel lock prevents unwanted buzzing inside your bag during transit.",
+    "packingTip": "Turn off the alarm toggle before packing your travel clock and tuck it inside a soft pouch so buttons do not get pressed inside your luggage.",
+    "amazonKeyword": "compact digital travel alarm clock folding",
+    "relatedSlugs": [
+      "blackout-sleep-mask",
+      "earplugs-noise",
+      "battery-pack-aa-aaa",
+      "travel-adapter"
+    ],
+    "faqs": [
+      {
+        "question": "Are travel alarm clocks allowed through TSA?",
+        "answer": "Yes, travel alarm clocks are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to remove a travel clock at TSA?",
+        "answer": "No, compact travel clocks can remain inside your bag during X-ray screening."
+      },
+      {
+        "question": "Can I pack a battery-operated clock in checked bags?",
+        "answer": "Yes, standard battery-powered travel clocks are permitted in checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "kindle-fire-stick-streaming",
+    "name": "Streaming Stick (Fire TV, Roku, Chromecast)",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, HDMI streaming sticks like Fire TV Stick, Roku, and Chromecast are allowed in both carry-on and checked luggage with no restrictions.",
+    "tsaRuleDetail": "TSA allows streaming media sticks, HDMI dongles, remotes, and USB power cables in both carry-on and checked bags on domestic and international flights. Because streaming sticks contain no large lithium batteries or liquids, there are no security or quantity limits. Keeping your streaming stick in your carry-on makes it easy to plug into a hotel TV after landing.",
+    "packingTip": "Store your streaming stick, voice remote, and short HDMI extender cable together in a small zippered case so you never leave a piece behind on a hotel TV.",
+    "amazonKeyword": "travel case streaming stick remote hdmi cable pouch",
+    "relatedSlugs": [
+      "hdmi-cables",
+      "travel-router",
+      "earbuds-headphones",
+      "usb-hub-dock"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a Fire TV Stick or Roku in my carry-on?",
+        "answer": "Yes, streaming sticks and remotes are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to take a streaming stick out at TSA?",
+        "answer": "No, it can stay inside your bag or pouch during X-ray screening."
+      },
+      {
+        "question": "Are AAA batteries in a streaming remote allowed on planes?",
+        "answer": "Yes, standard AAA batteries are permitted in carry-on and checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "mini-vacuum-keyboard-cleaner",
+    "name": "Mini Desk Vacuum & Air Blower",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, manual silicone air blowers and small rechargeable mini vacuums are allowed in carry-on bags, while compressed gas duster cans are restricted.",
+    "tsaRuleDetail": "TSA allows manual squeeze air blowers and compact rechargeable mini vacuums in carry-on luggage (and battery models are safest in the cabin). However, pressurized compressed-air duster cans containing flammable or hazardous propellants are strictly restricted or prohibited under FAA hazardous materials rules—avoid bringing compressed-gas aerosol dusters on flights.",
+    "packingTip": "Swap pressurized canned air dusters for a manual silicone lens/keyboard air blower or a compact USB-rechargeable mini vacuum when traveling with camera or laptop gear.",
+    "amazonKeyword": "rechargeable mini desk vacuum keyboard cleaner portable",
+    "relatedSlugs": [
+      "camera-lens",
+      "wireless-mouse-keyboard",
+      "laptop",
+      "battery-pack-aa-aaa"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring canned compressed air duster on a plane?",
+        "answer": "No—pressurized aerosol air dusters are restricted/banned under FAA hazardous materials rules; use a manual air blower instead."
+      },
+      {
+        "question": "Are manual silicone air blowers allowed in carry-on?",
+        "answer": "Yes, manual air blowers contain no gas or batteries and pass security easily."
+      },
+      {
+        "question": "Can I bring a mini USB vacuum in my carry-on?",
+        "answer": "Yes, compact rechargeable mini vacuums are allowed in carry-on bags."
+      }
+    ]
+  },
+  {
+    "slug": "heated-blanket-travel",
+    "name": "Portable Heated Blanket & Shawl",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, plug-in heated throws and USB heated shawls are allowed in both carry-on and checked luggage, with battery models safest in carry-on.",
+    "tsaRuleDetail": "TSA permits electric heated blankets, heated throws, and USB-powered heated wraps in both carry-on and checked bags. Corded heating blankets plug into wall or USB power without high-capacity batteries, while any model with a rechargeable lithium-ion battery pack should be carried in your cabin luggage rather than checked bags.",
+    "packingTip": "Roll a lightweight USB-powered heated shawl inside a compression sack so you can stay warm in chilly cabins or cold hotel rooms without packing heavy bulk.",
+    "amazonKeyword": "portable usb heated shawl wrap blanket travel",
+    "relatedSlugs": [
+      "heating-pad",
+      "inflatable-neck-pillow",
+      "packing-cubes",
+      "travel-adapter"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a heated blanket in my carry-on bag?",
+        "answer": "Yes, electric and USB heated blankets are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to remove a heated blanket at TSA?",
+        "answer": "Usually no, though dense wiring or battery packs may occasionally be inspected."
+      },
+      {
+        "question": "Can I pack a battery-powered heated wrap in checked bags?",
+        "answer": "Keep any rechargeable lithium battery pack in your carry-on bag for safety."
+      }
+    ]
+  },
+  {
+    "slug": "bike-computer-gps",
+    "name": "Cycling GPS Computer & Bike Light",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, cycling GPS computers (like Garmin or Wahoo) and bike lights are allowed in carry-on bags, and carry-on is safer for lithium batteries.",
+    "tsaRuleDetail": "TSA allows bike GPS computers, cadence sensors, radar tail lights, and rechargeable bike headlights in carry-on and checked luggage. Because these devices rely on internal rechargeable lithium-ion batteries (well under 100 Wh), keeping them in your carry-on bag is strongly recommended so batteries are protected and any checked unit is turned off and guarded against accidental activation.",
+    "packingTip": "Carry your bike GPS head unit, charging cable, and rechargeable bike lights inside a padded pouch in your carry-on backpack even if you check your bike or gear bag.",
+    "amazonKeyword": "cycling gps computer travel case bike light mount",
+    "relatedSlugs": [
+      "gps-device",
+      "flashlight-headlamp",
+      "action-camera",
+      "smartwatch"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a Garmin Edge or Wahoo bike computer in my carry-on?",
+        "answer": "Yes, cycling computers are allowed in carry-on bags and are safest there due to their lithium battery."
+      },
+      {
+        "question": "Are rechargeable bike headlights allowed on airplanes?",
+        "answer": "Yes, keep rechargeable lithium bike lights in your carry-on bag and lock out the switch."
+      },
+      {
+        "question": "Do I need to take a bike computer out at TSA?",
+        "answer": "No, small cycling computers can stay inside your bag during X-ray screening."
+      }
+    ]
+  },
+  {
+    "slug": "induction-cooktop-hotplate",
+    "name": "Portable Induction Cooktop & Hot Plate",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, portable electric hot plates and countertop induction cooktops are allowed in both carry-on and checked bags, subject to airline weight and size limits.",
+    "tsaRuleDetail": "TSA permits electric hot plates, single-burner induction cooktops, and electric skillets in both carry-on and checked luggage on domestic flights. Because they plug into electrical outlets and contain no fuel canisters or high-capacity lithium batteries, TSA has no battery ban on them. However, glass-ceramic cooktops are fragile and heavy, so padding and airline carry-on weight/size limits matter.",
+    "packingTip": "Pad glass-top induction cooktops thoroughly with foam or thick clothing and check your airline's carry-on weight limit before packing heavy kitchen appliances.",
+    "amazonKeyword": "portable single burner induction cooktop travel bag",
+    "relatedSlugs": [
+      "electric-kettle-travel",
+      "spices-seasonings",
+      "pasta-rice-dry",
+      "travel-adapter"
+    ],
+    "faqs": [
+      {
+        "question": "Are electric hot plates allowed in carry-on bags?",
+        "answer": "Yes, TSA allows electric hot plates and induction cooktops in carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to take an induction cooktop out at TSA?",
+        "answer": "Officers may ask for a closer look at dense metal coils or glass tops during X-ray screening."
+      },
+      {
+        "question": "Will a US 120V hot plate work overseas?",
+        "answer": "No—220V international outlets can damage 120V heating appliances without a proper high-wattage voltage converter."
+      }
+    ]
+  },
+  {
+    "slug": "photo-printer-portable",
+    "name": "Portable Pocket Photo Printer",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, compact Bluetooth photo printers and ZINK or dye-sub photo paper packs are allowed in both carry-on and checked bags, with carry-on preferred.",
+    "tsaRuleDetail": "TSA allows pocket photo printers (like Canon Ivy, HP Sprocket, or Instax mini link printers) and photo paper packs in both carry-on and checked luggage. Most models use small rechargeable lithium-ion batteries well under 100 Wh. Keeping the printer in your carry-on bag protects the paper feed and battery while letting you print photos right on the trip.",
+    "packingTip": "Keep photo paper packs sealed in their foil wrap inside a slim case in your carry-on so humidity does not curl the sheets before printing.",
+    "amazonKeyword": "portable pocket photo printer travel carrying case",
+    "relatedSlugs": [
+      "film-camera",
+      "camera-lens",
+      "sd-memory-card",
+      "power-bank"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a pocket photo printer in my carry-on bag?",
+        "answer": "Yes, portable photo printers are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Will TSA X-ray scanners damage photo paper packs?",
+        "answer": "No, standard X-ray scanners do not harm blank photo paper or ZINK sheets."
+      },
+      {
+        "question": "Do I need to take a mini photo printer out at TSA?",
+        "answer": "Usually no, small printers can remain inside your bag during X-ray screening."
+      }
+    ]
+  },
+  {
+    "slug": "smart-pen-digital-notebook",
+    "name": "Smart Pen & Reusable Notebook",
+    "category": "Electronics",
+    "categorySlug": "electronics",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, digital smart pens, erasable notebooks, and fine-liner pens are allowed in both carry-on and checked luggage with no restrictions.",
+    "tsaRuleDetail": "TSA allows digital note-taking pens, smart pen charging cases, and reusable or erasable notebooks in both carry-on and checked bags on domestic and international flights. Their tiny internal batteries easily comply with FAA aviation safety guidelines, and standard ballpoint or gel pens pose no security issues.",
+    "packingTip": "Keep your smart pen docked inside its charging sleeve inside your notebook or tech pouch so it stays charged for meeting notes or travel journaling.",
+    "amazonKeyword": "smart digital pen reusable notebook travel case",
+    "relatedSlugs": [
+      "books-magazines",
+      "ebook-stylus-apple-pencil",
+      "tablet-ipad",
+      "hdmi-cables"
+    ],
+    "faqs": [
+      {
+        "question": "Are digital smart pens allowed through TSA security?",
+        "answer": "Yes, smart pens and reusable notebooks are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to take a smart pen out of my bag at TSA?",
+        "answer": "No, pens and notebooks can stay inside your bag during X-ray screening."
+      },
+      {
+        "question": "Can I bring extra ink refills for a smart pen on a plane?",
+        "answer": "Yes, ink cartridges and refills are allowed in carry-on and checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "aftershave-balm",
+    "name": "Aftershave Lotion & Shave Balm",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, aftershave splash, balm, and gel of 3.4 oz (100 ml) or less are allowed in carry-on bags, while larger bottles must go in checked luggage.",
+    "tsaRuleDetail": "TSA classifies liquid aftershave splashes, post-shave gels, and soothing aftershave balms under the 3-1-1 liquids rule for carry-on bags. Every bottle or tube in your carry-on must be 3.4 oz (100 ml) or smaller—judged by the container's printed size—and fit inside your single quart-sized clear plastic bag. Full-size aftershave bottles are allowed in checked luggage, subject to FAA limits on alcohol/toiletry items in checked bags.",
+    "packingTip": "Use a travel-size aftershave balm tube (1.7 oz or 3 oz) instead of a heavy glass splash bottle when flying carry-on only so your post-shave routine fits easily without breakage risk.",
+    "amazonKeyword": "travel size soothing aftershave balm tube 3oz tsa",
+    "relatedSlugs": [
+      "shaving-cream",
+      "razor",
+      "electric-razor",
+      "lotion"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a 3.4 oz bottle of aftershave balm in my carry-on?",
+        "answer": "Yes, 3.4 oz (100 ml) or smaller is allowed inside your quart-sized carry-on liquids bag."
+      },
+      {
+        "question": "Does aftershave splash count toward my 3-1-1 liquids bag?",
+        "answer": "Yes, liquid aftershaves and gels count as liquids and must fit inside your single quart-sized clear plastic bag."
+      },
+      {
+        "question": "Can I pack a full-size aftershave bottle in checked luggage?",
+        "answer": "Yes, full-size aftershave bottles are allowed in checked bags when cushioned against leaks."
+      }
+    ]
+  },
+  {
+    "slug": "hair-spray-gel-wax-stick",
+    "name": "Hair Wax Stick & Flyaway Tamer",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Hair wax sticks and styling balms are treated as spreadable gels/pastes by TSA and must be 3.4 oz (100 ml) or less in carry-on bags.",
+    "tsaRuleDetail": "TSA treats hair finishing sticks, flyaway tamers, and edge-control waxes as spreadable gels or pastes under the 3-1-1 rule. Fortunately, most twist-up hair wax sticks (such as 2.6 oz / 75 g sticks) are already below the 3.4 oz (100 ml) carry-on limit and fit conveniently inside your quart-sized clear plastic bag. Larger styling tubs belong in checked luggage.",
+    "packingTip": "Twist the wax stick all the way down, snap the cap on tightly, and place it inside your clear liquids bag so warm pockets or cabin air never soften or smudge the product.",
+    "amazonKeyword": "hair wax stick flyaway tamer travel size tsa",
+    "relatedSlugs": [
+      "hair-gel-pomade",
+      "hair-brush-comb",
+      "dry-shampoo",
+      "aerosol-spray"
+    ],
+    "faqs": [
+      {
+        "question": "Does a hair wax stick count as a liquid at TSA?",
+        "answer": "Yes, TSA treats spreadable waxes and styling sticks as gels/pastes that should be 3.4 oz (100 ml) or less in your liquids bag."
+      },
+      {
+        "question": "Can I bring edge control gel in my carry-on bag?",
+        "answer": "Yes, as long as the jar or tube is 3.4 oz (100 ml) or smaller and fits inside your quart-sized liquids bag."
+      },
+      {
+        "question": "Can I pack a large tub of edge gel in checked luggage?",
+        "answer": "Yes, full-size hair gels and waxes are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "salicylic-acne-patches",
+    "name": "Pimple Patches & Acne Spot Treatment",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Hydrocolloid pimple patches are allowed with no liquid limit, while liquid or gel acne spot treatments must be 3.4 oz (100 ml) or less in carry-on bags.",
+    "tsaRuleDetail": "TSA separates acne care items by format. Dry hydrocolloid blemish patches on backing sheets are solid stickers and do not count toward your 3-1-1 liquids limit. Liquid salicylic acid or benzoyl peroxide lotions, toners, and spot-treatment gels are classified as liquids/gels—standard 0.5 oz to 1.7 oz spot-treatment tubes easily fit inside your quart-sized clear plastic bag, while larger bottles must be checked.",
+    "packingTip": "Slip a flat sheet of hydrocolloid pimple patches into your wallet or personal item pouch for quick breakout care on trips without taking up any space in your liquids bag.",
+    "amazonKeyword": "hydrocolloid pimple patches acne spot treatment travel",
+    "relatedSlugs": [
+      "face-serum-retinol",
+      "face-wash-cleanser",
+      "sheet-face-mask",
+      "lotion"
+    ],
+    "faqs": [
+      {
+        "question": "Do hydrocolloid pimple patches count as liquids at TSA?",
+        "answer": "No, dry blemish patches are solid items and do not need to go inside your quart-sized liquids bag."
+      },
+      {
+        "question": "Can I bring benzoyl peroxide or salicylic acid gel in my carry-on?",
+        "answer": "Yes, standard tubes under 3.4 oz (100 ml) are allowed inside your quart-sized clear liquids bag."
+      },
+      {
+        "question": "Can I pack full-size acne wash in checked luggage?",
+        "answer": "Yes, full-size skincare cleansers and treatments are permitted in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "hair-extensions-wigs",
+    "name": "Wigs, Hair Extensions & Bonding Glue",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Wigs, clip-in extensions, and tape extensions are allowed with no limit, while liquid wig glue or bond removers must be 3.4 oz (100 ml) or less in carry-on.",
+    "tsaRuleDetail": "TSA allows synthetic and human-hair wigs, clip-in wefts, halo extensions, and wig caps in both carry-on and checked luggage (or worn on your head through screening). Liquid lace glue, wig adhesive, and liquid solvent removers fall under the 3-1-1 liquids rule—carry-on bottles must be 3.4 oz (100 ml) or smaller and fit inside your quart-sized clear bag. Full-size adhesives and removers belong in checked luggage (subject to any flammable liquid rules).",
+    "packingTip": "Store a wig on a foldable travel wig stand or inside a breathable satin bag in your carry-on so the cap shape and fibers stay neat throughout your trip.",
+    "amazonKeyword": "travel wig stand foldable satin storage bag hair extensions",
+    "relatedSlugs": [
+      "hair-brush-comb",
+      "hair-oil-serum",
+      "scissors",
+      "hair-straightener"
+    ],
+    "faqs": [
+      {
+        "question": "Do I have to take off my wig at TSA security?",
+        "answer": "No, you do not have to remove a wig for screening; officers may only request additional screening if an alarm or anomaly occurs."
+      },
+      {
+        "question": "Does wig glue or lace tint spray count as a liquid?",
+        "answer": "Yes, liquid adhesives and sprays must be 3.4 oz (100 ml) or less inside your quart-sized liquids bag."
+      },
+      {
+        "question": "Can I bring clip-in hair extensions in my carry-on bag?",
+        "answer": "Yes, clip-in and tape-in hair extensions are allowed in carry-on and checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "body-scrub-exfoliant",
+    "name": "Body Scrub, Sugar Scrub & Salt Scrub",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Sugar, salt, and gel body scrubs are treated as liquids/gels by TSA and must be 3.4 oz (100 ml) or less in carry-on bags; full tubs go in checked bags.",
+    "tsaRuleDetail": "Because body scrubs contain oil, lotion, or liquid suspension alongside exfoliating grains, TSA classifies them under the 3-1-1 liquids and gels rule. Any jar or pouch of body scrub in your carry-on bag must hold 3.4 oz (100 ml) or less—judged by the container's printed volume—and fit inside your single quart-sized clear plastic bag. Full-size scrub tubs are allowed in checked luggage, though oily jars should be sealed tightly against leaks.",
+    "packingTip": "Scoop a small amount of body scrub into a 2 oz leak-proof travel jar for short trips, or seal full tubs inside a zip-top bag in checked luggage so oils never leak onto clothes.",
+    "amazonKeyword": "travel size body scrub jar leak proof 2oz",
+    "relatedSlugs": [
+      "body-wash",
+      "lotion",
+      "pumice-stone-foot-file",
+      "bath-bombs-salts"
+    ],
+    "faqs": [
+      {
+        "question": "Is a sugar or salt body scrub considered a liquid by TSA?",
+        "answer": "Yes, scrubs with liquid or gel bases must be 3.4 oz (100 ml) or less in carry-on bags and fit inside your liquids bag."
+      },
+      {
+        "question": "Can I bring a dry exfoliating bath glove in my carry-on?",
+        "answer": "Yes, dry exfoliating gloves and loofahs contain no liquid and have no carry-on restriction."
+      },
+      {
+        "question": "Can I pack a large jar of body scrub in checked luggage?",
+        "answer": "Yes, full-size body scrubs are allowed in checked bags when sealed securely."
+      }
+    ]
+  },
+  {
+    "slug": "contact-lens-case-drops",
+    "name": "Contact Lens Case & Daily Lenses",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, contact lens cases, daily disposable lenses, and lens tweezers are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA allows contact lens cases, daily and monthly contact lenses in sealed blister packs or vials, and soft-tip lens applicators in both carry-on and checked bags. Because individual lens blister packs hold only drops of saline, they do not pose liquid issues, though any separate bottles of contact lens solution must follow TSA liquid/medical rules. Always keep spare lenses and glasses in your carry-on bag.",
+    "packingTip": "Pack a fresh contact lens case, extra daily lenses, and your backup eyeglasses in your under-seat personal item so a delayed suitcase never leaves you without clear vision.",
+    "amazonKeyword": "travel contact lens case set mirror applicator",
+    "relatedSlugs": [
+      "contact-lens-solution",
+      "eye-drops",
+      "prescription-medication",
+      "lotion"
+    ],
+    "faqs": [
+      {
+        "question": "Are daily contact lenses allowed in carry-on luggage?",
+        "answer": "Yes, daily disposable lenses in sealed blister packs or boxes are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Do I need to put contact lens cases in my liquids bag?",
+        "answer": "Empty or clean lens cases do not need to go in your liquids bag; keep any solution bottles over 3.4 oz declared as medical if applicable."
+      },
+      {
+        "question": "Can I bring saline eye drops in my carry-on?",
+        "answer": "Yes, eye drops are allowed in carry-on and checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "razor-blades-safety-loose",
+    "name": "Safety Razor Blades & Straight Razor Blades",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "NO",
+    "checkedStatus": "YES",
+    "shortAnswer": "No, loose double-edge safety razor blades, straight razors, and exposed blades are prohibited in carry-on bags and must go in checked luggage.",
+    "tsaRuleDetail": "TSA strictly prohibits loose safety razor blades (such as double-edge DE blades), straight razors, and exposed blades of any kind in carry-on luggage. You may pack safety razor blades and straight razors in your checked luggage, provided they are safely enclosed in a hard case, blade bank, or protective sheath so they cannot injure baggage handlers. Disposable and sealed cartridge razors are allowed in carry-on bags.",
+    "packingTip": "Always place used or unused double-edge blades inside a metal blade bank or hard case in your checked suitcase, and use a disposable or cartridge razor if traveling carry-on only.",
+    "amazonKeyword": "safety razor blade bank travel case checked luggage",
+    "relatedSlugs": [
+      "razor",
+      "facial-razor-dermaplaning",
+      "nail-clippers",
+      "scissors"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring double-edge safety razor blades in my carry-on?",
+        "answer": "No. Loose safety razor blades are banned in carry-on luggage and must be packed in checked bags."
+      },
+      {
+        "question": "Are safety razor blades allowed in checked luggage?",
+        "answer": "Yes, when safely enclosed in a hard container or blade bank."
+      },
+      {
+        "question": "Can I bring a safety razor handle without blades in carry-on?",
+        "answer": "Yes, an empty handle with no blade is allowed in carry-on bags."
+      }
+    ]
+  },
+  {
+    "slug": "perfume-rollerball-solid",
+    "name": "Solid Perfume & Fragrance Rollerball",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Fragrance rollerballs must be 3.4 oz (100 ml) or less inside your carry-on liquids bag, while solid wax perfume tins have no liquid limit.",
+    "tsaRuleDetail": "TSA treats liquid fragrance rollerballs and oil roll-ons as liquids under the 3-1-1 rule—most retail rollerballs are around 0.25 oz to 0.5 oz (7–15 ml), which easily qualifies for carry-on travel when placed inside your single quart-sized clear plastic bag. Solid perfume balms and wax sticks are not classified as liquids and can be packed freely in your carry-on without counting toward your liquid limit.",
+    "packingTip": "Bring a solid perfume tin or a 0.33 oz rollerball in your personal item so you can refresh your scent mid-trip without risking a large broken bottle or exceeding liquid limits.",
+    "amazonKeyword": "solid perfume travel tin rollerball fragrance",
+    "relatedSlugs": [
+      "perfume",
+      "body-spray-mist",
+      "lip-balm",
+      "deodorant"
+    ],
+    "faqs": [
+      {
+        "question": "Does a perfume rollerball have to go in my liquids bag?",
+        "answer": "Yes, liquid perfume rollerballs count as liquids and should be placed inside your quart-sized clear plastic bag."
+      },
+      {
+        "question": "Is solid perfume allowed without a liquid limit?",
+        "answer": "Yes, solid wax or balm perfumes are generally exempt from the 3-1-1 liquids rule."
+      },
+      {
+        "question": "Can I bring multiple perfume rollerballs in my carry-on?",
+        "answer": "Yes, as long as each is 3.4 oz (100 ml) or less and all carry-on liquids fit inside one quart-sized bag."
+      }
+    ]
+  },
+  {
+    "slug": "shower-cap-loofah",
+    "name": "Shower Cap, Loofah & Bath Puff",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, reusable or disposable shower caps, mesh bath poufs, loofahs, and washcloths are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA permits shower caps, bath sponges, mesh poufs, natural loofahs, and washcloths in both carry-on and checked bags on domestic and international flights. Because these items are dry solids without liquids or sharp blades, they do not count toward your 3-1-1 liquids bag and have no quantity limits.",
+    "packingTip": "Pack a quick-dry mesh bath pouf or compact shower cap inside a breathable toiletry pouch so it dries fast between hotel stays.",
+    "amazonKeyword": "travel shower cap bath pouf mesh pouch",
+    "relatedSlugs": [
+      "body-wash",
+      "bath-bombs-salts",
+      "pumice-stone-foot-file",
+      "laundry-detergent-sheets"
+    ],
+    "faqs": [
+      {
+        "question": "Are shower caps and bath sponges allowed in carry-on bags?",
+        "answer": "Yes, shower caps, poufs, and sponges are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to put a shower cap in my liquids bag?",
+        "answer": "No, dry shower caps and bath sponges are solid items and do not belong in your liquids bag."
+      },
+      {
+        "question": "Is there a limit on bath poufs or washcloths?",
+        "answer": "No, TSA sets no quantity limit on personal bath accessories."
+      }
+    ]
+  },
+  {
+    "slug": "tongue-scraper",
+    "name": "Tongue Scraper & Oral Care Tools",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, stainless steel, copper, and plastic tongue scrapers are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA allows metal and plastic tongue scrapers, oral mirrors, and interdental picks in both carry-on and checked bags. Because tongue scrapers have rounded, non-bladed edges rather than sharp knife blades, they routinely pass through airport security checkpoints without issue.",
+    "packingTip": "Slip your stainless steel or copper tongue scraper into its slim travel sleeve inside your toiletry bag so it stays clean and easy to grab.",
+    "amazonKeyword": "stainless steel tongue scraper with travel case",
+    "relatedSlugs": [
+      "electric-toothbrush",
+      "toothpaste",
+      "mouthwash",
+      "floss-picks"
+    ],
+    "faqs": [
+      {
+        "question": "Are metal tongue scrapers allowed in carry-on bags?",
+        "answer": "Yes, rounded metal and plastic tongue scrapers are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Do tongue scrapers need to be removed at TSA?",
+        "answer": "No, they can remain inside your toiletry bag during X-ray screening."
+      },
+      {
+        "question": "Can I bring a dental mirror in my carry-on?",
+        "answer": "Small oral mirrors are generally permitted, though final discretion always rests with the TSA officer."
+      }
+    ]
+  },
+  {
+    "slug": "hair-dye-color-depositing",
+    "name": "Hair Dye, Color Mask & Root Touch-Up",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Liquid or cream hair dye and color masks must be 3.4 oz (100 ml) or less in carry-on bags, while root touch-up powders have no liquid limit.",
+    "tsaRuleDetail": "TSA treats liquid hair dye, developer lotions, color-depositing masks, and root touch-up sprays as liquids, creams, or aerosols under the 3-1-1 rule—carry-on containers must be 3.4 oz (100 ml) or smaller and fit inside your quart-sized clear bag. Dry root touch-up powders and hair-color powder wands are not liquids, though powder containers over 12 oz (350 ml) in carry-on bags require separate bin screening. Full-size hair dye kits belong in checked luggage.",
+    "packingTip": "Use a travel-size root touch-up powder or pack full hair-coloring kits inside a sealed zip-top bag in checked luggage so dark dye never stains your bag if a tube leaks.",
+    "amazonKeyword": "root touch up hair powder compact travel size",
+    "relatedSlugs": [
+      "shampoo",
+      "conditioner",
+      "hair-oil-serum",
+      "dry-shampoo"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a box of hair dye in my carry-on bag?",
+        "answer": "Only if all liquid/cream developer and color tubes are 3.4 oz (100 ml) or less and fit in your liquids bag; otherwise check it."
+      },
+      {
+        "question": "Does root touch-up powder count as a liquid at TSA?",
+        "answer": "No, dry root powder is a solid powder, though containers over 12 oz (350 ml) require separate screening."
+      },
+      {
+        "question": "Are color-depositing shampoo travel sizes allowed in carry-on?",
+        "answer": "Yes, bottles of 3.4 oz (100 ml) or less are allowed inside your quart-sized liquids bag."
+      }
+    ]
+  },
+  {
+    "slug": "razor-bump-relief-gel",
+    "name": "Razor Bump Gel & Ingrown Hair Serum",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, ingrown hair serums, roll-ons, and razor bump gels are allowed in carry-on bags in containers of 3.4 oz (100 ml) or less.",
+    "tsaRuleDetail": "TSA classifies liquid ingrown hair roll-ons, post-shave bump gels, and soothing skin serums under the 3-1-1 liquids and gels rule. Most retail bump-relief roll-ons and tubes are well under the 3.4 oz (100 ml) carry-on cap and simply need to fit inside your single quart-sized clear plastic bag. Larger bottles are allowed in checked luggage.",
+    "packingTip": "Place your ingrown-hair roll-on or serum upright inside your clear liquids bag so the rollerball stays sealed and never leaks on trips.",
+    "amazonKeyword": "ingrown hair roll on serum travel size tsa",
+    "relatedSlugs": [
+      "razor",
+      "shaving-cream",
+      "aftershave-balm",
+      "facial-razor-dermaplaning"
+    ],
+    "faqs": [
+      {
+        "question": "Does an ingrown hair roll-on count toward my liquids bag?",
+        "answer": "Yes, liquid and roll-on treatments must be 3.4 oz (100 ml) or less and fit inside your quart-sized liquids bag."
+      },
+      {
+        "question": "Can I bring Tend Skin or bump patrol in my carry-on?",
+        "answer": "Yes, as long as the bottle is 3.4 oz (100 ml) or smaller and placed inside your clear liquids bag."
+      },
+      {
+        "question": "Can I pack a larger bottle in checked luggage?",
+        "answer": "Yes, larger bottles are permitted in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "sunscreen-after-sun-aloe",
+    "name": "After-Sun Lotion & Aloe Vera Gel",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, aloe vera gel and after-sun lotion are allowed in carry-on bags in containers of 3.4 oz (100 ml) or less, and full-size bottles in checked bags.",
+    "tsaRuleDetail": "TSA classifies aloe vera gel, cooling after-sun lotions, and sunburn sprays under the 3-1-1 liquids and gels rule. Every bottle or tube in your carry-on bag must hold 3.4 oz (100 ml) or less—measured by the container's printed size, not how much gel is left—and fit inside your quart-sized clear plastic bag. Full-size aloe and after-sun bottles are permitted in checked luggage.",
+    "packingTip": "Pack a 2 oz or 3 oz travel tube of aloe vera gel inside your clear liquids bag for short beach trips, or buy a full-size bottle after arriving if flying carry-on only.",
+    "amazonKeyword": "travel size aloe vera gel after sun 3oz tsa",
+    "relatedSlugs": [
+      "sunscreen",
+      "lotion",
+      "bug-spray",
+      "self-tanner"
+    ],
+    "faqs": [
+      {
+        "question": "Is aloe vera gel considered a liquid by TSA?",
+        "answer": "Yes, aloe vera gel is treated as a gel/liquid and must be 3.4 oz (100 ml) or less in carry-on bags."
+      },
+      {
+        "question": "Can I bring a 6 oz bottle of aloe vera in my carry-on if half empty?",
+        "answer": "No, TSA judges by the container's printed capacity (3.4 oz / 100 ml max), not the remaining amount."
+      },
+      {
+        "question": "Can I pack a full-size after-sun lotion in checked luggage?",
+        "answer": "Yes, full-size bottles are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "hair-scrunchie-headband-clips",
+    "name": "Hair Ties, Scrunchies & Headbands",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, hair ties, scrunchies, cloth headbands, and hair clips are allowed in both carry-on and checked luggage with no restrictions.",
+    "tsaRuleDetail": "TSA allows elastic hair ties, fabric scrunchies, sweatbands, cloth headbands, and plastic or metal hair clips in both carry-on and checked bags on all flights. Because these are dry fabric or plastic accessories without liquids or blades, there are no quantity limits or liquid-bag requirements.",
+    "packingTip": "Slide extra hair ties and scrunchies onto a small carabiner or zippered pouch inside your personal item so they do not get lost at the bottom of your bag.",
+    "amazonKeyword": "travel hair ties scrunchies organizer pouch case",
+    "relatedSlugs": [
+      "hair-brush-comb",
+      "hair-dryer",
+      "hair-straightener",
+      "conditioner"
+    ],
+    "faqs": [
+      {
+        "question": "Are scrunchies and hair ties allowed in carry-on bags?",
+        "answer": "Yes, hair ties, scrunchies, and headbands are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Do metal hair clips trigger airport security?",
+        "answer": "Small clips in your hair or bag rarely cause issues, though large metal hair accessories can occasionally be inspected if needed."
+      },
+      {
+        "question": "Is there any limit on how many hair accessories I can pack?",
+        "answer": "No, TSA sets no limit on personal hair ties or headbands."
+      }
+    ]
+  },
+  {
+    "slug": "toilet-seat-covers-travel",
+    "name": "Travel Toilet Seat Covers & Bidet Bottle",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Paper toilet seat covers and empty portable bidet bottles are allowed with no limit; any water inside a carry-on bottle must be 3.4 oz (100 ml) or less.",
+    "tsaRuleDetail": "TSA allows disposable paper or flushable toilet seat covers and empty portable travel bidet bottles in both carry-on and checked luggage. Because dry paper covers are solid items, they have no quantity limit. If you carry a portable bidet bottle in your carry-on bag, keep it empty through security and fill it with water only after passing the checkpoint.",
+    "packingTip": "Pack an empty collapsible travel bidet bottle and a slim pack of paper seat covers in your carry-on, then fill the bidet bottle at a sink or hydration station after security.",
+    "amazonKeyword": "portable collapsible travel bidet bottle flushable seat covers",
+    "relatedSlugs": [
+      "baby-wipes",
+      "hand-sanitizer",
+      "water-bottle",
+      "feminine-care-pads"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a portable travel bidet bottle in my carry-on?",
+        "answer": "Yes, as long as it is empty through TSA security (or contains 3.4 oz / 100 ml or less of liquid)."
+      },
+      {
+        "question": "Are flushable toilet seat covers allowed on planes?",
+        "answer": "Yes, disposable toilet seat covers are allowed in carry-on and checked bags (though dispose of them in the trash rather than flushing airplane toilets)."
+      },
+      {
+        "question": "Do toilet seat covers count as liquids at TSA?",
+        "answer": "No, dry paper or film covers are solid items with no liquid limit."
+      }
+    ]
+  },
+  {
+    "slug": "antiperspirant-clinical-rollon",
+    "name": "Clinical Strength & Roll-On Antiperspirant",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Clinical solid sticks have no liquid limit, while clinical gel or roll-on antiperspirants must be 3.4 oz (100 ml) or less in carry-on bags.",
+    "tsaRuleDetail": "TSA classifies clinical-strength cream, gel, and liquid roll-on antiperspirants under the 3-1-1 liquids rule—carry-on containers must be 3.4 oz (100 ml) or smaller and fit inside your quart-sized clear plastic bag. Many clinical solid sticks are around 1.6 oz to 2.6 oz and are treated as solid sticks when solid, though soft semi-solid pastes may be evaluated as gels. Full-size containers are permitted in checked luggage.",
+    "packingTip": "Check the format on the label—solid clinical sticks save liquid-bag room, while gel or roll-on clinical antiperspirants should be placed neatly inside your clear liquids bag.",
+    "amazonKeyword": "clinical strength deodorant travel size stick tsa",
+    "relatedSlugs": [
+      "deodorant",
+      "shampoo",
+      "body-wash",
+      "perfume"
+    ],
+    "faqs": [
+      {
+        "question": "Does clinical strength solid deodorant go in my liquids bag?",
+        "answer": "Solid stick deodorants are generally exempt from the 3-1-1 liquids rule, whereas gel or roll-on versions must be 3.4 oz or less inside your liquids bag."
+      },
+      {
+        "question": "Can I bring a roll-on antiperspirant in my carry-on?",
+        "answer": "Yes, as long as the bottle is 3.4 oz (100 ml) or smaller and fits inside your quart-sized liquids bag."
+      },
+      {
+        "question": "Can I pack full-size clinical antiperspirant in checked bags?",
+        "answer": "Yes, full-size containers are allowed in checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "hair- diffuser-silicone-travel",
+    "name": "Collapsible Silicone Hair Diffuser",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, collapsible silicone hair diffusers and universal dryer attachments are allowed in both carry-on and checked luggage with no restrictions.",
+    "tsaRuleDetail": "TSA allows foldable silicone diffusers, universal stretch diffusers, and plastic hair dryer nozzles in both carry-on and checked bags on domestic and international flights. Because these attachments are flexible silicone or plastic without batteries or liquids, there are no size or quantity limits beyond your bag's dimensions.",
+    "packingTip": "Choose a collapsible silicone diffuser that folds flat like a small cup so it fits effortlessly inside a carry-on packing cube alongside your travel hair dryer.",
+    "amazonKeyword": "collapsible silicone hair diffuser universal travel dryer",
+    "relatedSlugs": [
+      "hair-dryer",
+      "hair-oil-serum",
+      "conditioner",
+      "hair-brush-comb"
+    ],
+    "faqs": [
+      {
+        "question": "Are silicone hair diffusers allowed in carry-on luggage?",
+        "answer": "Yes, collapsible and rigid diffusers are allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Do I need to take a diffuser out at TSA?",
+        "answer": "No, silicone diffusers can remain inside your bag during X-ray screening."
+      },
+      {
+        "question": "Will a universal diffuser fit a travel hair dryer?",
+        "answer": "Check the nozzle diameter—many stretch silicone diffusers fit a wide range of standard and compact blow dryers."
+      }
+    ]
+  },
+  {
+    "slug": "shampoo-conditioner-travel-kit",
+    "name": "TSA Travel Toiletry Bottles & Kit",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Empty travel bottles are allowed with no limit, and filled carry-on bottles must each be 3.4 oz (100 ml) or less inside a single quart-sized clear bag.",
+    "tsaRuleDetail": "TSA allows empty reusable travel bottles and toiletry kits of any size in carry-on and checked luggage. Once filled with liquids, gels, or creams (like shampoo, conditioner, lotion, or cleanser), each container in your carry-on bag must be 3.4 oz (100 ml) or smaller—measured by the bottle's printed capacity—and all liquids must fit inside one quart-sized clear plastic bag per passenger. Larger filled bottles belong in checked luggage.",
+    "packingTip": "Label every travel bottle clearly with a waterproof marker or label sticker and put a small square of plastic wrap under the cap before screwing it shut to stop cabin-pressure leaks.",
+    "amazonKeyword": "tsa approved leak proof travel bottles quart bag set",
+    "relatedSlugs": [
+      "shampoo",
+      "conditioner",
+      "lotion",
+      "face-wash-cleanser"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring empty travel bottles over 3.4 oz in my carry-on?",
+        "answer": "Yes, empty containers are not restricted by the liquids rule; only liquids, gels, and aerosols are subject to the 3.4 oz cap."
+      },
+      {
+        "question": "How many 3 oz bottles can I bring in my carry-on?",
+        "answer": "As many as fit comfortably inside your single quart-sized clear plastic bag without forcing the zipper."
+      },
+      {
+        "question": "Do I have to use a plastic Ziploc bag or can I use a clear reusable pouch?",
+        "answer": "Both clear zip-top bags and clear zippered travel pouches are widely used, as long as they are clear and quart-sized."
+      }
+    ]
+  },
+  {
+    "slug": "cleansing-balm-oil-cleanser",
+    "name": "Cleansing Balm & Cleansing Oil",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, cleansing balms and cleansing oils are allowed in carry-on bags in containers of 3.4 oz (100 ml) or less; larger jars go in checked luggage.",
+    "tsaRuleDetail": "TSA classifies soft oil-based cleansing balms and liquid cleansing oils under the 3-1-1 liquids, gels, and pastes rule. Every jar, tub, or bottle in your carry-on bag must hold 3.4 oz (100 ml) or less—judged by the printed container size—and fit inside your single quart-sized clear plastic bag. Full-size cleansing balm tubs and oil bottles are allowed in checked luggage.",
+    "packingTip": "Use a tiny spatula or scoop a week's worth of cleansing balm into a 1 oz leak-proof travel jar inside your clear liquids bag so you keep your double-cleanse routine without bulky jars.",
+    "amazonKeyword": "travel size cleansing balm 1oz 2oz leak proof jar",
+    "relatedSlugs": [
+      "face-wash-cleanser",
+      "makeup-remover",
+      "face-serum-retinol",
+      "lotion"
+    ],
+    "faqs": [
+      {
+        "question": "Is a solid-looking cleansing balm considered a liquid by TSA?",
+        "answer": "Yes, cleansing balms soften and spread like pastes/gels, so keep carry-on jars at 3.4 oz (100 ml) or less inside your liquids bag."
+      },
+      {
+        "question": "Can I bring a 3.4 oz bottle of cleansing oil in my carry-on?",
+        "answer": "Yes, 3.4 oz (100 ml) or smaller is permitted inside your quart-sized carry-on liquids bag."
+      },
+      {
+        "question": "Can I pack a full-size cleansing balm in checked luggage?",
+        "answer": "Yes, full-size skincare jars are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "foot-cream-heel-balm",
+    "name": "Foot Cream, Heel Balm & Foot Spray",
+    "category": "Toiletries",
+    "categorySlug": "toiletries",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, foot cream, heel balm, and cooling foot sprays are allowed in carry-on bags in containers of 3.4 oz (100 ml) or less, and full-size in checked bags.",
+    "tsaRuleDetail": "TSA classifies foot creams, cracked-heel balms, foot lotions, and foot sprays under the 3-1-1 liquids, gels, and aerosols rule. Carry-on tubes, jars, or spray cans must be 3.4 oz (100 ml) or smaller and fit inside your single quart-sized clear plastic bag. Full-size foot creams and capped toiletry sprays up to 18 oz are allowed in checked luggage.",
+    "packingTip": "Pack a 1.5 oz or 2 oz tube of rich heel balm inside your clear liquids bag for walking-heavy city or theme-park trips, and wear comfortable broken-in shoes on the flight.",
+    "amazonKeyword": "travel size foot cream heel balm tube tsa",
+    "relatedSlugs": [
+      "pumice-stone-foot-file",
+      "lotion",
+      "compression-socks",
+      "band-aids-blister"
+    ],
+    "faqs": [
+      {
+        "question": "Do foot creams and heel balms count toward my liquids bag?",
+        "answer": "Yes, creams and balms must be 3.4 oz (100 ml) or less in carry-on bags and fit inside your quart-sized clear plastic bag."
+      },
+      {
+        "question": "Can I bring foot spray in checked luggage?",
+        "answer": "Yes, full-size foot sprays and toiletry aerosols up to 18 oz are allowed in checked bags with protective caps."
+      },
+      {
+        "question": "Are cooling foot wipes allowed in carry-on bags?",
+        "answer": "Yes, individually wrapped or travel-pack wipes are not liquids and have no liquid limit."
+      }
+    ]
+  },
+  {
+    "slug": "cereal-bars-poptarts",
+    "name": "Pop-Tarts, Toaster Pastries & Cereal Bars",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, Pop-Tarts, toaster pastries, and cereal bars are allowed in both carry-on and checked bags with no quantity limits.",
+    "tsaRuleDetail": "TSA permits Pop-Tarts, toaster pastries, cereal bars, and breakfast biscuits in both carry-on and checked luggage on domestic US flights. Because these are solid baked snacks without pourable liquids, they do not count toward the 3-1-1 liquids rule. Foil-wrapped pastries can occasionally look dense on X-ray monitors, so officers may inspect a large stack briefly.",
+    "packingTip": "Slide foil pastry pouches into a slim plastic snack box inside your carry-on so frosting and crusts never crumble under backpack pressure.",
+    "amazonKeyword": "crush proof travel snack box pastries bars",
+    "relatedSlugs": [
+      "baked-goods-pie-cake",
+      "protein-bars",
+      "snacks-solid-food",
+      "cereal-oatmeal"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring Pop-Tarts in my carry-on bag?",
+        "answer": "Yes, Pop-Tarts and toaster pastries are solid snacks allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Do I need to remove pastry packs at TSA?",
+        "answer": "Usually no, though some security lanes ask to see food items separately for clearer X-ray scans."
+      },
+      {
+        "question": "Can I bring toaster pastries on an international flight?",
+        "answer": "Commercially packaged baked snacks are generally allowed through TSA, though always check destination customs rules and declare food."
+      }
+    ]
+  },
+  {
+    "slug": "tortillas-wraps-pita",
+    "name": "Tortillas, Wraps & Pita Bread",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, flour or corn tortillas, wraps, naan, and pita bread are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA allows tortillas, burrito wraps, pita bread, lavash, and flatbreads in both carry-on and checked bags on domestic flights. Because they are solid baked foods rather than liquids or spreads, there are no 3-1-1 limits. Keep any wet fillings, sauces, or dips over 3.4 oz (100 ml) out of carry-on luggage unless packed in checked bags.",
+    "packingTip": "Pack tortillas in a resealable bag inside a flat container or between clothing layers so they stay soft and do not fold into sharp creases.",
+    "amazonKeyword": "airtight flat food container tortillas wraps travel",
+    "relatedSlugs": [
+      "baked-goods-pie-cake",
+      "snacks-solid-food",
+      "hummus-guacamole",
+      "cheese"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a pack of tortillas in my carry-on?",
+        "answer": "Yes, tortillas, wraps, and pita bread are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Are filled burritos allowed through TSA security?",
+        "answer": "Yes, solid burritos and wraps are permitted in carry-on bags, provided there is no large pooled liquid sauce."
+      },
+      {
+        "question": "Can I bring tortillas on an international flight?",
+        "answer": "Commercially packaged bread and tortillas are typically allowed when declared, subject to local customs."
+      }
+    ]
+  },
+  {
+    "slug": "baby-cereal-oat-puffs",
+    "name": "Baby Cereal & Infant Oat Puffs",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, dry infant cereal, baby oatmeal, and baby puffs are allowed in carry-on and checked bags with no liquid limits.",
+    "tsaRuleDetail": "TSA allows dry baby cereal, infant rice or oatmeal, and baby snacks in both carry-on and checked luggage. Dry cereal is not a liquid, though under TSA's powder rule, loose powder containers larger than 12 oz (350 ml) in carry-on bags may require separate bin screening. Liquid baby food and milk remain medically exempt in reasonable quantities when declared.",
+    "packingTip": "Portion dry baby cereal into a sealed container or snack bag and mix with warm water or milk after passing security.",
+    "amazonKeyword": "baby formula cereal dispenser travel container leak proof",
+    "relatedSlugs": [
+      "baby-formula",
+      "baby-food-pouches",
+      "baby-snacks-puffs",
+      "stroller"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring baby oatmeal cereal in my carry-on bag?",
+        "answer": "Yes, dry baby cereal is allowed; containers over 12 oz (350 ml) may be placed in a separate bin for screening."
+      },
+      {
+        "question": "Do I need to be traveling with my baby to bring baby cereal?",
+        "answer": "No, TSA allows infant food items in carry-on bags even when traveling without the baby."
+      },
+      {
+        "question": "Can I bring baby spoons in my carry-on?",
+        "answer": "Yes, plastic baby spoons and bowls are allowed in carry-on and checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "matcha-green-tea-powder",
+    "name": "Matcha Powder & Instant Drink Mixes",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, matcha powder and instant drink sticks are allowed in carry-on and checked bags; powder containers over 12 oz (350 ml) require separate screening.",
+    "tsaRuleDetail": "TSA permits matcha green tea powder, instant latte packets, and drink mix sticks in both carry-on and checked luggage. Under TSA's powder-screening rule, any powder in a carry-on container larger than 12 oz (350 ml) must be removed from your bag and placed in a separate bin for additional screening (and officers may ask you to move large/unusual powders to checked bags if they cannot clear them). Individual packets and small tins under 12 oz are much easier to screen.",
+    "packingTip": "Keep matcha in a small sealed tin or single-serve travel sticks under 12 oz with clear labeling so TSA officers can identify it quickly without delays.",
+    "amazonKeyword": "matcha green tea powder travel tin single serve packets",
+    "relatedSlugs": [
+      "tea-bags",
+      "coffee-beans",
+      "electrolyte-packets",
+      "protein-powder"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring matcha powder in my carry-on bag?",
+        "answer": "Yes, matcha powder is allowed; keep carry-on containers at 12 oz (350 ml) or less to avoid extra bin screening."
+      },
+      {
+        "question": "Can I bring a bamboo matcha whisk on a plane?",
+        "answer": "Yes, dry bamboo tea whisks are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Are liquid matcha lattes allowed through TSA?",
+        "answer": "No, ready-to-drink liquid beverages over 3.4 oz (100 ml) are not allowed through security checkpoints."
+      }
+    ]
+  },
+  {
+    "slug": "hot-chocolate-cocoa-mix",
+    "name": "Hot Chocolate Mix & Cocoa Packets",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, dry hot cocoa packets and mixes are allowed in carry-on and checked bags, with powder containers over 12 oz (350 ml) screened separately.",
+    "tsaRuleDetail": "TSA permits hot chocolate mix packets, cocoa powder, and instant cider packets in both carry-on and checked luggage. Dry cocoa mix is not a liquid, though under TSA's powder rule, powder containers larger than 12 oz (350 ml) in carry-on bags must go in a separate bin for additional inspection. Pre-mixed liquid hot chocolate over 3.4 oz (100 ml) is prohibited through carry-on security.",
+    "packingTip": "Pack single-serve hot cocoa packets inside a small zip-top pouch in your carry-on so you can stir up a warm drink at your hotel or cabin.",
+    "amazonKeyword": "hot chocolate mix packets travel variety pack",
+    "relatedSlugs": [
+      "chocolate",
+      "tea-bags",
+      "coffee-beans",
+      "electric-kettle-travel"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring hot cocoa packets in my carry-on?",
+        "answer": "Yes, dry hot chocolate packets are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Do cocoa powder containers over 12 oz need extra screening?",
+        "answer": "Yes, powder containers larger than 12 oz (350 ml) in carry-on bags must be placed in a separate bin."
+      },
+      {
+        "question": "Can I bring a cup of hot chocolate through TSA?",
+        "answer": "No, liquid drinks over 3.4 oz (100 ml) cannot pass through security checkpoints."
+      }
+    ]
+  },
+  {
+    "slug": "almond-oat-butter",
+    "name": "Almond Butter, Cashew Butter & Nut Spreads",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Almond butter and nut butters are treated as liquids by TSA and must be 3.4 oz (100 ml) or less in carry-on bags; full jars go in checked bags.",
+    "tsaRuleDetail": "Because almond butter, cashew butter, sunflower seed butter, and Nutella are spreadable pastes, TSA enforces the 3-1-1 liquids rule on them in carry-on luggage. Any jar or squeeze pouch in your carry-on must hold 3.4 oz (100 ml) or less and fit inside your single quart-sized clear plastic bag. Full-size jars of nut butter are permitted in checked luggage with no size limit.",
+    "packingTip": "Choose single-serve nut butter squeeze packets for carry-on snacks, and seal checked glass jars inside a heavy-duty zip-top bag wrapped in soft clothes.",
+    "amazonKeyword": "single serve almond butter squeeze packets travel",
+    "relatedSlugs": [
+      "peanut-butter",
+      "chocolate",
+      "snacks-solid-food",
+      "jam-jelly-preserves"
+    ],
+    "faqs": [
+      {
+        "question": "Is almond butter considered a liquid by TSA?",
+        "answer": "Yes, TSA treats spreadable nut butters as liquids/gels that must be 3.4 oz (100 ml) or less in carry-on bags."
+      },
+      {
+        "question": "Can I bring almond butter squeeze packets through TSA?",
+        "answer": "Yes, single-serve packets under 3.4 oz (100 ml) are allowed inside your quart-sized clear liquids bag."
+      },
+      {
+        "question": "Can I pack a full jar of almond butter in checked luggage?",
+        "answer": "Yes, full-size jars are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "pickles-olives-jar",
+    "name": "Pickles, Olives & Marinated Peppers",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Pickles and olives in liquid brine over 3.4 oz (100 ml) are not allowed in carry-on bags and must go in checked luggage; drained pouches under 3.4 oz may pass.",
+    "tsaRuleDetail": "TSA applies the 3-1-1 liquids rule to foods packed in liquid brine, oil, or vinegar—including jars or cups of pickles, olives, capers, and pickled vegetables. Standard jars exceeding 3.4 oz (100 ml) of liquid must be packed in checked luggage. Small single-serve pickle pouches or olive snack cups containing 3.4 oz (100 ml) or less of liquid can pass inside your carry-on liquids bag.",
+    "packingTip": "If packing a glass jar of olives or pickles in checked luggage, wrap it in a padded bottle sleeve inside a sealed zip-top bag in the middle of your suitcase to prevent brine leaks.",
+    "amazonKeyword": "leak proof padded bottle protector bag travel glass jar",
+    "relatedSlugs": [
+      "canned-food",
+      "olive-oil-vinegar",
+      "cheese",
+      "snacks-solid-food"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a jar of pickles or olives in my carry-on?",
+        "answer": "No, jars with more than 3.4 oz (100 ml) of liquid brine must be packed in checked luggage."
+      },
+      {
+        "question": "Are single-serve pickle pouches allowed in carry-on?",
+        "answer": "Pouches with 3.4 oz (100 ml) or less of liquid can fit inside your quart-sized liquids bag, though TSA officers always have final say."
+      },
+      {
+        "question": "Can I bring olives back from Europe in checked luggage?",
+        "answer": "Commercially sealed olives are generally allowed through US Customs when declared, though customs rules always apply."
+      }
+    ]
+  },
+  {
+    "slug": "sushi-onigiri-rice-balls",
+    "name": "Sushi, Onigiri & Rice Balls",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, solid sushi rolls, onigiri rice balls, and musubi are allowed in carry-on bags on domestic flights, while soy sauce cups must be 3.4 oz or less.",
+    "tsaRuleDetail": "TSA permits solid sushi rolls, onigiri, spam musubi, and kimbap in carry-on bags on domestic US flights. Any accompanying soy sauce, spicy mayo, or ponzu packets or cups must be 3.4 oz (100 ml) or less and fit inside your quart-sized clear plastic bag. For international arrivals, customs rules restrict certain meats, raw fish, or agricultural items—always declare food at customs.",
+    "packingTip": "Carry sushi or onigiri in a rigid bento box inside your personal item with a solid-frozen ice pack if needed, and keep soy sauce packets inside your clear liquids bag.",
+    "amazonKeyword": "japanese bento box travel lunch container leak proof",
+    "relatedSlugs": [
+      "snacks-solid-food",
+      "hot-sauce",
+      "ice-packs",
+      "pasta-rice-dry"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring sushi rolls or onigiri through TSA?",
+        "answer": "Yes, solid sushi and rice balls are allowed in carry-on bags on domestic flights."
+      },
+      {
+        "question": "Can I bring a small bottle of soy sauce for sushi in my carry-on?",
+        "answer": "Only if the soy sauce container is 3.4 oz (100 ml) or smaller and fits inside your quart-sized liquids bag."
+      },
+      {
+        "question": "Can I bring sushi on an international flight into the US?",
+        "answer": "Customs regulations strictly control meat, fish, and fresh foods at borders; always check CBP rules and declare all food."
+      }
+    ]
+  },
+  {
+    "slug": "baby-milk-toddler-drink",
+    "name": "Toddler Milk, Pediasure & Juice Boxes",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, toddler milk, Pediasure, and baby/toddler drinks are allowed in carry-on bags in reasonable quantities over 3.4 oz (100 ml) when declared.",
+    "tsaRuleDetail": "TSA allows toddler milk, formula drinks, and medically necessary pediatric nutrition shakes (like Pediasure) in carry-on bags in reasonable quantities exceeding 3.4 oz (100 ml)—even if traveling without the child. Remove these items from your bag at security and inform the TSA officer before screening so they can perform separate screening without opening sealed cartons.",
+    "packingTip": "Pack toddler milk cartons or bottles in an easy-to-reach outer pocket of your diaper bag or carry-on and declare them right at the start of the security lane.",
+    "amazonKeyword": "insulated baby bottle cooler bag travel carry on",
+    "relatedSlugs": [
+      "baby-formula",
+      "breast-milk",
+      "baby-snacks-puffs",
+      "stroller"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring Pediasure or toddler milk boxes over 3.4 oz through TSA?",
+        "answer": "Yes, reasonable quantities for infants and toddlers are exempt from the 3.4 oz limit; declare them to TSA before screening."
+      },
+      {
+        "question": "Do I have to be with my child to bring toddler milk in carry-on?",
+        "answer": "No, TSA permits carrying baby and toddler nutrition liquids even when flying without the child."
+      },
+      {
+        "question": "Are regular juice boxes for older kids exempt from the 3.4 oz rule?",
+        "answer": "Standard juice boxes for older children/adults over 3.4 oz are subject to the regular liquids rule unless medically necessary."
+      }
+    ]
+  },
+  {
+    "slug": "pancake-waffle-mix",
+    "name": "Pancake Mix, Baking Flour & Cake Mix",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Dry pancake, baking, and cake mixes are allowed in carry-on and checked bags; powder containers over 12 oz (350 ml) require separate bin screening.",
+    "tsaRuleDetail": "TSA allows dry pancake mix, flour, baking mixes, and powdered frosting mixes in both carry-on and checked luggage. Under TSA's powder-screening rule, any powder in a carry-on container larger than 12 oz (350 ml) must be removed from your bag and placed in a separate bin for additional X-ray or swab inspection—large bags of flour or mix are often easier to pack in checked luggage.",
+    "packingTip": "Keep dry baking mixes in original clearly labeled bags under 12 oz for carry-on, or pack larger bags inside a sealed zip-top bag in checked luggage so powder cannot spill.",
+    "amazonKeyword": "airtight food storage bag travel dry mix flour",
+    "relatedSlugs": [
+      "cereal-oatmeal",
+      "pasta-rice-dry",
+      "spices-seasonings",
+      "honey"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring pancake mix in my carry-on bag?",
+        "answer": "Yes, dry pancake mix is allowed; containers over 12 oz (350 ml) must be placed in a separate bin for extra screening."
+      },
+      {
+        "question": "Will a bag of flour or baking mix get swabbed at TSA?",
+        "answer": "Powders over 12 oz frequently receive extra X-ray or swab screening, so clear labels and checked bags for large sizes help."
+      },
+      {
+        "question": "Can I bring maple syrup in the same carry-on bag?",
+        "answer": "Liquid maple syrup must be 3.4 oz (100 ml) or less and fit inside your quart-sized clear liquids bag."
+      }
+    ]
+  },
+  {
+    "slug": "lemonade-iced-tea-mix",
+    "name": "Drink Mix Packets & Powdered Lemonade",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, dry drink mix packets and powdered drink mixes are allowed in carry-on and checked bags; containers over 12 oz (350 ml) require separate screening.",
+    "tsaRuleDetail": "TSA permits dry drink mix sticks, powdered lemonade, iced tea mix, and flavor drops in both carry-on and checked luggage. Dry powder packets pass easily without counting toward liquid limits, though powder containers over 12 oz (350 ml) in carry-on bags must go in a separate bin for extra screening. Liquid flavor enhancers (like MiO) must be 3.4 oz (100 ml) or less inside your quart-sized liquids bag.",
+    "packingTip": "Tuck a few flavor sticks or a small MiO bottle (under 3.4 oz) into your personal item and mix drinks with water after passing security.",
+    "amazonKeyword": "water flavor enhancer drink mix packets travel pack",
+    "relatedSlugs": [
+      "electrolyte-packets",
+      "water-bottle",
+      "soda-energy-drinks",
+      "matcha-green-tea-powder"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring Crystal Light or drink mix packets in my carry-on?",
+        "answer": "Yes, dry drink mix packets are allowed; powder containers over 12 oz (350 ml) need separate bin screening."
+      },
+      {
+        "question": "Does a MiO liquid water enhancer count as a liquid?",
+        "answer": "Yes, liquid water enhancers are liquids and fit easily inside your quart-sized clear liquids bag (usually ~1.62 oz)."
+      },
+      {
+        "question": "Can I bring a pitcher of mixed lemonade through TSA?",
+        "answer": "No, pre-mixed liquids over 3.4 oz (100 ml) are prohibited through carry-on security checkpoints."
+      }
+    ]
+  },
+  {
+    "slug": "sausages-cured-meats",
+    "name": "Salami, Pepperoni & Cured Meats",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, cured meats like pepperoni, salami, and prosciutto are allowed in carry-on and checked bags on domestic flights, while international customs often restricts them.",
+    "tsaRuleDetail": "TSA allows solid cured meats—including salami, pepperoni sticks, summer sausage, and prosciutto—in both carry-on and checked luggage on domestic US flights. However, if you fly internationally into the United States or another country, customs and agriculture agencies strictly restrict or ban most meat and pork/beef products due to animal disease rules. Always check customs rules and declare all food upon arrival.",
+    "packingTip": "Keep vacuum-sealed cured meats chilled with a solid-frozen ice pack for domestic flights, and leave meat products behind when crossing international borders unless verified allowable.",
+    "amazonKeyword": "charcuterie travel snack box salami cheese container",
+    "relatedSlugs": [
+      "beef-jerky",
+      "cheese",
+      "snacks-solid-food",
+      "frozen-food-meat"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring pepperoni or salami in my carry-on on a US domestic flight?",
+        "answer": "Yes, cured meats are allowed in carry-on and checked bags on domestic US flights."
+      },
+      {
+        "question": "Can I bring Italian salami or Spanish jamon through US Customs?",
+        "answer": "Most cured and fresh meats from abroad are restricted or prohibited by US Customs; always declare food at entry."
+      },
+      {
+        "question": "Do meat sticks need to be removed at TSA?",
+        "answer": "Usually no, though dense food items can occasionally prompt a quick visual inspection."
+      }
+    ]
+  },
+  {
+    "slug": "tortilla-chips-salsa-kit",
+    "name": "Nacho Cheese, Queso & Dip Cups",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Queso, nacho cheese dip, and salsa cups must be 3.4 oz (100 ml) or less in carry-on bags; larger tubs must be packed in checked luggage.",
+    "tsaRuleDetail": "TSA treats nacho cheese sauce, queso dip, bean dip, and salsa as spreadable gels or liquids under the 3-1-1 rule. Carry-on cups must hold 3.4 oz (100 ml) or less and fit inside your single quart-sized clear plastic bag. Full-size jars or tubs of queso and dip are permitted in checked luggage.",
+    "packingTip": "Use 2 oz leak-proof mini dip cups inside your clear liquids bag if bringing a small dip portion for a road-trip-to-flight snack, and pack larger jars in checked bags.",
+    "amazonKeyword": "leak proof 2oz mini dip cups travel container",
+    "relatedSlugs": [
+      "hummus-guacamole",
+      "chips-crackers-pretzels",
+      "hot-sauce",
+      "cheese"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a jar of queso dip in my carry-on bag?",
+        "answer": "Only if the jar is 3.4 oz (100 ml) or smaller and fits inside your quart-sized liquids bag; larger jars must go in checked bags."
+      },
+      {
+        "question": "Are dry taco seasoning packets allowed in carry-on?",
+        "answer": "Yes, dry seasoning packets are allowed freely in carry-on and checked luggage."
+      },
+      {
+        "question": "Can I pack nacho cheese jars in checked luggage?",
+        "answer": "Yes, full-size jars are allowed in checked bags when cushioned against breakage."
+      }
+    ]
+  },
+  {
+    "slug": "kombucha-fermented-tea",
+    "name": "Kombucha & Sparkling Tea Drinks",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "NO",
+    "checkedStatus": "YES",
+    "shortAnswer": "No, bottles or cans of kombucha over 3.4 oz (100 ml) are prohibited through TSA in carry-on bags, though unopened bottles are allowed in checked luggage.",
+    "tsaRuleDetail": "Because standard bottles and cans of kombucha are usually 12 oz to 16 oz, they exceed the TSA 3.4 oz (100 ml) liquid limit and cannot go through carry-on security checkpoints. You may pack unopened kombucha bottles in your checked luggage, or buy a bottle at an airport market after clearing security. Keep in mind that fermented drinks can build slight carbonation pressure, so seal them tightly inside a leak-proof bag in checked luggage.",
+    "packingTip": "Seal checked kombucha bottles inside a leak-proof bottle sleeve or heavy-duty zip-top bag in the center of your checked suitcase surrounded by soft clothes.",
+    "amazonKeyword": "padded leak proof bottle protector bag checked luggage",
+    "relatedSlugs": [
+      "soda-energy-drinks",
+      "beer-hard-seltzer",
+      "water-bottle",
+      "probiotics-digestive"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a bottle of kombucha through TSA security?",
+        "answer": "No, standard kombucha bottles exceed 3.4 oz (100 ml) and are not allowed in carry-on bags through security."
+      },
+      {
+        "question": "Are kombucha bottles allowed in checked luggage?",
+        "answer": "Yes, unopened bottles are permitted in checked bags when packed securely against leaks."
+      },
+      {
+        "question": "Does kombucha contain alcohol that affects TSA rules?",
+        "answer": "Commercial kombucha is typically under 0.5% ABV (non-alcoholic), so standard liquid limits—not high-ABV alcohol bans—apply."
+      }
+    ]
+  },
+  {
+    "slug": "marshmallows-baking-chips",
+    "name": "Marshmallows, Chocolate Chips & Baking Toppings",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, marshmallows, chocolate chips, sprinkles, and baking toppings are allowed in both carry-on and checked bags with no liquid limits.",
+    "tsaRuleDetail": "TSA permits marshmallows, chocolate chips, peanut butter chips, sprinkles, and dry dessert toppings in both carry-on and checked luggage. Because these are solid dry foods without pourable liquids or spreads over 3.4 oz, they do not count toward the 3-1-1 liquids rule.",
+    "packingTip": "Keep marshmallows and baking chips in sealed zip-top bags or rigid containers so they do not crush or spill inside your luggage.",
+    "amazonKeyword": "airtight food storage container baking snacks travel",
+    "relatedSlugs": [
+      "chocolate",
+      "hot-chocolate-cocoa-mix",
+      "snacks-solid-food",
+      "baked-goods-pie-cake"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a bag of marshmallows or chocolate chips in my carry-on?",
+        "answer": "Yes, solid marshmallows and baking chips are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Do I need to remove bags of candy or baking chips at TSA?",
+        "answer": "Usually no, though some security lanes ask to see food items separately."
+      },
+      {
+        "question": "Are caramel or hot fudge sauces allowed in carry-on?",
+        "answer": "Liquid or thick dessert sauces must be 3.4 oz (100 ml) or less inside your quart-sized liquids bag."
+      }
+    ]
+  },
+  {
+    "slug": "baby-water-distilled",
+    "name": "Distilled Water for Baby Formula",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, distilled water used to mix infant formula is allowed in carry-on bags in reasonable quantities over 3.4 oz (100 ml) when declared to TSA.",
+    "tsaRuleDetail": "TSA treats bottled or distilled water used for mixing baby formula as a medically necessary liquid exempt from the 3.4 oz (100 ml) carry-on cap in reasonable quantities for your trip. Remove the water bottles from your bag at the security checkpoint and inform the TSA officer before screening so they can perform separate screening without opening sealed bottles.",
+    "packingTip": "Use clear plastic bottles of distilled water rather than opaque containers so TSA officers can screen them quickly using bottle-scanning technology.",
+    "amazonKeyword": "insulated baby bottle cooler bag travel carry on",
+    "relatedSlugs": [
+      "baby-formula",
+      "baby-food-pouches",
+      "water-bottle",
+      "stroller"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a bottle of distilled water for baby formula through TSA?",
+        "answer": "Yes, reasonable quantities for infant formula are allowed over 3.4 oz (100 ml) when declared to TSA officers."
+      },
+      {
+        "question": "Do I have to open the water bottle at security?",
+        "answer": "Usually no—TSA uses external scanners or vapor/swab tests whenever possible."
+      },
+      {
+        "question": "Can I bring baby formula powder alongside the water?",
+        "answer": "Yes, both formula powder and water for mixing are permitted in carry-on bags."
+      }
+    ]
+  },
+  {
+    "slug": "energy-gels-chews",
+    "name": "Energy Gels, Running Chews & Stroopwafels",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Running chews and stroopwafels are solid snacks with no limit, while squeeze energy gels must be 3.4 oz (100 ml) or less inside your carry-on liquids bag.",
+    "tsaRuleDetail": "TSA separates endurance sports nutrition by texture. Solid chewable energy blocks, sports gummies, and stroopwafels are solid foods allowed freely in carry-on and checked bags. Liquid or thick gel energy packets (like GU or Maurten gels) are classified as gels under the 3-1-1 rule—most individual packets are around 1.1 oz to 1.4 oz and are allowed when placed inside your single quart-sized clear plastic bag.",
+    "packingTip": "Tuck your gel packets inside your clear TSA liquids bag and keep solid sports chews or stroopwafels in an easy-to-reach pocket for race or travel days.",
+    "amazonKeyword": "running energy gels chews variety pack travel",
+    "relatedSlugs": [
+      "protein-bars",
+      "electrolyte-packets",
+      "snacks-solid-food",
+      "water-bottle"
+    ],
+    "faqs": [
+      {
+        "question": "Do running energy gels count as liquids at TSA?",
+        "answer": "Yes, squeeze gels count as gels/liquids—individual packets under 3.4 oz fit inside your quart-sized clear liquids bag."
+      },
+      {
+        "question": "Are energy chews and stroopwafels allowed without a liquid limit?",
+        "answer": "Yes, solid chews and waffles are not liquids and do not need to go in your liquids bag."
+      },
+      {
+        "question": "How many energy gel packets can I bring in my carry-on?",
+        "answer": "As many as fit comfortably inside your single quart-sized clear plastic liquids bag alongside your other carry-on liquids."
+      }
+    ]
+  },
+  {
+    "slug": "canned-beans-chickpeas",
+    "name": "Canned Beans, Chickpeas & Corn",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Canned beans, chickpeas, or corn containing more than 3.4 oz (100 ml) of liquid are not allowed in carry-on bags and must go in checked luggage.",
+    "tsaRuleDetail": "TSA applies the 3-1-1 liquids rule to canned foods based on liquid content. Cans of beans, chickpeas, or corn packed with liquid or sauce exceeding 3.4 oz (100 ml) cannot pass through carry-on security checkpoints and should be packed in checked luggage. Dry dried beans or lentils in bags are solid foods allowed in carry-on and checked luggage.",
+    "packingTip": "Pack canned beans or chickpeas inside your checked suitcase wrapped in soft clothing, or bring dry beans/lentils in sealed bags for domestic trips.",
+    "amazonKeyword": "padded insulated travel food bag checked luggage",
+    "relatedSlugs": [
+      "canned-food",
+      "pasta-rice-dry",
+      "soup-broth",
+      "snacks-solid-food"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a can of black beans or chickpeas in my carry-on?",
+        "answer": "No, cans with more than 3.4 oz (100 ml) of liquid must be packed in checked luggage."
+      },
+      {
+        "question": "Are dry dried beans allowed in carry-on bags?",
+        "answer": "Yes, dry uncooked beans and lentils are solid foods allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack canned beans in checked luggage?",
+        "answer": "Yes, sealed cans are allowed in checked bags on domestic flights."
+      }
+    ]
+  },
+  {
+    "slug": "pastry-cream-cannoli-filling",
+    "name": "Frosting, Whipped Cream & Pastry Glaze",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Tubs or cans of frosting, icing, pastry cream, or whipped cream over 3.4 oz (100 ml) are prohibited in carry-on bags and must go in checked luggage.",
+    "tsaRuleDetail": "TSA classifies spreadable frosting, icing, custard, pastry cream, and aerosol whipped cream under the 3-1-1 liquids, gels, and aerosols rule. Any container larger than 3.4 oz (100 ml) is prohibited in carry-on luggage—even if already applied to a dessert with heavy liquid/cream layers. Small containers of 3.4 oz (100 ml) or less may pass inside your quart-sized clear bag, and full tubs belong in checked luggage.",
+    "packingTip": "If bringing a cake or pastries for a trip, choose firm baked goods or frostings rather than loose tubs of icing over 3.4 oz in carry-on luggage.",
+    "amazonKeyword": "hard plastic cake cupcake carrier travel handle",
+    "relatedSlugs": [
+      "baked-goods-pie-cake",
+      "chocolate",
+      "marshmallows-baking-chips",
+      "snacks-solid-food"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a tub of frosting in my carry-on bag?",
+        "answer": "Only if the tub is 3.4 oz (100 ml) or smaller and fits inside your quart-sized liquids bag; larger tubs must be checked."
+      },
+      {
+        "question": "Are iced cupcakes allowed through TSA security?",
+        "answer": "Yes, standard iced cupcakes are treated as baked goods, though separate tubs of frosting over 3.4 oz are not."
+      },
+      {
+        "question": "Can I bring aerosol whipped cream in checked luggage?",
+        "answer": "Full-size food aerosols can face restrictions/limits—check FAA hazardous materials rules before packing pressurized food cans."
+      }
+    ]
+  },
+  {
+    "slug": "honey-sticks-straws",
+    "name": "Honey Straws, Agave & Maple Packets",
+    "category": "Food & Drink",
+    "categorySlug": "food-and-drink",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, honey straws and small sweetener packets of 3.4 oz (100 ml) or less are allowed in carry-on bags inside your quart-sized liquids bag.",
+    "tsaRuleDetail": "TSA classifies liquid honey, agave syrup, and maple syrup as liquids under the 3-1-1 rule. Individual honey straws and small packets are well under 3.4 oz (100 ml) and can be packed inside your single quart-sized clear plastic bag for carry-on travel. Larger bottles and jars of honey or syrup must be packed in checked luggage.",
+    "packingTip": "Keep honey straws or mini syrup packets bundled inside your clear liquids bag so they stay neat and compliant at security.",
+    "amazonKeyword": "raw honey straws travel snack pack variety",
+    "relatedSlugs": [
+      "honey",
+      "tea-bags",
+      "coffee-beans",
+      "peanut-butter"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring honey straws in my carry-on bag?",
+        "answer": "Yes, honey straws are small and allowed when placed inside your quart-sized clear liquids bag."
+      },
+      {
+        "question": "Are dry sugar or stevia packets allowed without a liquid limit?",
+        "answer": "Yes, dry sugar and sweetener packets are solid items and do not count toward your liquids bag."
+      },
+      {
+        "question": "Can I pack a large bottle of maple syrup in checked bags?",
+        "answer": "Yes, full-size syrup and honey bottles are permitted in checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "anti-diarrheal-loperamide",
+    "name": "Anti-Diarrheal Pills (Imodium & Pepto)",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, anti-diarrheal caplets, tablets, and chewables are allowed in both carry-on and checked luggage with no liquid limits.",
+    "tsaRuleDetail": "TSA permits over-the-counter anti-diarrheal medications—including loperamide (Imodium) caplets and bismuth subsalicylate (Pepto-Bismol) tablets or chewables—in both carry-on and checked bags in reasonable personal quantities. Solid pills and chewables do not count toward the 3-1-1 liquids limit. Keep a travel pack in your carry-on so digestive issues on trips are handled quickly.",
+    "packingTip": "Pack blister-sealed anti-diarrheal caplets and chewable tablets in your carry-on daypack or personal item rather than heavy liquid bottles.",
+    "amazonKeyword": "travel anti diarrheal relief caplets blister pack",
+    "relatedSlugs": [
+      "antacids-tums",
+      "probiotics-digestive",
+      "electrolyte-packets",
+      "prescription-medication"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring Imodium or Pepto-Bismol pills in my carry-on?",
+        "answer": "Yes, solid anti-diarrheal tablets and caplets are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Do anti-diarrheal pills need to go in my liquids bag?",
+        "answer": "No, solid pills and chewables are exempt from the 3.4 oz liquid rule."
+      },
+      {
+        "question": "Should I keep travel stomach meds in original packaging?",
+        "answer": "Original blister packs or labeled travel boxes are helpful, especially on international trips."
+      }
+    ]
+  },
+  {
+    "slug": "hydrocortisone-itch-cream",
+    "name": "Hydrocortisone & Anti-Itch Cream",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, hydrocortisone and anti-itch creams of 3.4 oz (100 ml) or less fit easily in carry-on bags, and medically necessary larger tubes can be declared.",
+    "tsaRuleDetail": "TSA treats topical hydrocortisone creams, anti-itch lotions, and bug-bite relief gels as pastes or gels. Most travel and retail tubes (0.5 oz to 1 oz) are well under 3.4 oz (100 ml) and pass easily in carry-on bags, while medically necessary larger tubes are permitted if declared to the TSA officer for separate screening. Full-size tubes are allowed in checked luggage.",
+    "packingTip": "Keep a 0.5 oz or 1 oz tube of hydrocortisone cream and anti-itch wipes inside your first aid or toiletry pouch for rashes or insect bites.",
+    "amazonKeyword": "travel size hydrocortisone anti itch cream tube first aid",
+    "relatedSlugs": [
+      "antibiotic-ointment",
+      "bug-spray",
+      "first-aid-kit",
+      "bandages-gauze"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring hydrocortisone cream in my carry-on bag?",
+        "answer": "Yes, small tubes easily pass, and medically necessary larger tubes are allowed if declared to TSA."
+      },
+      {
+        "question": "Are anti-itch wipe packets allowed through TSA?",
+        "answer": "Yes, individually sealed anti-itch wipes are permitted in carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack full-size cream tubes in checked luggage?",
+        "answer": "Yes, larger tubes are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "cold-sore-lip-ointment",
+    "name": "Cold Sore Cream & Lip Ointment",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, cold sore creams and medicated lip ointments are allowed in carry-on and checked bags; tubes are tiny and medically necessary ones can be declared.",
+    "tsaRuleDetail": "TSA permits prescription and over-the-counter cold sore treatments (such as docosanol or acyclovir creams) and medicated lip ointments in both carry-on and checked luggage. Because cold sore tubes are typically tiny (under 0.5 oz / 15 g), they fit easily in carry-on bags, and medically necessary prescription creams are exempt from standard size caps when declared to TSA officers.",
+    "packingTip": "Keep a tiny tube of cold sore cream or medicated lip balm in your personal item—stress, sun exposure, and dry cabin air can trigger outbreaks while traveling.",
+    "amazonKeyword": "cold sore treatment cream lip ointment travel tube",
+    "relatedSlugs": [
+      "lip-balm",
+      "prescription-medication",
+      "sunscreen",
+      "first-aid-kit"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring cold sore cream in my carry-on bag?",
+        "answer": "Yes, cold sore tubes are small and allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need a prescription to fly with cold sore ointment?",
+        "answer": "Over-the-counter options need no prescription, and prescription tubes are allowed when packed in carry-on or checked bags."
+      },
+      {
+        "question": "Are cold sore patches allowed on airplanes?",
+        "answer": "Yes, medicated cold sore patches are solid items permitted in both carry-on and checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "blood-sugar-glucometer",
+    "name": "Blood Glucose Meter & Test Strips",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, blood glucose meters, test strips, lancing devices, and lancets are allowed in carry-on bags with no restrictions.",
+    "tsaRuleDetail": "TSA allows blood glucose monitors, test strip vials, lancets, lancing pens, and control solutions in carry-on luggage as essential diabetes supplies. Test strips and meters are solid medical items, and small control solution bottles are tiny (or medically exempt if declared). Always pack glucose monitoring supplies in your carry-on bag so they stay accessible and protected from extreme temperatures.",
+    "packingTip": "Store your glucometer, test strips, lancets, and fast-acting glucose tablets together in a dedicated zippered diabetic pouch in your carry-on.",
+    "amazonKeyword": "diabetic travel case organizer glucometer test strips",
+    "relatedSlugs": [
+      "insulin",
+      "blood-pressure-monitor",
+      "prescription-medication",
+      "electrolyte-packets"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring lancets and a lancing device through TSA?",
+        "answer": "Yes, lancets and lancing devices are permitted in carry-on luggage for diabetes management."
+      },
+      {
+        "question": "Does a glucometer have to go through the X-ray machine?",
+        "answer": "You can place it in your carry-on for X-ray or ask TSA for a visual/hand inspection if preferred."
+      },
+      {
+        "question": "Should I keep test strips in my carry-on instead of checked bags?",
+        "answer": "Yes, keeping diabetes supplies in your carry-on avoids lost bags and cargo temperature extremes."
+      }
+    ]
+  },
+  {
+    "slug": "migraine-medication",
+    "name": "Migraine Pills & Headache Relief",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, prescription and over-the-counter migraine tablets and headache relief pills are allowed in carry-on and checked bags.",
+    "tsaRuleDetail": "TSA permits prescription triptans, migraine tablets, Excedrin, and headache relief caplets in both carry-on and checked luggage in reasonable personal quantities. Solid pills do not count toward the 3-1-1 liquids limit. Always keep migraine medication in your carry-on bag so you can take it at the first sign of symptoms during travel.",
+    "packingTip": "Keep a few migraine doses in your front backpack pocket along with an eye mask and earplugs in case bright cabin lights or noise trigger a headache.",
+    "amazonKeyword": "travel migraine headache relief caplets pack",
+    "relatedSlugs": [
+      "pain-relievers-ibuprofen",
+      "prescription-medication",
+      "blackout-sleep-mask",
+      "eye-drops"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring migraine medication in my carry-on bag?",
+        "answer": "Yes, solid migraine pills and tablets are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need a doctor's note for prescription migraine pills?",
+        "answer": "TSA does not strictly require a doctor's note on domestic flights, though original labeled bottles are helpful for international trips."
+      },
+      {
+        "question": "Are cooling migraine forehead patches allowed on planes?",
+        "answer": "Yes, single-use cooling gel forehead strips are allowed in carry-on and checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "saline-wound-wash",
+    "name": "Sterile Saline Wound Wash Spray",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Sterile saline wound wash sprays over 3.4 oz (100 ml) are allowed in carry-on bags only if declared as medically necessary; smaller sprays fit easily.",
+    "tsaRuleDetail": "TSA treats sterile saline wound-cleansing sprays as medical/first-aid liquids. Small travel cans under 3.4 oz (100 ml) pass easily, while full-size wound-wash cans larger than 3.4 oz (100 ml) are allowed in carry-on luggage when declared as medically necessary to the TSA officer for separate screening. Full-size cans are also permitted in checked bags.",
+    "packingTip": "Pack sterile saline wound wipes or a travel-size saline spray inside your first aid kit so minor cuts or scrapes can be cleaned easily on the road.",
+    "amazonKeyword": "sterile saline wound wash spray wipes travel first aid",
+    "relatedSlugs": [
+      "first-aid-kit",
+      "bandages-gauze",
+      "antibiotic-ointment",
+      "band-aids-blister"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a saline wound wash spray in my carry-on?",
+        "answer": "Yes—small cans fit easily, and larger medically necessary cans can be declared to TSA for separate screening."
+      },
+      {
+        "question": "Are sterile saline wipes allowed without liquid limits?",
+        "answer": "Yes, individually wrapped sterile saline and antiseptic wipes are permitted in carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack wound wash spray in checked luggage?",
+        "answer": "Yes, saline wound wash cans are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "fiber-supplement-psyllium",
+    "name": "Fiber Gummies, Capsules & Psyllium Powder",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Fiber gummies and capsules are allowed with no limit, while fiber powder containers over 12 oz (350 ml) in carry-on require separate screening.",
+    "tsaRuleDetail": "TSA permits fiber gummies, psyllium capsules, and powdered fiber supplements (such as Metamucil or Citrucel) in both carry-on and checked luggage. Dry fiber powders follow TSA's powder-screening rule: carry-on containers larger than 12 oz (350 ml) must be placed in a separate bin for additional inspection. Capsules and gummies have no liquid limits.",
+    "packingTip": "Pack fiber capsules or gummies in a pill organizer for easy carry-on travel, or keep powder containers under 12 oz in clearly labeled packaging.",
+    "amazonKeyword": "fiber supplement capsules gummies travel pack",
+    "relatedSlugs": [
+      "vitamins",
+      "probiotics-digestive",
+      "antacids-tums",
+      "protein-powder"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring fiber gummies or capsules in my carry-on?",
+        "answer": "Yes, solid fiber capsules and gummies are allowed in carry-on and checked bags with no liquid limit."
+      },
+      {
+        "question": "Does fiber powder have a carry-on size limit?",
+        "answer": "Powder containers over 12 oz (350 ml) in carry-on bags must go in a separate bin for extra screening."
+      },
+      {
+        "question": "Do I need to keep fiber capsules in their original bottle?",
+        "answer": "Not for domestic US flights, though original labeled bottles are recommended for international travel."
+      }
+    ]
+  },
+  {
+    "slug": "stretching-strap-foam-roller",
+    "name": "Stretching Strap & Travel Foam Roller",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, physical therapy stretching straps, lacrosse massage balls, and compact travel foam rollers are allowed in carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows fabric yoga/PT stretching straps, massage balls, peanut rollers, and hollow or compact travel foam rollers in both carry-on and checked luggage. Because they contain no blades or hazardous materials, they pass security checkpoints easily—just check that any hollow travel roller or bag still fits within your airline's carry-on dimensions.",
+    "packingTip": "Choose a hollow travel foam roller that holds socks or chargers inside its core, or pack a lightweight stretching strap and massage ball that take almost zero space.",
+    "amazonKeyword": "compact travel foam roller massage ball stretching strap",
+    "relatedSlugs": [
+      "yoga-mat",
+      "resistance-bands-jump-rope",
+      "orthopedic-brace",
+      "compression-socks"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a foam roller or massage ball in my carry-on?",
+        "answer": "Yes, travel foam rollers, massage balls, and stretching straps are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Are vibrating massage balls allowed on a plane?",
+        "answer": "Yes, keep battery-powered massage devices in your carry-on bag and lock/turn off the power switch so they cannot vibrate in transit."
+      },
+      {
+        "question": "Does a large foam roller count as a carry-on bag?",
+        "answer": "If carried separately or inside a bag, your total carry-on items must meet your airline's cabin size and bag count rules."
+      }
+    ]
+  },
+  {
+    "slug": "magnesium-glycinate-supplements",
+    "name": "Magnesium Capsules & Electrolyte Tablets",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, magnesium capsules, tablets, and gummies are allowed in both carry-on and checked luggage with no liquid limits.",
+    "tsaRuleDetail": "TSA allows magnesium glycinate, magnesium citrate capsules, and chewable or gummy magnesium supplements in both carry-on and checked bags in reasonable personal quantities. Because these are solid supplements, they do not count toward your 3-1-1 liquids bag. Liquid magnesium supplements over 3.4 oz (100 ml) follow liquid rules unless medically necessary and declared.",
+    "packingTip": "Portion daily magnesium capsules into a compact pill case for domestic flights, and keep original labeled bottles handy if flying internationally.",
+    "amazonKeyword": "magnesium glycinate capsules travel bottle supplement",
+    "relatedSlugs": [
+      "vitamins",
+      "melatonin-sleep-aid",
+      "electrolyte-packets",
+      "probiotics-digestive"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring magnesium capsules or gummies in my carry-on?",
+        "answer": "Yes, solid magnesium supplements are allowed in carry-on and checked luggage with no liquid limit."
+      },
+      {
+        "question": "Does magnesium count toward my 3-1-1 liquids bag?",
+        "answer": "No, solid capsules, tablets, and gummies are not liquids."
+      },
+      {
+        "question": "Can I take magnesium before a flight?",
+        "answer": "Many travelers take evening magnesium on trips—check with your doctor or pharmacist if you are unsure how it interacts with other medications."
+      }
+    ]
+  },
+  {
+    "slug": "cold-compress-instant",
+    "name": "Instant Cold Compress & Ice Wrap",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Frozen solid ice packs are allowed in carry-on bags, while liquid or partially melted gel packs require medical necessity or belong in checked bags.",
+    "tsaRuleDetail": "TSA allows cold packs that are frozen rock-solid at the security checkpoint in carry-on bags, while partially thawed or liquid gel packs over 3.4 oz (100 ml) are permitted in carry-on only if medically necessary and declared to TSA officers. Chemical instant-cold-pack pouches are generally safer in checked luggage or verified beforehand so no chemical liquid violates carry-on limits.",
+    "packingTip": "Freeze reusable gel packs completely solid overnight and pack them in an insulated wrap or cooler pouch right before heading to the airport.",
+    "amazonKeyword": "reusable gel ice pack wrap knee shoulder travel",
+    "relatedSlugs": [
+      "ice-packs",
+      "orthopedic-brace",
+      "first-aid-kit",
+      "bandages-gauze"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a cold pack for a sprain or swelling in my carry-on?",
+        "answer": "Yes, if it is frozen solid at security or declared as medically necessary to the TSA officer."
+      },
+      {
+        "question": "What happens if my ice pack melts before TSA?",
+        "answer": "Non-medical gel/liquid packs over 3.4 oz (100 ml) that have melted into liquid can be stopped at security unless medically necessary."
+      },
+      {
+        "question": "Are cold packs allowed in checked luggage?",
+        "answer": "Yes, frozen or thawed gel packs are permitted in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "yeast-infection-treatment",
+    "name": "Over-the-Counter Vaginal & Yeast Cream",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, over-the-counter yeast infection creams, suppositories, and wipes are allowed in carry-on bags; declare medical creams over 3.4 oz for screening.",
+    "tsaRuleDetail": "TSA allows over-the-counter yeast infection treatments—including vaginal antifungal creams, applicators, suppositories, and soothing wipes—in both carry-on and checked luggage. Small tubes and applicators pass easily, and medically necessary creams over 3.4 oz (100 ml) are permitted in carry-on bags when declared to the TSA officer for separate screening.",
+    "packingTip": "Pack an over-the-counter treatment kit and soothing wipes in your carry-on bag so discomfort never ruins a vacation or work trip.",
+    "amazonKeyword": "travel yeast infection relief cream suppositories pack",
+    "relatedSlugs": [
+      "feminine-care-pads",
+      "prescription-medication",
+      "baby-wipes",
+      "pain-relievers-ibuprofen"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring yeast infection cream and applicators in my carry-on?",
+        "answer": "Yes, over-the-counter creams, suppositories, and applicators are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to declare medical creams over 3.4 oz?",
+        "answer": "Yes, if a medically necessary cream tube or gel exceeds 3.4 oz (100 ml), declare it to TSA before screening."
+      },
+      {
+        "question": "Can I pack this in checked luggage instead?",
+        "answer": "Yes, though keeping urgent relief items in your carry-on is helpful if bags are delayed."
+      }
+    ]
+  },
+  {
+    "slug": "oral-gel-canker-sore",
+    "name": "Canker Sore & Toothache Oral Gel",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, canker sore gels, toothache numbing gels, and oral pain rinses are allowed in carry-on bags; small tubes fit easily and larger medical ones can be declared.",
+    "tsaRuleDetail": "TSA permits over-the-counter and prescription oral gels, benzocaine toothache gels, and mouth-sore rinses in both carry-on and checked luggage. Most oral gel tubes are tiny (under 0.5 oz / 15 g) and fit effortlessly inside your carry-on bag, while medically necessary larger liquid or gel medicines over 3.4 oz (100 ml) are allowed when declared to TSA officers.",
+    "packingTip": "Keep a small tube of oral pain gel in your toiletry or first aid kit—dental discomfort or canker sores can flare up unexpectedly during trips.",
+    "amazonKeyword": "oral pain relief gel canker sore toothache travel tube",
+    "relatedSlugs": [
+      "toothpaste",
+      "mouthwash",
+      "pain-relievers-ibuprofen",
+      "first-aid-kit"
+    ],
+    "faqs": [
+      {
+        "question": "Are toothache and canker sore gels allowed in carry-on?",
+        "answer": "Yes, oral gels are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Does a tiny tube of oral gel need special handling at TSA?",
+        "answer": "Small tubes under 3.4 oz pass easily; declare any medically necessary liquid/gel over 3.4 oz for separate screening."
+      },
+      {
+        "question": "Can I bring numbing mouthwash in my carry-on?",
+        "answer": "Yes, bottles under 3.4 oz fit in your liquids bag, and medically necessary larger bottles can be declared."
+      }
+    ]
+  },
+  {
+    "slug": "portable-oxygen-concentrator",
+    "name": "Portable Oxygen Concentrator (POC)",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, FAA-approved portable oxygen concentrators are allowed in the cabin free of charge, provided you follow FAA and airline advance-notice and battery rules.",
+    "tsaRuleDetail": "TSA allows FAA-approved portable oxygen concentrators (POCs) through security checkpoints, and under US regulations they do not count toward your carry-on bag limit. However, flying with a POC involves strict FAA and airline rules—including using an FAA-accepted model, notifying your airline in advance, carrying enough spare lithium batteries for 150% of your maximum flight duration (including delays), and protecting spare batteries in your carry-on. Pressurized oxygen cylinders/tanks are prohibited on passenger flights.",
+    "packingTip": "Confirm your exact POC model is on the FAA-approved list, notify your airline before trip day, and pack spare batteries in protective cases inside your carry-on bag.",
+    "amazonKeyword": "portable oxygen concentrator travel bag battery case",
+    "relatedSlugs": [
+      "inhaler",
+      "nebulizer-portable",
+      "pulse-oximeter",
+      "cpap-machine"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need to notify my airline before flying with a portable oxygen concentrator?",
+        "answer": "Yes—airlines require advance notice and verification that your POC is FAA-approved; always check your airline's medical desk rules before flying."
+      },
+      {
+        "question": "Are compressed oxygen tanks allowed on planes?",
+        "answer": "No, personal compressed oxygen cylinders and liquid oxygen containers are prohibited on passenger flights."
+      },
+      {
+        "question": "Does a POC count as my personal item or carry-on?",
+        "answer": "No, FAA-approved POCs fly free as assistive medical devices in addition to your carry-on allowance."
+      }
+    ]
+  },
+  {
+    "slug": "compression-arm-sleeve-gloves",
+    "name": "Compression Gloves & Arm Sleeves",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, arthritis compression gloves, lymphedema sleeves, and athletic arm sleeves are allowed worn or packed in carry-on and checked bags.",
+    "tsaRuleDetail": "TSA permits compression gloves, wrist/hand sleeves, and arm sleeves in both carry-on and checked luggage with no restrictions. You can wear them through airport security checkpoints or pack them in your bag. Medically necessary compression garments are also exempt from airline carry-on limits.",
+    "packingTip": "Keep arthritis or circulation compression gloves in an easy-to-reach pocket of your personal item so your hands stay comfortable during long flights or cold terminals.",
+    "amazonKeyword": "arthritis compression gloves fingerless travel relief",
+    "relatedSlugs": [
+      "compression-socks",
+      "orthopedic-brace",
+      "tens-unit",
+      "heating-pad"
+    ],
+    "faqs": [
+      {
+        "question": "Are compression gloves allowed through TSA security?",
+        "answer": "Yes, compression gloves and arm sleeves are allowed worn or packed in carry-on and checked bags."
+      },
+      {
+        "question": "Do I have to take off compression gloves at TSA?",
+        "answer": "Usually no, though officers may inspect them if an alarm or anomaly occurs during screening."
+      },
+      {
+        "question": "Can I bring multiple pairs of compression sleeves?",
+        "answer": "Yes, TSA places no limit on personal compression garments."
+      }
+    ]
+  },
+  {
+    "slug": "antifungal-foot-powder-cream",
+    "name": "Athlete's Foot Cream & Antifungal Spray",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, athlete's foot cream and sprays are allowed in carry-on bags; small tubes/cans fit easily, and larger medical ones can be declared.",
+    "tsaRuleDetail": "TSA allows over-the-counter and prescription antifungal creams, gels, and sprays in both carry-on and checked luggage. Most retail antifungal cream tubes and foot powders are small and pass easily, while medically necessary liquid or gel medicines over 3.4 oz (100 ml) can be declared to TSA officers for separate screening (and powders over 12 oz require separate bin screening). Full-size items are permitted in checked bags.",
+    "packingTip": "Pack an antifungal cream tube or foot powder in your toiletry pouch for gym, pool, or beach trips, and place any oversized medical liquids aside to declare at screening.",
+    "amazonKeyword": "athletes foot antifungal cream spray travel pack",
+    "relatedSlugs": [
+      "foot-cream-heel-balm",
+      "pumice-stone-foot-file",
+      "first-aid-kit",
+      "bandages-gauze"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring athlete's foot cream in my carry-on bag?",
+        "answer": "Yes, antifungal creams and sprays are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to declare a large tube of medicated cream?",
+        "answer": "If a medically necessary cream or gel exceeds 3.4 oz (100 ml), declare it to the TSA officer before screening."
+      },
+      {
+        "question": "Can I pack antifungal spray in checked luggage?",
+        "answer": "Yes, full-size tubes and sprays are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "zinc-oxide-diaper-rash-cream",
+    "name": "Diaper Rash Cream & Zinc Ointment",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, diaper rash cream and zinc oxide ointment for infants/toddlers are allowed in carry-on bags even over 3.4 oz (100 ml) when declared as baby care.",
+    "tsaRuleDetail": "TSA allows diaper rash creams, pastes, and ointments for babies and toddlers in carry-on bags in reasonable quantities exceeding 3.4 oz (100 ml). Remove larger tubes or tubs from your diaper bag at security and inform the TSA officer before screening so they can inspect them separately. Smaller tubes under 3.4 oz pass easily as well.",
+    "packingTip": "Pack a travel tube or larger diaper-bag tube of zinc ointment in a clear zip-top pouch inside your diaper bag and declare baby care items right at the start of security.",
+    "amazonKeyword": "diaper rash cream travel tube baby care pouch",
+    "relatedSlugs": [
+      "baby-wipes",
+      "baby-formula",
+      "baby-food-pouches",
+      "stroller"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a full-size diaper rash cream tube over 3.4 oz in my carry-on?",
+        "answer": "Yes, reasonable baby care quantities are permitted over 3.4 oz (100 ml); declare them to TSA before screening."
+      },
+      {
+        "question": "Do I need to be traveling with my baby to bring diaper rash cream?",
+        "answer": "TSA permits baby care items in carry-on bags when needed for an infant/toddler—keep them clearly organized and declare them if over 3.4 oz."
+      },
+      {
+        "question": "Can I pack diaper rash cream in checked luggage?",
+        "answer": "Yes, full-size tubes are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "pill-organizer-weekly",
+    "name": "Weekly Pill Box & Medicine Pouches",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, plastic and metal pill boxes, weekly organizers, and medication pouches are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA permits all pill organizers, daily/weekly pill boxes, and medicine travel pouches in both carry-on and checked bags on domestic and international flights. For domestic US flights, solid pills inside an organizer are allowed, though keeping prescription labels or original bottles handy is smart—especially for international travel where customs rules can be strict.",
+    "packingTip": "Choose a snap-shut, moisture-resistant pill organizer that will not pop open inside your bag, and carry it inside your personal item rather than checked luggage.",
+    "amazonKeyword": "snap shut weekly pill organizer travel case moisture proof",
+    "relatedSlugs": [
+      "prescription-medication",
+      "vitamins",
+      "pill-cutter-crusher",
+      "pain-relievers-ibuprofen"
+    ],
+    "faqs": [
+      {
+        "question": "Are weekly pill organizers allowed through TSA security?",
+        "answer": "Yes, pill boxes and organizers are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to empty my pill organizer at TSA?",
+        "answer": "Usually no, pill organizers can remain inside your carry-on bag during X-ray screening."
+      },
+      {
+        "question": "Is a pill organizer safe for international flights?",
+        "answer": "Many travelers carry original prescription labels or copies alongside organizers abroad to avoid customs questions."
+      }
+    ]
+  },
+  {
+    "slug": "thermometer-ear-oral-probe-covers",
+    "name": "Thermometer Probe Covers & Batteries",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, disposable thermometer probe covers and small coin-cell or AAA batteries are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA allows plastic thermometer probe covers, lens caps, and standard batteries (AA, AAA, or coin cells) in both carry-on and checked bags on all flights. Remember that traditional mercury thermometers are banned in both bags, whereas digital and infrared thermometers with probe covers are completely permitted.",
+    "packingTip": "Keep extra probe covers sealed in a small bag inside your thermometer case so you always have hygienic covers ready while traveling.",
+    "amazonKeyword": "ear thermometer probe covers disposable travel pack",
+    "relatedSlugs": [
+      "thermometer",
+      "battery-pack-aa-aaa",
+      "first-aid-kit",
+      "cough-syrup-cold-meds"
+    ],
+    "faqs": [
+      {
+        "question": "Are thermometer probe covers allowed in carry-on bags?",
+        "answer": "Yes, disposable probe covers are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Do probe covers count as liquids at TSA?",
+        "answer": "No, plastic probe covers are dry solid items with no liquid restrictions."
+      },
+      {
+        "question": "Can I pack spare coin-cell batteries for a thermometer?",
+        "answer": "Yes, small batteries are allowed when protected against short-circuiting."
+      }
+    ]
+  },
+  {
+    "slug": "cold-flu-sinus-combo-pills",
+    "name": "Sinus Decongestant & Cold Tablets",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, sinus decongestant tablets, Sudafed, and cold relief pills are allowed in carry-on and checked bags on US flights; check international rules for pseudoephedrine.",
+    "tsaRuleDetail": "TSA allows over-the-counter and pharmacy-counter sinus and cold tablets—including decongestants, expectorants, and multi-symptom cold pills—in both carry-on and checked luggage in reasonable personal quantities. Solid pills do not count toward the 3-1-1 liquids limit. Note that ingredients like pseudoephedrine are restricted or controlled in certain foreign countries, so verify destination laws before international trips.",
+    "packingTip": "Keep sinus tablets in your carry-on bag to help ease sinus pressure during takeoff and landing, and bring original packaging when traveling abroad.",
+    "amazonKeyword": "sinus congestion cold relief tablets travel pack",
+    "relatedSlugs": [
+      "allergy-medication",
+      "cough-syrup-cold-meds",
+      "saline-nasal-rinse",
+      "pain-relievers-ibuprofen"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring sinus and cold tablets in my carry-on bag?",
+        "answer": "Yes, solid sinus and cold relief tablets are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Do sinus pills count toward my 3-1-1 liquids bag?",
+        "answer": "No, solid tablets and caplets are exempt from the 3.4 oz liquid rule."
+      },
+      {
+        "question": "Can I fly internationally with pseudoephedrine cold pills?",
+        "answer": "Some countries restrict or ban pseudoephedrine—always check destination customs and pharmacy rules before flying abroad."
+      }
+    ]
+  },
+  {
+    "slug": "first-aid-blister-hydrocolloid",
+    "name": "Hydrocolloid Wound & Blister Dressings",
+    "category": "Health & Medical",
+    "categorySlug": "health-and-medical",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, sterile hydrocolloid dressings, burn pads, and wound dressings are allowed in both carry-on and checked luggage with no limits.",
+    "tsaRuleDetail": "TSA allows sterile hydrocolloid wound dressings, blister pads, non-stick gauze pads, and medical dressings in both carry-on and checked bags on all flights. Because these are solid medical supplies without pourable liquids, there are no 3-1-1 restrictions.",
+    "packingTip": "Pack a mix of small and large hydrocolloid dressings in a slim pouch inside your daypack for blisters, scrapes, or minor burns on active trips.",
+    "amazonKeyword": "sterile hydrocolloid wound dressings blister pads travel",
+    "relatedSlugs": [
+      "bandages-gauze",
+      "band-aids-blister",
+      "first-aid-kit",
+      "antibiotic-ointment"
+    ],
+    "faqs": [
+      {
+        "question": "Are hydrocolloid dressings allowed in carry-on bags?",
+        "answer": "Yes, sterile wound and blister dressings are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Do hydrocolloid pads count as liquids at TSA?",
+        "answer": "No, solid adhesive dressings do not count toward your liquids limit."
+      },
+      {
+        "question": "Is there a limit on wound dressings for travel?",
+        "answer": "No, TSA sets no limit on personal first aid dressings."
+      }
+    ]
+  },
+  {
+    "slug": "luggage-tags-straps",
+    "name": "Luggage Straps & Bag Tags",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, suitcase cinch straps, add-a-bag straps, and luggage tags are allowed in both carry-on and checked luggage with no restrictions.",
+    "tsaRuleDetail": "TSA permits woven luggage straps, TSA-style combination luggage straps, add-a-bag backpack straps, and bag ID tags in both carry-on and checked bags on all flights. These travel accessories contain no sharp blades or hazardous materials and pass security checkpoints effortlessly.",
+    "packingTip": "Use an add-a-bag strap or bright luggage strap so your personal item rides securely on your roller handle without tipping off—and your bag stands out on the baggage carousel.",
+    "amazonKeyword": "luggage strap add a bag travel belt tag set",
+    "relatedSlugs": [
+      "padlock-luggage",
+      "airtag-tracker",
+      "packing-cubes",
+      "luggage-scale"
+    ],
+    "faqs": [
+      {
+        "question": "Are luggage straps and bag tags allowed through TSA?",
+        "answer": "Yes, luggage straps and ID tags are permitted in both carry-on and checked luggage."
+      },
+      {
+        "question": "Will TSA cut a luggage strap if they inspect a checked bag?",
+        "answer": "If officers need to open a checked suitcase for physical inspection, they can unbuckle or remove straps if needed."
+      },
+      {
+        "question": "Can I keep an add-a-bag strap attached to my carry-on?",
+        "answer": "Yes, straps can stay attached during X-ray screening."
+      }
+    ]
+  },
+  {
+    "slug": "laundry-bag-hamper",
+    "name": "Travel Laundry Bag & Odor Pouch",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, dirty laundry bags, mesh wash bags, and odor-resistant laundry pouches are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA allows fabric, nylon, and mesh laundry bags, drawstring dirty-clothes sacks, and zippered wash bags in both carry-on and checked bags. Because they are simple fabric organizers, there are no security or liquid restrictions.",
+    "packingTip": "Pack a lightweight drawstring or zippered dirty-laundry bag in your suitcase so worn clothes and workout gear stay separated from clean outfits throughout your trip.",
+    "amazonKeyword": "travel dirty laundry bag zippered drawstring lightweight",
+    "relatedSlugs": [
+      "packing-cubes",
+      "laundry-detergent-sheets",
+      "luggage-tags-straps",
+      "inflatable-neck-pillow"
+    ],
+    "faqs": [
+      {
+        "question": "Are travel laundry bags allowed in carry-on luggage?",
+        "answer": "Yes, dirty laundry bags and mesh wash bags are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Do I need to empty a dirty laundry bag at TSA?",
+        "answer": "Usually no, though officers can open any bag or pouch if a closer inspection is required."
+      },
+      {
+        "question": "Can I use a laundry bag as a carry-on item?",
+        "answer": "Your total carry-on items must still meet your airline's bag count and size limits."
+      }
+    ]
+  },
+  {
+    "slug": "rain-poncho-jacket",
+    "name": "Packable Rain Poncho & Rain Jacket",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, packable rain ponchos, waterproof shells, and rain jackets are allowed in both carry-on and checked luggage with no restrictions.",
+    "tsaRuleDetail": "TSA permits rain ponchos, waterproof windbreakers, and packable rain jackets in both carry-on and checked bags on domestic and international flights. Because they are clothing/outerwear items without liquids or sharp edges, there are no quantity or size limits.",
+    "packingTip": "Keep a compact packable rain poncho or waterproof shell in your daypack or personal item so sudden downpours never catch you off guard while sightseeing.",
+    "amazonKeyword": "packable waterproof rain poncho jacket travel compact",
+    "relatedSlugs": [
+      "umbrella",
+      "hiking-poles",
+      "packing-cubes",
+      "tent-sleeping-bag"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a rain poncho in my carry-on bag?",
+        "answer": "Yes, rain ponchos and waterproof jackets are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to remove a packable rain jacket at TSA?",
+        "answer": "Jackets may need to come off for screening depending on the lane and officer instructions, while items packed inside your bag stay inside."
+      },
+      {
+        "question": "Is there a limit on how many rain ponchos I can pack?",
+        "answer": "No, TSA places no limit on personal rain gear."
+      }
+    ]
+  },
+  {
+    "slug": "binoculars-opera-compact",
+    "name": "Pocket Opera Glasses & Mini Binoculars",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, pocket binoculars and theater opera glasses are allowed in both carry-on and checked bags, with carry-on preferred to protect lenses.",
+    "tsaRuleDetail": "TSA allows compact mini binoculars and theater opera glasses in both carry-on and checked luggage. Carrying delicate glass optics in your cabin bag inside a padded pouch helps prevent lens shifts or scratches from rough checked-baggage handling.",
+    "packingTip": "Store mini binoculars in a soft zippered case inside your personal item for concerts, theater shows, stadium events, or scenic viewpoints.",
+    "amazonKeyword": "mini pocket binoculars theater opera glasses travel case",
+    "relatedSlugs": [
+      "binoculars",
+      "camera-lens",
+      "books-magazines",
+      "blackout-sleep-mask"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring mini binoculars or opera glasses in my carry-on?",
+        "answer": "Yes, compact binoculars and opera glasses are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Do I need to take opera glasses out at TSA?",
+        "answer": "Usually no, they can stay inside your bag during X-ray screening."
+      },
+      {
+        "question": "Are small magnifiers allowed on planes?",
+        "answer": "Yes, magnifying glasses and pocket optics are permitted in both bags."
+      }
+    ]
+  },
+  {
+    "slug": "beach-blanket-sand-free",
+    "name": "Packable Sand-Free Beach Blanket",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, lightweight packable beach blankets and picnic mats are allowed in both carry-on and checked luggage with no restrictions.",
+    "tsaRuleDetail": "TSA permits sand-free beach blankets, matador-style pocket blankets, and lightweight picnic mats in both carry-on and checked bags on all flights. These fabric mats contain no liquids or sharp parts and pack down very small.",
+    "packingTip": "Choose a pocket-sized water-resistant blanket that clips onto your backpack or packs flat inside a packing cube for beach days, parks, or outdoor concerts.",
+    "amazonKeyword": "pocket waterproof sand free beach blanket travel compact",
+    "relatedSlugs": [
+      "umbrella",
+      "sunscreen",
+      "snorkel-scuba-gear",
+      "yoga-mat"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a sand-free beach blanket in my carry-on?",
+        "answer": "Yes, packable beach and picnic blankets are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Do beach blanket stakes count as prohibited items?",
+        "answer": "Avoid packing sharp metal stakes in carry-on bags—use corner sand pockets or pack any stakes in checked luggage."
+      },
+      {
+        "question": "Do pocket blankets take up much carry-on space?",
+        "answer": "Compact travel blankets fold down to roughly the size of a paperback book or small pouch."
+      }
+    ]
+  },
+  {
+    "slug": "passport-holder-document-wallet",
+    "name": "Passport Holder & Travel Document Wallet",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, passport holders, boarding pass wallets, and travel document organizers are allowed through TSA and should always stay with you.",
+    "tsaRuleDetail": "TSA allows leather, nylon, or RFID-blocking passport covers and document wallets through all airport security checkpoints. You will normally slide your physical ID or passport out of any sleeve when handing it to the TSA officer for identity verification. Never pack passports or vital travel documents in checked luggage.",
+    "packingTip": "Keep your passport, printed itinerary/vaccinations if needed, and a pen inside a zippered travel document organizer in your personal item—and remove your ID from tight sleeves before reaching the checkpoint.",
+    "amazonKeyword": "rfid passport holder travel document wallet organizer",
+    "relatedSlugs": [
+      "cash-currency",
+      "jewelry-watches",
+      "books-magazines",
+      "airtag-tracker"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need to take my passport out of its cover at TSA?",
+        "answer": "Yes, officers typically ask you to remove your ID or passport from its holder so they can scan or inspect it clearly."
+      },
+      {
+        "question": "Are RFID-blocking passport wallets allowed through security?",
+        "answer": "Yes, RFID-blocking wallets and sleeves are completely allowed on flights."
+      },
+      {
+        "question": "Should I ever put my passport in checked baggage?",
+        "answer": "No—always keep your passport in your carry-on bag or on your person."
+      }
+    ]
+  },
+  {
+    "slug": "carabiner-hero-clip",
+    "name": "Carabiners & Bag Hero Clips",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, standard carabiners and bag hero clips are allowed in both carry-on and checked luggage (avoid heavy climbing gear if questioned as blunt metal).",
+    "tsaRuleDetail": "TSA generally allows lightweight utility carabiners and bag-hanging clips in carry-on and checked luggage. However, heavy-duty metal climbing carabiners or large steel shackles can occasionally be evaluated as potential blunt objects at an individual TSA officer's discretion, so pack heavy climbing hardware in checked luggage when in doubt.",
+    "packingTip": "Use a lightweight bag clip or small utility carabiner to hang your purse or backpack from a hook or table in airports and restaurants, and keep heavy climbing hardware for checked bags.",
+    "amazonKeyword": "bag hero clip carabiner hanger travel backpack",
+    "relatedSlugs": [
+      "luggage-tags-straps",
+      "water-bottle",
+      "padlock-luggage",
+      "hiking-poles"
+    ],
+    "faqs": [
+      {
+        "question": "Are carabiners allowed in carry-on bags?",
+        "answer": "Standard lightweight carabiners and bag clips are usually allowed, though heavy metal climbing hardware can be questioned by officers."
+      },
+      {
+        "question": "Can I use a hero clip to hang my bag on an airplane seat?",
+        "answer": "Follow flight attendant instructions—bags must be stowed properly during taxi, takeoff, and landing rather than hanging loose."
+      },
+      {
+        "question": "Are screw-lock carabiners allowed through TSA?",
+        "answer": "Small utility locking carabiners are generally fine, while heavy climbing hardware is safer in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "golf-balls-tees-glove",
+    "name": "Golf Balls, Tees & Golf Glove",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, golf balls, tees, ball markers, and golf gloves are allowed in both carry-on and checked luggage (golf clubs must be checked).",
+    "tsaRuleDetail": "While golf clubs are banned from carry-on bags, TSA allows golf balls, wooden or plastic tees, divot tools (without sharp blades), ball markers, and golf gloves in both carry-on and checked luggage. Because a dense box of golf balls can look heavy on X-ray scans, officers may occasionally inspect it briefly.",
+    "packingTip": "Pack golf balls, tees, and gloves in a pouch inside your carry-on if checking clubs, while keeping your golf bag and clubs securely packed in checked luggage.",
+    "amazonKeyword": "golf balls tees glove travel pouch bag",
+    "relatedSlugs": [
+      "golf-clubs",
+      "tennis-racket",
+      "baseball-bat",
+      "water-bottle"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring golf balls and tees in my carry-on bag?",
+        "answer": "Yes, golf balls, tees, and gloves are allowed in carry-on and checked bags, whereas golf clubs must go in checked luggage."
+      },
+      {
+        "question": "Are metal golf divot repair tools allowed in carry-on?",
+        "answer": "Standard two-prong divot tools without knife blades are generally permitted, though final approval rests with the TSA officer."
+      },
+      {
+        "question": "Is there a limit on how many golf balls I can bring on a plane?",
+        "answer": "TSA sets no strict limit on golf balls, though airline bag weight limits apply."
+      }
+    ]
+  },
+  {
+    "slug": "swimsuit-wet-bag",
+    "name": "Swimwear & Waterproof Wet Bag",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, swimsuits, bikinis, swim trunks, and zippered waterproof wet bags are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA permits swimwear and waterproof wet/dry bags in both carry-on and checked bags on all flights. Even if a waterproof wet bag holds a damp swimsuit, TSA does not treat a damp garment inside a sealed bag as a pourable liquid.",
+    "packingTip": "Pack a dual-pocket waterproof wet/dry bag so wet swimsuits stay sealed away from dry clothes on your departure day.",
+    "amazonKeyword": "waterproof wet dry bag swimsuit travel zippered pouch",
+    "relatedSlugs": [
+      "snorkel-scuba-gear",
+      "sunscreen",
+      "beach-blanket-sand-free",
+      "laundry-bag-hamper"
+    ],
+    "faqs": [
+      {
+        "question": "Are swimsuits and wet bags allowed in carry-on luggage?",
+        "answer": "Yes, swimwear and waterproof wet bags are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Does a damp swimsuit in a wet bag count as a liquid at TSA?",
+        "answer": "No, a wrung-out damp swimsuit is not a pourable liquid under the 3.4 oz rule."
+      },
+      {
+        "question": "Can I pack a rash guard and swim goggles in carry-on?",
+        "answer": "Yes, swim goggles, rash guards, and caps are permitted in both bags."
+      }
+    ]
+  },
+  {
+    "slug": "packing-compress-bags-roll",
+    "name": "Roll-Up & Vacuum Travel Compression Bags",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, roll-up compression bags and travel storage bags are allowed in both carry-on and checked luggage with no restrictions.",
+    "tsaRuleDetail": "TSA allows roll-up travel compression bags (that push air out by rolling without needing a vacuum) and zippered compression cubes in both carry-on and checked bags. Remember that compressing bulky sweaters or jackets saves space, but you still need to respect airline weight and size limits.",
+    "packingTip": "Use roll-up compression bags for puffy jackets or extra sweaters, and use a digital luggage scale so packing more volume does not push a checked bag overweight.",
+    "amazonKeyword": "roll up compression travel bags no vacuum needed",
+    "relatedSlugs": [
+      "packing-cubes",
+      "luggage-scale",
+      "laundry-bag-hamper",
+      "inflatable-neck-pillow"
+    ],
+    "faqs": [
+      {
+        "question": "Are roll-up compression bags allowed through TSA?",
+        "answer": "Yes, compression bags and organizers are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to unroll compression bags at security?",
+        "answer": "Usually no, though officers can open any bag if a closer visual inspection is needed."
+      },
+      {
+        "question": "Can compression bags make my suitcase too heavy?",
+        "answer": "Yes—because they let you fit more clothes, weigh your bag before heading to the airport to avoid overweight fees."
+      }
+    ]
+  },
+  {
+    "slug": "shoe-bags-travel",
+    "name": "Travel Shoe Bags & Shoe Pouches",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, fabric and waterproof shoe bags, shoe covers, and shoe organizers are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA permits shoe bags, zippered shoe pouches, and disposable shoe covers in both carry-on and checked bags on domestic and international flights. Keep in mind that standard TSA lanes generally require removing shoes to walk through screening unless you have TSA PreCheck or qualify for a footwear exemption.",
+    "packingTip": "Slide walking shoes or sneakers into individual fabric or waterproof shoe bags so soles never touch clean clothes inside your suitcase or backpack.",
+    "amazonKeyword": "waterproof travel shoe bag pouch organizer carry on",
+    "relatedSlugs": [
+      "packing-cubes",
+      "laundry-bag-hamper",
+      "compression-socks",
+      "luggage-tags-straps"
+    ],
+    "faqs": [
+      {
+        "question": "Are travel shoe bags allowed in carry-on luggage?",
+        "answer": "Yes, shoe bags and pouches are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Do I still have to take off my shoes at TSA if they are in a bag?",
+        "answer": "If you are wearing shoes, standard lanes require removing them unless you have TSA PreCheck or an applicable exemption."
+      },
+      {
+        "question": "Can I pack cleats or hiking boots inside a shoe bag?",
+        "answer": "Yes, shoes and boots are allowed in carry-on and checked bags (just avoid sharp metal spikes/blades in carry-on)."
+      }
+    ]
+  },
+  {
+    "slug": "art-supplies-markers-sketchbook",
+    "name": "Markers, Colored Pencils & Sketchbooks",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Markers, colored pencils, crayons, and sketchbooks are allowed in carry-on bags; sharp craft knives, exacto blades, and paints over 3.4 oz must be checked.",
+    "tsaRuleDetail": "TSA allows markers, highlighters, colored pencils, crayons, sketchbooks, and dry pastels in both carry-on and checked luggage. However, X-Acto knives, box cutters, utility blades, and long sharp scissors (4 inches or longer) are banned in carry-on bags and must go in checked luggage, while liquid paints, mediums, or glues over 3.4 oz (100 ml) are also restricted in carry-on.",
+    "packingTip": "Keep art markers and sketchbooks in your carry-on for drawing on the flight, and pack any craft blades, long scissors, or larger paint tubes in checked luggage.",
+    "amazonKeyword": "travel sketchbook markers colored pencils organizer case",
+    "relatedSlugs": [
+      "books-magazines",
+      "scissors",
+      "pocket-knife",
+      "smart-pen-digital-notebook"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring markers and colored pencils in my carry-on bag?",
+        "answer": "Yes, markers, highlighters, colored pencils, and sketchbooks are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Are X-Acto knives or craft blades allowed in carry-on?",
+        "answer": "No, all utility blades and craft knives are prohibited in carry-on luggage and must go in checked bags."
+      },
+      {
+        "question": "Can I bring watercolor paint tubes in my carry-on?",
+        "answer": "Liquid or gel paints must be 3.4 oz (100 ml) or less inside your quart-sized liquids bag; dry watercolor pans are usually fine."
+      }
+    ]
+  },
+  {
+    "slug": "dog-leash-harness-waste-bags",
+    "name": "Dog Leash, Harness & Pet Waste Bags",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, dog leashes, harnesses, collars, and rolls of waste bags are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA permits fabric, nylon, and leather dog leashes, harnesses, collars, and rolls of pet waste bags in both carry-on and checked bags on domestic and international flights. When going through security with a pet in a carrier, keep your pet secure inside or under control as instructed by TSA officers and avoid X-raying live animals.",
+    "packingTip": "Keep a spare leash, harness, and rolls of waste bags inside your pet carrier or daypack so you are ready right outside the terminal.",
+    "amazonKeyword": "dog travel leash harness waste bag dispenser pouch",
+    "relatedSlugs": [
+      "pet-carrier",
+      "baby-wipes",
+      "water-bottle",
+      "carabiner-hero-clip"
+    ],
+    "faqs": [
+      {
+        "question": "Are dog leashes and harnesses allowed through TSA?",
+        "answer": "Yes, leashes, harnesses, collars, and waste bags are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Can I bring a retractable dog leash in my carry-on?",
+        "answer": "Standard leashes and harnesses are allowed, though heavy metal or unusual gear is always subject to officer discretion."
+      },
+      {
+        "question": "Do pet waste bag rolls count as liquids at TSA?",
+        "answer": "No, plastic waste bags are solid items with no liquid restrictions."
+      }
+    ]
+  },
+  {
+    "slug": "compact-stool-tri-stool",
+    "name": "Folding Tripod Stool & Camp Chair",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Lightweight folding stools may pass TSA if compact, while metal poles or heavy frames can be questioned or exceed airline carry-on limits—checking is safer.",
+    "tsaRuleDetail": "TSA allows many folding chairs and compact stools through security checkpoints, but long metal poles, pointed legs, or heavy frames can occasionally be flagged as potential blunt/pointed items at a TSA officer's discretion—and bulky camp chairs often exceed airline carry-on dimensions. Packing folding stools or camp chairs inside checked luggage is generally smoother.",
+    "packingTip": "If you need a folding camp stool or chair for outdoor events or camping, pack it in checked luggage so metal legs or poles do not get flagged at security or exceed cabin size limits.",
+    "amazonKeyword": "ultralight folding tripod camp stool travel carry bag",
+    "relatedSlugs": [
+      "tent-sleeping-bag",
+      "camping-stove",
+      "hiking-poles",
+      "beach-blanket-sand-free"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a folding camp stool in my carry-on bag?",
+        "answer": "TSA allows folding chairs/stools in many cases, but metal legs or poles can be questioned by officers or exceed airline cabin limits—checking is safer."
+      },
+      {
+        "question": "Are camp chairs allowed in checked luggage?",
+        "answer": "Yes, folding camp chairs and stools are permitted in checked bags."
+      },
+      {
+        "question": "Do I need to unfold a camp stool at TSA?",
+        "answer": "If inspected, officers may ask to open or check the frame and bag."
+      }
+    ]
+  },
+  {
+    "slug": "key-organizer-key-safe",
+    "name": "Key Organizer & Travel Lockbox",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, key organizers, key fobs, and small combination key lockboxes are allowed in both carry-on and checked luggage.",
+    "tsaRuleDetail": "TSA permits standard house/car keys, key organizers, and small travel lockboxes in both carry-on and checked bags. Just make sure any key organizer you bring in your carry-on does not contain a sharp knife blade or box-cutter blade—blades of any size are banned from carry-on luggage.",
+    "packingTip": "Double-check that your key organizer holds keys only (no hidden mini blades), and keep spare rental or house keys in a secure pocket inside your carry-on.",
+    "amazonKeyword": "compact key organizer holder travel lockbox pouch",
+    "relatedSlugs": [
+      "pocket-knife",
+      "padlock-luggage",
+      "airtag-tracker",
+      "passport-holder-document-wallet"
+    ],
+    "faqs": [
+      {
+        "question": "Are key organizers allowed in carry-on bags?",
+        "answer": "Yes, as long as the key organizer does not include a knife or cutting blade."
+      },
+      {
+        "question": "Can I bring a combination key safe lockbox on a plane?",
+        "answer": "Yes, small travel lockboxes are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Do car key fobs with batteries cause issues at TSA?",
+        "answer": "No, standard key fob batteries are tiny and completely allowed on flights."
+      }
+    ]
+  },
+  {
+    "slug": "binoculars-marine-waterproof",
+    "name": "Waterproof Marine Binoculars",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, waterproof marine binoculars are allowed in both carry-on and checked bags, with carry-on preferred to protect glass optics.",
+    "tsaRuleDetail": "TSA allows waterproof marine binoculars and boat optics in both carry-on and checked luggage on domestic and international flights. Because marine binoculars contain glass lenses and prisms, packing them in a padded case inside your carry-on bag is the safest way to prevent misalignment or impact damage.",
+    "packingTip": "Keep eyepiece and objective caps on and store marine binoculars inside a padded case in your carry-on for boat, cruise, or coastal trips.",
+    "amazonKeyword": "waterproof marine binoculars floating strap travel case",
+    "relatedSlugs": [
+      "binoculars",
+      "snorkel-scuba-gear",
+      "camera-lens",
+      "beach-blanket-sand-free"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring waterproof marine binoculars in my carry-on?",
+        "answer": "Yes, marine binoculars are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to remove binoculars from my bag at TSA?",
+        "answer": "Usually no, they can stay inside your bag during X-ray screening."
+      },
+      {
+        "question": "Should I pack marine binoculars in checked luggage?",
+        "answer": "Carrying them in your cabin bag helps protect delicate glass optics from rough baggage handling."
+      }
+    ]
+  },
+  {
+    "slug": "travel-clothesline-suction",
+    "name": "Portable Travel Clothesline & Clips",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, braided travel clotheslines, suction-cup lines, and clothespins are allowed in both carry-on and checked luggage with no restrictions.",
+    "tsaRuleDetail": "TSA permits braided elastic travel clotheslines, suction-cup drying lines, and plastic or wooden clothespins in both carry-on and checked bags on all flights. These compact accessories contain no liquids or sharp blades and take up almost no space.",
+    "packingTip": "Pack a braided elastic travel clothesline with built-in clips or clothespins inside your laundry pouch so swimsuits and washed socks dry easily in hotels or rentals.",
+    "amazonKeyword": "braided travel clothesline suction clips portable drying line",
+    "relatedSlugs": [
+      "laundry-detergent-sheets",
+      "laundry-bag-hamper",
+      "swimsuit-wet-bag",
+      "packing-cubes"
+    ],
+    "faqs": [
+      {
+        "question": "Are travel clotheslines and clothespins allowed in carry-on?",
+        "answer": "Yes, clotheslines and clips are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to remove a clothesline at TSA?",
+        "answer": "No, it can stay inside your bag during X-ray screening."
+      },
+      {
+        "question": "Are suction-cup clotheslines allowed on airplanes?",
+        "answer": "Yes, suction-cup drying lines are permitted in carry-on and checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "hydration-bladder-water-pack",
+    "name": "Hydration Pack & Empty Water Bladder",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, empty hydration bladders and hiking water packs are allowed in carry-on bags; any liquid inside must be 3.4 oz (100 ml) or less through security.",
+    "tsaRuleDetail": "TSA allows hydration backpacks and empty water reservoirs (like CamelBak or Osprey bladders) in carry-on and checked luggage. However, if your hydration bladder has water inside when going through security, any liquid exceeding 3.4 oz (100 ml) is prohibited—empty the bladder completely before reaching TSA and fill it after passing the checkpoint.",
+    "packingTip": "Drain your hydration bladder completely and open the bite valve/cap to air-dry before packing it in your carry-on, then fill it up after clearing security.",
+    "amazonKeyword": "hydration pack backpack empty water bladder hiking travel",
+    "relatedSlugs": [
+      "water-bottle",
+      "hiking-poles",
+      "electrolyte-packets",
+      "tent-sleeping-bag"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a CamelBak or hydration bladder in my carry-on?",
+        "answer": "Yes, as long as the water reservoir is empty (or contains 3.4 oz / 100 ml or less) when going through TSA security."
+      },
+      {
+        "question": "Can I fill a hydration bladder after passing TSA?",
+        "answer": "Yes, once past security you can fill it at airport water fountains or bottle-filling stations."
+      },
+      {
+        "question": "Are hydration packs allowed in checked luggage?",
+        "answer": "Yes, empty hydration packs and bladders are permitted in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "golf-rangefinder-laser",
+    "name": "Golf Laser Rangefinder & GPS Watch",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, golf laser rangefinders are allowed in carry-on bags, and carry-on is recommended because most use lithium batteries and hold high value.",
+    "tsaRuleDetail": "TSA allows golf rangefinders and golf GPS watches in both carry-on and checked luggage. Because most rangefinders contain a small lithium battery (such as CR2) or rechargeable lithium battery and cost several hundred dollars, carrying them in your cabin bag inside a hard case is much safer than packing them in a checked golf bag.",
+    "packingTip": "Clip your hard-shell rangefinder case onto your carry-on bag or pack it inside your personal item rather than leaving it in a checked golf bag.",
+    "amazonKeyword": "hard travel case golf laser rangefinder magnetic pouch",
+    "relatedSlugs": [
+      "golf-clubs",
+      "golf-balls-tees-glove",
+      "smartwatch",
+      "binoculars"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a golf rangefinder in my carry-on bag?",
+        "answer": "Yes, laser rangefinders are allowed in carry-on luggage and are safest there."
+      },
+      {
+        "question": "Do I need to take a rangefinder out at TSA?",
+        "answer": "Usually no, small rangefinders can remain inside their case during X-ray screening."
+      },
+      {
+        "question": "Are rangefinder batteries allowed on planes?",
+        "answer": "Yes, standard CR2 and small lithium batteries in rangefinders are permitted on flights."
+      }
+    ]
+  },
+  {
+    "slug": "sleeping-bag-liner-silk",
+    "name": "Silk & Cotton Sleeping Bag Liner",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-and-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, silk, cotton, or fleece sleeping bag liners and travel sheets are allowed in both carry-on and checked luggage with no restrictions.",
+    "tsaRuleDetail": "TSA allows sleeping bag liners, travel sleep sacks, and lightweight camp liners in both carry-on and checked bags on domestic and international flights. Because these are fabric sheets or sacks without liquids or sharp edges, there are no security or quantity limits.",
+    "packingTip": "Pack a compact silk or lightweight liner inside your carry-on for extra warmth on chilly flights, mountain cabins, or hostels.",
+    "amazonKeyword": "lightweight silk cotton sleeping bag liner travel sack",
+    "relatedSlugs": [
+      "tent-sleeping-bag",
+      "blackout-sleep-mask",
+      "inflatable-neck-pillow",
+      "packing-cubes"
+    ],
+    "faqs": [
+      {
+        "question": "Are sleeping bag liners allowed in carry-on bags?",
+        "answer": "Yes, silk, cotton, and synthetic liners are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Do I need to take a sleep liner out at TSA?",
+        "answer": "No, it can stay inside your bag or pouch during X-ray screening."
+      },
+      {
+        "question": "Do sleeping bag liners take up much room?",
+        "answer": "Most travel liners pack down into a small stuff sack the size of a soda can or small pouch."
+      }
+    ]
   }
 ]
