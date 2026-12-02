@@ -1,0 +1,812 @@
+[
+  {
+    "slug": "snorkel-mask-full-face",
+    "name": "Snorkel Mask & Full-Face Snorkel",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, standard snorkel masks, snorkels, and full-face snorkel masks are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows snorkeling masks, breathing tubes, and anti-fog wipes in carry-on and checked luggage. Any liquid anti-fog spray in carry-on must be 3.4 oz (100 ml) or less in your liquids bag.",
+    "packingTip": "Wrap your snorkel mask in a beach towel or hard mask box so the tempered glass lens doesn't scratch.",
+    "amazonKeyword": "snorkel mask hard travel case",
+    "relatedSlugs": [
+      "snorkel-scuba-gear",
+      "swimsuit-goggles-fins",
+      "sunscreen"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a full-face snorkel mask in my carry-on?",
+        "answer": "Yes, snorkel masks are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Does anti-fog spray for snorkel masks count as a liquid?",
+        "answer": "Yes, liquid anti-fog spray in carry-on must be 3.4 oz (100 ml) or less in your quart-sized liquids bag."
+      }
+    ]
+  },
+  {
+    "slug": "scuba-regulator-dive-computer",
+    "name": "Scuba Regulator & Dive Computer",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, scuba regulators, dive computers, and BCDs are allowed in carry-on bags (always carry delicate regulators and dive computers in carry-on; dive knives must be checked).",
+    "tsaRuleDetail": "TSA allows scuba regulators, gauges, and dive computers in carry-on luggage. Compressed air scuba tanks must be completely empty with the regulator valve completely removed for inspection. Dive knives are prohibited in carry-on and must go in checked bags.",
+    "packingTip": "Pack your regulator and dive computer in a padded regulator bag inside your carry-on so baggage handlers never drop them.",
+    "amazonKeyword": "padded scuba regulator travel bag",
+    "relatedSlugs": [
+      "snorkel-scuba-gear",
+      "snorkel-mask-full-face",
+      "pocket-knife"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring my scuba regulator in my carry-on bag?",
+        "answer": "Yes, scuba regulators and dive computers are allowed and recommended in carry-on luggage."
+      },
+      {
+        "question": "Can I bring a scuba dive knife in my carry-on?",
+        "answer": "No. Dive knives are prohibited in carry-on and must be packed in checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "surfboard-wax-fins",
+    "name": "Surfboard Fins, Leash & Surf Wax",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, surfboard fins, leashes, and solid surf wax bars are allowed in both carry-on and checked bags (surfboards themselves must be checked).",
+    "tsaRuleDetail": "TSA allows solid surf wax, leashes, and removable surfboard fins in carry-on and checked luggage (though sharp metal fin keys or unusually sharp carbon fins may draw extra screening). Full surfboards must be checked per airline rules.",
+    "packingTip": "Remove surfboard fins before checking your board bag and store them in a padded fin wallet.",
+    "amazonKeyword": "surfboard fin wallet travel case",
+    "relatedSlugs": [
+      "swimsuit-goggles-fins",
+      "sunscreen",
+      "towel-microfiber-beach"
+    ],
+    "faqs": [
+      {
+        "question": "Does solid surf wax count as a liquid for TSA?",
+        "answer": "No. Solid bar surf wax is not a liquid and is allowed in carry-on bags."
+      },
+      {
+        "question": "Can I bring surfboard fins in my carry-on?",
+        "answer": "Yes, removable surfboard fins are generally allowed in carry-on and checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "hockey-stick-lacrosse-stick",
+    "name": "Hockey Sticks & Lacrosse Sticks",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "NO",
+    "checkedStatus": "YES",
+    "shortAnswer": "No, hockey sticks and lacrosse sticks are NOT allowed in carry-on bags and must be packed in checked luggage.",
+    "tsaRuleDetail": "TSA prohibits hockey sticks and lacrosse sticks in carry-on baggage because they can be used as blunt-force weapons. They are allowed in checked luggage per airline sporting-equipment policies.",
+    "packingTip": "Tape multiple sticks together inside a padded hockey stick travel bag when checking them.",
+    "amazonKeyword": "padded hockey stick travel bag",
+    "relatedSlugs": [
+      "baseball-bat",
+      "golf-clubs",
+      "ski-snowboard-gear"
+    ],
+    "faqs": [
+      {
+        "question": "Can I carry on a hockey stick or lacrosse stick?",
+        "answer": "No. TSA prohibits hockey and lacrosse sticks in carry-on luggage."
+      },
+      {
+        "question": "Can hockey sticks go in checked baggage?",
+        "answer": "Yes, they are allowed in checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "ice-skates-rollerblades",
+    "name": "Ice Skates & Rollerblades",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, TSA allows both ice skates (with blade guards) and rollerblades in carry-on and checked bags, though international airports may require checking ice skates.",
+    "tsaRuleDetail": "TSA permits ice skates and inline skates/rollerblades in carry-on and checked luggage on US departures. Always put hard blade guards on ice skates, and check foreign airport rules if flying internationally (some countries ban ice skates in carry-on).",
+    "packingTip": "Snap hard skate guards onto ice skate blades and pack them in a ventilated skate bag.",
+    "amazonKeyword": "ice skate hard blade guards travel bag",
+    "relatedSlugs": [
+      "ski-snowboard-gear",
+      "skateboard",
+      "shoes-boots-sneakers"
+    ],
+    "faqs": [
+      {
+        "question": "Are ice skates allowed in carry-on bags by TSA?",
+        "answer": "Yes, TSA allows ice skates in carry-on bags, though some international airports require them in checked luggage."
+      },
+      {
+        "question": "Can rollerblades or roller skates go in carry-on?",
+        "answer": "Yes, rollerblades and roller skates are allowed in carry-on and checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "archery-bow-arrows",
+    "name": "Archery Bows & Arrows",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "NO",
+    "checkedStatus": "YES",
+    "shortAnswer": "No, archery bows and arrows are NOT allowed in carry-on bags and must be packed in a hard-sided case in checked luggage.",
+    "tsaRuleDetail": "TSA prohibits bows, crossbows, and arrows in carry-on baggage. They are permitted in checked luggage inside a sturdy hard case that protects baggage handlers from sharp arrow tips.",
+    "packingTip": "Use a lockable hard-sided bow case with foam inserts for checked air travel.",
+    "amazonKeyword": "hard bow case travel tsa lockable",
+    "relatedSlugs": [
+      "pocket-knife",
+      "golf-clubs",
+      "baseball-bat"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a bow and arrows in my carry-on?",
+        "answer": "No. Bows and arrows are prohibited in carry-on and must be checked."
+      },
+      {
+        "question": "How should I pack archery gear in checked luggage?",
+        "answer": "Pack bows and arrows in a rigid, lockable hard case with broadheads safely covered."
+      }
+    ]
+  },
+  {
+    "slug": "darts-dartboard",
+    "name": "Darts (Steel-Tip & Soft-Tip)",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "NO",
+    "checkedStatus": "YES",
+    "shortAnswer": "No, steel-tip and metal-pointed darts are NOT allowed in carry-on bags and must go in checked luggage.",
+    "tsaRuleDetail": "TSA prohibits darts in carry-on baggage due to their sharp pointed tips. Darts and dartboards are permitted in checked luggage.",
+    "packingTip": "Store steel-tip darts in a hard protective dart wallet inside your checked suitcase.",
+    "amazonKeyword": "hard dart case travel holder",
+    "relatedSlugs": [
+      "playing-cards-board-games",
+      "pocket-knife",
+      "scissors"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring darts in my carry-on bag?",
+        "answer": "No. TSA prohibits darts in carry-on luggage; pack them in checked bags."
+      },
+      {
+        "question": "Can darts go in checked luggage?",
+        "answer": "Yes, darts are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "pool-cue-billiards",
+    "name": "Pool Cue & Billiards Stick",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "NO",
+    "checkedStatus": "YES",
+    "shortAnswer": "No, pool cues (even two-piece unscrewed cues) are NOT allowed in carry-on bags and must go in checked luggage.",
+    "tsaRuleDetail": "TSA prohibits pool cues in carry-on baggage because they can be used as blunt-force objects. Two-piece cues in a protective case are allowed in checked luggage.",
+    "packingTip": "Use a hard tube pool cue case inside your checked duffel or check it as a separate sports item.",
+    "amazonKeyword": "hard pool cue travel case 2x2",
+    "relatedSlugs": [
+      "baseball-bat",
+      "golf-clubs",
+      "hockey-stick-lacrosse-stick"
+    ],
+    "faqs": [
+      {
+        "question": "Can I carry on a two-piece unscrewed pool cue?",
+        "answer": "No. TSA prohibits pool cues in carry-on bags even when disassembled."
+      },
+      {
+        "question": "Can a pool cue go in checked luggage?",
+        "answer": "Yes, pool cues are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "massage-gun-theragun",
+    "name": "Massage Gun (Theragun / Hypervolt)",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, percussion massage guns are allowed in carry-on bags (keep built-in lithium battery massage guns in carry-on; spare batteries cannot be checked).",
+    "tsaRuleDetail": "TSA allows percussion massage guns like Theragun and Hypervolt in carry-on luggage. Because they contain rechargeable lithium-ion batteries, carry-on is strongly recommended—if checked, the device must be completely turned off and protected from accidental activation, and spare lithium batteries must stay in carry-on.",
+    "packingTip": "Pack your massage gun in its hard travel case in your carry-on with the power switch locked.",
+    "amazonKeyword": "mini massage gun travel case compact",
+    "relatedSlugs": [
+      "stretching-strap-foam-roller",
+      "tens-unit",
+      "power-bank"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a Theragun or massage gun in my carry-on?",
+        "answer": "Yes, percussion massage guns are allowed in carry-on bags."
+      },
+      {
+        "question": "Can I put a massage gun in checked luggage?",
+        "answer": "Carry-on is recommended for lithium batteries; if checked, ensure it is locked off and has no loose spare lithium batteries."
+      }
+    ]
+  },
+  {
+    "slug": "heating-patch-thermacare",
+    "name": "Heat Wraps & Pain Relief Patches (Salonpas / IcyHot)",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, adhesive pain relief patches, Lidocaine patches, and air-activated heat wraps are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows dry adhesive medicated patches (Salonpas, Lidocaine, IcyHot) and disposable air-activated heat wraps in carry-on and checked luggage without counting them as liquids.",
+    "packingTip": "Keep a few adhesive back or neck patches in your personal item for long flights.",
+    "amazonKeyword": "pain relief patches travel pack",
+    "relatedSlugs": [
+      "heating-pad",
+      "hand-warmers",
+      "pain-relievers-ibuprofen"
+    ],
+    "faqs": [
+      {
+        "question": "Do Lidocaine or Salonpas patches count as liquids for TSA?",
+        "answer": "No. Adhesive pain relief patches do not count toward the 3.4 oz liquid limit."
+      },
+      {
+        "question": "Can I bring ThermaCare heat wraps on a plane?",
+        "answer": "Yes, disposable heat wraps are allowed in carry-on and checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "icyhot-biofreeze-roll-on",
+    "name": "Biofreeze, IcyHot & Muscle Rub Cream",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Muscle rub gels, creams, and roll-ons in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger tubes go in checked bags.",
+    "tsaRuleDetail": "TSA classifies topical pain relief gels, creams, sprays, and roll-ons (like Biofreeze, Voltaren, or Bengay) under the 3-1-1 liquids rule in carry-on baggage. Most standard 3 oz roll-ons fit in carry-on, while larger sizes must be checked (unless declared as medically necessary).",
+    "packingTip": "Grab a 3 oz roll-on tube for carry-on trips so it fits right inside your quart-sized liquids bag.",
+    "amazonKeyword": "biofreeze roll on 3oz travel",
+    "relatedSlugs": [
+      "heating-patch-thermacare",
+      "pain-relievers-ibuprofen",
+      "massage-gun-theragun"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring Biofreeze roll-on in my carry-on bag?",
+        "answer": "Yes, standard 3 oz (89 ml) roll-ons are under 3.4 oz and allowed in your quart-sized liquids bag."
+      },
+      {
+        "question": "Can full-size muscle rub creams go in checked luggage?",
+        "answer": "Yes, larger tubes and sprays are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "neti-pot-sinus-rinse",
+    "name": "Neti Pot & Sinus Rinse Packets",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, empty Neti pots, squeeze rinse bottles, and dry saline packets are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows empty sinus rinse bottles, ceramic/plastic Neti pots, and dry salt packets in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Pack a lightweight plastic squeeze bottle instead of a fragile ceramic Neti pot, and buy distilled water at your destination.",
+    "amazonKeyword": "travel sinus rinse bottle saline packets",
+    "relatedSlugs": [
+      "saline-nasal-rinse",
+      "nasal-spray-afrin-flonase",
+      "allergy-medication"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a Neti pot and saline packets in my carry-on?",
+        "answer": "Yes, empty Neti pots and dry saline packets are allowed in carry-on bags."
+      },
+      {
+        "question": "Can I bring distilled water for my Neti pot in carry-on?",
+        "answer": "Only in containers of 3.4 oz (100 ml) or less unless declared as medically necessary—buying distilled water after landing is easiest."
+      }
+    ]
+  },
+  {
+    "slug": "ear-wax-removal-drops",
+    "name": "Earplugs for Flying (EarPlanes) & Ear Drops",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Pressure-regulating earplugs like EarPlanes are allowed anywhere; liquid ear drops in carry-on must be 3.4 oz (100 ml) or less in your liquids bag.",
+    "tsaRuleDetail": "TSA allows pressure-filtering earplugs in carry-on and checked bags. Liquid ear drops are typically 0.5 oz, easily fitting inside your carry-on quart-sized liquids bag.",
+    "packingTip": "Insert pressure-regulating earplugs right before takeoff and again 45 minutes before landing.",
+    "amazonKeyword": "earplanes flight pressure earplugs travel",
+    "relatedSlugs": [
+      "earplugs",
+      "ear-drops",
+      "gum-mints"
+    ],
+    "faqs": [
+      {
+        "question": "Are EarPlanes allowed through TSA carry-on?",
+        "answer": "Yes, flight earplugs are allowed in carry-on bags and on board."
+      },
+      {
+        "question": "Do liquid ear drops need to go in my liquids bag?",
+        "answer": "Yes, small liquid ear drop bottles should be placed inside your quart-sized clear liquids bag."
+      }
+    ]
+  },
+  {
+    "slug": "dentures-retainer-case",
+    "name": "Dentures, Night Guard & Retainer Case",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, dentures, Invisalign aligners, night guards, and dry cases are allowed in carry-on and checked bags (always keep them in carry-on).",
+    "tsaRuleDetail": "TSA allows dental appliances, retainer cases, and dry cleansing tablets in carry-on and checked luggage. Any liquid soaking solution in carry-on must be 3.4 oz or less unless declared medically necessary.",
+    "packingTip": "Pack dry effervescent cleaning tablets instead of liquid soaking solution for carry-on trips.",
+    "amazonKeyword": "retainer denture travel case vented",
+    "relatedSlugs": [
+      "retainer-mouthguard",
+      "denture-adhesive",
+      "toothbrush"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring denture cleaning tablets in my carry-on?",
+        "answer": "Yes, dry effervescent cleaning tablets are not liquids and are allowed in carry-on bags."
+      },
+      {
+        "question": "Should I pack my night guard or retainer in checked luggage?",
+        "answer": "Always keep dental appliances in your carry-on so they aren't lost if checked baggage is delayed."
+      }
+    ]
+  },
+  {
+    "slug": "breast-implants-medical-card",
+    "name": "Medical Implants, Pacemaker & Joint Replacement",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, passengers with pacemakers, metal joints, or implants can fly—inform the TSA officer before screening to request a pat-down or appropriate scanner.",
+    "tsaRuleDetail": "TSA has dedicated screening procedures for travelers with pacemakers, defibrillators, insulin pumps, or metal joint replacements. Inform the officer before stepping into a metal detector or body scanner; you can present a TSA notification card and request a pat-down if needed.",
+    "packingTip": "Carry your medical device ID card in your wallet and let the TSA officer know quietly before screening starts.",
+    "amazonKeyword": "medical alert id card holder travel",
+    "relatedSlugs": [
+      "glucose-monitor-cgm-dexcom",
+      "prescription-medication",
+      "orthopedic-brace"
+    ],
+    "faqs": [
+      {
+        "question": "Can I go through the TSA body scanner with a pacemaker?",
+        "answer": "Inform the TSA officer—travelers with pacemakers or implanted defibrillators should NOT go through walk-through metal detectors and can request a pat-down or AIT screening per doctor advice."
+      },
+      {
+        "question": "Do I need a doctor's note for a metal hip or knee replacement?",
+        "answer": "No doctor's note is required, though informing the TSA officer before screening speeds up the process."
+      }
+    ]
+  },
+  {
+    "slug": "wheelchair-mobility-aid",
+    "name": "Wheelchair, Walker & Mobility Scooter",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, wheelchairs, walkers, and mobility aids are allowed through security and gate-checked free of charge (lithium mobility batteries have FAA rules).",
+    "tsaRuleDetail": "TSA screens wheelchairs, walkers, and mobility scooters at the checkpoint, and airlines transport mobility devices free of charge. If a power wheelchair or mobility scooter uses lithium-ion batteries, notify your airline in advance so they can verify battery watt-hour limits and safe handling.",
+    "packingTip": "Request wheelchair assistance with your airline at least 48 hours before departure and attach a clear instruction tag to power chairs.",
+    "amazonKeyword": "wheelchair travel tag medical equipment",
+    "relatedSlugs": [
+      "walking-cane-crutches",
+      "orthopedic-brace",
+      "cpap-machine"
+    ],
+    "faqs": [
+      {
+        "question": "Can I take my walker or wheelchair to the airplane gate?",
+        "answer": "Yes, you can use your wheelchair or walker to the gate and have it gate-checked free of charge."
+      },
+      {
+        "question": "Are lithium-battery mobility scooters allowed on planes?",
+        "answer": "Yes, subject to FAA watt-hour limits (typically up to 300 Wh for one battery or two 160 Wh batteries) and advance airline notification."
+      }
+    ]
+  },
+  {
+    "slug": "stethoscope-medical-bag",
+    "name": "Stethoscope & Medical Instruments",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, stethoscopes, penlights, and reflex hammers are allowed in carry-on and checked bags (trauma shears must have blades under 4 inches in carry-on).",
+    "tsaRuleDetail": "TSA allows stethoscopes, otoscopes, and standard diagnostic tools in carry-on and checked luggage. Any medical scissors or trauma shears in carry-on must have blades less than 4 inches measured from the pivot point.",
+    "packingTip": "Pack your stethoscope in a semi-hard travel case inside your carry-on so the tubing doesn't kink.",
+    "amazonKeyword": "stethoscope hard travel case nurse",
+    "relatedSlugs": [
+      "blood-pressure-monitor",
+      "pulse-oximeter",
+      "scissors"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a stethoscope in my carry-on bag?",
+        "answer": "Yes, stethoscopes are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Are trauma shears allowed in carry-on bags?",
+        "answer": "Only if the blades are under 4 inches from the pivot point; larger trauma shears must go in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "essential-oil-diffuser",
+    "name": "Portable Essential Oil Diffuser",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, empty USB or battery essential oil diffusers are allowed in carry-on and checked bags (drain water before screening; keep oil bottles under 3.4 oz in carry-on).",
+    "tsaRuleDetail": "TSA allows portable aromatherapy diffusers in carry-on and checked luggage. Make sure the water tank is completely empty before carry-on screening, and place any liquid essential oil bottles (3.4 oz or less) in your quart-sized liquids bag.",
+    "packingTip": "Dry the diffuser reservoir completely before packing and keep rechargeable battery diffusers in carry-on.",
+    "amazonKeyword": "waterless portable essential oil diffuser travel",
+    "relatedSlugs": [
+      "essential-oils-aromatherapy",
+      "sleep-sound-machine",
+      "usb-hub-adapter"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a travel essential oil diffuser in my carry-on?",
+        "answer": "Yes, as long as the water tank is empty during security screening."
+      },
+      {
+        "question": "Can I use an essential oil diffuser on an airplane?",
+        "answer": "No—avoid diffusing scents in the cabin out of consideration for passengers with allergies or asthma."
+      }
+    ]
+  },
+  {
+    "slug": "candles-jar-scented",
+    "name": "Scented Jar Candles & Soy Candles",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Solid wax candles are allowed in carry-on and checked bags, while gel candles are NOT allowed in carry-on (over 3.4 oz) and must be checked.",
+    "tsaRuleDetail": "TSA allows solid wax candles (soy, beeswax, paraffin) in carry-on and checked luggage. However, gel-type candles are prohibited in carry-on over 3.4 oz and must go in checked bags. Solid candles sometimes prompt an extra X-ray inspection because dense wax looks similar to certain organic materials.",
+    "packingTip": "Pack glass jar candles in checked luggage wrapped in soft clothes to avoid both breakage and carry-on X-ray delays.",
+    "amazonKeyword": "padded glass jar protector travel",
+    "relatedSlugs": [
+      "candles-wax",
+      "matches",
+      "lighters"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a Bath & Body Works candle in my carry-on?",
+        "answer": "Yes, solid wax candles are allowed in carry-on, though they often trigger a quick bag check at X-ray."
+      },
+      {
+        "question": "Are gel candles allowed in carry-on bags?",
+        "answer": "No. Gel candles over 3.4 oz are not allowed in carry-on and must go in checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "souvenir-magnet-keychain",
+    "name": "Fridge Magnets & Souvenir Keychains",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, standard souvenir fridge magnets and keychains are allowed in both carry-on and checked bags (extremely strong industrial neodymium magnets can face FAA limits).",
+    "tsaRuleDetail": "TSA allows normal souvenir magnets and keychains in carry-on and checked luggage without restriction. Only powerful industrial magnetized materials that could interfere with aircraft compasses are restricted under FAA hazmat rules.",
+    "packingTip": "Keep magnets away from hotel keycards or credit card magnetic stripes in your wallet.",
+    "amazonKeyword": "padded souvenir travel pouch organizer",
+    "relatedSlugs": [
+      "snow-globe",
+      "jewelry-watches",
+      "wedding-ring-box-gift"
+    ],
+    "faqs": [
+      {
+        "question": "Are fridge magnets allowed in carry-on bags?",
+        "answer": "Yes, souvenir magnets are completely allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Can souvenir keychains go through TSA?",
+        "answer": "Yes, as long as they don't include a pocket knife blade or pointed self-defense spike."
+      }
+    ]
+  },
+  {
+    "slug": "ceramic-mug-plates-glassware",
+    "name": "Ceramic Mugs, Plates & Glassware",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, ceramic mugs, dishes, and glassware are allowed in both carry-on and checked bags (carry-on is safer for fragile souvenirs).",
+    "tsaRuleDetail": "TSA permits empty ceramic mugs, pottery, and glassware in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Wrap fragile mugs or glasses in bubble wrap or thick socks and carry them in your personal item.",
+    "amazonKeyword": "bubble wrap pouches fragile travel",
+    "relatedSlugs": [
+      "coffee-mug-travel",
+      "snow-globe",
+      "souvenir-magnet-keychain"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring ceramic mugs or glassware in my carry-on?",
+        "answer": "Yes, glassware and ceramics are allowed in carry-on bags and are less likely to break there."
+      },
+      {
+        "question": "Can I pack pottery in checked luggage?",
+        "answer": "Yes, just pad it heavily in the center of a hard-shell suitcase."
+      }
+    ]
+  },
+  {
+    "slug": "fishing-reel-line",
+    "name": "Fishing Reel & Fishing Line",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, fishing reels and spools of fishing line are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows expensive fishing reels and monofilament/braided fishing line in carry-on and checked luggage. Remember to pack sharp pliers over 7 inches and large hooks in checked bags.",
+    "packingTip": "Keep high-end spinning or fly reels in a padded reel case in your carry-on.",
+    "amazonKeyword": "padded fishing reel travel case",
+    "relatedSlugs": [
+      "fishing-rod",
+      "fishing-lures-hooks",
+      "multi-tool-pliers"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a fishing reel with line spooled on it in my carry-on?",
+        "answer": "Yes, TSA allows fishing reels and fishing line in carry-on bags."
+      },
+      {
+        "question": "Can fishing reels go in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "golf-rangefinder-battery",
+    "name": "Golf Balls, Tees & Divot Tool",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, golf balls, wooden/plastic tees, gloves, and standard divot repair tools are allowed in both carry-on and checked bags (golf clubs must be checked).",
+    "tsaRuleDetail": "TSA allows golf balls, tees, ball markers, and standard divot tools in carry-on and checked luggage. Avoid divot tools that contain a fold-out knife blade in carry-on.",
+    "packingTip": "Pack golf balls and tees in your checked golf bag so they don't add extra weight to your carry-on.",
+    "amazonKeyword": "golf accessories pouch travel tee holder",
+    "relatedSlugs": [
+      "golf-clubs",
+      "golf-balls-tees-glove",
+      "golf-rangefinder-laser"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring golf balls in my carry-on bag?",
+        "answer": "Yes, golf balls and tees are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Are metal divot tools allowed through TSA carry-on?",
+        "answer": "Yes, standard bladeless divot repair tools are allowed in carry-on bags."
+      }
+    ]
+  },
+  {
+    "slug": "baseball-glove-cleats",
+    "name": "Baseball Glove, Softball & Cleats",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, baseball gloves, softballs, baseballs, and cleats are allowed in both carry-on and checked bags (bats must go in checked luggage).",
+    "tsaRuleDetail": "TSA allows baseball mitts, balls, helmets, and cleats (including metal cleats) in carry-on and checked luggage. Baseball and softball bats are prohibited in carry-on.",
+    "packingTip": "Keep your broken-in game glove and cleats in your carry-on so you are ready to play even if checked gear is delayed.",
+    "amazonKeyword": "baseball glove travel wrap case",
+    "relatedSlugs": [
+      "baseball-bat",
+      "shoes-boots-sneakers",
+      "sports-ball-deflated"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring metal baseball cleats in my carry-on?",
+        "answer": "Yes, TSA allows cleats and baseball gloves in carry-on bags."
+      },
+      {
+        "question": "Can I bring a baseball or softball in my carry-on?",
+        "answer": "Yes, baseballs and softballs are allowed in carry-on luggage."
+      }
+    ]
+  },
+  {
+    "slug": "camping-hammock-straps",
+    "name": "Camping Hammock & Tree Straps",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, parachute camping hammocks, tree straps, and carabiners are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows nylon hammocks, suspension straps, and carabiners in carry-on and checked luggage without restriction.",
+    "packingTip": "Stuff your hammock and straps into its attached compression sack—it weighs under a pound and fits in any daypack.",
+    "amazonKeyword": "ultralight camping hammock tree straps",
+    "relatedSlugs": [
+      "tent-sleeping-bag",
+      "carabiner-hero-clip",
+      "trekking-poles"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a camping hammock and carabiners in my carry-on?",
+        "answer": "Yes, hammocks, straps, and carabiners are allowed in carry-on bags."
+      },
+      {
+        "question": "Can a hammock go in checked luggage?",
+        "answer": "Yes, it is allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "life-jacket-pfd-inflatable",
+    "name": "Life Jacket (PFD) & Inflatable Vest",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Foam life jackets are allowed anywhere; self-inflating life jackets with CO2 cartridges require airline approval (up to 2 small CO2 cylinders installed + 2 spares).",
+    "tsaRuleDetail": "TSA allows standard foam personal flotation devices (PFDs) in carry-on and checked luggage. Under FAA rules, self-inflating life jackets may contain up to two small carbon dioxide (CO2) cylinders installed plus up to two spare cylinders in carry-on or checked bags, ONLY with airline approval.",
+    "packingTip": "Contact your airline before flying with a CO2-inflatable life vest so they can note the approval on your reservation.",
+    "amazonKeyword": "compact foam travel life jacket pfd",
+    "relatedSlugs": [
+      "snorkel-scuba-gear",
+      "swimsuit-goggles-fins",
+      "fishing-rod"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a foam life jacket on an airplane?",
+        "answer": "Yes, foam life vests are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Can I fly with an inflatable CO2 life vest?",
+        "answer": "Yes, with airline approval—FAA allows up to 2 small CO2 cartridges in the vest plus 2 spares."
+      }
+    ]
+  },
+  {
+    "slug": "bear-spray-deterrent",
+    "name": "Bear Spray & Bear Deterrent",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "NO",
+    "checkedStatus": "NO",
+    "shortAnswer": "No, bear spray is strictly prohibited in BOTH carry-on and checked luggage on passenger flights.",
+    "tsaRuleDetail": "Under FAA and TSA regulations, bear spray canisters exceed the 4 fl oz self-defense spray limit and contain higher concentrations of capsaicin, making them strictly prohibited in both carry-on and checked baggage.",
+    "packingTip": "Never pack bear spray for a flight—rent or buy a canister locally near the national park entrance.",
+    "amazonKeyword": "bear bell hiking trail safety",
+    "relatedSlugs": [
+      "pepper-spray",
+      "trekking-poles",
+      "camping-stove-fuel"
+    ],
+    "faqs": [
+      {
+        "question": "Can I pack bear spray in my checked luggage?",
+        "answer": "No. Bear spray is prohibited in both checked and carry-on baggage."
+      },
+      {
+        "question": "Where can I get bear spray when flying to Yellowstone or Glacier?",
+        "answer": "Outdoor gear shops and airport kiosks near national parks rent bear spray for a small daily fee."
+      }
+    ]
+  },
+  {
+    "slug": "bleach-cleaning-wipes",
+    "name": "Clorox Wipes & Disinfectant Wipes",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, Clorox, Lysol, and travel disinfectant wipes are allowed in both carry-on and checked bags without counting toward your liquid limit.",
+    "tsaRuleDetail": "TSA allows pre-moistened disinfecting wipes (such as Clorox or Lysol travel packs) in carry-on and checked luggage, provided there is no free-standing liquid pooling inside the package. Liquid bleach bottles are prohibited.",
+    "packingTip": "Keep a flat travel pack of disinfecting wipes in your personal item to wipe down airplane tray tables and armrests.",
+    "amazonKeyword": "clorox travel disinfecting wipes flat pack",
+    "relatedSlugs": [
+      "wet-wipes",
+      "hand-sanitizer",
+      "toilet-seat-covers-travel"
+    ],
+    "faqs": [
+      {
+        "question": "Do Clorox or Lysol wipes count as liquids for TSA?",
+        "answer": "No. Pre-moistened disinfecting wipes do not count toward the 3.4 oz liquid limit."
+      },
+      {
+        "question": "Can I bring liquid bleach on a plane?",
+        "answer": "No. Liquid bleach is prohibited in both carry-on and checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "lighter-zippo-empty",
+    "name": "Zippo Lighter (Empty vs. Fueled)",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "One standard Zippo lighter is allowed in carry-on/pocket; in checked luggage, it is ONLY allowed if completely empty of fuel OR inside a DOT-approved protective case.",
+    "tsaRuleDetail": "TSA allows one standard absorbed-liquid lighter (like a Zippo) in carry-on baggage. In checked luggage, fueled lighters are prohibited unless enclosed in a DOT-approved case (limit 2), while a brand-new or completely dry, fuel-free Zippo is allowed. Torch/arc/plasma lighters are restricted or banned.",
+    "packingTip": "Keep your Zippo in your carry-on bag rather than checked luggage, and never pack lighter fluid refills.",
+    "amazonKeyword": "dot approved lighter travel case",
+    "relatedSlugs": [
+      "lighters",
+      "lighter-fluid-fuel",
+      "matches"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a Zippo lighter in my carry-on bag?",
+        "answer": "Yes, one standard Zippo lighter is allowed in carry-on baggage."
+      },
+      {
+        "question": "Can I pack a Zippo lighter in checked luggage?",
+        "answer": "Only if it is completely empty of fuel or sealed inside a DOT-approved lighter case."
+      }
+    ]
+  },
+  {
+    "slug": "electronic-cigarettes-pods-juice",
+    "name": "Vape Juice, E-Liquid & Pods (Juul / Elf Bar)",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Vape devices and disposable vapes MUST go in carry-on only (never checked); liquid vape juice bottles in carry-on must be 3.4 oz (100 ml) or less in your liquids bag.",
+    "tsaRuleDetail": "FAA rules prohibit all battery-powered vaping devices and disposable e-cigarettes in checked baggage—they must be carried in the cabin. Liquid e-juice bottles and pre-filled pods in carry-on must comply with the 3-1-1 rule (3.4 oz or less in your quart-sized bag); larger e-liquid bottles can go in checked bags.",
+    "packingTip": "Store pods and e-liquid bottles in a sealed zip bag inside your liquids pouch because cabin pressure changes can cause pods to leak.",
+    "amazonKeyword": "vape pod leakproof travel pouch",
+    "relatedSlugs": [
+      "vape-e-cigarette",
+      "lighters",
+      "power-bank"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring disposable vapes (Elf Bar / Geek Bar) in my carry-on?",
+        "answer": "Yes—in fact, disposable vapes contain lithium batteries and MUST go in your carry-on bag, never in checked luggage."
+      },
+      {
+        "question": "Do vape pods need to go in my TSA liquids bag?",
+        "answer": "Yes, liquid-filled pods and e-juice bottles under 3.4 oz should go inside your quart-sized clear liquids bag."
+      }
+    ]
+  }
+]

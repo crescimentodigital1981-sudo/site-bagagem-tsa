@@ -1,0 +1,812 @@
+[
+  {
+    "slug": "macbook-charger-power-brick",
+    "name": "Laptop Charger & USB-C Power Brick",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, laptop chargers, MacBook power bricks, and GaN USB-C adapters are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows all standard laptop power bricks, charging cables, and multi-port GaN wall chargers in carry-on and checked luggage with no restrictions.",
+    "packingTip": "A compact 65W or 100W GaN charger can power both your laptop and phone from one plug.",
+    "amazonKeyword": "100w gan usb c travel charger compact",
+    "relatedSlugs": [
+      "laptop",
+      "usb-hub-adapter",
+      "travel-adapter"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need to take my laptop charger out at TSA security?",
+        "answer": "No. Only the laptop itself may need to come out in standard lanes; chargers and cables stay in your bag."
+      },
+      {
+        "question": "Can laptop chargers go in checked luggage?",
+        "answer": "Yes, chargers and cables are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "apple-pencil-stylus",
+    "name": "Apple Pencil & Stylus Pen",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, Apple Pencils and rechargeable styluses are allowed in carry-on bags (keep them in carry-on with your tablet).",
+    "tsaRuleDetail": "TSA allows digital styluses and Apple Pencils in carry-on and checked luggage. Because they contain a tiny rechargeable lithium battery, keeping them attached to your tablet in carry-on is best.",
+    "packingTip": "Use a tablet case with a built-in Apple Pencil slot so the stylus doesn't detach inside your backpack.",
+    "amazonKeyword": "apple pencil protective travel case",
+    "relatedSlugs": [
+      "tablet-ipad",
+      "ebook-stylus-apple-pencil",
+      "laptop"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring an Apple Pencil in my carry-on bag?",
+        "answer": "Yes, Apple Pencils and digital styluses are allowed in carry-on luggage."
+      },
+      {
+        "question": "Can an Apple Pencil go in checked luggage?",
+        "answer": "It is safer to keep it in your carry-on bag with your iPad."
+      }
+    ]
+  },
+  {
+    "slug": "portable-ssd-nvme",
+    "name": "NVMe SSD Enclosure & Backup Drive",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, portable SSDs and NVMe drive enclosures are allowed in carry-on and checked bags (always keep important data drives in carry-on).",
+    "tsaRuleDetail": "TSA allows solid-state drives, flash storage, and drive enclosures in carry-on and checked luggage. Airport X-ray machines will not erase data on SSDs or flash drives.",
+    "packingTip": "Keep backup SSDs in a shockproof tech pouch inside your carry-on.",
+    "amazonKeyword": "shockproof portable ssd travel case",
+    "relatedSlugs": [
+      "external-hard-drive-ssd",
+      "usb-flash-drive",
+      "laptop"
+    ],
+    "faqs": [
+      {
+        "question": "Will TSA X-ray scanners erase my portable SSD?",
+        "answer": "No. Airport X-ray machines are completely safe for SSDs, hard drives, and SD cards."
+      },
+      {
+        "question": "Should I put my external SSD in carry-on or checked baggage?",
+        "answer": "Always keep important drives in your carry-on to protect against loss or impact damage."
+      }
+    ]
+  },
+  {
+    "slug": "webcam-usb-camera",
+    "name": "External Webcam & Clip-On Light",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, USB webcams and clip-on video call lights are allowed in both carry-on and checked bags (keep battery-powered lights in carry-on).",
+    "tsaRuleDetail": "TSA permits webcams, tripods, and compact clip-on LED video lights in carry-on and checked luggage.",
+    "packingTip": "Slip a lens privacy cover over your webcam and pack it in your tech organizer pouch.",
+    "amazonKeyword": "portable webcam clip on video light travel",
+    "relatedSlugs": [
+      "laptop",
+      "ring-light",
+      "microphone-podcast"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring an external webcam in my carry-on bag?",
+        "answer": "Yes, webcams and clip-on lights are allowed in carry-on luggage."
+      },
+      {
+        "question": "Can a webcam go in checked luggage?",
+        "answer": "Yes, webcams are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "smart-glasses-rayban-meta",
+    "name": "Smart Glasses (Ray-Ban Meta / Audio Glasses)",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, smart glasses and their charging case are allowed on your face or in carry-on (keep the lithium-battery charging case in carry-on).",
+    "tsaRuleDetail": "TSA allows smart glasses (such as Ray-Ban Meta or Bose audio frames) in carry-on luggage and worn through checkpoints. Because both the glasses and charging case contain lithium batteries, keep them in your carry-on bag rather than checked luggage.",
+    "packingTip": "Store smart glasses inside their hard charging case in your personal item when not wearing them.",
+    "amazonKeyword": "hard eyeglass charging case travel",
+    "relatedSlugs": [
+      "sunglasses-case",
+      "airpods-charging-case",
+      "smartwatch"
+    ],
+    "faqs": [
+      {
+        "question": "Can I wear Ray-Ban Meta smart glasses through TSA?",
+        "answer": "Yes, smart glasses are allowed through TSA, though you may be asked to place them in a bin for screening."
+      },
+      {
+        "question": "Can I pack smart glasses in checked luggage?",
+        "answer": "Keep smart glasses and their lithium-battery charging case in your carry-on bag."
+      }
+    ]
+  },
+  {
+    "slug": "camera-flash-speedlight",
+    "name": "Camera Flash & Speedlight",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, camera flashes and speedlights are allowed in carry-on and checked bags (keep spare lithium flash batteries in carry-on).",
+    "tsaRuleDetail": "TSA allows external camera flashes and strobes in carry-on and checked luggage. Any spare lithium-ion battery packs for flashes must travel in carry-on baggage with terminals protected.",
+    "packingTip": "Remove AA or lithium batteries from your speedlight during transit so it cannot accidentally fire inside your bag.",
+    "amazonKeyword": "padded camera flash pouch case",
+    "relatedSlugs": [
+      "digital-camera",
+      "camera-lens",
+      "camera-battery"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a camera speedlight flash in my carry-on?",
+        "answer": "Yes, external camera flashes are allowed in carry-on luggage."
+      },
+      {
+        "question": "Can spare camera flash batteries go in checked bags?",
+        "answer": "No. Spare lithium flash batteries must go in carry-on luggage."
+      }
+    ]
+  },
+  {
+    "slug": "gopro-mounts-chest-strap",
+    "name": "Action Camera Mounts & Chest Harness",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, GoPro mounts, chest harnesses, floating hand grips, and waterproof housings are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows action camera accessories, straps, and mounts in carry-on and checked luggage without restriction.",
+    "packingTip": "Organize thumbscrews, adhesive mounts, and housings in a small zippered hard case.",
+    "amazonKeyword": "gopro accessories travel organizer case",
+    "relatedSlugs": [
+      "gopro-action-camera",
+      "selfie-stick",
+      "camera-battery"
+    ],
+    "faqs": [
+      {
+        "question": "Are GoPro mounts and floating grips allowed in carry-on?",
+        "answer": "Yes, action camera mounts and grips are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Can GoPro mounts go in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "calculator-graphing-ti84",
+    "name": "Graphing Calculator (TI-84 / Scientific)",
+    "category": "Documents, Books & Office",
+    "categorySlug": "documents-books-office",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, graphing calculators and scientific calculators are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows standard and graphing calculators in carry-on and checked luggage without restriction.",
+    "packingTip": "Slide the hard protective cover onto your graphing calculator before packing it in your backpack.",
+    "amazonKeyword": "graphing calculator hard travel case",
+    "relatedSlugs": [
+      "pen-pencil",
+      "books-magazines",
+      "laptop"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a TI-84 graphing calculator in my carry-on?",
+        "answer": "Yes, graphing and scientific calculators are allowed in carry-on bags."
+      },
+      {
+        "question": "Do I need to take a calculator out at TSA security?",
+        "answer": "No, calculators are small electronics and can stay inside your bag during screening."
+      }
+    ]
+  },
+  {
+    "slug": "laser-pointer-presenter",
+    "name": "Presentation Clicker & Laser Pointer",
+    "category": "Documents, Books & Office",
+    "categorySlug": "documents-books-office",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, presentation remotes and standard Class 2/3A laser pointers are allowed in carry-on and checked bags (never shine a laser at aircraft).",
+    "tsaRuleDetail": "TSA allows standard office presentation clickers and low-power laser pointers in carry-on and checked luggage. Pointing a laser at an aircraft is a serious federal crime.",
+    "packingTip": "Keep the USB receiver tucked inside the battery compartment of your presentation remote.",
+    "amazonKeyword": "wireless presentation clicker travel case",
+    "relatedSlugs": [
+      "laptop",
+      "usb-hub-adapter",
+      "pen-pencil"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a PowerPoint presentation clicker in my carry-on?",
+        "answer": "Yes, wireless presentation remotes and standard laser pointers are allowed in carry-on luggage."
+      },
+      {
+        "question": "Can a presentation clicker go in checked luggage?",
+        "answer": "Yes, it is allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "portable-scanner-document",
+    "name": "Portable Document Scanner",
+    "category": "Documents, Books & Office",
+    "categorySlug": "documents-books-office",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, portable sheet-fed and wand document scanners are allowed in carry-on and checked bags (keep battery-powered scanners in carry-on).",
+    "tsaRuleDetail": "TSA allows portable scanners in carry-on and checked luggage. If the scanner has a built-in rechargeable lithium battery, carry-on is recommended.",
+    "packingTip": "Pack your portable scanner in a padded sleeve alongside your laptop.",
+    "amazonKeyword": "portable document scanner travel case",
+    "relatedSlugs": [
+      "laptop",
+      "passport-photo-documents-folder",
+      "usb-hub-adapter"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a portable document scanner in my carry-on?",
+        "answer": "Yes, portable scanners are allowed in carry-on bags."
+      },
+      {
+        "question": "Do I need to take a portable scanner out at TSA?",
+        "answer": "In standard lanes, larger electronics similar in size to a tablet or laptop may need to go in a separate bin."
+      }
+    ]
+  },
+  {
+    "slug": "portable-printer-thermal",
+    "name": "Portable Thermal Printer",
+    "category": "Documents, Books & Office",
+    "categorySlug": "documents-books-office",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, inkless thermal travel printers are allowed in carry-on bags (keep rechargeable lithium-battery printers in carry-on).",
+    "tsaRuleDetail": "TSA allows compact thermal and photo printers in carry-on and checked luggage. Because most portable printers contain rechargeable lithium batteries, carry-on baggage is recommended.",
+    "packingTip": "Pack extra thermal paper rolls in a zip bag so they stay dry and clean.",
+    "amazonKeyword": "portable thermal printer travel case",
+    "relatedSlugs": [
+      "photo-printer-portable",
+      "laptop",
+      "passport-photo-documents-folder"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a portable thermal printer in my carry-on?",
+        "answer": "Yes, portable printers are allowed in carry-on luggage."
+      },
+      {
+        "question": "Can I pack a rechargeable printer in checked luggage?",
+        "answer": "Carry-on is recommended for lithium-battery electronics and impact protection."
+      }
+    ]
+  },
+  {
+    "slug": "ethernet-cable-adapter",
+    "name": "Ethernet Cable & USB-C Ethernet Adapter",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, Ethernet cables and USB-C network adapters are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows all networking cables and USB adapters in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Pack a slim flat Cat6 cable for fast, reliable wired internet in hotels.",
+    "amazonKeyword": "flat ethernet cable usb c adapter travel",
+    "relatedSlugs": [
+      "travel-router",
+      "usb-hub-adapter",
+      "hdmi-cable"
+    ],
+    "faqs": [
+      {
+        "question": "Are Ethernet cables allowed in carry-on bags?",
+        "answer": "Yes, Ethernet cables and adapters are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Can I pack Ethernet cables in checked bags?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "phone-gimbal-tripod-grip",
+    "name": "Smartphone Gimbal & Stabilizer (DJI Osmo)",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, smartphone gimbals like DJI Osmo Mobile are allowed in carry-on bags (keep built-in lithium battery gimbals in carry-on).",
+    "tsaRuleDetail": "TSA allows handheld smartphone stabilizers and gimbals in carry-on and checked luggage. Because gimbals contain rechargeable lithium batteries and delicate motors, carry-on baggage is recommended.",
+    "packingTip": "Fold the gimbal into its locked transport position inside a padded pouch.",
+    "amazonKeyword": "smartphone gimbal hard travel case",
+    "relatedSlugs": [
+      "gimbal-stabilizer",
+      "selfie-stick",
+      "smartphone"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a DJI Osmo smartphone gimbal in my carry-on?",
+        "answer": "Yes, phone gimbals are allowed in carry-on luggage."
+      },
+      {
+        "question": "Can a smartphone gimbal go in checked luggage?",
+        "answer": "Yes, if powered off and protected, though carry-on is safer for the motors and battery."
+      }
+    ]
+  },
+  {
+    "slug": "microphone-lavalier-wireless",
+    "name": "Wireless Lavalier Mic (DJI Mic / Rode)",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, wireless lavalier microphone kits and their charging cases are allowed in carry-on bags (keep lithium charging cases in carry-on).",
+    "tsaRuleDetail": "TSA allows wireless lapel microphones and charging cases in carry-on luggage. Because the transmitters, receiver, and charging case contain lithium batteries, keep the kit in your carry-on.",
+    "packingTip": "Keep windscreens (deadcats) and audio cables inside the mic's zippered travel pouch.",
+    "amazonKeyword": "wireless lavalier microphone travel case",
+    "relatedSlugs": [
+      "microphone-podcast",
+      "digital-camera",
+      "smartphone"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a DJI Mic or Rode Wireless mic in my carry-on?",
+        "answer": "Yes, wireless microphone kits are allowed in carry-on bags."
+      },
+      {
+        "question": "Can wireless mic charging cases go in checked luggage?",
+        "answer": "No—charging cases act like power banks and should stay in your carry-on bag."
+      }
+    ]
+  },
+  {
+    "slug": "solar-panel-charger-folding",
+    "name": "Folding Solar Panel Charger",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Folding solar panels without a battery are allowed anywhere; solar chargers with a built-in lithium power bank must go in carry-on bags only.",
+    "tsaRuleDetail": "TSA allows folding solar panels in carry-on and checked luggage. If the solar panel includes a built-in lithium-ion battery bank, FAA rules prohibit it in checked bags and require it to travel in carry-on (within 100 Wh / 160 Wh limits).",
+    "packingTip": "Check whether your solar panel has an integrated battery—if it does, always pack it in your carry-on.",
+    "amazonKeyword": "foldable portable solar panel charger travel",
+    "relatedSlugs": [
+      "power-bank",
+      "tent-sleeping-bag",
+      "flashlight-headlamp"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a folding solar charger in my carry-on?",
+        "answer": "Yes, folding solar panels and solar power banks (up to 100 Wh) are allowed in carry-on bags."
+      },
+      {
+        "question": "Can a solar power bank go in checked luggage?",
+        "answer": "No. Any solar charger with a built-in lithium battery must go in carry-on luggage."
+      }
+    ]
+  },
+  {
+    "slug": "portable-power-station-jackery",
+    "name": "Portable Power Station (Jackery / EcoFlow)",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "NO",
+    "checkedStatus": "NO",
+    "shortAnswer": "No, large portable power stations over 160 Wh (like most Jackery or EcoFlow units) are strictly prohibited on passenger flights in both carry-on and checked bags.",
+    "tsaRuleDetail": "Under FAA lithium battery regulations, spare lithium-ion batteries over 160 Wh are forbidden on passenger aircraft. Since most portable power stations start at 200 Wh to 1,000+ Wh, they cannot be brought on planes. Only mini power stations under 100 Wh (or 100–160 Wh with airline approval) are allowed in carry-on.",
+    "packingTip": "Use a TSA-compliant 99 Wh (27,000 mAh) laptop power bank for flights instead of a large camping power station.",
+    "amazonKeyword": "99wh laptop power bank tsa approved",
+    "relatedSlugs": [
+      "lithium-battery-over-160wh",
+      "power-bank",
+      "solar-panel-charger-folding"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a Jackery 240 or 300 on an airplane?",
+        "answer": "No. Both exceed the 160 Wh FAA limit and are prohibited in both carry-on and checked luggage."
+      },
+      {
+        "question": "What is the largest portable charger allowed on a plane?",
+        "answer": "Up to 100 Wh is standard in carry-on without approval; 100–160 Wh requires airline approval (max 2)."
+      }
+    ]
+  },
+  {
+    "slug": "smart-luggage-airwheel",
+    "name": "Smart Luggage & Motorized Ride-On Suitcase",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Smart luggage is ONLY allowed if the lithium battery is removable (and taken into the cabin); non-removable lithium battery suitcases are banned on flights.",
+    "tsaRuleDetail": "Under FAA and airline rules, smart bags with built-in USB chargers or motorized wheels must have a removable lithium battery. If you check the bag (or gate-check it), you MUST remove the battery and carry it in the cabin. Bags with non-removable lithium batteries are prohibited.",
+    "packingTip": "Test removing your smart suitcase's battery at home so you can pop it out in seconds at check-in.",
+    "amazonKeyword": "carry on luggage removable battery",
+    "relatedSlugs": [
+      "smart-luggage-battery",
+      "power-bank",
+      "airtag-tracker"
+    ],
+    "faqs": [
+      {
+        "question": "Are motorized ride-on suitcases allowed on planes?",
+        "answer": "Only if the lithium battery is removable, under 100 Wh (or approved up to 160 Wh), and carried in the cabin."
+      },
+      {
+        "question": "What if my smart suitcase battery cannot be removed?",
+        "answer": "Airlines prohibit smart luggage with non-removable lithium batteries in both carry-on and checked baggage."
+      }
+    ]
+  },
+  {
+    "slug": "usb-c-cable-power-cord",
+    "name": "Charging Cables (USB-C / Lightning)",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, USB-C, Lightning, and charging cables of any length are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows all standard charging cords, adapters, and braided cables in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Keep one 6-foot cable in your personal item so you can comfortably reach airplane seat power outlets.",
+    "amazonKeyword": "6ft braided usb c travel charging cable",
+    "relatedSlugs": [
+      "macbook-charger-power-brick",
+      "usb-hub-adapter",
+      "power-bank"
+    ],
+    "faqs": [
+      {
+        "question": "Are charging cables allowed in carry-on bags?",
+        "answer": "Yes, all phone and laptop charging cables are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Is there a limit on how many cables I can bring?",
+        "answer": "No, TSA has no limit on charging cords or adapters."
+      }
+    ]
+  },
+  {
+    "slug": "kindle-page-turner-remote",
+    "name": "Kindle Page Turner Remote & Stand",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, wireless e-reader page turner remotes and clips are allowed in carry-on bags (keep small rechargeable remotes in carry-on).",
+    "tsaRuleDetail": "TSA allows RF and Bluetooth e-reader page turners in carry-on and checked luggage. Carry-on is recommended for small rechargeable battery gadgets.",
+    "packingTip": "Tuck the remote and clip into your Kindle sleeve so you can read hands-free under a flight blanket.",
+    "amazonKeyword": "kindle page turner remote travel",
+    "relatedSlugs": [
+      "e-reader-kindle",
+      "tablet-ipad",
+      "travel-blanket"
+    ],
+    "faqs": [
+      {
+        "question": "Can I use a Kindle page turner remote on an airplane?",
+        "answer": "Yes, RF and Bluetooth page turners are allowed through TSA and on board flights."
+      },
+      {
+        "question": "Can a page turner go in checked luggage?",
+        "answer": "Yes, though carry-on is safer for small rechargeable electronics."
+      }
+    ]
+  },
+  {
+    "slug": "phone-mount-airplane-seat",
+    "name": "Airplane Seat Phone Holder & Clamp",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, clip-on airplane tray table phone holders and magnetic mounts are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows plastic and aluminum travel phone mounts and tray-table clamps in carry-on and checked luggage.",
+    "packingTip": "Keep your tray-table phone clamp in your personal item so you can watch movies at eye level during the flight.",
+    "amazonKeyword": "airplane in flight phone holder mount",
+    "relatedSlugs": [
+      "smartphone",
+      "bluetooth-airplane-adapter",
+      "camera-tripod-mini"
+    ],
+    "faqs": [
+      {
+        "question": "Are airplane seat phone holders allowed through TSA?",
+        "answer": "Yes, clip-on and magnetic travel phone mounts are allowed in carry-on bags."
+      },
+      {
+        "question": "Can I use a tray-table phone holder on any flight?",
+        "answer": "Yes, during cruise flight (just stow it during takeoff and landing)."
+      }
+    ]
+  },
+  {
+    "slug": "voltage-converter-transformer",
+    "name": "Travel Voltage Converter & Step-Down Transformer",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, travel voltage converters and plug adapters are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows electrical plug adapters and voltage converters in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Check your device labels—most modern laptops and phone chargers are dual-voltage (100–240V) and only need a simple plug adapter, not a heavy converter.",
+    "amazonKeyword": "travel voltage converter plug adapter",
+    "relatedSlugs": [
+      "travel-adapter",
+      "hair-dryer",
+      "extension-cord"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a voltage converter in my carry-on bag?",
+        "answer": "Yes, voltage converters and plug adapters are allowed in carry-on luggage."
+      },
+      {
+        "question": "Do I need a voltage converter for my phone or laptop?",
+        "answer": "Usually no—check for '100-240V' on the charger brick; if it says that, you only need a plug adapter."
+      }
+    ]
+  },
+  {
+    "slug": "sim-card-ejector-pin",
+    "name": "SIM Card & SIM Ejector Pin",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, SIM cards, eSIM paperwork, and tiny SIM ejector pins are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows SIM cards and standard SIM tray ejector pins in carry-on and checked luggage without restriction.",
+    "packingTip": "Store your home SIM card and ejector pin in a tiny labeled SIM holder inside your wallet so you don't lose it abroad.",
+    "amazonKeyword": "sim card storage holder ejector pin",
+    "relatedSlugs": [
+      "smartphone",
+      "passport-holder-document-wallet",
+      "travel-router"
+    ],
+    "faqs": [
+      {
+        "question": "Is a tiny SIM card ejector pin allowed in carry-on?",
+        "answer": "Yes, SIM ejector pins are tiny, blunt tools and are allowed in carry-on bags."
+      },
+      {
+        "question": "Where should I keep my home SIM card when traveling?",
+        "answer": "Keep it in a dedicated SIM case or taped inside your phone case in your carry-on."
+      }
+    ]
+  },
+  {
+    "slug": "hard-drive-dock-reader",
+    "name": "SD Card Reader & USB-C Dongle",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, SD card readers, CFexpress readers, and USB-C dongles are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows all memory card readers and USB dongles in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Keep your card reader tucked in the same pouch as your SD card wallet.",
+    "amazonKeyword": "usb c sd card reader travel compact",
+    "relatedSlugs": [
+      "sd-memory-card",
+      "memory-cards-sd-usb",
+      "usb-hub-dock"
+    ],
+    "faqs": [
+      {
+        "question": "Are SD card readers allowed in carry-on bags?",
+        "answer": "Yes, card readers and USB dongles are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Can I pack card readers in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "wireless-presenter-mouse",
+    "name": "Wireless Mouse & Trackpad",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, Bluetooth and USB wireless mice and trackpads are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows computer mice, trackpads, and USB receivers in carry-on and checked luggage without restriction.",
+    "packingTip": "Switch your wireless mouse off at the bottom toggle before packing so it doesn't drain the battery.",
+    "amazonKeyword": "slim travel bluetooth mouse case",
+    "relatedSlugs": [
+      "wireless-mouse-keyboard",
+      "laptop",
+      "laptop-stand-folding"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a wireless mouse in my carry-on bag?",
+        "answer": "Yes, wireless and wired mice are allowed in carry-on luggage."
+      },
+      {
+        "question": "Can a rechargeable mouse go in checked luggage?",
+        "answer": "Yes, just turn the power switch off so it doesn't activate."
+      }
+    ]
+  },
+  {
+    "slug": "blue-light-glasses",
+    "name": "Blue Light Blocking Glasses",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, blue light glasses and reading glasses are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows reading glasses, blue light glasses, and cases in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Keep blue light glasses in a slim hard case inside your personal item for working on flights.",
+    "amazonKeyword": "slim hard glasses case travel",
+    "relatedSlugs": [
+      "eyeglasses-contact-case",
+      "sunglasses-case",
+      "laptop"
+    ],
+    "faqs": [
+      {
+        "question": "Are reading and blue light glasses allowed in carry-on?",
+        "answer": "Yes, all eyeglasses are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Do I have to take my glasses off at TSA?",
+        "answer": "Usually no—you can keep eyeglasses on during standard screening unless an officer asks."
+      }
+    ]
+  },
+  {
+    "slug": "desk-mat-mousepad",
+    "name": "Travel Mousepad & Folding Desk Mat",
+    "category": "Documents, Books & Office",
+    "categorySlug": "documents-books-office",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, travel mousepads and roll-up desk mats are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows cloth, leather, and silicone mousepads in carry-on and checked luggage without restriction.",
+    "packingTip": "Slide a thin leather mousepad flat inside your laptop compartment.",
+    "amazonKeyword": "slim travel mousepad laptop sleeve",
+    "relatedSlugs": [
+      "wireless-presenter-mouse",
+      "laptop",
+      "laptop-stand-folding"
+    ],
+    "faqs": [
+      {
+        "question": "Are mousepads allowed in carry-on luggage?",
+        "answer": "Yes, mousepads and desk mats are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Can gel wrist-rest mousepads go in carry-on?",
+        "answer": "Solid foam wrist rests are fine; liquid/gel-filled wrist pads may draw extra scrutiny."
+      }
+    ]
+  },
+  {
+    "slug": "notebook-planner-journal",
+    "name": "Bullet Journal, Planner & Sticky Notes",
+    "category": "Documents, Books & Office",
+    "categorySlug": "documents-books-office",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, planners, journals, spiral notebooks, and sticky notes are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows paper journals, planners, and stationery in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Keep a pen clipped to your travel journal in your personal item for flight notes and customs forms.",
+    "amazonKeyword": "hardcover travel journal notebook",
+    "relatedSlugs": [
+      "book-magazine",
+      "pen-pencil",
+      "passport-photo-documents-folder"
+    ],
+    "faqs": [
+      {
+        "question": "Are spiral notebooks allowed in carry-on bags?",
+        "answer": "Yes, spiral and hardcover notebooks are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Will a thick journal trigger a bag check?",
+        "answer": "Occasionally dense stacks of paper get a quick X-ray re-check, but they are completely allowed."
+      }
+    ]
+  },
+  {
+    "slug": "fountain-pen-ink-cartridges",
+    "name": "Fountain Pen & Ink Cartridges",
+    "category": "Documents, Books & Office",
+    "categorySlug": "documents-books-office",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Fountain pens and small ink cartridges are allowed in carry-on (ink bottles follow the 3.4 oz liquids rule; store pens nib-up to prevent pressure leaks).",
+    "tsaRuleDetail": "TSA allows fountain pens and ink cartridges in carry-on and checked luggage. Bottled liquid ink in carry-on must be 3.4 oz (100 ml) or less and placed in your quart-sized liquids bag.",
+    "packingTip": "Either fly with your fountain pen completely full of ink or completely empty, and store it nib-up inside a sealed zip bag so cabin pressure doesn't push ink out.",
+    "amazonKeyword": "fountain pen travel case leather",
+    "relatedSlugs": [
+      "pen-pencil",
+      "notebook-planner-journal",
+      "art-paint-acrylic-watercolor"
+    ],
+    "faqs": [
+      {
+        "question": "Are fountain pens allowed through TSA carry-on?",
+        "answer": "Yes, fountain pens are allowed in carry-on bags."
+      },
+      {
+        "question": "How do I stop my fountain pen from leaking on a plane?",
+        "answer": "Fill the ink reservoir completely (leaving no air bubble) or empty it before flying, and keep it nib-up."
+      }
+    ]
+  },
+  {
+    "slug": "whiteboard-markers-highlighters",
+    "name": "Dry-Erase Markers & Highlighters",
+    "category": "Documents, Books & Office",
+    "categorySlug": "documents-books-office",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, dry-erase markers, Sharpies, and highlighters are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows standard felt-tip markers, permanent markers, and highlighters in carry-on and checked luggage without counting them as liquids.",
+    "packingTip": "Snap caps on tightly and keep markers in a zippered pencil pouch.",
+    "amazonKeyword": "zippered marker pencil case travel",
+    "relatedSlugs": [
+      "pen-pencil",
+      "art-supplies-markers-sketchbook",
+      "notebook-planner-journal"
+    ],
+    "faqs": [
+      {
+        "question": "Do Sharpies or highlighters count as liquids for TSA?",
+        "answer": "No, standard markers and highlighters do not need to go in your liquids bag."
+      },
+      {
+        "question": "Can I pack dry-erase markers in checked luggage?",
+        "answer": "Yes, markers are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "business-cards-holder",
+    "name": "Business Cards & Metal Card Case",
+    "category": "Documents, Books & Office",
+    "categorySlug": "documents-books-office",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, business cards and metal or leather card holders are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows business cards and slim card cases in carry-on and checked luggage without restriction.",
+    "packingTip": "Keep a slim card holder in your personal item or jacket pocket for conferences and networking trips.",
+    "amazonKeyword": "slim metal business card holder travel",
+    "relatedSlugs": [
+      "passport-photo-documents-folder",
+      "pen-pencil",
+      "laptop"
+    ],
+    "faqs": [
+      {
+        "question": "Are metal business card holders allowed in carry-on?",
+        "answer": "Yes, metal and leather business card cases are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring a box of 500 business cards in my carry-on?",
+        "answer": "Yes, though dense stacks of paper may get a quick X-ray check."
+      }
+    ]
+  }
+]

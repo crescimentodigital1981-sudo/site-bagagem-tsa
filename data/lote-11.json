@@ -1,0 +1,812 @@
+[
+  {
+    "slug": "avocado-fresh",
+    "name": "Fresh Avocados",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, whole fresh avocados are allowed in carry-on and checked bags on domestic US flights (guacamole counts as a liquid; international customs restricts fresh fruit).",
+    "tsaRuleDetail": "TSA allows solid whole avocados in carry-on and checked luggage on domestic flights. Mashed avocado or guacamole is treated as a liquid/gel (3.4 oz / 100 ml limit in carry-on). International flights and flights to Hawaii or California may restrict fresh produce.",
+    "packingTip": "Pack firm, slightly unripe avocados in a padded pouch so they don't bruise in your carry-on.",
+    "amazonKeyword": "avocado keeper container travel",
+    "relatedSlugs": [
+      "fresh-fruit-vegetables",
+      "hummus-guacamole",
+      "sandwiches-wraps"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring whole avocados in my carry-on bag?",
+        "answer": "Yes, whole solid avocados are allowed through TSA carry-on on domestic flights."
+      },
+      {
+        "question": "Does guacamole count as a liquid for TSA?",
+        "answer": "Yes. Guacamole is treated as a gel/spread and must be 3.4 oz (100 ml) or less in carry-on."
+      }
+    ]
+  },
+  {
+    "slug": "bananas-apples-oranges",
+    "name": "Bananas, Apples & Oranges",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, bananas, apples, and oranges are allowed in carry-on and checked bags on domestic flights (international customs usually bans fresh fruit).",
+    "tsaRuleDetail": "TSA permits solid fresh fruits like apples, bananas, and citrus in carry-on and checked luggage. On international arrivals or flights to Hawaii/Puerto Rico, agricultural inspections often prohibit bringing fresh fruit across borders.",
+    "packingTip": "Use a hard plastic banana guard or pack sturdy apples in an outer pocket for easy snacking.",
+    "amazonKeyword": "hard banana saver case travel",
+    "relatedSlugs": [
+      "fresh-fruit",
+      "avocado-fresh",
+      "snacks-solid-food"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring apples or bananas through TSA security?",
+        "answer": "Yes, solid fresh fruit is allowed through TSA on domestic flights."
+      },
+      {
+        "question": "Can I bring oranges or apples on an international flight?",
+        "answer": "You can eat them on the plane, but most countries prohibit bringing fresh fruit through arrival customs."
+      }
+    ]
+  },
+  {
+    "slug": "butter-margarine",
+    "name": "Butter & Margarine",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Soft or spreadable butter in carry-on is limited to 3.4 oz (100 ml) in your liquids bag; solid frozen butter may pass, though checked luggage is safer.",
+    "tsaRuleDetail": "TSA often treats butter and margarine as spreadable gels/creams in carry-on baggage subject to the 3.4 oz (100 ml) rule, especially if soft or whipped. Packing butter in checked luggage (with a frozen-solid ice pack if needed) avoids checkpoint confiscation.",
+    "packingTip": "If transporting specialty butter, freeze it solid and pack it inside an insulated bag in your checked luggage.",
+    "amazonKeyword": "insulated food travel pouch leakproof",
+    "relatedSlugs": [
+      "cheese",
+      "peanut-butter",
+      "ice-packs"
+    ],
+    "faqs": [
+      {
+        "question": "Does TSA consider butter a liquid?",
+        "answer": "Yes, spreadable or soft butter is generally treated like a gel/spread under the 3.4 oz carry-on rule."
+      },
+      {
+        "question": "Can I pack sticks of butter in checked luggage?",
+        "answer": "Yes, butter is allowed in checked bags (check customs rules on international flights)."
+      }
+    ]
+  },
+  {
+    "slug": "tea-matcha-powder",
+    "name": "Loose Leaf Tea & Matcha Powder",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, loose leaf tea and matcha powder are allowed in carry-on and checked bags (powders over 12 oz / 350 ml in carry-on may get extra screening).",
+    "tsaRuleDetail": "TSA allows dry tea leaves and powdered matcha in carry-on and checked luggage. Powder containers larger than 12 oz (350 ml) in carry-on may require separate bin screening.",
+    "packingTip": "Keep matcha tins tightly sealed inside a zip bag so fine green powder doesn't spill.",
+    "amazonKeyword": "airtight matcha tea travel tin",
+    "relatedSlugs": [
+      "tea-bags",
+      "matcha-green-tea-powder",
+      "coffee-beans"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring matcha powder in my carry-on bag?",
+        "answer": "Yes, dry matcha powder is allowed in carry-on bags, with extra screening possible above 12 oz (350 ml)."
+      },
+      {
+        "question": "Can loose leaf tea go in checked luggage?",
+        "answer": "Yes, loose tea and matcha are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "ketchup-mustard-condiments",
+    "name": "Ketchup, Mustard & BBQ Sauce",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Ketchup, mustard, and BBQ sauce in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; full-size bottles belong in checked bags.",
+    "tsaRuleDetail": "TSA classifies condiments like ketchup, mustard, mayonnaise, and BBQ sauce as liquids/gels under the 3-1-1 rule in carry-on baggage. Single-serve packets and mini bottles under 3.4 oz fit in carry-on, while larger bottles must be checked.",
+    "packingTip": "Pack single-serve condiment packets in your quart liquids bag for carry-on meals.",
+    "amazonKeyword": "mini condiment packets travel variety",
+    "relatedSlugs": [
+      "hot-sauce",
+      "salad-dressing-mayo",
+      "condiments-sauces-honey"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a full bottle of BBQ sauce in my carry-on?",
+        "answer": "No. Bottles over 3.4 oz (100 ml) are not allowed in carry-on and must go in checked luggage."
+      },
+      {
+        "question": "Are ketchup packets allowed in carry-on bags?",
+        "answer": "Yes, small single-serve packets are well under 3.4 oz and fit in your quart-sized liquids bag."
+      }
+    ]
+  },
+  {
+    "slug": "soy-sauce-teriyaki",
+    "name": "Soy Sauce & Teriyaki Sauce",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Soy sauce and teriyaki sauce in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles must go in checked bags.",
+    "tsaRuleDetail": "TSA treats soy sauce, tamari, and marinades as liquids under the 3-1-1 rule. Only containers of 3.4 oz (100 ml) or less are allowed in carry-on luggage, while full-size bottles are permitted in checked bags.",
+    "packingTip": "Seal glass soy sauce bottles inside a padded bottle protector and zip bag in checked luggage.",
+    "amazonKeyword": "leakproof travel bottle protector sleeve",
+    "relatedSlugs": [
+      "hot-sauce",
+      "olive-oil-cooking-oil",
+      "ketchup-mustard-condiments"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a bottle of soy sauce in my carry-on?",
+        "answer": "Only if the bottle is 3.4 oz (100 ml) or less and fits in your quart-sized liquids bag."
+      },
+      {
+        "question": "Can soy sauce go in checked luggage?",
+        "answer": "Yes, full-size bottles of soy sauce are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "pickles-jar-pouch",
+    "name": "Pickles & Olives (In Brine)",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Pickles or olives packed in liquid brine in carry-on must be 3.4 oz (100 ml) or less; larger jars must go in checked bags (dry-packed pouches without liquid may pass).",
+    "tsaRuleDetail": "TSA applies the 3-1-1 liquids rule to jars or pouches of pickles and olives packed in vinegar or brine. Containers over 3.4 oz (100 ml) must be placed in checked luggage.",
+    "packingTip": "Look for drained, liquid-free olive snack pouches for carry-on, or cushion glass jars in checked bags.",
+    "amazonKeyword": "olive snack pouches no liquid travel",
+    "relatedSlugs": [
+      "pickles-olives-jar",
+      "canned-food",
+      "snacks-solid-food"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a jar of pickles in my carry-on bag?",
+        "answer": "No. Jars of pickles in brine over 3.4 oz (100 ml) are not allowed in carry-on and must be checked."
+      },
+      {
+        "question": "Can I pack jars of pickles in checked luggage?",
+        "answer": "Yes, wrap glass jars tightly in bubble wrap or clothing inside a sealed zip bag."
+      }
+    ]
+  },
+  {
+    "slug": "pasta-sauce-marinara",
+    "name": "Pasta Sauce & Marinara Jar",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "NO",
+    "checkedStatus": "YES",
+    "shortAnswer": "Standard jars of pasta sauce or marinara over 3.4 oz are NOT allowed in carry-on and must go in checked luggage.",
+    "tsaRuleDetail": "TSA classifies tomato sauce, marinara, pesto, and Alfredo sauce as liquids/gels under the 3-1-1 rule. Since standard jars exceed 3.4 oz (100 ml), they must be packed in checked bags.",
+    "packingTip": "Double-bag glass sauce jars in zip bags and wrap them in thick sweaters in the center of your checked suitcase.",
+    "amazonKeyword": "inflatable bottle protector bags luggage",
+    "relatedSlugs": [
+      "pasta-rice-dry",
+      "dip-salsa-guacamole",
+      "canned-food"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a jar of marinara or pesto in my carry-on?",
+        "answer": "No, unless the container is 3.4 oz (100 ml) or less and fits in your quart-sized liquids bag."
+      },
+      {
+        "question": "Can pasta sauce go in checked luggage?",
+        "answer": "Yes, jars of pasta sauce are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "tortillas-corn-flour",
+    "name": "Corn & Flour Tortillas",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, packages of corn and flour tortillas are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA permits solid packaged tortillas, flatbreads, and wraps in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Lay tortilla packs flat between clothes or inside a rigid folder so they don't fold or crack.",
+    "amazonKeyword": "reusable tortilla storage container",
+    "relatedSlugs": [
+      "tortillas-wraps-pita",
+      "bread-bagels-muffins",
+      "sandwiches-wraps"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring fresh tortillas through TSA carry-on?",
+        "answer": "Yes, corn and flour tortillas are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Will tortillas trigger extra TSA screening?",
+        "answer": "Dense stacks of tortillas occasionally prompt a quick bag check, but they are completely allowed."
+      }
+    ]
+  },
+  {
+    "slug": "salad-bowl-dressing",
+    "name": "Fresh Salad (Without Dressing Over 3.4 oz)",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, solid fresh salads are allowed in carry-on bags, as long as any salad dressing container is 3.4 oz (100 ml) or less in your liquids bag.",
+    "tsaRuleDetail": "TSA allows solid salads (greens, vegetables, grilled chicken, nuts) in carry-on luggage. Liquid salad dressings must follow the 3-1-1 rule (3.4 oz or less in your quart-sized bag).",
+    "packingTip": "Keep dressing in a 2 oz leakproof cup inside your liquids bag and toss the salad after passing security.",
+    "amazonKeyword": "leakproof salad dressing travel containers 2oz",
+    "relatedSlugs": [
+      "salad-dressing-mayo",
+      "sandwiches-wraps",
+      "fresh-fruit-vegetables"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a salad through TSA security?",
+        "answer": "Yes, solid salads are allowed in carry-on bags."
+      },
+      {
+        "question": "Can I bring salad dressing with my salad in carry-on?",
+        "answer": "Yes, as long as the dressing container is 3.4 oz (100 ml) or less and fits in your quart-sized liquids bag."
+      }
+    ]
+  },
+  {
+    "slug": "smoothie-protein-shake-liquid",
+    "name": "Smoothies & Ready-to-Drink Protein Shakes",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "NO",
+    "checkedStatus": "YES",
+    "shortAnswer": "No, smoothies and bottled protein shakes over 3.4 oz (100 ml) are NOT allowed in carry-on—pack them in checked bags or bring dry powder instead.",
+    "tsaRuleDetail": "TSA prohibits liquid beverages, smoothies, and ready-to-drink shakes over 3.4 oz (100 ml) in carry-on baggage (unless declared as medically necessary or for an infant). They are allowed in checked luggage.",
+    "packingTip": "Carry dry protein powder and an empty shaker bottle through security, then mix with water at the gate.",
+    "amazonKeyword": "protein shaker bottle powder funnel",
+    "relatedSlugs": [
+      "protein-shaker-bottle",
+      "protein-powder",
+      "soda-energy-drinks"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a bottled Premier Protein or Fairlife shake in carry-on?",
+        "answer": "No. Standard 11–12 oz bottled shakes exceed the 3.4 oz (100 ml) carry-on liquid limit."
+      },
+      {
+        "question": "Can I pack bottled protein shakes in checked luggage?",
+        "answer": "Yes, sealed ready-to-drink shakes are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "whipped-cream-aerosol",
+    "name": "Whipped Cream Can (Aerosol)",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "NO",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Standard aerosol whipped cream cans over 3.4 oz are NOT allowed in carry-on; non-flammable food aerosols may be checked, though pressure changes can cause leaks.",
+    "tsaRuleDetail": "TSA prohibits liquid/aerosol food containers over 3.4 oz (100 ml) in carry-on baggage. While non-flammable food aerosols are generally permitted in checked bags, pressurized cans can leak or discharge if the nozzle is bumped.",
+    "packingTip": "Buy whipped cream at your destination rather than risking a messy leak inside your checked suitcase.",
+    "amazonKeyword": "aerosol cap lock travel protector",
+    "relatedSlugs": [
+      "aerosol-spray",
+      "cake-cupcakes-frosting",
+      "ice-cream-gelato"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a can of whipped cream in my carry-on?",
+        "answer": "No. Standard whipped cream cans exceed the 3.4 oz (100 ml) carry-on limit."
+      },
+      {
+        "question": "Are aerosol food cans allowed in checked luggage?",
+        "answer": "Non-flammable food aerosols are generally allowed in checked bags, though leaking is a risk."
+      }
+    ]
+  },
+  {
+    "slug": "baking-powder-flour-sugar",
+    "name": "Flour, Sugar & Baking Mixes",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, dry flour, sugar, and baking mixes are allowed in carry-on and checked bags (powders over 12 oz / 350 ml in carry-on may undergo extra screening).",
+    "tsaRuleDetail": "TSA allows dry baking ingredients like flour, sugar, cocoa, and cake mixes in carry-on and checked luggage. Powder-like substances over 12 oz (350 ml) in carry-on may need to be placed in a separate bin for additional screening.",
+    "packingTip": "Pack large bags of flour or baking mixes in checked luggage to avoid carry-on powder screening delays.",
+    "amazonKeyword": "airtight dry food travel storage bags",
+    "relatedSlugs": [
+      "pancake-waffle-mix",
+      "hot-chocolate-cocoa-mix",
+      "spices-seasonings"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring flour or sugar in my carry-on bag?",
+        "answer": "Yes, though powder quantities over 12 oz (350 ml) in carry-on may require extra TSA screening."
+      },
+      {
+        "question": "Can baking mixes go in checked luggage?",
+        "answer": "Yes, dry baking mixes are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "salt-pepper-grinder",
+    "name": "Salt & Pepper Grinders",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, salt and pepper shakers or grinders are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows dry spices, salt, peppercorns, and standard grinders in carry-on and checked luggage. Very large or heavy wooden/metal grinders could occasionally draw extra inspection.",
+    "packingTip": "Pack mini travel salt and pepper shakers in a sealed zip bag so loose spice doesn't spill.",
+    "amazonKeyword": "mini travel salt and pepper shaker",
+    "relatedSlugs": [
+      "spices-seasonings",
+      "travel-utensils-cutlery",
+      "coffee-grinder-manual"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a pepper mill or salt grinder in my carry-on?",
+        "answer": "Yes, standard salt and pepper grinders are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Do dry spices count toward the TSA 12 oz powder rule?",
+        "answer": "Small spice jars are well under 12 oz (350 ml), so they rarely trigger extra powder screening."
+      }
+    ]
+  },
+  {
+    "slug": "dried-mushrooms-herbs",
+    "name": "Dried Herbs & Dried Mushrooms",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, culinary dried herbs and dried mushrooms are allowed in carry-on and checked bags on domestic flights (check international agricultural customs rules).",
+    "tsaRuleDetail": "TSA allows dry culinary herbs, seasonings, and dried mushrooms in carry-on and checked luggage. International arrivals often inspect or restrict dried plant products and fungi.",
+    "packingTip": "Keep dried herbs in their original commercial sealed packaging when traveling internationally.",
+    "amazonKeyword": "resealable spice pouches travel",
+    "relatedSlugs": [
+      "spices-seasonings",
+      "tea-bags",
+      "dried-fruit-raisins"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring dried culinary herbs in my carry-on?",
+        "answer": "Yes, dry cooking herbs and dried mushrooms are allowed through TSA carry-on."
+      },
+      {
+        "question": "Can I bring dried herbs through international customs?",
+        "answer": "Declare all plant and food products on international arrival—commercial sealed packages are much more likely to clear."
+      }
+    ]
+  },
+  {
+    "slug": "coconut-oil-jar",
+    "name": "Coconut Oil (Solid or Liquid)",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Coconut oil in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag (even if solid at cool temperatures, it melts easily); larger jars go in checked bags.",
+    "tsaRuleDetail": "TSA treats coconut oil as a liquid/gel/cream under the 3-1-1 rule because it melts at around 76°F (24°C). Containers over 3.4 oz (100 ml) are not allowed in carry-on and must be packed in checked luggage.",
+    "packingTip": "Use single-serve coconut oil packets or a 2 oz leakproof silicone jar for carry-on trips.",
+    "amazonKeyword": "coconut oil travel packets single serve",
+    "relatedSlugs": [
+      "olive-oil-cooking-oil",
+      "lotion",
+      "vaseline-petroleum-jelly"
+    ],
+    "faqs": [
+      {
+        "question": "Does solid coconut oil count as a liquid for TSA?",
+        "answer": "Yes. TSA treats coconut oil as a liquid/gel, so carry-on containers must be 3.4 oz (100 ml) or less."
+      },
+      {
+        "question": "Can I pack a large jar of coconut oil in checked luggage?",
+        "answer": "Yes, just seal the jar in a zip bag in case warm temperatures melt it."
+      }
+    ]
+  },
+  {
+    "slug": "apple-cider-vinegar",
+    "name": "Apple Cider Vinegar & Balsamic Vinegar",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Vinegar in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; full-size bottles must go in checked bags.",
+    "tsaRuleDetail": "TSA classifies all liquid vinegars (apple cider, balsamic, wine vinegar) under the 3-1-1 liquids rule in carry-on baggage. Larger bottles are permitted in checked luggage.",
+    "packingTip": "Pack apple cider vinegar gummies instead of liquid bottles for carry-on travel, or pad glass bottles in checked bags.",
+    "amazonKeyword": "apple cider vinegar gummies travel",
+    "relatedSlugs": [
+      "olive-oil-vinegar",
+      "olive-oil-cooking-oil",
+      "vitamins"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a bottle of balsamic vinegar in my carry-on?",
+        "answer": "Only if the bottle is 3.4 oz (100 ml) or less and fits inside your quart-sized liquids bag."
+      },
+      {
+        "question": "Can vinegar go in checked luggage?",
+        "answer": "Yes, full-size bottles of vinegar are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "applesauce-pouches",
+    "name": "Applesauce Pouches & Fruit Cups",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Applesauce pouches and fruit cups in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag (except reasonable quantities for a traveling infant/toddler).",
+    "tsaRuleDetail": "TSA treats applesauce and fruit puree pouches as gels/liquids under the 3-1-1 rule—standard 3.2 oz pouches fit inside your quart-sized bag. If traveling with an infant or toddler, reasonable quantities of baby/toddler puree pouches are exempt when declared.",
+    "packingTip": "Check the label: 3.2 oz (90 g) pouches are under 3.4 oz and fit right into your carry-on liquids bag.",
+    "amazonKeyword": "applesauce pouches 3.2 oz travel",
+    "relatedSlugs": [
+      "baby-food-pouches",
+      "yogurt-pudding",
+      "fresh-fruit"
+    ],
+    "faqs": [
+      {
+        "question": "Are GoGo squeeZ applesauce pouches allowed in carry-on?",
+        "answer": "Yes, 3.2 oz pouches are under 3.4 oz and allowed in your quart-sized liquids bag (or exempt in reasonable amounts for toddlers)."
+      },
+      {
+        "question": "Can I pack applesauce cups in checked luggage?",
+        "answer": "Yes, applesauce cups and pouches are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "energy-chews-running-gels",
+    "name": "Running Gels & Marathon Fuel (GU / Maurten)",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, liquid running gels (typically 1.1 oz / 32 g each) are allowed in carry-on inside your quart-sized liquids bag, and in checked bags.",
+    "tsaRuleDetail": "TSA classifies endurance energy gels as gels/liquids under the 3-1-1 rule. Because individual packets are around 1–2 oz, they are allowed in carry-on as long as they fit inside your single quart-sized clear liquids bag.",
+    "packingTip": "If you are flying to a marathon with 15+ gels, put extra gels in checked luggage so they don't crowd your carry-on liquids bag.",
+    "amazonKeyword": "marathon running energy gels variety pack",
+    "relatedSlugs": [
+      "energy-gels-chews",
+      "electrolyte-packets",
+      "protein-bar-granola"
+    ],
+    "faqs": [
+      {
+        "question": "Do GU energy gels count as liquids for TSA?",
+        "answer": "Yes. Energy gels are treated as gels and must fit inside your quart-sized liquids bag in carry-on."
+      },
+      {
+        "question": "Do solid energy chews count as liquids?",
+        "answer": "No, solid gummy energy chews are not liquids and do not need to go in your liquids bag."
+      }
+    ]
+  },
+  {
+    "slug": "beef-sticks-chomps-slim-jim",
+    "name": "Meat Sticks (Chomps / Slim Jim)",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, shelf-stable meat sticks are allowed in carry-on and checked bags on domestic flights (international customs often bans meat products).",
+    "tsaRuleDetail": "TSA allows packaged meat sticks and dried sausages in carry-on and checked luggage. On international flights, most countries prohibit bringing meat snacks through arrival customs.",
+    "packingTip": "Keep individually wrapped meat sticks in your personal item for high-protein airport snacks.",
+    "amazonKeyword": "grass fed beef sticks travel snack pack",
+    "relatedSlugs": [
+      "beef-jerky",
+      "sausages-cured-meats",
+      "protein-bar-granola"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring Chomps or Slim Jims through TSA carry-on?",
+        "answer": "Yes, shelf-stable meat sticks are allowed in carry-on luggage on domestic flights."
+      },
+      {
+        "question": "Can I bring meat sticks on an international flight?",
+        "answer": "Eat them before landing—international customs agencies frequently confiscate meat products."
+      }
+    ]
+  },
+  {
+    "slug": "cheese-crackers-lunchables",
+    "name": "Lunchables & Cheese Snack Packs",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, solid cheese, cracker, and meat snack trays are allowed in carry-on and checked bags (remove any drink pouch over 3.4 oz).",
+    "tsaRuleDetail": "TSA allows solid snack packs containing sliced cheese, crackers, and deli meat in carry-on luggage. If a Lunchables pack includes a juice pouch (like Capri Sun) over 3.4 oz, that drink cannot go through carry-on screening.",
+    "packingTip": "Pack a frozen-solid mini ice pack with refrigerated snack trays if your travel day is long.",
+    "amazonKeyword": "insulated kids snack pouch travel",
+    "relatedSlugs": [
+      "cheese",
+      "chips-crackers-pretzels",
+      "sandwiches-wraps"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring Lunchables in my carry-on bag?",
+        "answer": "Yes, the solid food items are allowed, just remove any juice box or drink over 3.4 oz."
+      },
+      {
+        "question": "Can I pack cheese and cracker packs in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "ice-cubes-water-bottle",
+    "name": "Ice Cubes (In a Thermos or Bottle)",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Frozen-solid ice cubes in a bottle are allowed through TSA carry-on, ONLY if there is zero melted water at the bottom during screening.",
+    "tsaRuleDetail": "TSA allows frozen solid ice through carry-on screening. However, if the ice has started to melt and there is liquid water in the bottle, you will have to dump the liquid (or the entire contents) before passing the checkpoint.",
+    "packingTip": "Drain any melted water right before stepping up to the TSA conveyor belt so only solid ice remains.",
+    "amazonKeyword": "insulated stainless steel water bottle wide mouth",
+    "relatedSlugs": [
+      "water-bottle",
+      "ice-packs",
+      "water-bottle-insulated"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring ice in my Yeti or Stanley cup through TSA?",
+        "answer": "Yes, as long as the ice is completely solid with no melted liquid water in the cup."
+      },
+      {
+        "question": "What if my ice melts while waiting in the security line?",
+        "answer": "You will need to pour out the melted water before going through the X-ray machine."
+      }
+    ]
+  },
+  {
+    "slug": "wine-opener-electric",
+    "name": "Electric Wine Opener",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Electric wine openers without a separate foil-cutter blade are generally allowed in carry-on and checked bags (check battery rules if rechargeable).",
+    "tsaRuleDetail": "TSA generally allows bladeless corkscrews and electric wine openers in carry-on and checked luggage, though officers have final discretion on the metal spiral screw. Remove any detached foil cutter with a sharp blade and pack it in checked luggage.",
+    "packingTip": "Checked luggage is the safest option for electric wine openers so you don't risk checkpoint discretion.",
+    "amazonKeyword": "rechargeable electric wine opener travel",
+    "relatedSlugs": [
+      "corkscrew-bottle-opener",
+      "wine",
+      "cork-wine-stopper"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring an electric wine opener in my carry-on?",
+        "answer": "Bladeless electric wine openers are generally allowed, though checked luggage avoids any checkpoint uncertainty."
+      },
+      {
+        "question": "Can an electric wine opener go in checked luggage?",
+        "answer": "Yes, ensure it is switched off and protected from accidental activation."
+      }
+    ]
+  },
+  {
+    "slug": "lunch-box-insulated",
+    "name": "Insulated Lunch Box & Cooler Bag",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, soft or hard insulated lunch boxes are allowed in carry-on and checked bags (note that airlines may count a separate lunch box as your personal item).",
+    "tsaRuleDetail": "TSA allows insulated lunch bags and small coolers through security checkpoints. Any gel ice packs inside must be frozen solid at screening, and liquids must follow the 3-1-1 rule.",
+    "packingTip": "Choose a collapsible soft lunch bag that tucks inside your backpack once you finish your meal.",
+    "amazonKeyword": "collapsible insulated lunch bag travel",
+    "relatedSlugs": [
+      "ice-packs",
+      "sandwiches-wraps",
+      "backpack"
+    ],
+    "faqs": [
+      {
+        "question": "Does a lunch box count as a personal item on a plane?",
+        "answer": "Most airlines count a separate lunch box toward your carry-on/personal item limit unless it fits inside your main bag (medical/infant coolers are usually exempt)."
+      },
+      {
+        "question": "Can I bring a lunch box with an ice pack through TSA?",
+        "answer": "Yes, as long as the ice pack is frozen solid during screening."
+      }
+    ]
+  },
+  {
+    "slug": "thermos-soup-hot-food",
+    "name": "Hot Food & Soup in a Thermos",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Solid hot food (pasta, rice, chicken) in a thermos is allowed in carry-on; liquid soup, chili, or broth over 3.4 oz is NOT allowed in carry-on.",
+    "tsaRuleDetail": "TSA allows solid cooked foods inside insulated food jars in carry-on baggage. However, liquid soups, stews, gravies, and broths over 3.4 oz (100 ml) are prohibited in carry-on.",
+    "packingTip": "Pack solid pasta or dry rice dishes in a thermos for flights, and save liquid soups for after security.",
+    "amazonKeyword": "wide mouth insulated food jar thermos",
+    "relatedSlugs": [
+      "thermal-flask-food-jar",
+      "soup-broth",
+      "pasta-rice-dry"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring hot soup in a thermos through TSA?",
+        "answer": "No. Liquid soup over 3.4 oz (100 ml) is not allowed through carry-on security."
+      },
+      {
+        "question": "Can I bring hot pasta or rice in a thermos?",
+        "answer": "Yes, solid cooked food without excess liquid sauce is allowed in carry-on."
+      }
+    ]
+  },
+  {
+    "slug": "candy-gummies-m-and-ms",
+    "name": "Gummy Candy, M&Ms & Licorice",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, gummy bears, M&Ms, Skittles, and solid candies are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows solid candies, gummies, and chocolates in carry-on and checked luggage with no restrictions (note: cannabis/THC-infused gummies are illegal under federal law).",
+    "packingTip": "Keep chewy candies or gummies in your personal item—chewing helps pop your ears during descent.",
+    "amazonKeyword": "gummy candy travel snack bags",
+    "relatedSlugs": [
+      "chocolate",
+      "gum-mints",
+      "snacks-solid-food"
+    ],
+    "faqs": [
+      {
+        "question": "Are gummy bears and candy allowed in carry-on bags?",
+        "answer": "Yes, regular candy and gummies are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Are liquid-filled candies allowed through TSA?",
+        "answer": "Standard small candies are fine, though novelty liquid candy tubes over 3.4 oz are restricted."
+      }
+    ]
+  },
+  {
+    "slug": "baby-puffs-teething-wafers",
+    "name": "Baby Puffs & Teething Wafers",
+    "category": "Baby & Kids Travel",
+    "categorySlug": "baby-kids-travel",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, baby puffs, yogurt melts, and teething biscuits are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows all solid baby and toddler snacks in carry-on and checked luggage without quantity limits.",
+    "packingTip": "Portion puffs into a spill-proof toddler snack catcher cup for mess-free plane entertainment.",
+    "amazonKeyword": "spill proof toddler snack cup travel",
+    "relatedSlugs": [
+      "baby-snacks-puffs",
+      "baby-food-pouches",
+      "diaper-bag-backpack"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring baby puffs and teething wafers in my carry-on?",
+        "answer": "Yes, solid baby snacks are allowed in carry-on bags with no restrictions."
+      },
+      {
+        "question": "Can baby snacks go in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "travel-high-chair-booster",
+    "name": "Portable Travel High Chair & Fabric Seat",
+    "category": "Baby & Kids Travel",
+    "categorySlug": "baby-kids-travel",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, foldable fabric travel high chairs and compact hook-on table seats are allowed in carry-on and checked bags (subject to airline size limits).",
+    "tsaRuleDetail": "TSA allows portable fabric chair harnesses and folding travel booster seats in carry-on and checked luggage.",
+    "packingTip": "A washable fabric harness seat folds down to the size of a diaper and fits easily in any carry-on.",
+    "amazonKeyword": "portable fabric travel high chair baby",
+    "relatedSlugs": [
+      "stroller",
+      "car-seat-booster",
+      "diaper-bag-backpack"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a clip-on travel high chair in my carry-on?",
+        "answer": "Yes, as long as it fits within your airline's carry-on size dimensions."
+      },
+      {
+        "question": "Can a portable high chair go in checked luggage?",
+        "answer": "Yes, it is allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "kids-tablet-fire-case",
+    "name": "Kids Tablet (Amazon Fire / iPad Mini)",
+    "category": "Baby & Kids Travel",
+    "categorySlug": "baby-kids-travel",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, kids tablets are allowed in carry-on bags (always keep tablets in carry-on rather than checked bags for screen and battery safety).",
+    "tsaRuleDetail": "TSA allows kids tablets in carry-on luggage. In standard lanes, tablets larger than a cell phone may need to be placed in a separate bin for X-ray screening.",
+    "packingTip": "Download movies and offline games onto the tablet before leaving home so you don't rely on airplane Wi-Fi.",
+    "amazonKeyword": "kids tablet protective travel case handle",
+    "relatedSlugs": [
+      "tablet-ipad",
+      "kids-headphones-volume-limited",
+      "power-bank"
+    ],
+    "faqs": [
+      {
+        "question": "Do kids tablets have to come out of the backpack at TSA?",
+        "answer": "In standard screening lanes, yes—tablets generally go in a separate bin unless your lane uses newer CT scanners."
+      },
+      {
+        "question": "Can I put a kids tablet in checked luggage?",
+        "answer": "It is allowed, but carry-on is strongly recommended to protect the screen and lithium battery."
+      }
+    ]
+  },
+  {
+    "slug": "breast-milk-cooler-bag",
+    "name": "Breast Milk Cooler Bag & Freezer Packs",
+    "category": "Baby & Kids Travel",
+    "categorySlug": "baby-kids-travel",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, breast milk cooler bags and gel ice packs are allowed in carry-on—even if the ice packs are partially melted—when transporting breast milk.",
+    "tsaRuleDetail": "TSA exempts medically necessary and infant/breast milk cooling accessories from standard liquid rules. Ice packs, freezer packs, and frozen gel packs used to keep breast milk cool are allowed in carry-on even if partially thawed, subject to additional screening.",
+    "packingTip": "Inform the TSA officer at the start of the line that you have breast milk and ice packs for screening.",
+    "amazonKeyword": "insulated breast milk cooler bag ice pack",
+    "relatedSlugs": [
+      "breast-milk",
+      "breast-pump-supplies",
+      "ice-packs"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring melted ice packs in carry-on if I am carrying breast milk?",
+        "answer": "Yes. Ice packs used to cool breast milk are allowed in carry-on even if partially thawed, subject to extra screening."
+      },
+      {
+        "question": "Can I fly with breast milk without my baby?",
+        "answer": "Yes. TSA allows mothers to carry expressed breast milk and cooling packs through security even when traveling without their baby."
+      }
+    ]
+  }
+]
