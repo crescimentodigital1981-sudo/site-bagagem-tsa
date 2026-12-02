@@ -2,8 +2,8 @@
   {
     "slug": "airpods-charging-case",
     "name": "AirPods & Bluetooth Earbuds",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, AirPods and wireless earbuds are allowed in carry-on and on your person (keep the charging case in carry-on rather than checked bags).",
@@ -29,8 +29,8 @@
   {
     "slug": "apple-watch-charger",
     "name": "Smartwatch Charger & Charging Puck",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, Apple Watch chargers, magnetic pucks, and charging docks are allowed in both carry-on and checked bags.",
@@ -56,8 +56,8 @@
   {
     "slug": "playstation-xbox-console",
     "name": "PlayStation (PS5) & Xbox Gaming Console",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, full-size gaming consoles like PS5 and Xbox are allowed in carry-on and checked bags (carry-on is safer against rough handling).",
@@ -83,8 +83,8 @@
   {
     "slug": "bluetooth-airplane-adapter",
     "name": "Airplane Bluetooth Transmitter (AirFly)",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, Bluetooth audio transmitters for airplane seatback screens are allowed in carry-on bags (keep battery-powered adapters in carry-on).",
@@ -110,8 +110,8 @@
   {
     "slug": "surge-protector-cruise-flight",
     "name": "Surge Protector Power Strip",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, standard surge protectors and power strips are allowed by TSA in carry-on and checked bags (note: cruise lines often ban surge protectors).",
@@ -137,8 +137,8 @@
   {
     "slug": "apple-airtag-battery-cr2032",
     "name": "Coin Cell Batteries (CR2032 / Button Batteries)",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Spare lithium coin cell batteries (like CR2032) must travel in carry-on bags with terminals protected; installed coin batteries are allowed in checked bags.",
@@ -164,8 +164,8 @@
   {
     "slug": "laptop-stand-folding",
     "name": "Folding Laptop Stand",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, aluminum and plastic folding laptop stands are allowed in both carry-on and checked bags.",
@@ -191,8 +191,8 @@
   {
     "slug": "camera-film-rolls-35mm",
     "name": "35mm Camera Film & Polaroid Film",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, undeveloped camera film is allowed in carry-on—NEVER put undeveloped film in checked bags, and ask TSA for a hand inspection at CT X-ray lanes.",
@@ -218,8 +218,8 @@
   {
     "slug": "measuring-tape-retractable",
     "name": "Tape Measure (Retractable & Cloth)",
-    "category": "Tools & Sharp Items",
-    "categorySlug": "tools-sharp-items",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, retractable metal tape measures and soft sewing measuring tapes are allowed in both carry-on and checked bags.",
@@ -245,8 +245,8 @@
   {
     "slug": "zip-ties-cable-ties",
     "name": "Zip Ties & Cable Ties",
-    "category": "Tools & Sharp Items",
-    "categorySlug": "tools-sharp-items",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, plastic zip ties and reusable velcro cable ties are allowed in both carry-on and checked bags.",
@@ -272,8 +272,8 @@
   {
     "slug": "super-glue-craft-glue",
     "name": "Super Glue & Craft Glue",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Small tubes of non-flammable super glue or craft glue (3.4 oz or less) follow the 3-1-1 liquids rule in carry-on; flammable solvent glues are prohibited.",
@@ -299,8 +299,8 @@
   {
     "slug": "bicycle-bike-box",
     "name": "Bicycle & Bike Tools",
-    "category": "Sports & Outdoor Gear",
-    "categorySlug": "sports-outdoor-gear",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
     "shortAnswer": "Bicycles must be checked in a bike box or travel case; bike tools over 7 inches and CO2 cartridges face carry-on restrictions.",
@@ -326,8 +326,8 @@
   {
     "slug": "climbing-gear-carabiners",
     "name": "Rock Climbing Gear (Harness, Chalk & Carabiners)",
-    "category": "Sports & Outdoor Gear",
-    "categorySlug": "sports-outdoor-gear",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Climbing harnesses, shoes, ropes, and carabiners are generally allowed in carry-on; ice axes, crampons, and heavy pitons must go in checked bags.",
@@ -353,8 +353,8 @@
   {
     "slug": "bowling-ball-shoes",
     "name": "Bowling Ball & Bowling Shoes",
-    "category": "Sports & Outdoor Gear",
-    "categorySlug": "sports-outdoor-gear",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, TSA allows bowling balls and shoes in carry-on and checked bags, though airlines may enforce carry-on weight limits.",
@@ -380,8 +380,8 @@
   {
     "slug": "fishing-lures-hooks",
     "name": "Fishing Hooks & Lures",
-    "category": "Sports & Outdoor Gear",
-    "categorySlug": "sports-outdoor-gear",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Small flies and tiny hooks may be allowed in carry-on, but large or sharp fishing hooks and treble lures should be packed in checked bags.",
@@ -407,8 +407,8 @@
   {
     "slug": "yoga-blocks-strap",
     "name": "Yoga Blocks & Stretching Strap",
-    "category": "Sports & Outdoor Gear",
-    "categorySlug": "sports-outdoor-gear",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, foam or cork yoga blocks and stretching straps are allowed in both carry-on and checked bags.",
@@ -434,8 +434,8 @@
   {
     "slug": "dumbbells-weights-travel",
     "name": "Dumbbells, Kettlebells & Ankle Weights",
-    "category": "Sports & Outdoor Gear",
-    "categorySlug": "sports-outdoor-gear",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
     "shortAnswer": "Free weights like dumbbells and kettlebells are NOT allowed in carry-on (blunt-object risk) and must go in checked bags; resistance bands are better for carry-on.",
@@ -569,8 +569,8 @@
   {
     "slug": "essential-oils-aromatherapy",
     "name": "Essential Oils & Roll-On Oils",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, essential oil bottles and roll-ons of 3.4 oz (100 ml) or less are allowed in carry-on inside your quart liquids bag, and in checked bags.",
@@ -578,9 +578,9 @@
     "packingTip": "Tighten dropper caps firmly and store essential oil bottles upright in a padded pouch so they don't leak.",
     "amazonKeyword": "essential oil travel carrying case",
     "relatedSlugs": [
-      "perfume-rollerball-solid",
       "vicks-vaporub",
-      "lotion"
+      "lotion",
+      "shampoo"
     ],
     "faqs": [
       {
@@ -650,8 +650,8 @@
   {
     "slug": "art-paint-acrylic-watercolor",
     "name": "Acrylic, Watercolor & Oil Paints",
-    "category": "Documents, Books & Office",
-    "categorySlug": "documents-books-office",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Solid watercolor pans are allowed anywhere; liquid/tube acrylics in carry-on must be 3.4 oz or less, and flammable oil paint thinners/turpentine are prohibited.",
@@ -677,8 +677,8 @@
   {
     "slug": "crochet-hooks-yarn",
     "name": "Crochet Hooks & Yarn",
-    "category": "Tools & Sharp Items",
-    "categorySlug": "tools-sharp-items",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, crochet hooks (plastic, wood, or metal) and yarn are allowed in both carry-on and checked bags.",
@@ -704,8 +704,8 @@
   {
     "slug": "passport-photo-documents-folder",
     "name": "Travel Document Organizer & Folder",
-    "category": "Documents, Books & Office",
-    "categorySlug": "documents-books-office",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, document folders, printed itineraries, and visa paperwork are allowed in carry-on and checked bags (always keep important documents in carry-on).",
@@ -758,8 +758,8 @@
   {
     "slug": "binoculars-night-vision",
     "name": "Night Vision Goggles & Monocular",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, consumer night vision binoculars/monoculars are allowed in carry-on and checked bags on domestic flights (keep spare lithium batteries in carry-on; check export laws for international trips).",

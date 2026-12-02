@@ -162,8 +162,8 @@
   {
     "slug": "shampoo",
     "name": "Shampoo",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, liquid shampoo is allowed in carry-on bags in containers of 3.4 oz (100 ml) or less, and full-size bottles are allowed in checked luggage.",
@@ -194,8 +194,8 @@
   {
     "slug": "razor",
     "name": "Razors (Disposable & Safety)",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Disposable and cartridge razors are allowed in carry-on bags, while loose safety razor blades and straight razors must go in checked luggage.",
@@ -226,8 +226,8 @@
   {
     "slug": "perfume",
     "name": "Perfume & Cologne",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, perfume and cologne bottles of 3.4 oz (100 ml) or less are allowed in carry-on bags, while larger bottles must be packed in checked luggage.",
@@ -258,8 +258,8 @@
   {
     "slug": "deodorant",
     "name": "Deodorant (Solid, Gel & Spray)",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Solid stick deodorant is allowed in carry-on bags with no size limit, while gel, roll-on, and aerosol spray deodorants must be 3.4 oz (100 ml) or less.",
@@ -290,8 +290,8 @@
   {
     "slug": "sunscreen",
     "name": "Sunscreen",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Liquid, lotion, and spray sunscreens must be 3.4 oz (100 ml) or less in carry-on bags, while solid sunscreen sticks and full-size checked bottles are allowed.",
@@ -322,8 +322,8 @@
   {
     "slug": "toothpaste",
     "name": "Toothpaste",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, toothpaste is allowed in carry-on bags in tubes of 3.4 oz (100 ml) or less, and full-size tubes are allowed in checked luggage.",
@@ -354,8 +354,8 @@
   {
     "slug": "nail-clippers",
     "name": "Nail Clippers & Tweezers",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, standard nail clippers, nail files, and tweezers are allowed in both carry-on and checked luggage.",
@@ -387,7 +387,7 @@
     "slug": "peanut-butter",
     "name": "Peanut Butter",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Peanut butter is treated as a liquid by TSA, so carry-on containers must be 3.4 oz (100 ml) or less, while full jars must go in checked bags.",
@@ -419,7 +419,7 @@
     "slug": "alcohol",
     "name": "Alcohol & Mini Liquor Bottles",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Mini bottles of 3.4 oz (100 ml) or less are allowed in carry-on bags, while full-size bottles (under 70% ABV) must go in checked luggage.",
@@ -451,7 +451,7 @@
     "slug": "water-bottle",
     "name": "Reusable Water Bottle",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, empty reusable water bottles are allowed in carry-on bags, while full water bottles are prohibited through security.",
@@ -483,7 +483,7 @@
     "slug": "protein-powder",
     "name": "Protein Powder",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, protein powder is allowed in both carry-on and checked bags, though carry-on containers over 12 oz (350 ml) require extra screening.",
@@ -515,7 +515,7 @@
     "slug": "snacks-solid-food",
     "name": "Solid Food & Snacks",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, solid foods like sandwiches, chips, fruit, candy, and baked goods are allowed in both carry-on and checked bags.",
@@ -546,8 +546,8 @@
   {
     "slug": "prescription-medication",
     "name": "Prescription Medication",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, prescription pills and medically necessary liquid medications are allowed in carry-on bags, and liquids are exempt from the 3.4 oz limit.",
@@ -578,8 +578,8 @@
   {
     "slug": "contact-lens-solution",
     "name": "Contact Lens Solution",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, contact lens solution is considered medically necessary by TSA and is allowed in carry-on bags in sizes over 3.4 oz (100 ml) if declared.",
@@ -610,8 +610,8 @@
   {
     "slug": "hand-sanitizer",
     "name": "Hand Sanitizer",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, liquid and gel hand sanitizer is allowed in carry-on bags in containers of 3.4 oz (100 ml) or less, while sanitizing wipes have no limit.",
@@ -642,8 +642,8 @@
   {
     "slug": "baby-formula",
     "name": "Baby Formula & Breast Milk",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, baby formula, breast milk, toddler drinks, and baby food pouches are allowed in carry-on bags in reasonable quantities over 3.4 oz (100 ml).",
@@ -675,7 +675,7 @@
     "slug": "scissors",
     "name": "Scissors",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, scissors with blades shorter than 4 inches from the pivot point are allowed in carry-on bags; larger scissors must go in checked luggage.",
@@ -707,7 +707,7 @@
     "slug": "lighters",
     "name": "Lighters & Matches",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "One disposable lighter (like a Bic) or one book of safety matches is allowed in carry-on bags; torch lighters and strike-anywhere matches are banned.",
@@ -739,7 +739,7 @@
     "slug": "umbrella",
     "name": "Umbrella",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, both compact folding umbrellas and full-size stick umbrellas are allowed in carry-on and checked luggage.",
@@ -771,7 +771,7 @@
     "slug": "pocket-knife",
     "name": "Pocket Knife & Multi-Tool",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
     "shortAnswer": "No, pocket knives, Swiss Army knives, and multi-tools with blades are strictly prohibited in carry-on bags and must be packed in checked luggage.",
@@ -802,8 +802,8 @@
   {
     "slug": "insulin",
     "name": "Insulin & Diabetic Supplies",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, insulin, syringes, insulin pumps, and cooling gel packs are allowed in carry-on bags and are exempt from the 3.4 oz liquid limit.",
@@ -834,8 +834,8 @@
   {
     "slug": "inhaler",
     "name": "Asthma Inhaler",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, asthma inhalers and nebulizers are allowed in both carry-on and checked luggage, and they are exempt from the 3-1-1 liquids limit.",
@@ -866,8 +866,8 @@
   {
     "slug": "epipen",
     "name": "EpiPen & Auto-Injectors",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, EpiPens and epinephrine auto-injectors are allowed in carry-on bags with no liquid restrictions, and you should always keep them with you.",
@@ -898,8 +898,8 @@
   {
     "slug": "vitamins",
     "name": "Vitamins & Supplements",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, pill, capsule, and gummy vitamins are allowed in both carry-on and checked bags, while liquid vitamins must be 3.4 oz (100 ml) or less in carry-on.",
@@ -930,8 +930,8 @@
   {
     "slug": "cpap-machine",
     "name": "CPAP Machine",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, CPAP machines are allowed in carry-on bags, do not count toward your airline carry-on limit, and should always be carried in the cabin.",
@@ -962,8 +962,8 @@
   {
     "slug": "ice-packs",
     "name": "Ice Packs & Gel Packs",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Frozen solid ice packs are allowed in carry-on bags, while partially melted or liquid gel packs are only allowed if medically necessary.",
@@ -995,7 +995,7 @@
     "slug": "wine",
     "name": "Wine Bottles",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
     "shortAnswer": "No, full-size wine bottles are not allowed in carry-on bags through security, but you can pack unopened wine bottles in checked luggage.",
@@ -1027,7 +1027,7 @@
     "slug": "coffee-beans",
     "name": "Coffee Beans & Ground Coffee",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, whole coffee beans, ground coffee, and instant coffee pods are allowed in both carry-on and checked luggage.",
@@ -1059,7 +1059,7 @@
     "slug": "protein-bars",
     "name": "Protein Bars & Granola Bars",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, protein bars, granola bars, and energy bars are allowed in both carry-on and checked bags with no quantity limits.",
@@ -1091,7 +1091,7 @@
     "slug": "cheese",
     "name": "Cheese (Hard & Soft)",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Hard cheeses like cheddar and parmesan are allowed in carry-on bags, while creamy or spreadable soft cheeses must be 3.4 oz (100 ml) or less.",
@@ -1123,7 +1123,7 @@
     "slug": "honey",
     "name": "Honey & Maple Syrup",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Honey and maple syrup are treated as liquids by TSA, so carry-on containers must be 3.4 oz (100 ml) or less, while full jars must be checked.",
@@ -1154,8 +1154,8 @@
   {
     "slug": "makeup-remover",
     "name": "Makeup Remover & Wipes",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Makeup remover wipes are allowed in carry-on bags with no limit, while liquid micellar water and cleansing balms must be 3.4 oz (100 ml) or less.",
@@ -1186,8 +1186,8 @@
   {
     "slug": "mascara",
     "name": "Mascara & Liquid Makeup",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, mascara, liquid foundation, concealer, and lip gloss are allowed in carry-on bags in containers of 3.4 oz (100 ml) or less.",
@@ -1218,8 +1218,8 @@
   {
     "slug": "lotion",
     "name": "Body Lotion & Face Cream",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, body lotion, hand cream, and facial moisturizers are allowed in carry-on bags in containers of 3.4 oz (100 ml) or less, and full-size in checked bags.",
@@ -1250,8 +1250,8 @@
   {
     "slug": "dry-shampoo",
     "name": "Dry Shampoo",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Aerosol spray dry shampoo must be 3.4 oz (100 ml) or less in carry-on bags, while non-aerosol powder dry shampoo has no liquid limit.",
@@ -1282,8 +1282,8 @@
   {
     "slug": "lip-balm",
     "name": "Lip Balm & ChapStick",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, solid stick lip balm like ChapStick is allowed in carry-on bags with no liquid limit, while squeeze-tube lip gloss counts as a liquid.",
@@ -1411,7 +1411,7 @@
     "slug": "golf-clubs",
     "name": "Golf Clubs",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
     "shortAnswer": "No, golf clubs are strictly prohibited in carry-on luggage and must be packed in checked baggage.",
@@ -1443,7 +1443,7 @@
     "slug": "skateboard",
     "name": "Skateboard & Longboard",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "TSA allows standard skateboards in carry-on and checked bags, but individual airlines enforce size limits and often require checking longboards.",
@@ -1475,7 +1475,7 @@
     "slug": "fishing-rod",
     "name": "Fishing Rod & Tackle",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, compact travel fishing rods are allowed through TSA in carry-on bags, while large hooks, sharp lures, and fillet knives must be checked.",
@@ -1507,7 +1507,7 @@
     "slug": "hiking-poles",
     "name": "Hiking & Trekking Poles",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
     "shortAnswer": "No, hiking poles and trekking poles are prohibited in carry-on luggage and must be packed in checked bags.",
@@ -1539,7 +1539,7 @@
     "slug": "camping-stove",
     "name": "Camping Stove & Fuel",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Empty, completely clean camping stoves with zero fuel residue are allowed in carry-on or checked bags, while all fuel canisters are strictly banned.",
@@ -1571,7 +1571,7 @@
     "slug": "stroller",
     "name": "Baby Stroller",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, baby strollers are allowed through TSA security and can be checked for free at the boarding gate or stowed in the overhead bin if compact.",
@@ -1826,8 +1826,8 @@
   {
     "slug": "mouthwash",
     "name": "Mouthwash",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, mouthwash is allowed in carry-on bags in bottles of 3.4 oz (100 ml) or less, and full-size bottles are allowed in checked bags.",
@@ -1858,8 +1858,8 @@
   {
     "slug": "nail-polish",
     "name": "Nail Polish & Nail Polish Remover",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Nail polish bottles of 3.4 oz (100 ml) or less are allowed in carry-on bags, while flammable acetone removers face strict limits.",
@@ -1890,8 +1890,8 @@
   {
     "slug": "cotton-swabs",
     "name": "Cotton Swabs & Cotton Rounds",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, cotton swabs, Q-tips, and cotton pads are allowed in both carry-on and checked luggage with no restrictions.",
@@ -1922,8 +1922,8 @@
   {
     "slug": "floss-picks",
     "name": "Dental Floss & Floss Picks",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, dental floss spools, floss picks, and interdental brushes are allowed in both carry-on and checked luggage.",
@@ -1954,8 +1954,8 @@
   {
     "slug": "body-wash",
     "name": "Body Wash & Bar Soap",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Liquid body wash must be 3.4 oz (100 ml) or less in carry-on bags, while bar soap has no liquid limit and full-size bottles can be checked.",
@@ -1987,7 +1987,7 @@
     "slug": "tea-bags",
     "name": "Tea Bags & Loose Leaf Tea",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, tea bags, loose leaf tea, and matcha powder are allowed in both carry-on and checked bags, though brewed hot tea must be finished first.",
@@ -2019,7 +2019,7 @@
     "slug": "canned-food",
     "name": "Canned Food & Soup Cans",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Canned foods containing liquid, broth, or sauce over 3.4 oz (100 ml) are not allowed in carry-on bags and must go in checked luggage.",
@@ -2051,7 +2051,7 @@
     "slug": "hot-sauce",
     "name": "Hot Sauce & Liquid Condiments",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, hot sauce, soy sauce, and ketchup packets or bottles of 3.4 oz (100 ml) or less are allowed in carry-on bags; larger bottles go in checked bags.",
@@ -2083,7 +2083,7 @@
     "slug": "cereal-oatmeal",
     "name": "Cereal & Instant Oatmeal",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, dry cereal, granola, and instant oatmeal packets are allowed in both carry-on and checked bags, while liquid milk follows the 3.4 oz rule.",
@@ -2115,7 +2115,7 @@
     "slug": "spices-seasonings",
     "name": "Spices & Dry Seasonings",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, dry spices, herbs, and seasoning blends are allowed in both carry-on and checked bags, with powder containers over 12 oz screened separately.",
@@ -2146,8 +2146,8 @@
   {
     "slug": "first-aid-kit",
     "name": "First Aid Kit",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, first aid kits are allowed in carry-on and checked bags, provided scissors have blades under 4 inches and liquids follow TSA rules.",
@@ -2178,8 +2178,8 @@
   {
     "slug": "thermometer",
     "name": "Digital & Medical Thermometer",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, digital, infrared, and non-mercury thermometers are allowed in both carry-on and checked bags, while mercury thermometers are banned.",
@@ -2210,8 +2210,8 @@
   {
     "slug": "bandages-gauze",
     "name": "Bandages, Gauze & Medical Tape",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, adhesive bandages, sterile gauze, blister pads, and medical tape are allowed in both carry-on and checked luggage with no limits.",
@@ -2242,8 +2242,8 @@
   {
     "slug": "motion-sickness-pills",
     "name": "Motion Sickness Medication",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, motion sickness pills, chewables, and travel patches are allowed in carry-on and checked bags, while liquid forms follow medication rules.",
@@ -2275,7 +2275,7 @@
     "slug": "padlock-luggage",
     "name": "TSA Luggage Lock & Padlock",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, padlocks and luggage locks are allowed on carry-on and checked bags, though TSA-accepted locks are strongly recommended for checked luggage.",
@@ -2307,7 +2307,7 @@
     "slug": "binoculars",
     "name": "Binoculars",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, standard and compact binoculars are allowed in both carry-on and checked luggage, with carry-on preferred for glass optics.",
@@ -2339,7 +2339,7 @@
     "slug": "yoga-mat",
     "name": "Yoga Mat",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, yoga mats are allowed through TSA in carry-on and checked bags, though airlines enforce carry-on size and item limits.",
@@ -2371,7 +2371,7 @@
     "slug": "baseball-bat",
     "name": "Baseball Bat & Softball Bat",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
     "shortAnswer": "No, baseball bats and softball bats are prohibited in carry-on bags and must be packed in checked luggage.",
@@ -2402,8 +2402,8 @@
   {
     "slug": "antibiotic-ointment",
     "name": "Antibiotic Ointment & First Aid Cream",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Small tubes of 3.4 oz (100 ml) or less fit in carry-on bags, while medically necessary larger tubes can be declared.",
@@ -2434,8 +2434,8 @@
   {
     "slug": "eye-drops",
     "name": "Lubricating & Allergy Eye Drops",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, eye drops are allowed in carry-on bags; small bottles fit easily, and medically necessary larger bottles can be declared.",
@@ -2466,8 +2466,8 @@
   {
     "slug": "electrolyte-packets",
     "name": "Electrolyte Powder Packets",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, dry electrolyte powder packets and tablets are allowed in both carry-on and checked bags with no liquid limit.",
@@ -2595,7 +2595,7 @@
     "slug": "earplugs-noise",
     "name": "Foam & Silicone Earplugs",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, foam, silicone, and acoustic earplugs are allowed in both carry-on and checked luggage with no restrictions.",
@@ -2627,7 +2627,7 @@
     "slug": "inflatable-neck-pillow",
     "name": "Inflatable & Memory Foam Neck Pillow",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, travel neck pillows are allowed through TSA and in the cabin, though airlines may enforce carry-on item limits.",
@@ -2659,7 +2659,7 @@
     "slug": "blackout-sleep-mask",
     "name": "Contoured Blackout Sleep Mask",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, cloth, silk, and contoured sleep masks are allowed in both carry-on and checked bags with no restrictions.",
@@ -2723,7 +2723,7 @@
     "slug": "pepper-spray",
     "name": "Pepper Spray (Mace)",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "LIMITED",
     "shortAnswer": "No, pepper spray is strictly prohibited in carry-on bags, but one container up to 4 oz is allowed in checked luggage.",
@@ -2755,7 +2755,7 @@
     "slug": "knitting-needles",
     "name": "Knitting Needles & Crochet Hooks",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, knitting needles and crochet hooks are allowed in both carry-on and checked luggage.",
@@ -2787,7 +2787,7 @@
     "slug": "matches",
     "name": "Matches (Safety & Strike-Anywhere)",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "NO",
     "shortAnswer": "Yes, one book of safety matches is allowed in your carry-on bag, but all matches are banned in checked luggage.",
@@ -2819,7 +2819,7 @@
     "slug": "breast-milk",
     "name": "Breast Milk & Breast Pump",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, breast milk and breast pumps are allowed in carry-on bags in reasonable quantities and are exempt from the 3.4 oz liquid rule.",
@@ -2850,8 +2850,8 @@
   {
     "slug": "aerosol-spray",
     "name": "Aerosol Spray & Hairspray",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, toiletry aerosols up to 3.4 oz are allowed in carry-on bags, and larger cans up to 18 oz are permitted in checked luggage.",
@@ -2914,8 +2914,8 @@
   {
     "slug": "tweezers",
     "name": "Tweezers",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, standard grooming tweezers are allowed in both carry-on and checked luggage.",
@@ -2947,7 +2947,7 @@
     "slug": "glow-sticks",
     "name": "Glow Sticks",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Glow sticks are allowed in checked bags, while carry-on glow sticks must comply with the 3.4 oz liquid rule.",
@@ -2979,7 +2979,7 @@
     "slug": "tennis-racket",
     "name": "Tennis Racket",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, tennis rackets are allowed in both carry-on and checked luggage.",
@@ -3010,8 +3010,8 @@
   {
     "slug": "heating-pad",
     "name": "Heating Pad (Electric & Gel)",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, electric plug-in heating pads are allowed in carry-on and checked bags, while gel heating pads must go in checked luggage.",
@@ -3106,8 +3106,8 @@
   {
     "slug": "baby-wipes",
     "name": "Baby Wipes & Wet Wipes",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, baby wipes and sanitizing wet wipes are allowed in both carry-on and checked luggage with no liquid limit.",
@@ -3139,7 +3139,7 @@
     "slug": "chocolate",
     "name": "Chocolate & Candy",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, solid chocolate bars and candy are allowed in both carry-on and checked luggage.",
@@ -3196,38 +3196,6 @@
       {
         "question": "Do I need to remove a tripod from my bag at TSA?",
         "answer": "Usually no, unless the TSA officer asks for additional screening of dense metal components."
-      }
-    ]
-  },
-  {
-    "slug": "portable-charger-magnetic",
-    "name": "MagSafe & Wireless Magnetic Power Bank",
-    "category": "Electronics",
-    "categorySlug": "electronics",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "NO",
-    "shortAnswer": "Yes, wireless magnetic power banks up to 100 Wh are allowed in carry-on bags only, and are strictly banned in checked luggage.",
-    "tsaRuleDetail": "TSA and FAA treat magnetic wireless power banks as spare lithium-ion batteries, meaning they must go in your carry-on bag or personal item and are never allowed in checked luggage. Most magnetic snap-on chargers are well under the 100 watt-hour (Wh) limit and pass through airport security checkpoints without special approval. Make sure the power bank is not actively charging a phone while inside your bag if unnecessary, and keep battery capacity markings visible.",
-    "packingTip": "Snap your magnetic charger into a small zippered pouch in your personal item so loose coins or keys cannot scratch the wireless pad or press the power button in transit.",
-    "amazonKeyword": "magsafe portable charger power bank travel",
-    "relatedSlugs": [
-      "power-bank",
-      "earbuds-headphones",
-      "smartwatch",
-      "travel-adapter"
-    ],
-    "faqs": [
-      {
-        "question": "Can I put a magnetic power bank in my checked suitcase?",
-        "answer": "No. All portable power banks must stay in your carry-on bag and are prohibited in checked luggage."
-      },
-      {
-        "question": "Do I need to remove a magnetic power bank from my bag at TSA?",
-        "answer": "Usually no, though TSA officers may ask to inspect electronics or battery labels if needed."
-      },
-      {
-        "question": "Are wireless power banks allowed on international flights?",
-        "answer": "Yes, under standard lithium battery limits up to 100 Wh, though individual airlines and countries can enforce stricter rules."
       }
     ]
   },
@@ -3298,8 +3266,8 @@
   {
     "slug": "retainer-mouthguard",
     "name": "Dental Retainer, Night Guard & Mouthguard",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, retainers, night guards, clear aligners, and sports mouthguards are allowed in both carry-on and checked luggage with no limits.",
@@ -3330,8 +3298,8 @@
   {
     "slug": "hair-oil-serum",
     "name": "Hair Oil & Leave-In Serum",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, hair oil, argan oil, and leave-in serums are allowed in carry-on bags in bottles of 3.4 oz (100 ml) or less; larger bottles go in checked bags.",
@@ -3362,8 +3330,8 @@
   {
     "slug": "face-wash-cleanser",
     "name": "Facial Cleanser & Face Wash",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Liquid, gel, and foam cleansers must be 3.4 oz (100 ml) or less in carry-on bags, while solid cleansing bars have no liquid limit.",
@@ -3395,7 +3363,7 @@
     "slug": "beef-jerky",
     "name": "Beef Jerky & Dried Meat Snacks",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, beef jerky and dried meat snacks are allowed in carry-on and checked bags on domestic flights, while international customs may restrict them.",
@@ -3427,7 +3395,7 @@
     "slug": "baby-food-pouches",
     "name": "Baby Food Pouches & Jars",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, baby food pouches and jars are allowed in carry-on bags in reasonable quantities over 3.4 oz (100 ml) when declared at security.",
@@ -3459,7 +3427,7 @@
     "slug": "nuts-trail-mix",
     "name": "Nuts, Almonds & Trail Mix",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, almonds, peanuts, cashews, and trail mix are allowed in both carry-on and checked bags with no quantity limits.",
@@ -3490,8 +3458,8 @@
   {
     "slug": "pain-relievers-ibuprofen",
     "name": "Ibuprofen, Acetaminophen & Pain Relievers",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, over-the-counter pain relief pills and caplets are allowed in carry-on and checked bags; liquid pain medicine follows medical rules.",
@@ -3522,8 +3490,8 @@
   {
     "slug": "allergy-medication",
     "name": "Allergy Pills & Nasal Spray",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, allergy pills are allowed with no limit, and nasal sprays are allowed—small sprays fit easily, and larger medical sprays can be declared.",
@@ -3554,8 +3522,8 @@
   {
     "slug": "band-aids-blister",
     "name": "Adhesive Bandages & Moleskin",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, adhesive bandages, moleskin, and blister cushions are allowed in both carry-on and checked luggage with no limits.",
@@ -3619,7 +3587,7 @@
     "slug": "packing-cubes",
     "name": "Compression & Travel Packing Cubes",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, fabric packing cubes and compression bags are allowed in both carry-on and checked luggage with no restrictions.",
@@ -3650,8 +3618,8 @@
   {
     "slug": "laundry-detergent-sheets",
     "name": "Laundry Detergent Sheets & Pods",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, dry laundry detergent sheets are allowed in carry-on and checked bags with no liquid limit; liquid detergent must follow the 3.4 oz rule.",
@@ -4322,8 +4290,8 @@
   {
     "slug": "conditioner",
     "name": "Hair Conditioner & Leave-In Conditioner",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, liquid and cream hair conditioners must be 3.4 oz (100 ml) or less in carry-on bags, while solid conditioner bars and checked bottles have no limit.",
@@ -4354,8 +4322,8 @@
   {
     "slug": "shaving-cream",
     "name": "Shaving Cream & Shaving Gel",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, shaving cream and gel are allowed in carry-on bags in cans or tubes of 3.4 oz (100 ml) or less, and full-size cans are allowed in checked bags.",
@@ -4386,8 +4354,8 @@
   {
     "slug": "hair-gel-pomade",
     "name": "Hair Gel, Pomade & Styling Wax",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, hair gel, pomade, styling clay, and mousse are allowed in carry-on bags in containers of 3.4 oz (100 ml) or less, and full-size in checked bags.",
@@ -4418,8 +4386,8 @@
   {
     "slug": "facial-toner-mist",
     "name": "Facial Toner & Hydrating Face Mist",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, facial toner, witch hazel, and hydrating face mists are allowed in carry-on bags in bottles of 3.4 oz (100 ml) or less; larger bottles must be checked.",
@@ -4450,8 +4418,8 @@
   {
     "slug": "eyelash-curler",
     "name": "Eyelash Curler & False Eyelashes",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, manual and heated eyelash curlers, false eyelashes, and small lash glue tubes are allowed in both carry-on and checked luggage.",
@@ -4482,8 +4450,8 @@
   {
     "slug": "makeup-brushes",
     "name": "Makeup Brushes & Beauty Sponge",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, makeup brushes, beauty blenders, and dry makeup sponges are allowed in both carry-on and checked luggage with no restrictions.",
@@ -4514,8 +4482,8 @@
   {
     "slug": "hair-brush-comb",
     "name": "Hairbrush, Comb & Detangler",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, paddle brushes, round brushes, combs, and hair picks are allowed in both carry-on and checked luggage.",
@@ -4546,8 +4514,8 @@
   {
     "slug": "self-tanner",
     "name": "Self-Tanner Mousse & Bronzing Drops",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Self-tanner mousse, lotions, and bronzing drops must be 3.4 oz (100 ml) or less in carry-on bags, while tanning towelettes have no liquid limit.",
@@ -4578,8 +4546,8 @@
   {
     "slug": "bug-spray",
     "name": "Bug Spray & Insect Repellent",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, bug spray and mosquito repellent bottles of 3.4 oz (100 ml) or less are allowed in carry-on bags; insect repellent wipes have no liquid limit.",
@@ -4610,8 +4578,8 @@
   {
     "slug": "feminine-care-pads",
     "name": "Tampons, Pads & Menstrual Cup",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, tampons, sanitary pads, period underwear, and silicone menstrual cups are allowed in both carry-on and checked luggage with no limits.",
@@ -4642,8 +4610,8 @@
   {
     "slug": "hand-cream-cuticle-oil",
     "name": "Hand Cream & Cuticle Oil",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, hand cream tubes and cuticle oil pens of 3.4 oz (100 ml) or less are allowed in carry-on bags, while full-size tubes go in checked bags.",
@@ -4674,8 +4642,8 @@
   {
     "slug": "sheet-face-mask",
     "name": "Sheet Face Masks & Under-Eye Patches",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, single-use sheet face masks and hydrogel under-eye patches are allowed in carry-on and checked bags, while liquid mud masks follow the 3.4 oz rule.",
@@ -4706,8 +4674,8 @@
   {
     "slug": "facial-razor-dermaplaning",
     "name": "Eyebrow Razor & Dermaplaning Tool",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
     "shortAnswer": "No, single-blade eyebrow razors and dermaplaning tools with exposed blades are generally prohibited in carry-on bags and should go in checked luggage.",
@@ -4738,8 +4706,8 @@
   {
     "slug": "body-spray-mist",
     "name": "Body Mist & Fragrance Spray",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, body mist and fragrance sprays of 3.4 oz (100 ml) or less are allowed in carry-on bags, while standard 8 oz retail bottles must be checked.",
@@ -4770,8 +4738,8 @@
   {
     "slug": "beard-oil-balm",
     "name": "Beard Oil & Beard Balm",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, beard oil and beard balm are allowed in carry-on bags in containers of 3.4 oz (100 ml) or less, and full-size jars are allowed in checked bags.",
@@ -4802,8 +4770,8 @@
   {
     "slug": "face-serum-retinol",
     "name": "Face Serum, Vitamin C & Retinol",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, face serums like vitamin C, hyaluronic acid, and retinol are allowed in carry-on bags since standard bottles are under 3.4 oz (100 ml).",
@@ -4834,8 +4802,8 @@
   {
     "slug": "teeth-whitening-strips",
     "name": "Teeth Whitening Strips & Gel Pen",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, dry teeth whitening strips are allowed in carry-on bags with no liquid limit, while whitening gel pens and syringes follow the 3.4 oz rule.",
@@ -4866,8 +4834,8 @@
   {
     "slug": "pumice-stone-foot-file",
     "name": "Pumice Stone & Foot File",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, pumice stones and emery foot files are allowed in carry-on bags, while metal callus shavers with razor blades must go in checked luggage.",
@@ -4898,8 +4866,8 @@
   {
     "slug": "bath-bombs-salts",
     "name": "Bath Bombs & Epsom Bath Salts",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, solid bath bombs and Epsom salts are allowed in carry-on and checked bags, though powder salt containers over 12 oz require extra screening.",
@@ -4930,8 +4898,8 @@
   {
     "slug": "stain-remover-pen",
     "name": "Stain Remover Pen & Laundry Wipes",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, Tide-to-Go stain remover pens and stain wipes are allowed in carry-on bags; pens hold about 0.33 oz and fit right inside your liquids bag.",
@@ -4963,7 +4931,7 @@
     "slug": "yogurt-pudding",
     "name": "Yogurt, Pudding & Applesauce",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yogurt, pudding, and applesauce are treated as liquids by TSA, so carry-on containers must be 3.4 oz (100 ml) or less; larger cups go in checked bags.",
@@ -4995,7 +4963,7 @@
     "slug": "hummus-guacamole",
     "name": "Hummus, Salsa & Guacamole Dip",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Hummus, salsa, and guacamole are classified as liquids/gels by TSA and must be 3.4 oz (100 ml) or less in carry-on bags; larger tubs must be checked.",
@@ -5027,7 +4995,7 @@
     "slug": "olive-oil-vinegar",
     "name": "Olive Oil & Balsamic Vinegar",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Olive oil and balsamic vinegar bottles over 3.4 oz (100 ml) are prohibited in carry-on bags and must be packed in checked luggage.",
@@ -5059,7 +5027,7 @@
     "slug": "jam-jelly-preserves",
     "name": "Jam, Jelly & Fruit Preserves",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Jam, jelly, marmalade, and fruit preserves are treated as gels by TSA, so carry-on jars must be 3.4 oz (100 ml) or less; full jars go in checked bags.",
@@ -5091,7 +5059,7 @@
     "slug": "fresh-fruit-vegetables",
     "name": "Fresh Fruit & Vegetables",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, fresh fruits and vegetables are allowed in carry-on and checked bags on mainland US domestic flights, but are strictly restricted internationally and from Hawaii/Puerto Rico.",
@@ -5123,7 +5091,7 @@
     "slug": "baked-goods-pie-cake",
     "name": "Pie, Cake, Bread & Baked Goods",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, pies, cakes, cupcakes, bagels, cookies, and bread are allowed in both carry-on and checked luggage.",
@@ -5155,7 +5123,7 @@
     "slug": "frozen-food-meat",
     "name": "Frozen Food, Meat & Seafood",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, frozen meat, fish, and prepared meals are allowed in carry-on and checked bags on domestic flights if packed properly with frozen ice packs or dry ice.",
@@ -5187,7 +5155,7 @@
     "slug": "instant-noodles-ramen",
     "name": "Instant Ramen & Cup Noodles",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, dry instant ramen packets and cup noodles are allowed in both carry-on and checked bags, as long as no water has been added.",
@@ -5219,7 +5187,7 @@
     "slug": "chips-crackers-pretzels",
     "name": "Chips, Crackers & Pretzels",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, potato chips, tortilla chips, crackers, and pretzels are allowed in both carry-on and checked bags with no limits.",
@@ -5251,7 +5219,7 @@
     "slug": "gum-mints",
     "name": "Chewing Gum & Breath Mints",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, chewing gum, mint tins, and breath strips are allowed in both carry-on and checked luggage with no restrictions.",
@@ -5283,7 +5251,7 @@
     "slug": "beer-hard-seltzer",
     "name": "Beer, Cider & Hard Seltzer",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
     "shortAnswer": "No, cans and bottles of beer or hard seltzer are not allowed in carry-on bags through security, but unopened cans and bottles are allowed in checked luggage.",
@@ -5315,7 +5283,7 @@
     "slug": "soda-energy-drinks",
     "name": "Soda, Juice & Energy Drinks",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
     "shortAnswer": "No, full cans or bottles of soda, juice, and energy drinks over 3.4 oz (100 ml) are prohibited through TSA in carry-on bags, though allowed in checked luggage.",
@@ -5347,7 +5315,7 @@
     "slug": "pasta-rice-dry",
     "name": "Dry Pasta, Rice & Grains",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, dry uncooked pasta, rice, quinoa, and lentils are allowed in both carry-on and checked bags on domestic flights.",
@@ -5379,7 +5347,7 @@
     "slug": "salad-dressing-mayo",
     "name": "Salad Dressing, Mayo & Mustard",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Salad dressing, mayonnaise, ketchup, and mustard must be 3.4 oz (100 ml) or less in carry-on bags, while full bottles go in checked luggage.",
@@ -5411,7 +5379,7 @@
     "slug": "soup-broth",
     "name": "Soup, Chili & Bone Broth",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Liquid soup, chili, and bone broth over 3.4 oz (100 ml) are prohibited in carry-on bags unless frozen completely solid; otherwise pack them in checked bags.",
@@ -5443,7 +5411,7 @@
     "slug": "dried-fruit-raisins",
     "name": "Dried Fruit, Raisins & Mango Slices",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, dried fruit like raisins, dried mango, apricots, and freeze-dried berries are allowed in both carry-on and checked bags.",
@@ -5475,7 +5443,7 @@
     "slug": "popcorn-seeds",
     "name": "Popcorn & Sunflower Seeds",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, popped popcorn, microwave popcorn bags, and roasted sunflower or pumpkin seeds are allowed in both carry-on and checked luggage.",
@@ -5507,7 +5475,7 @@
     "slug": "baby-snacks-puffs",
     "name": "Toddler Puffs & Baby Snacks",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, baby puffs, teething wafers, yogurt melts, and toddler snack bars are allowed in both carry-on and checked bags with no limits.",
@@ -5539,7 +5507,7 @@
     "slug": "coffee-creamer",
     "name": "Liquid & Powdered Coffee Creamer",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Powdered coffee creamer and mini single-serve liquid creamer cups (under 3.4 oz) are allowed in carry-on bags; large liquid creamer bottles must be checked.",
@@ -5571,7 +5539,7 @@
     "slug": "ice-cream-gelato",
     "name": "Ice Cream, Gelato & Popsicles",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Ice cream and popsicles are allowed in carry-on bags only if frozen completely solid at security; if melted or soft, they are treated as liquids over 3.4 oz.",
@@ -5602,8 +5570,8 @@
   {
     "slug": "cough-syrup-cold-meds",
     "name": "Cough Syrup & Liquid Cold Medicine",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, liquid cough syrup and cold medicine like NyQuil or DayQuil are allowed in carry-on bags even over 3.4 oz (100 ml) when declared as medical liquids.",
@@ -5634,8 +5602,8 @@
   {
     "slug": "cough-drops-lozenges",
     "name": "Cough Drops & Throat Lozenges",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, cough drops, throat lozenges, and sore throat lollipops are allowed in both carry-on and checked luggage with no limits.",
@@ -5666,8 +5634,8 @@
   {
     "slug": "melatonin-sleep-aid",
     "name": "Melatonin & Sleep Aid Supplements",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, melatonin tablets, sleep gummies, and over-the-counter sleep aids are allowed in carry-on and checked bags on US flights.",
@@ -5698,8 +5666,8 @@
   {
     "slug": "blood-pressure-monitor",
     "name": "Blood Pressure Monitor & Cuff",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, digital arm and wrist blood pressure monitors are allowed in both carry-on and checked luggage, with carry-on preferred.",
@@ -5730,8 +5698,8 @@
   {
     "slug": "pulse-oximeter",
     "name": "Fingertip Pulse Oximeter",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, fingertip pulse oximeters are allowed in both carry-on and checked luggage with no restrictions.",
@@ -5762,8 +5730,8 @@
   {
     "slug": "hearing-aids",
     "name": "Hearing Aids & Batteries",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, hearing aids, cochlear implants, charging cases, and spare zinc-air batteries are allowed through TSA—you do not need to remove them.",
@@ -5794,8 +5762,8 @@
   {
     "slug": "compression-socks",
     "name": "Compression Socks & Support Sleeves",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, medical compression socks, stockings, and calf sleeves are allowed worn on your legs, in carry-on bags, and in checked luggage.",
@@ -5826,8 +5794,8 @@
   {
     "slug": "walking-cane-crutches",
     "name": "Walking Cane, Crutches & Walker",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, medical walking canes, crutches, and folding walkers are allowed through TSA and into the cabin free of charge as assistive medical devices.",
@@ -5858,8 +5826,8 @@
   {
     "slug": "tens-unit",
     "name": "TENS Unit & Muscle Stimulator",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, TENS units, EMS muscle stimulators, and sticky electrode pads are allowed in both carry-on and checked luggage.",
@@ -5890,8 +5858,8 @@
   {
     "slug": "nebulizer-portable",
     "name": "Portable Nebulizer & Saline Vials",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, portable mesh nebulizers, compressor nebulizers, and liquid saline or albuterol vials are allowed in carry-on bags and are exempt from the 3.4 oz limit.",
@@ -5922,8 +5890,8 @@
   {
     "slug": "cbd-oil-gummies",
     "name": "Hemp CBD Oil & CBD Gummies",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Hemp-derived CBD products containing no more than 0.3% THC are allowed on domestic US flights (liquids must be 3.4 oz or less in carry-on), but avoid flying internationally with CBD.",
@@ -5954,8 +5922,8 @@
   {
     "slug": "antacids-tums",
     "name": "Antacids, Tums & Stomach Relief",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, chewable antacids like Tums, Pepto-Bismol tablets, and Imodium are allowed in both bags; liquid Pepto-Bismol over 3.4 oz can be declared as medical.",
@@ -5986,8 +5954,8 @@
   {
     "slug": "saline-nasal-rinse",
     "name": "Neti Pot & Saline Nasal Rinse",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, empty neti pots, squeeze rinse bottles, and dry saline salt packets are allowed in carry-on bags; pressurized saline spray cans over 3.4 oz must be declared.",
@@ -6018,8 +5986,8 @@
   {
     "slug": "orthopedic-brace",
     "name": "Knee Brace, Ankle Brace & Wrist Splint",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, knee braces, ankle braces, walking boots, and wrist splints are allowed worn on your body, in carry-on bags, and in checked luggage.",
@@ -6050,8 +6018,8 @@
   {
     "slug": "ostomy-supplies",
     "name": "Ostomy Bags & Medical Supplies",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, ostomy pouches, barrier wafers, adhesive sprays, and small curved ostomy scissors (under 4 inches) are allowed in carry-on bags.",
@@ -6082,8 +6050,8 @@
   {
     "slug": "probiotics-digestive",
     "name": "Probiotics & Digestive Enzymes",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, probiotic capsules, chewables, and digestive enzyme pills are allowed in both carry-on and checked bags; liquid probiotics follow the 3.4 oz rule.",
@@ -6114,8 +6082,8 @@
   {
     "slug": "ear-drops",
     "name": "Ear Drops & Swimmer's Ear Solution",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, ear drops, swimmer's ear drops, and earwax removal drops are allowed in both carry-on and checked luggage.",
@@ -6146,8 +6114,8 @@
   {
     "slug": "vicks-vaporub",
     "name": "Menthol Rub & Vicks VapoRub",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, Vicks VapoRub jars of 3.4 oz (100 ml) or less and solid VapoInhaler sticks are allowed in carry-on bags; larger jars should be checked or declared.",
@@ -6178,8 +6146,8 @@
   {
     "slug": "medical-marijuana",
     "name": "Medical Marijuana & THC Products",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
     "shortAnswer": "No, marijuana, THC edibles, and THC vapes remain illegal under federal law and are prohibited on flights, even with a medical card or between legal states.",
@@ -6210,8 +6178,8 @@
   {
     "slug": "pill-cutter-crusher",
     "name": "Pill Cutter & Pill Crusher",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, plastic pill splitters with enclosed blades and pill crushers are generally allowed in both carry-on and checked luggage.",
@@ -6243,7 +6211,7 @@
     "slug": "car-seat-booster",
     "name": "Baby Car Seat & Booster Seat",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, FAA-approved car seats and booster seats are allowed through TSA, can be checked free by airlines, or installed on board if you bought a seat.",
@@ -6275,7 +6243,7 @@
     "slug": "guitar-musical-instrument",
     "name": "Guitar, Ukulele & Musical Instruments",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, guitars, ukuleles, violins, and brass instruments are allowed through TSA; small instruments fit overhead under US federal law if bin space is available.",
@@ -6307,7 +6275,7 @@
     "slug": "flashlight-headlamp",
     "name": "Flashlight & Camping Headlamp",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, compact flashlights and headlamps under 7 inches long are allowed in carry-on bags, while heavy tactical flashlights over 7 inches must be checked.",
@@ -6339,7 +6307,7 @@
     "slug": "tools-screwdriver-wrench",
     "name": "Screwdrivers, Wrenches & Hand Tools",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Hand tools like screwdrivers, wrenches, and pliers measuring 7 inches or shorter are allowed in carry-on bags; longer tools, hammers, and saws must be checked.",
@@ -6371,7 +6339,7 @@
     "slug": "duct-tape-packing-tape",
     "name": "Duct Tape & Packing Tape",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, rolls of duct tape, masking tape, and packing tape are allowed in both carry-on and checked luggage, though serrated metal tape dispensers may be flagged.",
@@ -6403,7 +6371,7 @@
     "slug": "candles-wax",
     "name": "Candles (Jar, Pillar & Gel Candles)",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Solid wax jar and pillar candles are allowed in carry-on and checked bags, while gel candles over 3.4 oz are prohibited in carry-on luggage.",
@@ -6435,7 +6403,7 @@
     "slug": "snow-globe",
     "name": "Snow Globes & Liquid Souvenirs",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Only tiny snow globes smaller than a tennis ball (3.4 oz / 100 ml or less of liquid) are allowed in carry-on bags; standard snow globes must go in checked luggage.",
@@ -6467,7 +6435,7 @@
     "slug": "wedding-dress-suit",
     "name": "Wedding Dress & Garment Bag",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, wedding dresses, tuxedos, and garment bags are allowed through TSA and into the cabin—never check an irreplaceable wedding gown.",
@@ -6499,7 +6467,7 @@
     "slug": "jewelry-watches",
     "name": "Jewelry, Engagement Rings & Watches",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, fine jewelry, engagement rings, and luxury watches are allowed through TSA, and you should always pack valuables in your carry-on—never checked luggage.",
@@ -6531,7 +6499,7 @@
     "slug": "cash-currency",
     "name": "Cash, Coins & Foreign Currency",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, there is no limit on cash you can carry on domestic US flights, while international flights require declaring $10,000 or more to Customs.",
@@ -6563,7 +6531,7 @@
     "slug": "playing-cards-board-games",
     "name": "Playing Cards & Travel Board Games",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, playing cards, UNO decks, magnetic travel board games, and dice are allowed in both carry-on and checked luggage.",
@@ -6595,7 +6563,7 @@
     "slug": "books-magazines",
     "name": "Books, Notebooks & Magazines",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, paperback books, hardcovers, spiral notebooks, journals, and magazines are allowed in both carry-on and checked luggage.",
@@ -6627,7 +6595,7 @@
     "slug": "pet-carrier",
     "name": "Pet Carrier & Traveling with Pets",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, airline-approved soft-sided pet carriers are allowed through TSA, and small dogs or cats can fly in the cabin under the seat with advance airline reservation.",
@@ -6659,7 +6627,7 @@
     "slug": "ski-snowboard-gear",
     "name": "Skis, Snowboard & Ski Boots",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Skis, snowboards, and ski poles are prohibited in carry-on bags and must be checked, while ski boots, goggles, and helmets are allowed in carry-on luggage.",
@@ -6691,7 +6659,7 @@
     "slug": "snorkel-scuba-gear",
     "name": "Snorkel Mask, Fins & Dive Gear",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, snorkel masks, swim fins, dive computers, and regulators are allowed in carry-on bags, while dive knives and pressurized scuba tanks are prohibited in carry-on.",
@@ -6723,7 +6691,7 @@
     "slug": "tent-sleeping-bag",
     "name": "Camping Tent, Stakes & Sleeping Bag",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Sleeping bags, sleeping pads, and tent fabric are allowed in carry-on bags, while metal tent stakes and aluminum tent poles are often confiscated and should be checked.",
@@ -6755,7 +6723,7 @@
     "slug": "resistance-bands-jump-rope",
     "name": "Resistance Bands & Jump Rope",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, fabric and latex resistance bands, TRX suspension straps, and jump ropes are allowed in both carry-on and checked luggage.",
@@ -6787,7 +6755,7 @@
     "slug": "sewing-kit",
     "name": "Travel Sewing Kit & Safety Pins",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, travel sewing kits, sewing needles, thread spools, safety pins, and tiny scissors under 4 inches are allowed in both carry-on and checked bags.",
@@ -6819,7 +6787,7 @@
     "slug": "corkscrew-bottle-opener",
     "name": "Corkscrew & Wine Bottle Opener",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Simple corkscrews with no knife blade and standard flat bottle openers are allowed in carry-on bags; waiter's corkscrews with a foil-cutter blade must be checked.",
@@ -6851,7 +6819,7 @@
     "slug": "hand-warmers",
     "name": "Disposable & Rechargeable Hand Warmers",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Air-activated disposable hand warmers (like HotHands) are allowed in both bags, while rechargeable lithium hand warmers must go in carry-on luggage only.",
@@ -6876,38 +6844,6 @@
       {
         "question": "Are reusable liquid gel click hand warmers allowed in carry-on?",
         "answer": "Liquid gel click warmers follow the 3.4 oz (100 ml) carry-on liquid rule; pack larger gel warmers in checked luggage."
-      }
-    ]
-  },
-  {
-    "slug": "kindle-e-reader-charger",
-    "name": "E-Reader Charger, Cable & Cover",
-    "category": "Electronics",
-    "categorySlug": "electronics",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, charging cables, wall adapters, and protective cases for e-readers are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits USB charging cables, wall power bricks, and folio covers for Kindle, Kobo, and other e-readers in both carry-on and checked luggage with no restrictions. Standard charging accessories do not contain high-capacity lithium batteries or hazardous liquids. Packing chargers and cables inside your carry-on bag keeps your reading device powered throughout flights and layovers.",
-    "packingTip": "Keep your USB-C charging cable and compact wall plug inside a slim pouch attached to your e-reader cover so you can top up battery life at airport gates without hunting through pockets.",
-    "amazonKeyword": "usb c fast charger adapter kindle e-reader travel pouch",
-    "relatedSlugs": [
-      "e-reader",
-      "hdmi-cables",
-      "travel-adapter",
-      "power-bank"
-    ],
-    "faqs": [
-      {
-        "question": "Do I need to remove an e-reader cable from my bag at TSA?",
-        "answer": "No, charging cables and wall adapters can remain inside your bag during standard X-ray screening."
-      },
-      {
-        "question": "Can I pack a charging brick in my checked suitcase?",
-        "answer": "Yes, standard USB wall adapters are allowed in both carry-on and checked luggage."
-      },
-      {
-        "question": "Are magnetic e-reader cases allowed through airport security?",
-        "answer": "Yes, magnetic folio cases are permitted in both carry-on and checked bags."
       }
     ]
   },
@@ -7051,7 +6987,6 @@
     "packingTip": "Choose a slim foldable travel charging stand that powers your phone, watch, and earbuds from a single USB-C cable so you only need one outlet on overnight trips.",
     "amazonKeyword": "foldable 3 in 1 travel wireless charging stand usb c",
     "relatedSlugs": [
-      "portable-charger-magnetic",
       "smartwatch",
       "earbuds-headphones",
       "travel-adapter"
@@ -7100,70 +7035,6 @@
       {
         "question": "Are powered laptop docks allowed on planes?",
         "answer": "Yes, USB docks and power bricks are permitted in carry-on and checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "electric-shaver-foil",
-    "name": "Foil Shaver & Travel Mini Razor",
-    "category": "Electronics",
-    "categorySlug": "electronics",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, electric foil shavers and pocket travel shavers are allowed in both carry-on and checked bags, with carry-on preferred for battery models.",
-    "tsaRuleDetail": "TSA allows electric foil shavers, travel mini shavers, and replacement foil/cutter heads in both carry-on and checked luggage. Because the cutting blades sit behind protective metal foil screens, they are permitted through security checkpoints. If your shaver has a built-in rechargeable lithium-ion battery, keep it in your carry-on when possible or ensure any checked unit is turned off and protected from accidental activation.",
-    "packingTip": "Snap the protective foil cap over the shaver head and engage any travel lock so the foil screen does not dent or turn on inside your toiletry bag.",
-    "amazonKeyword": "portable rechargeable foil shaver travel case usb c",
-    "relatedSlugs": [
-      "electric-razor",
-      "razor",
-      "shaving-cream",
-      "electric-toothbrush"
-    ],
-    "faqs": [
-      {
-        "question": "Are electric foil shavers allowed in carry-on luggage?",
-        "answer": "Yes, foil shavers are allowed in carry-on and checked bags."
-      },
-      {
-        "question": "Can I bring a spare foil head in my carry-on?",
-        "answer": "Yes, replacement shaver foils and cutter blocks are permitted in both bags."
-      },
-      {
-        "question": "Do I need to remove a mini shaver at TSA?",
-        "answer": "No, small shavers can stay inside your toiletry bag during X-ray screening."
-      }
-    ]
-  },
-  {
-    "slug": "portable-fan-stroller",
-    "name": "Stroller Fan & Clip-On Mini Fan",
-    "category": "Electronics",
-    "categorySlug": "electronics",
-    "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, clip-on stroller fans and mini tripod fans are allowed in carry-on bags, while battery models are safest in the cabin.",
-    "tsaRuleDetail": "TSA permits clip-on stroller fans, flexible tripod fans, and desk mini fans in carry-on and checked luggage. Most models run on small rechargeable lithium-ion batteries or AA batteries well below FAA safety limits. FAA guidance recommends keeping lithium battery devices in your carry-on bag, and any checked battery device must be completely powered off and protected against accidental activation.",
-    "packingTip": "Turn off the fan switch and wrap the flexible legs or clip securely inside a pouch so blades never spin or catch on straps during transit.",
-    "amazonKeyword": "flexible tripod stroller fan rechargeable travel",
-    "relatedSlugs": [
-      "portable-fan-handheld",
-      "stroller",
-      "baby-wipes",
-      "power-bank"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a clip-on stroller fan in my carry-on bag?",
-        "answer": "Yes, clip-on and tripod travel fans are allowed in carry-on luggage."
-      },
-      {
-        "question": "Do I need to take a stroller fan out at TSA?",
-        "answer": "Usually no, small fans can stay inside your bag during X-ray screening."
-      },
-      {
-        "question": "Are misting stroller fans allowed through security?",
-        "answer": "Yes, if any water in the reservoir is 3.4 oz (100 ml) or less or completely emptied before screening."
       }
     ]
   },
@@ -7522,8 +7393,8 @@
   {
     "slug": "aftershave-balm",
     "name": "Aftershave Lotion & Shave Balm",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, aftershave splash, balm, and gel of 3.4 oz (100 ml) or less are allowed in carry-on bags, while larger bottles must go in checked luggage.",
@@ -7552,42 +7423,10 @@
     ]
   },
   {
-    "slug": "hair-spray-gel-wax-stick",
-    "name": "Hair Wax Stick & Flyaway Tamer",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Hair wax sticks and styling balms are treated as spreadable gels/pastes by TSA and must be 3.4 oz (100 ml) or less in carry-on bags.",
-    "tsaRuleDetail": "TSA treats hair finishing sticks, flyaway tamers, and edge-control waxes as spreadable gels or pastes under the 3-1-1 rule. Fortunately, most twist-up hair wax sticks (such as 2.6 oz / 75 g sticks) are already below the 3.4 oz (100 ml) carry-on limit and fit conveniently inside your quart-sized clear plastic bag. Larger styling tubs belong in checked luggage.",
-    "packingTip": "Twist the wax stick all the way down, snap the cap on tightly, and place it inside your clear liquids bag so warm pockets or cabin air never soften or smudge the product.",
-    "amazonKeyword": "hair wax stick flyaway tamer travel size tsa",
-    "relatedSlugs": [
-      "hair-gel-pomade",
-      "hair-brush-comb",
-      "dry-shampoo",
-      "aerosol-spray"
-    ],
-    "faqs": [
-      {
-        "question": "Does a hair wax stick count as a liquid at TSA?",
-        "answer": "Yes, TSA treats spreadable waxes and styling sticks as gels/pastes that should be 3.4 oz (100 ml) or less in your liquids bag."
-      },
-      {
-        "question": "Can I bring edge control gel in my carry-on bag?",
-        "answer": "Yes, as long as the jar or tube is 3.4 oz (100 ml) or smaller and fits inside your quart-sized liquids bag."
-      },
-      {
-        "question": "Can I pack a large tub of edge gel in checked luggage?",
-        "answer": "Yes, full-size hair gels and waxes are allowed in checked bags."
-      }
-    ]
-  },
-  {
     "slug": "salicylic-acne-patches",
     "name": "Pimple Patches & Acne Spot Treatment",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Hydrocolloid pimple patches are allowed with no liquid limit, while liquid or gel acne spot treatments must be 3.4 oz (100 ml) or less in carry-on bags.",
@@ -7618,8 +7457,8 @@
   {
     "slug": "hair-extensions-wigs",
     "name": "Wigs, Hair Extensions & Bonding Glue",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Wigs, clip-in extensions, and tape extensions are allowed with no limit, while liquid wig glue or bond removers must be 3.4 oz (100 ml) or less in carry-on.",
@@ -7650,8 +7489,8 @@
   {
     "slug": "body-scrub-exfoliant",
     "name": "Body Scrub, Sugar Scrub & Salt Scrub",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Sugar, salt, and gel body scrubs are treated as liquids/gels by TSA and must be 3.4 oz (100 ml) or less in carry-on bags; full tubs go in checked bags.",
@@ -7680,42 +7519,10 @@
     ]
   },
   {
-    "slug": "contact-lens-case-drops",
-    "name": "Contact Lens Case & Daily Lenses",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, contact lens cases, daily disposable lenses, and lens tweezers are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "TSA allows contact lens cases, daily and monthly contact lenses in sealed blister packs or vials, and soft-tip lens applicators in both carry-on and checked bags. Because individual lens blister packs hold only drops of saline, they do not pose liquid issues, though any separate bottles of contact lens solution must follow TSA liquid/medical rules. Always keep spare lenses and glasses in your carry-on bag.",
-    "packingTip": "Pack a fresh contact lens case, extra daily lenses, and your backup eyeglasses in your under-seat personal item so a delayed suitcase never leaves you without clear vision.",
-    "amazonKeyword": "travel contact lens case set mirror applicator",
-    "relatedSlugs": [
-      "contact-lens-solution",
-      "eye-drops",
-      "prescription-medication",
-      "lotion"
-    ],
-    "faqs": [
-      {
-        "question": "Are daily contact lenses allowed in carry-on luggage?",
-        "answer": "Yes, daily disposable lenses in sealed blister packs or boxes are allowed in carry-on and checked bags."
-      },
-      {
-        "question": "Do I need to put contact lens cases in my liquids bag?",
-        "answer": "Empty or clean lens cases do not need to go in your liquids bag; keep any solution bottles over 3.4 oz declared as medical if applicable."
-      },
-      {
-        "question": "Can I bring saline eye drops in my carry-on?",
-        "answer": "Yes, eye drops are allowed in carry-on and checked bags."
-      }
-    ]
-  },
-  {
     "slug": "razor-blades-safety-loose",
     "name": "Safety Razor Blades & Straight Razor Blades",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
     "shortAnswer": "No, loose double-edge safety razor blades, straight razors, and exposed blades are prohibited in carry-on bags and must go in checked luggage.",
@@ -7744,42 +7551,10 @@
     ]
   },
   {
-    "slug": "perfume-rollerball-solid",
-    "name": "Solid Perfume & Fragrance Rollerball",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Fragrance rollerballs must be 3.4 oz (100 ml) or less inside your carry-on liquids bag, while solid wax perfume tins have no liquid limit.",
-    "tsaRuleDetail": "TSA treats liquid fragrance rollerballs and oil roll-ons as liquids under the 3-1-1 rule—most retail rollerballs are around 0.25 oz to 0.5 oz (7–15 ml), which easily qualifies for carry-on travel when placed inside your single quart-sized clear plastic bag. Solid perfume balms and wax sticks are not classified as liquids and can be packed freely in your carry-on without counting toward your liquid limit.",
-    "packingTip": "Bring a solid perfume tin or a 0.33 oz rollerball in your personal item so you can refresh your scent mid-trip without risking a large broken bottle or exceeding liquid limits.",
-    "amazonKeyword": "solid perfume travel tin rollerball fragrance",
-    "relatedSlugs": [
-      "perfume",
-      "body-spray-mist",
-      "lip-balm",
-      "deodorant"
-    ],
-    "faqs": [
-      {
-        "question": "Does a perfume rollerball have to go in my liquids bag?",
-        "answer": "Yes, liquid perfume rollerballs count as liquids and should be placed inside your quart-sized clear plastic bag."
-      },
-      {
-        "question": "Is solid perfume allowed without a liquid limit?",
-        "answer": "Yes, solid wax or balm perfumes are generally exempt from the 3-1-1 liquids rule."
-      },
-      {
-        "question": "Can I bring multiple perfume rollerballs in my carry-on?",
-        "answer": "Yes, as long as each is 3.4 oz (100 ml) or less and all carry-on liquids fit inside one quart-sized bag."
-      }
-    ]
-  },
-  {
     "slug": "shower-cap-loofah",
     "name": "Shower Cap, Loofah & Bath Puff",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, reusable or disposable shower caps, mesh bath poufs, loofahs, and washcloths are allowed in both carry-on and checked luggage.",
@@ -7810,8 +7585,8 @@
   {
     "slug": "tongue-scraper",
     "name": "Tongue Scraper & Oral Care Tools",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, stainless steel, copper, and plastic tongue scrapers are allowed in both carry-on and checked luggage.",
@@ -7842,8 +7617,8 @@
   {
     "slug": "hair-dye-color-depositing",
     "name": "Hair Dye, Color Mask & Root Touch-Up",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Liquid or cream hair dye and color masks must be 3.4 oz (100 ml) or less in carry-on bags, while root touch-up powders have no liquid limit.",
@@ -7874,8 +7649,8 @@
   {
     "slug": "razor-bump-relief-gel",
     "name": "Razor Bump Gel & Ingrown Hair Serum",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, ingrown hair serums, roll-ons, and razor bump gels are allowed in carry-on bags in containers of 3.4 oz (100 ml) or less.",
@@ -7904,42 +7679,10 @@
     ]
   },
   {
-    "slug": "sunscreen-after-sun-aloe",
-    "name": "After-Sun Lotion & Aloe Vera Gel",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, aloe vera gel and after-sun lotion are allowed in carry-on bags in containers of 3.4 oz (100 ml) or less, and full-size bottles in checked bags.",
-    "tsaRuleDetail": "TSA classifies aloe vera gel, cooling after-sun lotions, and sunburn sprays under the 3-1-1 liquids and gels rule. Every bottle or tube in your carry-on bag must hold 3.4 oz (100 ml) or less—measured by the container's printed size, not how much gel is left—and fit inside your quart-sized clear plastic bag. Full-size aloe and after-sun bottles are permitted in checked luggage.",
-    "packingTip": "Pack a 2 oz or 3 oz travel tube of aloe vera gel inside your clear liquids bag for short beach trips, or buy a full-size bottle after arriving if flying carry-on only.",
-    "amazonKeyword": "travel size aloe vera gel after sun 3oz tsa",
-    "relatedSlugs": [
-      "sunscreen",
-      "lotion",
-      "bug-spray",
-      "self-tanner"
-    ],
-    "faqs": [
-      {
-        "question": "Is aloe vera gel considered a liquid by TSA?",
-        "answer": "Yes, aloe vera gel is treated as a gel/liquid and must be 3.4 oz (100 ml) or less in carry-on bags."
-      },
-      {
-        "question": "Can I bring a 6 oz bottle of aloe vera in my carry-on if half empty?",
-        "answer": "No, TSA judges by the container's printed capacity (3.4 oz / 100 ml max), not the remaining amount."
-      },
-      {
-        "question": "Can I pack a full-size after-sun lotion in checked luggage?",
-        "answer": "Yes, full-size bottles are allowed in checked bags."
-      }
-    ]
-  },
-  {
     "slug": "hair-scrunchie-headband-clips",
     "name": "Hair Ties, Scrunchies & Headbands",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, hair ties, scrunchies, cloth headbands, and hair clips are allowed in both carry-on and checked luggage with no restrictions.",
@@ -7970,8 +7713,8 @@
   {
     "slug": "toilet-seat-covers-travel",
     "name": "Travel Toilet Seat Covers & Bidet Bottle",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Paper toilet seat covers and empty portable bidet bottles are allowed with no limit; any water inside a carry-on bottle must be 3.4 oz (100 ml) or less.",
@@ -8000,42 +7743,10 @@
     ]
   },
   {
-    "slug": "antiperspirant-clinical-rollon",
-    "name": "Clinical Strength & Roll-On Antiperspirant",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Clinical solid sticks have no liquid limit, while clinical gel or roll-on antiperspirants must be 3.4 oz (100 ml) or less in carry-on bags.",
-    "tsaRuleDetail": "TSA classifies clinical-strength cream, gel, and liquid roll-on antiperspirants under the 3-1-1 liquids rule—carry-on containers must be 3.4 oz (100 ml) or smaller and fit inside your quart-sized clear plastic bag. Many clinical solid sticks are around 1.6 oz to 2.6 oz and are treated as solid sticks when solid, though soft semi-solid pastes may be evaluated as gels. Full-size containers are permitted in checked luggage.",
-    "packingTip": "Check the format on the label—solid clinical sticks save liquid-bag room, while gel or roll-on clinical antiperspirants should be placed neatly inside your clear liquids bag.",
-    "amazonKeyword": "clinical strength deodorant travel size stick tsa",
-    "relatedSlugs": [
-      "deodorant",
-      "shampoo",
-      "body-wash",
-      "perfume"
-    ],
-    "faqs": [
-      {
-        "question": "Does clinical strength solid deodorant go in my liquids bag?",
-        "answer": "Solid stick deodorants are generally exempt from the 3-1-1 liquids rule, whereas gel or roll-on versions must be 3.4 oz or less inside your liquids bag."
-      },
-      {
-        "question": "Can I bring a roll-on antiperspirant in my carry-on?",
-        "answer": "Yes, as long as the bottle is 3.4 oz (100 ml) or smaller and fits inside your quart-sized liquids bag."
-      },
-      {
-        "question": "Can I pack full-size clinical antiperspirant in checked bags?",
-        "answer": "Yes, full-size containers are allowed in checked luggage."
-      }
-    ]
-  },
-  {
-    "slug": "hair- diffuser-silicone-travel",
+    "slug": "hair-diffuser-silicone-travel",
     "name": "Collapsible Silicone Hair Diffuser",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, collapsible silicone hair diffusers and universal dryer attachments are allowed in both carry-on and checked luggage with no restrictions.",
@@ -8064,74 +7775,10 @@
     ]
   },
   {
-    "slug": "shampoo-conditioner-travel-kit",
-    "name": "TSA Travel Toiletry Bottles & Kit",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Empty travel bottles are allowed with no limit, and filled carry-on bottles must each be 3.4 oz (100 ml) or less inside a single quart-sized clear bag.",
-    "tsaRuleDetail": "TSA allows empty reusable travel bottles and toiletry kits of any size in carry-on and checked luggage. Once filled with liquids, gels, or creams (like shampoo, conditioner, lotion, or cleanser), each container in your carry-on bag must be 3.4 oz (100 ml) or smaller—measured by the bottle's printed capacity—and all liquids must fit inside one quart-sized clear plastic bag per passenger. Larger filled bottles belong in checked luggage.",
-    "packingTip": "Label every travel bottle clearly with a waterproof marker or label sticker and put a small square of plastic wrap under the cap before screwing it shut to stop cabin-pressure leaks.",
-    "amazonKeyword": "tsa approved leak proof travel bottles quart bag set",
-    "relatedSlugs": [
-      "shampoo",
-      "conditioner",
-      "lotion",
-      "face-wash-cleanser"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring empty travel bottles over 3.4 oz in my carry-on?",
-        "answer": "Yes, empty containers are not restricted by the liquids rule; only liquids, gels, and aerosols are subject to the 3.4 oz cap."
-      },
-      {
-        "question": "How many 3 oz bottles can I bring in my carry-on?",
-        "answer": "As many as fit comfortably inside your single quart-sized clear plastic bag without forcing the zipper."
-      },
-      {
-        "question": "Do I have to use a plastic Ziploc bag or can I use a clear reusable pouch?",
-        "answer": "Both clear zip-top bags and clear zippered travel pouches are widely used, as long as they are clear and quart-sized."
-      }
-    ]
-  },
-  {
-    "slug": "cleansing-balm-oil-cleanser",
-    "name": "Cleansing Balm & Cleansing Oil",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, cleansing balms and cleansing oils are allowed in carry-on bags in containers of 3.4 oz (100 ml) or less; larger jars go in checked luggage.",
-    "tsaRuleDetail": "TSA classifies soft oil-based cleansing balms and liquid cleansing oils under the 3-1-1 liquids, gels, and pastes rule. Every jar, tub, or bottle in your carry-on bag must hold 3.4 oz (100 ml) or less—judged by the printed container size—and fit inside your single quart-sized clear plastic bag. Full-size cleansing balm tubs and oil bottles are allowed in checked luggage.",
-    "packingTip": "Use a tiny spatula or scoop a week's worth of cleansing balm into a 1 oz leak-proof travel jar inside your clear liquids bag so you keep your double-cleanse routine without bulky jars.",
-    "amazonKeyword": "travel size cleansing balm 1oz 2oz leak proof jar",
-    "relatedSlugs": [
-      "face-wash-cleanser",
-      "makeup-remover",
-      "face-serum-retinol",
-      "lotion"
-    ],
-    "faqs": [
-      {
-        "question": "Is a solid-looking cleansing balm considered a liquid by TSA?",
-        "answer": "Yes, cleansing balms soften and spread like pastes/gels, so keep carry-on jars at 3.4 oz (100 ml) or less inside your liquids bag."
-      },
-      {
-        "question": "Can I bring a 3.4 oz bottle of cleansing oil in my carry-on?",
-        "answer": "Yes, 3.4 oz (100 ml) or smaller is permitted inside your quart-sized carry-on liquids bag."
-      },
-      {
-        "question": "Can I pack a full-size cleansing balm in checked luggage?",
-        "answer": "Yes, full-size skincare jars are allowed in checked bags."
-      }
-    ]
-  },
-  {
     "slug": "foot-cream-heel-balm",
     "name": "Foot Cream, Heel Balm & Foot Spray",
-    "category": "Toiletries",
-    "categorySlug": "toiletries",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, foot cream, heel balm, and cooling foot sprays are allowed in carry-on bags in containers of 3.4 oz (100 ml) or less, and full-size in checked bags.",
@@ -8163,7 +7810,7 @@
     "slug": "cereal-bars-poptarts",
     "name": "Pop-Tarts, Toaster Pastries & Cereal Bars",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, Pop-Tarts, toaster pastries, and cereal bars are allowed in both carry-on and checked bags with no quantity limits.",
@@ -8195,7 +7842,7 @@
     "slug": "tortillas-wraps-pita",
     "name": "Tortillas, Wraps & Pita Bread",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, flour or corn tortillas, wraps, naan, and pita bread are allowed in both carry-on and checked luggage.",
@@ -8224,42 +7871,10 @@
     ]
   },
   {
-    "slug": "baby-cereal-oat-puffs",
-    "name": "Baby Cereal & Infant Oat Puffs",
-    "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, dry infant cereal, baby oatmeal, and baby puffs are allowed in carry-on and checked bags with no liquid limits.",
-    "tsaRuleDetail": "TSA allows dry baby cereal, infant rice or oatmeal, and baby snacks in both carry-on and checked luggage. Dry cereal is not a liquid, though under TSA's powder rule, loose powder containers larger than 12 oz (350 ml) in carry-on bags may require separate bin screening. Liquid baby food and milk remain medically exempt in reasonable quantities when declared.",
-    "packingTip": "Portion dry baby cereal into a sealed container or snack bag and mix with warm water or milk after passing security.",
-    "amazonKeyword": "baby formula cereal dispenser travel container leak proof",
-    "relatedSlugs": [
-      "baby-formula",
-      "baby-food-pouches",
-      "baby-snacks-puffs",
-      "stroller"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring baby oatmeal cereal in my carry-on bag?",
-        "answer": "Yes, dry baby cereal is allowed; containers over 12 oz (350 ml) may be placed in a separate bin for screening."
-      },
-      {
-        "question": "Do I need to be traveling with my baby to bring baby cereal?",
-        "answer": "No, TSA allows infant food items in carry-on bags even when traveling without the baby."
-      },
-      {
-        "question": "Can I bring baby spoons in my carry-on?",
-        "answer": "Yes, plastic baby spoons and bowls are allowed in carry-on and checked luggage."
-      }
-    ]
-  },
-  {
     "slug": "matcha-green-tea-powder",
     "name": "Matcha Powder & Instant Drink Mixes",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, matcha powder and instant drink sticks are allowed in carry-on and checked bags; powder containers over 12 oz (350 ml) require separate screening.",
@@ -8291,7 +7906,7 @@
     "slug": "hot-chocolate-cocoa-mix",
     "name": "Hot Chocolate Mix & Cocoa Packets",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, dry hot cocoa packets and mixes are allowed in carry-on and checked bags, with powder containers over 12 oz (350 ml) screened separately.",
@@ -8320,42 +7935,10 @@
     ]
   },
   {
-    "slug": "almond-oat-butter",
-    "name": "Almond Butter, Cashew Butter & Nut Spreads",
-    "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Almond butter and nut butters are treated as liquids by TSA and must be 3.4 oz (100 ml) or less in carry-on bags; full jars go in checked bags.",
-    "tsaRuleDetail": "Because almond butter, cashew butter, sunflower seed butter, and Nutella are spreadable pastes, TSA enforces the 3-1-1 liquids rule on them in carry-on luggage. Any jar or squeeze pouch in your carry-on must hold 3.4 oz (100 ml) or less and fit inside your single quart-sized clear plastic bag. Full-size jars of nut butter are permitted in checked luggage with no size limit.",
-    "packingTip": "Choose single-serve nut butter squeeze packets for carry-on snacks, and seal checked glass jars inside a heavy-duty zip-top bag wrapped in soft clothes.",
-    "amazonKeyword": "single serve almond butter squeeze packets travel",
-    "relatedSlugs": [
-      "peanut-butter",
-      "chocolate",
-      "snacks-solid-food",
-      "jam-jelly-preserves"
-    ],
-    "faqs": [
-      {
-        "question": "Is almond butter considered a liquid by TSA?",
-        "answer": "Yes, TSA treats spreadable nut butters as liquids/gels that must be 3.4 oz (100 ml) or less in carry-on bags."
-      },
-      {
-        "question": "Can I bring almond butter squeeze packets through TSA?",
-        "answer": "Yes, single-serve packets under 3.4 oz (100 ml) are allowed inside your quart-sized clear liquids bag."
-      },
-      {
-        "question": "Can I pack a full jar of almond butter in checked luggage?",
-        "answer": "Yes, full-size jars are allowed in checked bags."
-      }
-    ]
-  },
-  {
     "slug": "pickles-olives-jar",
     "name": "Pickles, Olives & Marinated Peppers",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Pickles and olives in liquid brine over 3.4 oz (100 ml) are not allowed in carry-on bags and must go in checked luggage; drained pouches under 3.4 oz may pass.",
@@ -8387,7 +7970,7 @@
     "slug": "sushi-onigiri-rice-balls",
     "name": "Sushi, Onigiri & Rice Balls",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, solid sushi rolls, onigiri rice balls, and musubi are allowed in carry-on bags on domestic flights, while soy sauce cups must be 3.4 oz or less.",
@@ -8416,42 +7999,10 @@
     ]
   },
   {
-    "slug": "baby-milk-toddler-drink",
-    "name": "Toddler Milk, Pediasure & Juice Boxes",
-    "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, toddler milk, Pediasure, and baby/toddler drinks are allowed in carry-on bags in reasonable quantities over 3.4 oz (100 ml) when declared.",
-    "tsaRuleDetail": "TSA allows toddler milk, formula drinks, and medically necessary pediatric nutrition shakes (like Pediasure) in carry-on bags in reasonable quantities exceeding 3.4 oz (100 ml)—even if traveling without the child. Remove these items from your bag at security and inform the TSA officer before screening so they can perform separate screening without opening sealed cartons.",
-    "packingTip": "Pack toddler milk cartons or bottles in an easy-to-reach outer pocket of your diaper bag or carry-on and declare them right at the start of the security lane.",
-    "amazonKeyword": "insulated baby bottle cooler bag travel carry on",
-    "relatedSlugs": [
-      "baby-formula",
-      "breast-milk",
-      "baby-snacks-puffs",
-      "stroller"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring Pediasure or toddler milk boxes over 3.4 oz through TSA?",
-        "answer": "Yes, reasonable quantities for infants and toddlers are exempt from the 3.4 oz limit; declare them to TSA before screening."
-      },
-      {
-        "question": "Do I have to be with my child to bring toddler milk in carry-on?",
-        "answer": "No, TSA permits carrying baby and toddler nutrition liquids even when flying without the child."
-      },
-      {
-        "question": "Are regular juice boxes for older kids exempt from the 3.4 oz rule?",
-        "answer": "Standard juice boxes for older children/adults over 3.4 oz are subject to the regular liquids rule unless medically necessary."
-      }
-    ]
-  },
-  {
     "slug": "pancake-waffle-mix",
     "name": "Pancake Mix, Baking Flour & Cake Mix",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Dry pancake, baking, and cake mixes are allowed in carry-on and checked bags; powder containers over 12 oz (350 ml) require separate bin screening.",
@@ -8483,7 +8034,7 @@
     "slug": "lemonade-iced-tea-mix",
     "name": "Drink Mix Packets & Powdered Lemonade",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, dry drink mix packets and powdered drink mixes are allowed in carry-on and checked bags; containers over 12 oz (350 ml) require separate screening.",
@@ -8515,7 +8066,7 @@
     "slug": "sausages-cured-meats",
     "name": "Salami, Pepperoni & Cured Meats",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, cured meats like pepperoni, salami, and prosciutto are allowed in carry-on and checked bags on domestic flights, while international customs often restricts them.",
@@ -8547,7 +8098,7 @@
     "slug": "tortilla-chips-salsa-kit",
     "name": "Nacho Cheese, Queso & Dip Cups",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Queso, nacho cheese dip, and salsa cups must be 3.4 oz (100 ml) or less in carry-on bags; larger tubs must be packed in checked luggage.",
@@ -8579,7 +8130,7 @@
     "slug": "kombucha-fermented-tea",
     "name": "Kombucha & Sparkling Tea Drinks",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
     "shortAnswer": "No, bottles or cans of kombucha over 3.4 oz (100 ml) are prohibited through TSA in carry-on bags, though unopened bottles are allowed in checked luggage.",
@@ -8611,7 +8162,7 @@
     "slug": "marshmallows-baking-chips",
     "name": "Marshmallows, Chocolate Chips & Baking Toppings",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, marshmallows, chocolate chips, sprinkles, and baking toppings are allowed in both carry-on and checked bags with no liquid limits.",
@@ -8640,42 +8191,10 @@
     ]
   },
   {
-    "slug": "baby-water-distilled",
-    "name": "Distilled Water for Baby Formula",
-    "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, distilled water used to mix infant formula is allowed in carry-on bags in reasonable quantities over 3.4 oz (100 ml) when declared to TSA.",
-    "tsaRuleDetail": "TSA treats bottled or distilled water used for mixing baby formula as a medically necessary liquid exempt from the 3.4 oz (100 ml) carry-on cap in reasonable quantities for your trip. Remove the water bottles from your bag at the security checkpoint and inform the TSA officer before screening so they can perform separate screening without opening sealed bottles.",
-    "packingTip": "Use clear plastic bottles of distilled water rather than opaque containers so TSA officers can screen them quickly using bottle-scanning technology.",
-    "amazonKeyword": "insulated baby bottle cooler bag travel carry on",
-    "relatedSlugs": [
-      "baby-formula",
-      "baby-food-pouches",
-      "water-bottle",
-      "stroller"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a bottle of distilled water for baby formula through TSA?",
-        "answer": "Yes, reasonable quantities for infant formula are allowed over 3.4 oz (100 ml) when declared to TSA officers."
-      },
-      {
-        "question": "Do I have to open the water bottle at security?",
-        "answer": "Usually no—TSA uses external scanners or vapor/swab tests whenever possible."
-      },
-      {
-        "question": "Can I bring baby formula powder alongside the water?",
-        "answer": "Yes, both formula powder and water for mixing are permitted in carry-on bags."
-      }
-    ]
-  },
-  {
     "slug": "energy-gels-chews",
     "name": "Energy Gels, Running Chews & Stroopwafels",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Running chews and stroopwafels are solid snacks with no limit, while squeeze energy gels must be 3.4 oz (100 ml) or less inside your carry-on liquids bag.",
@@ -8704,42 +8223,10 @@
     ]
   },
   {
-    "slug": "canned-beans-chickpeas",
-    "name": "Canned Beans, Chickpeas & Corn",
-    "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Canned beans, chickpeas, or corn containing more than 3.4 oz (100 ml) of liquid are not allowed in carry-on bags and must go in checked luggage.",
-    "tsaRuleDetail": "TSA applies the 3-1-1 liquids rule to canned foods based on liquid content. Cans of beans, chickpeas, or corn packed with liquid or sauce exceeding 3.4 oz (100 ml) cannot pass through carry-on security checkpoints and should be packed in checked luggage. Dry dried beans or lentils in bags are solid foods allowed in carry-on and checked luggage.",
-    "packingTip": "Pack canned beans or chickpeas inside your checked suitcase wrapped in soft clothing, or bring dry beans/lentils in sealed bags for domestic trips.",
-    "amazonKeyword": "padded insulated travel food bag checked luggage",
-    "relatedSlugs": [
-      "canned-food",
-      "pasta-rice-dry",
-      "soup-broth",
-      "snacks-solid-food"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a can of black beans or chickpeas in my carry-on?",
-        "answer": "No, cans with more than 3.4 oz (100 ml) of liquid must be packed in checked luggage."
-      },
-      {
-        "question": "Are dry dried beans allowed in carry-on bags?",
-        "answer": "Yes, dry uncooked beans and lentils are solid foods allowed in carry-on and checked bags."
-      },
-      {
-        "question": "Can I pack canned beans in checked luggage?",
-        "answer": "Yes, sealed cans are allowed in checked bags on domestic flights."
-      }
-    ]
-  },
-  {
     "slug": "pastry-cream-cannoli-filling",
     "name": "Frosting, Whipped Cream & Pastry Glaze",
     "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Tubs or cans of frosting, icing, pastry cream, or whipped cream over 3.4 oz (100 ml) are prohibited in carry-on bags and must go in checked luggage.",
@@ -8768,42 +8255,10 @@
     ]
   },
   {
-    "slug": "honey-sticks-straws",
-    "name": "Honey Straws, Agave & Maple Packets",
-    "category": "Food & Drink",
-    "categorySlug": "food-and-drink",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, honey straws and small sweetener packets of 3.4 oz (100 ml) or less are allowed in carry-on bags inside your quart-sized liquids bag.",
-    "tsaRuleDetail": "TSA classifies liquid honey, agave syrup, and maple syrup as liquids under the 3-1-1 rule. Individual honey straws and small packets are well under 3.4 oz (100 ml) and can be packed inside your single quart-sized clear plastic bag for carry-on travel. Larger bottles and jars of honey or syrup must be packed in checked luggage.",
-    "packingTip": "Keep honey straws or mini syrup packets bundled inside your clear liquids bag so they stay neat and compliant at security.",
-    "amazonKeyword": "raw honey straws travel snack pack variety",
-    "relatedSlugs": [
-      "honey",
-      "tea-bags",
-      "coffee-beans",
-      "peanut-butter"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring honey straws in my carry-on bag?",
-        "answer": "Yes, honey straws are small and allowed when placed inside your quart-sized clear liquids bag."
-      },
-      {
-        "question": "Are dry sugar or stevia packets allowed without a liquid limit?",
-        "answer": "Yes, dry sugar and sweetener packets are solid items and do not count toward your liquids bag."
-      },
-      {
-        "question": "Can I pack a large bottle of maple syrup in checked bags?",
-        "answer": "Yes, full-size syrup and honey bottles are permitted in checked luggage."
-      }
-    ]
-  },
-  {
     "slug": "anti-diarrheal-loperamide",
     "name": "Anti-Diarrheal Pills (Imodium & Pepto)",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, anti-diarrheal caplets, tablets, and chewables are allowed in both carry-on and checked luggage with no liquid limits.",
@@ -8834,8 +8289,8 @@
   {
     "slug": "hydrocortisone-itch-cream",
     "name": "Hydrocortisone & Anti-Itch Cream",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, hydrocortisone and anti-itch creams of 3.4 oz (100 ml) or less fit easily in carry-on bags, and medically necessary larger tubes can be declared.",
@@ -8866,8 +8321,8 @@
   {
     "slug": "cold-sore-lip-ointment",
     "name": "Cold Sore Cream & Lip Ointment",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, cold sore creams and medicated lip ointments are allowed in carry-on and checked bags; tubes are tiny and medically necessary ones can be declared.",
@@ -8898,8 +8353,8 @@
   {
     "slug": "blood-sugar-glucometer",
     "name": "Blood Glucose Meter & Test Strips",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, blood glucose meters, test strips, lancing devices, and lancets are allowed in carry-on bags with no restrictions.",
@@ -8930,8 +8385,8 @@
   {
     "slug": "migraine-medication",
     "name": "Migraine Pills & Headache Relief",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, prescription and over-the-counter migraine tablets and headache relief pills are allowed in carry-on and checked bags.",
@@ -8962,8 +8417,8 @@
   {
     "slug": "saline-wound-wash",
     "name": "Sterile Saline Wound Wash Spray",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Sterile saline wound wash sprays over 3.4 oz (100 ml) are allowed in carry-on bags only if declared as medically necessary; smaller sprays fit easily.",
@@ -8994,8 +8449,8 @@
   {
     "slug": "fiber-supplement-psyllium",
     "name": "Fiber Gummies, Capsules & Psyllium Powder",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Fiber gummies and capsules are allowed with no limit, while fiber powder containers over 12 oz (350 ml) in carry-on require separate screening.",
@@ -9026,8 +8481,8 @@
   {
     "slug": "stretching-strap-foam-roller",
     "name": "Stretching Strap & Travel Foam Roller",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, physical therapy stretching straps, lacrosse massage balls, and compact travel foam rollers are allowed in carry-on and checked bags.",
@@ -9058,8 +8513,8 @@
   {
     "slug": "magnesium-glycinate-supplements",
     "name": "Magnesium Capsules & Electrolyte Tablets",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, magnesium capsules, tablets, and gummies are allowed in both carry-on and checked luggage with no liquid limits.",
@@ -9088,42 +8543,10 @@
     ]
   },
   {
-    "slug": "cold-compress-instant",
-    "name": "Instant Cold Compress & Ice Wrap",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Frozen solid ice packs are allowed in carry-on bags, while liquid or partially melted gel packs require medical necessity or belong in checked bags.",
-    "tsaRuleDetail": "TSA allows cold packs that are frozen rock-solid at the security checkpoint in carry-on bags, while partially thawed or liquid gel packs over 3.4 oz (100 ml) are permitted in carry-on only if medically necessary and declared to TSA officers. Chemical instant-cold-pack pouches are generally safer in checked luggage or verified beforehand so no chemical liquid violates carry-on limits.",
-    "packingTip": "Freeze reusable gel packs completely solid overnight and pack them in an insulated wrap or cooler pouch right before heading to the airport.",
-    "amazonKeyword": "reusable gel ice pack wrap knee shoulder travel",
-    "relatedSlugs": [
-      "ice-packs",
-      "orthopedic-brace",
-      "first-aid-kit",
-      "bandages-gauze"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a cold pack for a sprain or swelling in my carry-on?",
-        "answer": "Yes, if it is frozen solid at security or declared as medically necessary to the TSA officer."
-      },
-      {
-        "question": "What happens if my ice pack melts before TSA?",
-        "answer": "Non-medical gel/liquid packs over 3.4 oz (100 ml) that have melted into liquid can be stopped at security unless medically necessary."
-      },
-      {
-        "question": "Are cold packs allowed in checked luggage?",
-        "answer": "Yes, frozen or thawed gel packs are permitted in checked bags."
-      }
-    ]
-  },
-  {
     "slug": "yeast-infection-treatment",
     "name": "Over-the-Counter Vaginal & Yeast Cream",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, over-the-counter yeast infection creams, suppositories, and wipes are allowed in carry-on bags; declare medical creams over 3.4 oz for screening.",
@@ -9154,8 +8577,8 @@
   {
     "slug": "oral-gel-canker-sore",
     "name": "Canker Sore & Toothache Oral Gel",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, canker sore gels, toothache numbing gels, and oral pain rinses are allowed in carry-on bags; small tubes fit easily and larger medical ones can be declared.",
@@ -9186,8 +8609,8 @@
   {
     "slug": "portable-oxygen-concentrator",
     "name": "Portable Oxygen Concentrator (POC)",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, FAA-approved portable oxygen concentrators are allowed in the cabin free of charge, provided you follow FAA and airline advance-notice and battery rules.",
@@ -9218,8 +8641,8 @@
   {
     "slug": "compression-arm-sleeve-gloves",
     "name": "Compression Gloves & Arm Sleeves",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, arthritis compression gloves, lymphedema sleeves, and athletic arm sleeves are allowed worn or packed in carry-on and checked bags.",
@@ -9250,8 +8673,8 @@
   {
     "slug": "antifungal-foot-powder-cream",
     "name": "Athlete's Foot Cream & Antifungal Spray",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, athlete's foot cream and sprays are allowed in carry-on bags; small tubes/cans fit easily, and larger medical ones can be declared.",
@@ -9282,8 +8705,8 @@
   {
     "slug": "zinc-oxide-diaper-rash-cream",
     "name": "Diaper Rash Cream & Zinc Ointment",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, diaper rash cream and zinc oxide ointment for infants/toddlers are allowed in carry-on bags even over 3.4 oz (100 ml) when declared as baby care.",
@@ -9314,8 +8737,8 @@
   {
     "slug": "pill-organizer-weekly",
     "name": "Weekly Pill Box & Medicine Pouches",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, plastic and metal pill boxes, weekly organizers, and medication pouches are allowed in both carry-on and checked luggage.",
@@ -9344,106 +8767,10 @@
     ]
   },
   {
-    "slug": "thermometer-ear-oral-probe-covers",
-    "name": "Thermometer Probe Covers & Batteries",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, disposable thermometer probe covers and small coin-cell or AAA batteries are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "TSA allows plastic thermometer probe covers, lens caps, and standard batteries (AA, AAA, or coin cells) in both carry-on and checked bags on all flights. Remember that traditional mercury thermometers are banned in both bags, whereas digital and infrared thermometers with probe covers are completely permitted.",
-    "packingTip": "Keep extra probe covers sealed in a small bag inside your thermometer case so you always have hygienic covers ready while traveling.",
-    "amazonKeyword": "ear thermometer probe covers disposable travel pack",
-    "relatedSlugs": [
-      "thermometer",
-      "battery-pack-aa-aaa",
-      "first-aid-kit",
-      "cough-syrup-cold-meds"
-    ],
-    "faqs": [
-      {
-        "question": "Are thermometer probe covers allowed in carry-on bags?",
-        "answer": "Yes, disposable probe covers are allowed in carry-on and checked luggage."
-      },
-      {
-        "question": "Do probe covers count as liquids at TSA?",
-        "answer": "No, plastic probe covers are dry solid items with no liquid restrictions."
-      },
-      {
-        "question": "Can I pack spare coin-cell batteries for a thermometer?",
-        "answer": "Yes, small batteries are allowed when protected against short-circuiting."
-      }
-    ]
-  },
-  {
-    "slug": "cold-flu-sinus-combo-pills",
-    "name": "Sinus Decongestant & Cold Tablets",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, sinus decongestant tablets, Sudafed, and cold relief pills are allowed in carry-on and checked bags on US flights; check international rules for pseudoephedrine.",
-    "tsaRuleDetail": "TSA allows over-the-counter and pharmacy-counter sinus and cold tablets—including decongestants, expectorants, and multi-symptom cold pills—in both carry-on and checked luggage in reasonable personal quantities. Solid pills do not count toward the 3-1-1 liquids limit. Note that ingredients like pseudoephedrine are restricted or controlled in certain foreign countries, so verify destination laws before international trips.",
-    "packingTip": "Keep sinus tablets in your carry-on bag to help ease sinus pressure during takeoff and landing, and bring original packaging when traveling abroad.",
-    "amazonKeyword": "sinus congestion cold relief tablets travel pack",
-    "relatedSlugs": [
-      "allergy-medication",
-      "cough-syrup-cold-meds",
-      "saline-nasal-rinse",
-      "pain-relievers-ibuprofen"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring sinus and cold tablets in my carry-on bag?",
-        "answer": "Yes, solid sinus and cold relief tablets are allowed in carry-on and checked bags."
-      },
-      {
-        "question": "Do sinus pills count toward my 3-1-1 liquids bag?",
-        "answer": "No, solid tablets and caplets are exempt from the 3.4 oz liquid rule."
-      },
-      {
-        "question": "Can I fly internationally with pseudoephedrine cold pills?",
-        "answer": "Some countries restrict or ban pseudoephedrine—always check destination customs and pharmacy rules before flying abroad."
-      }
-    ]
-  },
-  {
-    "slug": "first-aid-blister-hydrocolloid",
-    "name": "Hydrocolloid Wound & Blister Dressings",
-    "category": "Health & Medical",
-    "categorySlug": "health-and-medical",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, sterile hydrocolloid dressings, burn pads, and wound dressings are allowed in both carry-on and checked luggage with no limits.",
-    "tsaRuleDetail": "TSA allows sterile hydrocolloid wound dressings, blister pads, non-stick gauze pads, and medical dressings in both carry-on and checked bags on all flights. Because these are solid medical supplies without pourable liquids, there are no 3-1-1 restrictions.",
-    "packingTip": "Pack a mix of small and large hydrocolloid dressings in a slim pouch inside your daypack for blisters, scrapes, or minor burns on active trips.",
-    "amazonKeyword": "sterile hydrocolloid wound dressings blister pads travel",
-    "relatedSlugs": [
-      "bandages-gauze",
-      "band-aids-blister",
-      "first-aid-kit",
-      "antibiotic-ointment"
-    ],
-    "faqs": [
-      {
-        "question": "Are hydrocolloid dressings allowed in carry-on bags?",
-        "answer": "Yes, sterile wound and blister dressings are allowed in carry-on and checked luggage."
-      },
-      {
-        "question": "Do hydrocolloid pads count as liquids at TSA?",
-        "answer": "No, solid adhesive dressings do not count toward your liquids limit."
-      },
-      {
-        "question": "Is there a limit on wound dressings for travel?",
-        "answer": "No, TSA sets no limit on personal first aid dressings."
-      }
-    ]
-  },
-  {
     "slug": "luggage-tags-straps",
     "name": "Luggage Straps & Bag Tags",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, suitcase cinch straps, add-a-bag straps, and luggage tags are allowed in both carry-on and checked luggage with no restrictions.",
@@ -9475,7 +8802,7 @@
     "slug": "laundry-bag-hamper",
     "name": "Travel Laundry Bag & Odor Pouch",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, dirty laundry bags, mesh wash bags, and odor-resistant laundry pouches are allowed in both carry-on and checked luggage.",
@@ -9507,7 +8834,7 @@
     "slug": "rain-poncho-jacket",
     "name": "Packable Rain Poncho & Rain Jacket",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, packable rain ponchos, waterproof shells, and rain jackets are allowed in both carry-on and checked luggage with no restrictions.",
@@ -9536,42 +8863,10 @@
     ]
   },
   {
-    "slug": "binoculars-opera-compact",
-    "name": "Pocket Opera Glasses & Mini Binoculars",
-    "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, pocket binoculars and theater opera glasses are allowed in both carry-on and checked bags, with carry-on preferred to protect lenses.",
-    "tsaRuleDetail": "TSA allows compact mini binoculars and theater opera glasses in both carry-on and checked luggage. Carrying delicate glass optics in your cabin bag inside a padded pouch helps prevent lens shifts or scratches from rough checked-baggage handling.",
-    "packingTip": "Store mini binoculars in a soft zippered case inside your personal item for concerts, theater shows, stadium events, or scenic viewpoints.",
-    "amazonKeyword": "mini pocket binoculars theater opera glasses travel case",
-    "relatedSlugs": [
-      "binoculars",
-      "camera-lens",
-      "books-magazines",
-      "blackout-sleep-mask"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring mini binoculars or opera glasses in my carry-on?",
-        "answer": "Yes, compact binoculars and opera glasses are allowed in carry-on and checked bags."
-      },
-      {
-        "question": "Do I need to take opera glasses out at TSA?",
-        "answer": "Usually no, they can stay inside your bag during X-ray screening."
-      },
-      {
-        "question": "Are small magnifiers allowed on planes?",
-        "answer": "Yes, magnifying glasses and pocket optics are permitted in both bags."
-      }
-    ]
-  },
-  {
     "slug": "beach-blanket-sand-free",
     "name": "Packable Sand-Free Beach Blanket",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, lightweight packable beach blankets and picnic mats are allowed in both carry-on and checked luggage with no restrictions.",
@@ -9603,7 +8898,7 @@
     "slug": "passport-holder-document-wallet",
     "name": "Passport Holder & Travel Document Wallet",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, passport holders, boarding pass wallets, and travel document organizers are allowed through TSA and should always stay with you.",
@@ -9635,7 +8930,7 @@
     "slug": "carabiner-hero-clip",
     "name": "Carabiners & Bag Hero Clips",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, standard carabiners and bag hero clips are allowed in both carry-on and checked luggage (avoid heavy climbing gear if questioned as blunt metal).",
@@ -9667,7 +8962,7 @@
     "slug": "golf-balls-tees-glove",
     "name": "Golf Balls, Tees & Golf Glove",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, golf balls, tees, ball markers, and golf gloves are allowed in both carry-on and checked luggage (golf clubs must be checked).",
@@ -9699,7 +8994,7 @@
     "slug": "swimsuit-wet-bag",
     "name": "Swimwear & Waterproof Wet Bag",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, swimsuits, bikinis, swim trunks, and zippered waterproof wet bags are allowed in both carry-on and checked luggage.",
@@ -9728,42 +9023,10 @@
     ]
   },
   {
-    "slug": "packing-compress-bags-roll",
-    "name": "Roll-Up & Vacuum Travel Compression Bags",
-    "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, roll-up compression bags and travel storage bags are allowed in both carry-on and checked luggage with no restrictions.",
-    "tsaRuleDetail": "TSA allows roll-up travel compression bags (that push air out by rolling without needing a vacuum) and zippered compression cubes in both carry-on and checked bags. Remember that compressing bulky sweaters or jackets saves space, but you still need to respect airline weight and size limits.",
-    "packingTip": "Use roll-up compression bags for puffy jackets or extra sweaters, and use a digital luggage scale so packing more volume does not push a checked bag overweight.",
-    "amazonKeyword": "roll up compression travel bags no vacuum needed",
-    "relatedSlugs": [
-      "packing-cubes",
-      "luggage-scale",
-      "laundry-bag-hamper",
-      "inflatable-neck-pillow"
-    ],
-    "faqs": [
-      {
-        "question": "Are roll-up compression bags allowed through TSA?",
-        "answer": "Yes, compression bags and organizers are allowed in carry-on and checked luggage."
-      },
-      {
-        "question": "Do I need to unroll compression bags at security?",
-        "answer": "Usually no, though officers can open any bag if a closer visual inspection is needed."
-      },
-      {
-        "question": "Can compression bags make my suitcase too heavy?",
-        "answer": "Yes—because they let you fit more clothes, weigh your bag before heading to the airport to avoid overweight fees."
-      }
-    ]
-  },
-  {
     "slug": "shoe-bags-travel",
     "name": "Travel Shoe Bags & Shoe Pouches",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, fabric and waterproof shoe bags, shoe covers, and shoe organizers are allowed in both carry-on and checked luggage.",
@@ -9795,7 +9058,7 @@
     "slug": "art-supplies-markers-sketchbook",
     "name": "Markers, Colored Pencils & Sketchbooks",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Markers, colored pencils, crayons, and sketchbooks are allowed in carry-on bags; sharp craft knives, exacto blades, and paints over 3.4 oz must be checked.",
@@ -9827,7 +9090,7 @@
     "slug": "dog-leash-harness-waste-bags",
     "name": "Dog Leash, Harness & Pet Waste Bags",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, dog leashes, harnesses, collars, and rolls of waste bags are allowed in both carry-on and checked luggage.",
@@ -9859,7 +9122,7 @@
     "slug": "compact-stool-tri-stool",
     "name": "Folding Tripod Stool & Camp Chair",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Lightweight folding stools may pass TSA if compact, while metal poles or heavy frames can be questioned or exceed airline carry-on limits—checking is safer.",
@@ -9891,7 +9154,7 @@
     "slug": "key-organizer-key-safe",
     "name": "Key Organizer & Travel Lockbox",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, key organizers, key fobs, and small combination key lockboxes are allowed in both carry-on and checked luggage.",
@@ -9920,42 +9183,10 @@
     ]
   },
   {
-    "slug": "binoculars-marine-waterproof",
-    "name": "Waterproof Marine Binoculars",
-    "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, waterproof marine binoculars are allowed in both carry-on and checked bags, with carry-on preferred to protect glass optics.",
-    "tsaRuleDetail": "TSA allows waterproof marine binoculars and boat optics in both carry-on and checked luggage on domestic and international flights. Because marine binoculars contain glass lenses and prisms, packing them in a padded case inside your carry-on bag is the safest way to prevent misalignment or impact damage.",
-    "packingTip": "Keep eyepiece and objective caps on and store marine binoculars inside a padded case in your carry-on for boat, cruise, or coastal trips.",
-    "amazonKeyword": "waterproof marine binoculars floating strap travel case",
-    "relatedSlugs": [
-      "binoculars",
-      "snorkel-scuba-gear",
-      "camera-lens",
-      "beach-blanket-sand-free"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring waterproof marine binoculars in my carry-on?",
-        "answer": "Yes, marine binoculars are allowed in both carry-on and checked luggage."
-      },
-      {
-        "question": "Do I need to remove binoculars from my bag at TSA?",
-        "answer": "Usually no, they can stay inside your bag during X-ray screening."
-      },
-      {
-        "question": "Should I pack marine binoculars in checked luggage?",
-        "answer": "Carrying them in your cabin bag helps protect delicate glass optics from rough baggage handling."
-      }
-    ]
-  },
-  {
     "slug": "travel-clothesline-suction",
     "name": "Portable Travel Clothesline & Clips",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, braided travel clotheslines, suction-cup lines, and clothespins are allowed in both carry-on and checked luggage with no restrictions.",
@@ -9987,7 +9218,7 @@
     "slug": "hydration-bladder-water-pack",
     "name": "Hydration Pack & Empty Water Bladder",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, empty hydration bladders and hiking water packs are allowed in carry-on bags; any liquid inside must be 3.4 oz (100 ml) or less through security.",
@@ -10019,7 +9250,7 @@
     "slug": "golf-rangefinder-laser",
     "name": "Golf Laser Rangefinder & GPS Watch",
     "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, golf laser rangefinders are allowed in carry-on bags, and carry-on is recommended because most use lithium batteries and hold high value.",
@@ -10044,38 +9275,6 @@
       {
         "question": "Are rangefinder batteries allowed on planes?",
         "answer": "Yes, standard CR2 and small lithium batteries in rangefinders are permitted on flights."
-      }
-    ]
-  },
-  {
-    "slug": "sleeping-bag-liner-silk",
-    "name": "Silk & Cotton Sleeping Bag Liner",
-    "category": "Personal & Gear",
-    "categorySlug": "personal-and-gear",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, silk, cotton, or fleece sleeping bag liners and travel sheets are allowed in both carry-on and checked luggage with no restrictions.",
-    "tsaRuleDetail": "TSA allows sleeping bag liners, travel sleep sacks, and lightweight camp liners in both carry-on and checked bags on domestic and international flights. Because these are fabric sheets or sacks without liquids or sharp edges, there are no security or quantity limits.",
-    "packingTip": "Pack a compact silk or lightweight liner inside your carry-on for extra warmth on chilly flights, mountain cabins, or hostels.",
-    "amazonKeyword": "lightweight silk cotton sleeping bag liner travel sack",
-    "relatedSlugs": [
-      "tent-sleeping-bag",
-      "blackout-sleep-mask",
-      "inflatable-neck-pillow",
-      "packing-cubes"
-    ],
-    "faqs": [
-      {
-        "question": "Are sleeping bag liners allowed in carry-on bags?",
-        "answer": "Yes, silk, cotton, and synthetic liners are allowed in carry-on and checked luggage."
-      },
-      {
-        "question": "Do I need to take a sleep liner out at TSA?",
-        "answer": "No, it can stay inside your bag or pouch during X-ray screening."
-      },
-      {
-        "question": "Do sleeping bag liners take up much room?",
-        "answer": "Most travel liners pack down into a small stuff sack the size of a soda can or small pouch."
       }
     ]
   }

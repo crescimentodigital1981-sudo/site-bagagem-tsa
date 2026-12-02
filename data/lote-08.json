@@ -2,8 +2,8 @@
   {
     "slug": "foundation-liquid-makeup",
     "name": "Liquid Foundation & Concealer (Makeup)",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Liquid or cream foundation and concealer in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; powder foundation has no liquid limit.",
@@ -29,8 +29,8 @@
   {
     "slug": "setting-spray-makeup",
     "name": "Makeup Setting Spray & Facial Mist",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Makeup setting spray in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles must go in checked bags.",
@@ -56,8 +56,8 @@
   {
     "slug": "micellar-water",
     "name": "Micellar Water (Makeup Remover)",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Micellar water in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles belong in checked bags.",
@@ -83,8 +83,8 @@
   {
     "slug": "vaseline-petroleum-jelly",
     "name": "Vaseline & Petroleum Jelly",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Vaseline and petroleum jelly in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger jars belong in checked bags.",
@@ -110,8 +110,8 @@
   {
     "slug": "waterpik-water-flosser",
     "name": "Waterpik & Cordless Water Flosser",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Water flossers are allowed in carry-on and checked bags—empty the water tank before screening and keep spare lithium batteries in carry-on.",
@@ -137,8 +137,8 @@
   {
     "slug": "hair-wax-clay-paste",
     "name": "Hair Wax, Clay & Styling Paste",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Hair wax, clay, and styling paste in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger jars can go in checked bags.",
@@ -164,8 +164,8 @@
   {
     "slug": "eyebrow-razor-trimmer",
     "name": "Eyebrow Razor & Nose Hair Trimmer",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Electric nose/eyebrow trimmers are allowed anywhere; small plastic-guarded eyebrow razors are generally allowed in carry-on, though exposed blades must be checked.",
@@ -191,8 +191,8 @@
   {
     "slug": "hair-rollers-curlers",
     "name": "Hair Rollers & Heatless Curlers",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, foam, velcro, silk heatless curlers, and plug-in hot rollers are allowed in both carry-on and checked bags.",
@@ -218,8 +218,8 @@
   {
     "slug": "cologne-sample-vials",
     "name": "Perfume & Cologne Sample Vials",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, perfume and cologne sample vials are allowed in carry-on inside your quart-sized liquids bag, and in checked bags.",
@@ -228,8 +228,8 @@
     "amazonKeyword": "perfume sample vial travel case",
     "relatedSlugs": [
       "perfume",
-      "perfume-rollerball-solid",
-      "body-spray-mist"
+      "body-spray-mist",
+      "shampoo"
     ],
     "faqs": [
       {
@@ -245,8 +245,8 @@
   {
     "slug": "eyeliner-pencil-liquid",
     "name": "Eyeliner (Pencil & Liquid)",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Solid eyeliner pencils are allowed anywhere; liquid or gel eyeliner in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag.",
@@ -272,8 +272,8 @@
   {
     "slug": "menstrual-cup-tampons",
     "name": "Menstrual Cup, Tampons & Panty Liners",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, tampons, pads, panty liners, and silicone menstrual cups are allowed in both carry-on and checked bags.",
@@ -407,8 +407,8 @@
   {
     "slug": "laundry-pods-detergent",
     "name": "Laundry Detergent Pods & Liquid Detergent",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Liquid detergent and liquid laundry pods in carry-on must follow the 3-1-1 liquids rule (3.4 oz or less); dry detergent sheets have no liquid limit.",
@@ -434,8 +434,8 @@
   {
     "slug": "wrinkle-releaser-spray",
     "name": "Wrinkle Releaser Spray (Downy)",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Wrinkle releaser spray in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles go in checked bags.",
@@ -542,8 +542,8 @@
   {
     "slug": "perfume-atomizer-empty",
     "name": "Refillable Perfume Atomizer (Empty or Filled)",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, refillable travel perfume atomizers (usually 5 ml to 10 ml) are allowed in carry-on inside your quart liquids bag, and in checked bags.",
@@ -553,7 +553,7 @@
     "relatedSlugs": [
       "perfume",
       "cologne-sample-vials",
-      "perfume-rollerball-solid"
+      "shampoo"
     ],
     "faqs": [
       {
@@ -569,8 +569,8 @@
   {
     "slug": "hair-extensions-clip-in",
     "name": "Clip-In Hair Extensions & Hairpieces",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, clip-in hair extensions, wigs, and hairpieces are allowed in both carry-on and checked bags.",
@@ -596,8 +596,8 @@
   {
     "slug": "lint-brush-sweater-comb",
     "name": "Sweater Comb & Reusable Lint Brush",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, reusable lint brushes and wooden or plastic sweater combs are allowed in both carry-on and checked bags.",
@@ -677,8 +677,8 @@
   {
     "slug": "hand-mirror-compact",
     "name": "Compact Mirror & LED Travel Mirror",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Compact mirrors and LED travel mirrors are allowed in carry-on and checked bags (keep rechargeable lithium LED mirrors in carry-on).",

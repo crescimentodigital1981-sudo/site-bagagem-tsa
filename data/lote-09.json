@@ -2,8 +2,8 @@
   {
     "slug": "maple-syrup-agave",
     "name": "Maple Syrup & Agave Nectar",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Maple syrup and agave in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles must go in checked bags.",
@@ -29,8 +29,8 @@
   {
     "slug": "pizza-takeout-food",
     "name": "Pizza & Leftover Takeout Food",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, solid pizza slices and dry takeout food are allowed through TSA carry-on (dipping sauces over 3.4 oz are not allowed in carry-on).",
@@ -56,8 +56,8 @@
   {
     "slug": "seafood-lobster-frozen",
     "name": "Fresh or Frozen Seafood & Lobster",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Fresh or frozen seafood is allowed in carry-on and checked bags if packed with frozen-solid ice packs (no loose wet ice; dry ice follows 5.5 lb FAA limits).",
@@ -83,8 +83,8 @@
   {
     "slug": "dry-ice-cooler",
     "name": "Dry Ice (For Coolers & Perishables)",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Up to 5.5 lbs (2.5 kg) of dry ice is allowed in carry-on or checked bags with airline approval, provided the container is vented to release gas.",
@@ -110,8 +110,8 @@
   {
     "slug": "nutella-chocolate-spread",
     "name": "Nutella & Chocolate Spread",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Nutella and spreadable chocolate in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; standard jars must go in checked bags.",
@@ -121,7 +121,7 @@
     "relatedSlugs": [
       "peanut-butter",
       "chocolate",
-      "almond-oat-butter"
+      "shampoo"
     ],
     "faqs": [
       {
@@ -137,8 +137,8 @@
   {
     "slug": "coffee-pods-k-cups",
     "name": "Coffee Pods & K-Cups (Nespresso / Keurig)",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, dry coffee pods, Keurig K-Cups, and Nespresso capsules are allowed in both carry-on and checked bags.",
@@ -164,8 +164,8 @@
   {
     "slug": "protein-shaker-bottle",
     "name": "Protein Shaker Bottle (Empty)",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, empty protein shaker bottles and metal blender balls are allowed in both carry-on and checked bags.",
@@ -191,8 +191,8 @@
   {
     "slug": "portable-blender-usb",
     "name": "Portable USB Blender (BlendJet)",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "NO",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Portable blenders with blades are NOT allowed in carry-on bags; pack the blade assembly in checked luggage (keep spare lithium batteries in carry-on).",
@@ -218,8 +218,8 @@
   {
     "slug": "travel-utensils-cutlery",
     "name": "Travel Utensils (Fork, Spoon & Butter Knife)",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Plastic or metal forks, spoons, and round-bladed butter knives are allowed in carry-on; sharp or serrated knives must go in checked bags.",
@@ -245,8 +245,8 @@
   {
     "slug": "reusable-straws-metal",
     "name": "Reusable Straws (Metal & Silicone)",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, stainless steel, silicone, and collapsible reusable straws are allowed in both carry-on and checked bags.",
@@ -353,8 +353,8 @@
   {
     "slug": "duty-free-liquids-alcohol",
     "name": "Duty-Free Alcohol & Perfume (Sealed STEB)",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Duty-free liquids over 3.4 oz are allowed in carry-on ONLY if sealed in an official tamper-evident bag (STEB) with receipt visible (within 48 hours for connecting flights).",
@@ -380,8 +380,8 @@
   {
     "slug": "olive-oil-cooking-oil",
     "name": "Cooking Oil & Avocado Oil",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Cooking oils in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; full-size bottles must go in checked bags.",
@@ -407,8 +407,8 @@
   {
     "slug": "dip-salsa-guacamole",
     "name": "Salsa, Dip & Queso",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Salsa, queso, and dips in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; full-size jars must go in checked bags.",
@@ -434,8 +434,8 @@
   {
     "slug": "cake-cupcakes-frosting",
     "name": "Cake, Cupcakes & Pies",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, cakes, cupcakes, and pies are allowed in carry-on and checked bags (check airline size rules for large boxes).",
@@ -461,8 +461,8 @@
   {
     "slug": "eggs-fresh-hardboiled",
     "name": "Fresh Eggs & Hard-Boiled Eggs",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, fresh eggs and hard-boiled eggs are allowed in carry-on and checked bags on domestic flights (international customs often prohibits eggs).",
@@ -488,8 +488,8 @@
   {
     "slug": "bread-bagels-muffins",
     "name": "Bread, Bagels & Croissants",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, bread, bagels, croissants, and rolls are allowed in both carry-on and checked bags.",
@@ -515,8 +515,8 @@
   {
     "slug": "tortilla-chips-pretzels",
     "name": "Pretzels & Tortilla Chips",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, pretzels, tortilla chips, and dry crunchy snacks are allowed in both carry-on and checked bags.",
@@ -542,8 +542,8 @@
   {
     "slug": "tea-kettle-immersion-heater",
     "name": "Immersion Water Heater (Coil)",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, electric immersion water heaters are allowed in both carry-on and checked bags.",
@@ -569,8 +569,8 @@
   {
     "slug": "coffee-grinder-manual",
     "name": "Manual Coffee Grinder & AeroPress",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, manual burr coffee grinders and travel coffee makers like AeroPress are allowed in both carry-on and checked bags.",
@@ -596,8 +596,8 @@
   {
     "slug": "cork-wine-stopper",
     "name": "Wine Stopper & Vacuum Sealer",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, silicone or metal wine stoppers and manual vacuum pumps are allowed in both carry-on and checked bags.",
@@ -731,8 +731,8 @@
   {
     "slug": "dog-food-treats-dry",
     "name": "Dog Food, Cat Food & Pet Treats",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Dry kibble and solid pet treats are allowed in carry-on and checked bags; wet canned or pouch pet food in carry-on must be 3.4 oz (100 ml) or less.",
@@ -758,8 +758,8 @@
   {
     "slug": "collagen-creatine-powder",
     "name": "Creatine & Collagen Peptides Powder",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, creatine and collagen powders are allowed in carry-on and checked bags (powders over 12 oz / 350 ml in carry-on may undergo extra screening).",
@@ -785,8 +785,8 @@
   {
     "slug": "energy-shot-5-hour",
     "name": "Energy Shots (5-Hour Energy)",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, small 2 oz energy shots are allowed in carry-on inside your quart-sized liquids bag, and in checked bags.",

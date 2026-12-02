@@ -1,63 +1,9 @@
 [
   {
-    "slug": "power-bank",
-    "name": "Power Bank (Portable Charger)",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "NO",
-    "shortAnswer": "Power banks are allowed in carry-on bags (subject to Wh limits) and are NOT allowed in checked baggage.",
-    "tsaRuleDetail": "Under FAA and TSA rules, portable chargers and power banks are prohibited in checked luggage and must be carried in the cabin. Batteries up to 100 Wh (roughly 27,000 mAh at 3.7V) are standard for carry-on; batteries between 100 Wh and 160 Wh require airline approval (limit of two) and are never permitted in checked bags.",
-    "packingTip": "Check the Wh rating printed on the power bank and keep it in your carry-on, never in checked luggage.",
-    "amazonKeyword": "tsa approved power bank 10000mah",
-    "relatedSlugs": [
-      "smartphone",
-      "camera-battery",
-      "usb-hub-adapter"
-    ],
-    "faqs": [
-      {
-        "question": "Can I put a power bank in my checked bag?",
-        "answer": "No. Power banks and spare lithium batteries are not allowed in checked luggage."
-      },
-      {
-        "question": "What size power bank is allowed in carry-on?",
-        "answer": "Power banks up to 100 Wh are standard in carry-on, and 100 Wh to 160 Wh may be allowed with airline approval."
-      }
-    ]
-  },
-  {
-    "slug": "hair-dryer",
-    "name": "Hair Dryer (Blow Dryer)",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, standard plug-in hair dryers are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows standard corded hair dryers in carry-on and checked luggage with no restrictions. If using a cordless battery-powered hair dryer, lithium battery and safety-lock rules apply.",
-    "packingTip": "Wrap the cord neatly around the handle and pack it in a protective pouch.",
-    "amazonKeyword": "compact folding hair dryer travel",
-    "relatedSlugs": [
-      "hair-straightener-cordless",
-      "hair-curling-iron",
-      "usb-hub-adapter"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a hair dryer in my carry-on?",
-        "answer": "Yes, standard hair dryers are allowed in carry-on bags."
-      },
-      {
-        "question": "Can I pack a hair dryer in checked luggage?",
-        "answer": "Yes, hair dryers are allowed in checked bags."
-      }
-    ]
-  },
-  {
     "slug": "hair-curling-iron",
     "name": "Hair Curling Iron",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Corded curling irons are allowed in carry-on and checked bags; cordless battery curling irons must go in carry-on with safety protection.",
@@ -81,37 +27,10 @@
     ]
   },
   {
-    "slug": "electric-razor",
-    "name": "Electric Razor & Shaver",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
-    "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Electric shavers and razors are allowed in carry-on and checked bags, with spare loose lithium batteries kept in carry-on.",
-    "tsaRuleDetail": "TSA permits electric razors and shavers in carry-on and checked luggage. Any spare loose lithium batteries must travel in carry-on baggage rather than checked luggage.",
-    "packingTip": "Snap on the foil or blade guard and turn on the travel lock if your shaver has one.",
-    "amazonKeyword": "electric shaver travel case",
-    "relatedSlugs": [
-      "hair-trimmer",
-      "epilator",
-      "nail-clippers"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring an electric razor in my carry-on bag?",
-        "answer": "Yes, electric razors are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can I put an electric shaver in checked luggage?",
-        "answer": "Yes, electric razors are allowed in checked bags; keep any spare loose lithium batteries in carry-on."
-      }
-    ]
-  },
-  {
     "slug": "hair-trimmer",
     "name": "Hair Trimmer & Clippers",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Hair trimmers and clippers are allowed in carry-on and checked bags (keep spare loose lithium batteries in carry-on).",
@@ -137,8 +56,8 @@
   {
     "slug": "toothbrush",
     "name": "Toothbrush (Manual & Electric)",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Manual and electric toothbrushes are allowed in carry-on and checked bags (keep spare loose lithium batteries in carry-on).",
@@ -162,118 +81,10 @@
     ]
   },
   {
-    "slug": "toothpaste",
-    "name": "Toothpaste",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Toothpaste in carry-on must be 3.4 oz (100 ml) or less inside your quart liquids bag; larger tubes can go in checked bags.",
-    "tsaRuleDetail": "TSA classifies toothpaste as a liquid/gel/paste. In carry-on luggage, each tube must be 3.4 oz (100 ml) or less and fit in your single quart-sized clear liquids bag. Larger tubes are permitted in checked luggage.",
-    "packingTip": "Pack travel-size tubes (under 3.4 oz) for carry-on trips or use solid toothpaste tablets.",
-    "amazonKeyword": "travel size toothpaste tubes",
-    "relatedSlugs": [
-      "toothbrush",
-      "mouthwash",
-      "dental-floss"
-    ],
-    "faqs": [
-      {
-        "question": "Can I take a large tube of toothpaste in my carry-on?",
-        "answer": "No. Toothpaste tubes over 3.4 oz (100 ml) are not permitted in carry-on and must go in checked luggage."
-      },
-      {
-        "question": "Can I pack full-size toothpaste in checked bags?",
-        "answer": "Yes, larger toothpaste tubes are allowed in checked baggage."
-      }
-    ]
-  },
-  {
-    "slug": "mouthwash",
-    "name": "Mouthwash",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Mouthwash in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles can go in checked bags.",
-    "tsaRuleDetail": "TSA treats mouthwash as a liquid under the 3-1-1 rule. Carry-on bottles must be 3.4 oz (100 ml) or less and fit inside your quart-sized liquids bag, while larger bottles are allowed in checked luggage.",
-    "packingTip": "Tighten the cap firmly and slip the travel bottle into a zip bag inside your liquids pouch to prevent leaks.",
-    "amazonKeyword": "travel size mouthwash bottles",
-    "relatedSlugs": [
-      "toothpaste",
-      "toothbrush",
-      "dental-floss"
-    ],
-    "faqs": [
-      {
-        "question": "Is mouthwash allowed in carry-on bags?",
-        "answer": "Yes, if the bottle is 3.4 oz (100 ml) or less and fits in your quart-sized liquids bag."
-      },
-      {
-        "question": "Can I pack a large bottle of mouthwash in checked luggage?",
-        "answer": "Yes, larger bottles are permitted in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "vape-e-cigarette",
-    "name": "Vape & E-Cigarette",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "NO",
-    "shortAnswer": "Vapes and e-cigarettes are allowed in carry-on bags only (never in checked bags), and vaping is prohibited on board.",
-    "tsaRuleDetail": "FAA and TSA prohibit e-cigarettes and vaping devices in checked baggage due to lithium battery fire risks. They are allowed in carry-on luggage only, must be protected from accidental activation, and cannot be used or charged aboard the aircraft.",
-    "packingTip": "Keep your device in your carry-on with firing buttons locked and e-liquid bottles under 3.4 oz in your liquids bag.",
-    "amazonKeyword": "vape travel case pouch",
-    "relatedSlugs": [
-      "matches-lighter",
-      "power-bank",
-      "smartphone"
-    ],
-    "faqs": [
-      {
-        "question": "Can I pack a vape or e-cigarette in my checked bag?",
-        "answer": "No. E-cigarettes and vaping devices are not allowed in checked luggage."
-      },
-      {
-        "question": "Can I use or charge my vape on the plane?",
-        "answer": "No. Using or charging vapes or e-cigarettes on board an aircraft is prohibited."
-      }
-    ]
-  },
-  {
-    "slug": "tripod",
-    "name": "Camera Tripod",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Compact tripods may be allowed in carry-on or checked bags, though long or heavy tripods can face airline size limits or extra screening.",
-    "tsaRuleDetail": "TSA generally allows tripods in carry-on and checked luggage, but items that are overly long, heavy, or have pointed spikes may undergo additional inspection or be restricted from carry-on if they resemble a blunt/pointed hazard or exceed airline cabin dimensions.",
-    "packingTip": "Remove or cover sharp spikes if applicable and pack compact travel tripods inside your bag.",
-    "amazonKeyword": "compact travel camera tripod",
-    "relatedSlugs": [
-      "digital-camera",
-      "camera-lens",
-      "selfie-stick"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a camera tripod in my carry-on?",
-        "answer": "Compact tripods are generally allowed in carry-on, subject to airline cabin size rules and TSA officer inspection."
-      },
-      {
-        "question": "Can I pack a tripod in checked luggage?",
-        "answer": "Yes, tripods are allowed in checked bags."
-      }
-    ]
-  },
-  {
     "slug": "digital-camera",
     "name": "Digital Camera & DSLR",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Digital cameras are allowed in carry-on and checked bags, though carry-on is safer for fragile optics and lithium batteries.",
@@ -297,37 +108,10 @@
     ]
   },
   {
-    "slug": "drone",
-    "name": "Drone",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Drones are allowed in carry-on and checked bags, but spare lithium batteries must go in carry-on and follow Wh limits.",
-    "tsaRuleDetail": "TSA allows drones in both carry-on and checked luggage. Any spare lithium-ion flight batteries must be packed in carry-on baggage with terminals protected and comply with FAA watt-hour limits.",
-    "packingTip": "Pack spare drone batteries in fire-safe or protective battery cases in your carry-on, and check destination drone laws before flying.",
-    "amazonKeyword": "drone hard carrying case",
-    "relatedSlugs": [
-      "camera-battery",
-      "digital-camera",
-      "gopro-action-camera"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a drone in my carry-on bag?",
-        "answer": "Yes, drones are permitted in carry-on luggage."
-      },
-      {
-        "question": "Can I put spare drone batteries in checked luggage?",
-        "answer": "No. Spare lithium batteries must go in carry-on baggage with protected terminals."
-      }
-    ]
-  },
-  {
     "slug": "portable-speaker",
     "name": "Portable Bluetooth Speaker",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Portable Bluetooth speakers are allowed in carry-on bags (and can be checked, though carry-on is safer for lithium batteries).",
@@ -353,8 +137,8 @@
   {
     "slug": "electric-toothbrush-charger",
     "name": "Electric Toothbrush Charging Base",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, electric toothbrush charging stands and USB cords are allowed in both carry-on and checked bags.",
@@ -461,8 +245,8 @@
   {
     "slug": "reusable-water-bottle-empty",
     "name": "Reusable Water Bottle (Empty)",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, empty reusable water bottles are allowed through TSA carry-on and can be filled after security.",
@@ -488,8 +272,8 @@
   {
     "slug": "coffee-mug-travel",
     "name": "Travel Coffee Mug (Empty)",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, empty travel coffee mugs and tumblers are allowed through carry-on and checked bags (any liquid inside must follow liquid rules).",
@@ -515,8 +299,8 @@
   {
     "slug": "candy-chocolate",
     "name": "Candy & Chocolate",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, candy and chocolate are allowed in both carry-on and checked bags (watch for melting in warm weather).",
@@ -596,8 +380,8 @@
   {
     "slug": "sports-ball-deflated",
     "name": "Sports Balls (Basketball, Soccer, Football)",
-    "category": "Sports & Outdoor Gear",
-    "categorySlug": "sports-outdoor-gear",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, inflated or deflated sports balls are allowed in carry-on and checked bags (ball inflation needles with sharp metal tips can face restrictions).",
@@ -623,8 +407,8 @@
   {
     "slug": "skateboard-longboard",
     "name": "Skateboard & Longboard",
-    "category": "Sports & Outdoor Gear",
-    "categorySlug": "sports-outdoor-gear",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Standard skateboards are allowed in checked bags and may be allowed in carry-on depending on airline policy; electric skateboards face lithium battery limits.",
@@ -650,8 +434,8 @@
   {
     "slug": "box-cutter-utility-knife",
     "name": "Box Cutter & Utility Knife",
-    "category": "Tools & Sharp Items",
-    "categorySlug": "tools-sharp-items",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
     "shortAnswer": "No, box cutters and utility knives are NOT allowed in carry-on bags and must go in checked luggage.",
@@ -677,8 +461,8 @@
   {
     "slug": "hammer-wrench",
     "name": "Hammer, Wrench & Pliers",
-    "category": "Tools & Sharp Items",
-    "categorySlug": "tools-sharp-items",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Hammers are NOT allowed in carry-on; wrenches and pliers 7 inches or shorter may be allowed in carry-on, while longer tools must be checked.",
@@ -704,8 +488,8 @@
   {
     "slug": "sunscreen-lotion",
     "name": "Sunscreen & Body Lotion",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Sunscreen and body lotion in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles can go in checked bags.",
@@ -725,33 +509,6 @@
       {
         "question": "Can I pack large sunscreen and lotion bottles in checked bags?",
         "answer": "Yes, larger bottles are allowed in checked luggage."
-      }
-    ]
-  },
-  {
-    "slug": "hand-sanitizer",
-    "name": "Hand Sanitizer",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Hand sanitizer in carry-on is allowed up to 3.4 oz (100 ml) in your quart liquids bag; larger bottles can go in checked bags.",
-    "tsaRuleDetail": "TSA permits liquid and gel hand sanitizer in carry-on baggage in containers of 3.4 oz (100 ml) or less placed in your quart-sized liquids bag. Larger bottles are allowed in checked luggage.",
-    "packingTip": "Keep a small travel bottle of hand sanitizer handy for meals and transit.",
-    "amazonKeyword": "travel hand sanitizer bottles holder",
-    "relatedSlugs": [
-      "wet-wipes",
-      "sunscreen-lotion",
-      "lip-gloss"
-    ],
-    "faqs": [
-      {
-        "question": "What is the carry-on size limit for hand sanitizer?",
-        "answer": "Carry-on hand sanitizer containers must be 3.4 oz (100 ml) or less and fit inside your quart-sized liquids bag."
-      },
-      {
-        "question": "Can I pack a large bottle of hand sanitizer in checked luggage?",
-        "answer": "Yes, larger bottles are allowed in checked bags."
       }
     ]
   },

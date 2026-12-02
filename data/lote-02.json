@@ -2,8 +2,8 @@
   {
     "slug": "hair-straightener-cordless",
     "name": "Hair Straightener (Cordless / Battery)",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "NO",
     "shortAnswer": "Cordless lithium-powered hair straighteners are allowed in carry-on bags with a safety cover or power lock, but are NOT allowed in checked baggage.",
@@ -29,8 +29,8 @@
   {
     "slug": "epilator",
     "name": "Epilator",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Epilators are allowed in carry-on and checked bags, though any loose spare lithium batteries must go in carry-on.",
@@ -54,37 +54,10 @@
     ]
   },
   {
-    "slug": "nail-clippers",
-    "name": "Nail Clippers",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, standard nail clippers are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits standard fingernail and toenail clippers in carry-on and checked baggage. Avoid clippers with large fold-out sharp blades or oversized files that resemble prohibited tools.",
-    "packingTip": "Keep compact clippers inside your toiletry pouch for quick access and tidy packing.",
-    "amazonKeyword": "stainless steel nail clippers travel set",
-    "relatedSlugs": [
-      "tweezers",
-      "nail-file",
-      "scissors"
-    ],
-    "faqs": [
-      {
-        "question": "Are nail clippers allowed through TSA carry-on security?",
-        "answer": "Yes, standard nail clippers are allowed in carry-on bags."
-      },
-      {
-        "question": "Can nail clippers go in checked luggage?",
-        "answer": "Yes, nail clippers are allowed in checked bags as well."
-      }
-    ]
-  },
-  {
     "slug": "nail-file",
     "name": "Nail File (Non-Metal / Emery Board)",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Emery boards and standard nail files are allowed in both carry-on and checked baggage.",
@@ -110,8 +83,8 @@
   {
     "slug": "cuticle-pusher",
     "name": "Cuticle Pusher",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Cuticle pushers are generally allowed in both carry-on and checked bags, though sharp metal picks may face extra screening.",
@@ -137,8 +110,8 @@
   {
     "slug": "false-eyelashes",
     "name": "False Eyelashes & Lash Glue",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "False eyelashes are allowed anywhere, while liquid or gel lash glue in carry-on must follow the 3-1-1 liquids rule.",
@@ -162,37 +135,10 @@
     ]
   },
   {
-    "slug": "cotton-swabs",
-    "name": "Cotton Swabs (Q-Tips)",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, cotton swabs are allowed in both carry-on and checked baggage.",
-    "tsaRuleDetail": "TSA allows cotton swabs and cotton balls in carry-on and checked luggage with no special restrictions.",
-    "packingTip": "Store cotton swabs in a small resealable bag or travel container so they stay clean and dry.",
-    "amazonKeyword": "travel cotton swab holder",
-    "relatedSlugs": [
-      "cotton-pads",
-      "dental-floss",
-      "wet-wipes"
-    ],
-    "faqs": [
-      {
-        "question": "Can I take cotton swabs in my carry-on bag?",
-        "answer": "Yes, cotton swabs are permitted in carry-on luggage."
-      },
-      {
-        "question": "Are cotton swabs allowed in checked bags?",
-        "answer": "Yes, they are allowed in checked luggage."
-      }
-    ]
-  },
-  {
     "slug": "cotton-pads",
     "name": "Cotton Pads",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, cotton rounds and makeup pads are allowed in both carry-on and checked bags.",
@@ -218,8 +164,8 @@
   {
     "slug": "dental-floss",
     "name": "Dental Floss & Floss Picks",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, dental floss spools and floss picks are allowed in both carry-on and checked bags.",
@@ -245,8 +191,8 @@
   {
     "slug": "denture-adhesive",
     "name": "Denture Adhesive",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Denture adhesive pastes/gels in carry-on must follow the 3.4 oz (100 ml) limit unless declared as medically necessary; powder/strips are easier.",
@@ -378,64 +324,10 @@
     ]
   },
   {
-    "slug": "umbrella",
-    "name": "Umbrella",
-    "category": "Travel Comfort & Sleep",
-    "categorySlug": "travel-comfort-sleep",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, umbrellas are allowed in both carry-on and checked baggage, though very large or pointed styles may face extra screening.",
-    "tsaRuleDetail": "TSA permits standard folding and stick umbrellas in carry-on and checked bags. Very long umbrellas or those with sharp metal tips may receive additional screening at the checkpoint and are subject to airline cabin size limits.",
-    "packingTip": "Pack a compact folding umbrella inside your bag or side pocket rather than carrying a bulky long shaft.",
-    "amazonKeyword": "compact travel umbrella windproof",
-    "relatedSlugs": [
-      "rain-jacket",
-      "backpack",
-      "travel-blanket"
-    ],
-    "faqs": [
-      {
-        "question": "Can I take an umbrella in my carry-on?",
-        "answer": "Yes, umbrellas are allowed in carry-on luggage, subject to checkpoint inspection and airline size rules."
-      },
-      {
-        "question": "Are umbrellas allowed in checked luggage?",
-        "answer": "Yes, umbrellas are allowed in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "camera-lens",
-    "name": "Camera Lens",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, camera lenses are allowed in both carry-on and checked bags, though carry-on is much safer for fragile glass.",
-    "tsaRuleDetail": "TSA permits camera lenses in carry-on and checked luggage with no restrictions. Because checked bags experience rough handling and temperature swings, photographers typically keep lenses in carry-on.",
-    "packingTip": "Keep front and rear lens caps secured and pad lenses inside a divider pouch in your carry-on.",
-    "amazonKeyword": "camera lens case protective pouch",
-    "relatedSlugs": [
-      "digital-camera",
-      "camera-battery",
-      "tripod"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring camera lenses in my carry-on bag?",
-        "answer": "Yes, camera lenses are allowed in carry-on luggage."
-      },
-      {
-        "question": "Is it safe to put a camera lens in checked luggage?",
-        "answer": "TSA allows it in checked bags, but carry-on is recommended to protect delicate glass and autofocus elements from impact."
-      }
-    ]
-  },
-  {
     "slug": "camera-battery",
     "name": "Camera Batteries (Lithium)",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "NO",
     "shortAnswer": "Lithium camera batteries are allowed in carry-on bags (with terminals protected) and are NOT allowed in checked baggage.",
@@ -461,8 +353,8 @@
   {
     "slug": "gopro-action-camera",
     "name": "Action Camera (GoPro)",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Action cameras are allowed in carry-on and checked bags, but any spare lithium batteries must go in carry-on.",
@@ -488,8 +380,8 @@
   {
     "slug": "selfie-stick",
     "name": "Selfie Stick & Handheld Monopod",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Selfie sticks are generally allowed in carry-on and checked bags, subject to size rules and battery limits on Bluetooth remotes.",
@@ -515,8 +407,8 @@
   {
     "slug": "usb-hub-adapter",
     "name": "USB Hub & Wall Charger Adapter",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, USB hubs, charging cables, and wall adapters are allowed in both carry-on and checked bags.",
@@ -542,8 +434,8 @@
   {
     "slug": "extension-cord",
     "name": "Extension Cord & Travel Power Strip",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, extension cords and travel power strips are allowed in both carry-on and checked bags.",
@@ -569,8 +461,8 @@
   {
     "slug": "hdmi-cable",
     "name": "HDMI Cable & Streaming Stick",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, HDMI cables and streaming sticks are allowed in both carry-on and checked bags.",
@@ -594,37 +486,10 @@
     ]
   },
   {
-    "slug": "smartwatch",
-    "name": "Smartwatch & Fitness Tracker",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
-    "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Smartwatches are allowed on your wrist or in carry-on; if packed in checked bags, keep them powered off and protected.",
-    "tsaRuleDetail": "TSA allows smartwatches and fitness trackers through carry-on screening (and you can wear them or place them in your bag depending on the screening lane). Devices containing lithium batteries placed in checked luggage should be turned off and protected from accidental activation.",
-    "packingTip": "Bring your watch charger in a small pouch and keep the watch where it will not get scratched.",
-    "amazonKeyword": "smartwatch charger travel case",
-    "relatedSlugs": [
-      "smartphone",
-      "wireless-earbuds",
-      "power-bank"
-    ],
-    "faqs": [
-      {
-        "question": "Can I wear or carry on a smartwatch through TSA?",
-        "answer": "Yes, smartwatches are allowed in carry-on baggage and on your person."
-      },
-      {
-        "question": "Can I pack a smartwatch in checked luggage?",
-        "answer": "Yes, though keeping lithium-battery devices in carry-on is generally safer; if checked, ensure it is off and cushioned."
-      }
-    ]
-  },
-  {
     "slug": "book-magazine",
     "name": "Books, Magazines & Notebooks",
-    "category": "Documents, Books & Office",
-    "categorySlug": "documents-books-office",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, books, magazines, and notebooks are allowed in both carry-on and checked bags.",
@@ -650,8 +515,8 @@
   {
     "slug": "pen-pencil",
     "name": "Pens, Pencils & Markers",
-    "category": "Documents, Books & Office",
-    "categorySlug": "documents-books-office",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, standard pens, pencils, and markers are allowed in both carry-on and checked bags.",
@@ -677,8 +542,8 @@
   {
     "slug": "stapler",
     "name": "Stapler & Office Supplies",
-    "category": "Documents, Books & Office",
-    "categorySlug": "documents-books-office",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, standard office staplers and staples are allowed in both carry-on and checked bags.",
@@ -704,8 +569,8 @@
   {
     "slug": "protein-bar-granola",
     "name": "Protein Bars & Granola Bars",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, solid protein bars and granola bars are allowed in both carry-on and checked bags (check customs rules on international flights).",
@@ -729,37 +594,10 @@
     ]
   },
   {
-    "slug": "nuts-trail-mix",
-    "name": "Nuts & Trail Mix",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, nuts and trail mix are allowed in carry-on and checked bags, though international customs rules may apply on foreign arrivals.",
-    "tsaRuleDetail": "TSA permits packaged or loose nuts and trail mix in carry-on and checked luggage. If flying internationally, declare food items when required and check destination agricultural rules on raw nuts or seeds.",
-    "packingTip": "Keep trail mix in sealed bags or containers so it does not spill inside your backpack.",
-    "amazonKeyword": "trail mix snack packs variety",
-    "relatedSlugs": [
-      "protein-bar-granola",
-      "chips-crackers",
-      "fresh-fruit"
-    ],
-    "faqs": [
-      {
-        "question": "Are nuts and trail mix allowed in carry-on bags?",
-        "answer": "Yes, TSA allows nuts and trail mix in carry-on luggage."
-      },
-      {
-        "question": "Can I take nuts on an international flight?",
-        "answer": "TSA allows them on departure, but international arrival customs may restrict certain nuts or require declaration."
-      }
-    ]
-  },
-  {
     "slug": "chips-crackers",
     "name": "Chips, Crackers & Popcorn",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, chips, crackers, and popcorn are allowed in both carry-on and checked bags.",
@@ -779,33 +617,6 @@
       {
         "question": "Can chips go in checked luggage?",
         "answer": "Yes, though heavy bags can crush them—packing them in a hard container helps."
-      }
-    ]
-  },
-  {
-    "slug": "gum-mints",
-    "name": "Chewing Gum & Breath Mints",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, chewing gum and breath mints are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows chewing gum, breath mints, and hard candies in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Keep a pack of gum or mints handy for takeoff and landing to help with ear pressure.",
-    "amazonKeyword": "chewing gum travel pack",
-    "relatedSlugs": [
-      "dental-floss",
-      "protein-bar-granola",
-      "chips-crackers"
-    ],
-    "faqs": [
-      {
-        "question": "Are chewing gum and mints allowed in carry-on bags?",
-        "answer": "Yes, chewing gum and breath mints are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can I pack gum and mints in checked bags?",
-        "answer": "Yes, they are permitted in checked luggage."
       }
     ]
   }

@@ -2,8 +2,8 @@
   {
     "slug": "cheese-hard-soft",
     "name": "Cheese (Hard & Soft)",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Hard cheeses are allowed in carry-on; soft/spreadable cheeses in carry-on must follow liquid/gel rules (3.4 oz or less), and international customs rules apply.",
@@ -29,8 +29,8 @@
   {
     "slug": "jerky-dried-meat",
     "name": "Beef Jerky & Dried Snacks",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "TSA allows jerky and dried snacks in carry-on and checked bags, but international customs rules may restrict meat products.",
@@ -81,64 +81,10 @@
     ]
   },
   {
-    "slug": "car-seat-booster",
-    "name": "Car Seat & Booster Seat",
-    "category": "Baby & Kids Travel",
-    "categorySlug": "baby-kids-travel",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "FAA-approved car seats can be used on the plane (if you have a ticketed seat for the child) or checked in luggage; backless boosters usually go in checked bags.",
-    "tsaRuleDetail": "TSA allows car seats and booster seats through security checkpoints. An airplane car seat must have an FAA-approved label if used on board in a purchased seat, or it can be checked at the counter or gate.",
-    "packingTip": "Use a padded car seat backpack or travel bag when checking a car seat to protect harnesses and shell.",
-    "amazonKeyword": "car seat travel bag backpack padded",
-    "relatedSlugs": [
-      "stroller",
-      "baby-carrier",
-      "diapers-wipes"
-    ],
-    "faqs": [
-      {
-        "question": "Can I use a car seat on an airplane?",
-        "answer": "Yes, if you have a seat for the child and the car seat is FAA-approved (check window seat rules with your airline)."
-      },
-      {
-        "question": "Can I check a car seat or booster seat for free or in luggage?",
-        "answer": "Policies vary by airline—many allow checking a car seat, though packing it in a protective bag helps prevent damage."
-      }
-    ]
-  },
-  {
-    "slug": "ski-snowboard-gear",
-    "name": "Skis, Snowboard & Boots",
-    "category": "Sports & Outdoor Gear",
-    "categorySlug": "sports-outdoor-gear",
-    "carryOnStatus": "NO",
-    "checkedStatus": "YES",
-    "shortAnswer": "No, skis, snowboards, and ski poles are NOT allowed in carry-on and must be checked as luggage.",
-    "tsaRuleDetail": "TSA prohibits skis, snowboards, and ski poles in carry-on baggage. They are allowed in checked luggage, subject to airline sporting-equipment size, weight, and baggage fee rules.",
-    "packingTip": "Use a padded ski/snowboard bag and pack ski boots in a boot bag to protect buckles and liners.",
-    "amazonKeyword": "padded snowboard ski travel bag",
-    "relatedSlugs": [
-      "trekking-poles",
-      "baseball-bat",
-      "golf-clubs"
-    ],
-    "faqs": [
-      {
-        "question": "Can I carry on a snowboard or skis?",
-        "answer": "No. Skis, snowboards, and ski poles are prohibited in carry-on and must be checked."
-      },
-      {
-        "question": "Can ski gear go in checked baggage?",
-        "answer": "Yes, skis, snowboards, and boots are allowed in checked luggage."
-      }
-    ]
-  },
-  {
     "slug": "axe-hatchet-machete",
     "name": "Axes, Hatchets & Machetes",
-    "category": "Tools & Sharp Items",
-    "categorySlug": "tools-sharp-items",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
     "shortAnswer": "No, axes, hatchets, and machetes are NOT allowed in carry-on bags and must go in checked luggage.",
@@ -164,8 +110,8 @@
   {
     "slug": "saw-blades",
     "name": "Saws & Saw Blades",
-    "category": "Tools & Sharp Items",
-    "categorySlug": "tools-sharp-items",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
     "shortAnswer": "No, saws and saw blades are NOT allowed in carry-on bags and must go in checked luggage.",
@@ -191,8 +137,8 @@
   {
     "slug": "crowbar-pry-bar",
     "name": "Crowbars & Pry Bars",
-    "category": "Tools & Sharp Items",
-    "categorySlug": "tools-sharp-items",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Crowbars and pry bars over 7 inches are NOT allowed in carry-on; small ones 7 inches or under may face extra screening or be checked.",
@@ -218,8 +164,8 @@
   {
     "slug": "fireworks-sparklers",
     "name": "Fireworks, Sparklers & Flares",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
     "shortAnswer": "No, fireworks, sparklers, and flares are strictly prohibited in both carry-on and checked luggage.",
@@ -245,8 +191,8 @@
   {
     "slug": "lithium-battery-over-160wh",
     "name": "Large Lithium Batteries (Over 100Wh / 160Wh)",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
     "shortAnswer": "Lithium batteries over 160 Wh are prohibited on passenger flights; 100–160 Wh require airline approval in carry-on (never in checked bags).",
@@ -272,8 +218,8 @@
   {
     "slug": "e-bike-battery",
     "name": "E-Bike & Hoverboard Batteries",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
     "shortAnswer": "Most e-bike batteries exceed FAA watt-hour limits and are prohibited on passenger flights; hoverboards with lithium batteries are also prohibited.",
@@ -299,8 +245,8 @@
   {
     "slug": "walkie-talkie-two-way-radio",
     "name": "Walkie-Talkies & Two-Way Radios",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Two-way radios and walkie-talkies are allowed in carry-on and checked bags (keep spare lithium batteries in carry-on).",
@@ -324,37 +270,10 @@
     ]
   },
   {
-    "slug": "electric-kettle-travel",
-    "name": "Travel Electric Kettle",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, compact travel electric kettles are allowed in both carry-on and checked bags (check voltage compatibility at your destination).",
-    "tsaRuleDetail": "TSA allows small electric travel kettles and immersion heaters in carry-on and checked luggage without restrictions.",
-    "packingTip": "Ensure the kettle is completely dry and empty before packing, and check whether your destination uses 120V or 220V–240V.",
-    "amazonKeyword": "collapsible travel electric kettle dual voltage",
-    "relatedSlugs": [
-      "tea-bags",
-      "coffee-mug-travel",
-      "usb-hub-adapter"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a travel electric kettle in my carry-on?",
-        "answer": "Yes, travel electric kettles are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can a travel kettle go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
-      }
-    ]
-  },
-  {
     "slug": "iron-garment-steamer",
     "name": "Travel Garment Steamer & Mini Iron",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Garment steamers and mini irons are allowed in carry-on and checked bags—empty any water before carry-on screening and follow battery rules if cordless.",
@@ -380,8 +299,8 @@
   {
     "slug": "lint-roller",
     "name": "Lint Roller & Lint Remover",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, adhesive sheet lint rollers and fabric lint shavers are allowed in carry-on and checked bags (keep spare loose lithium batteries in carry-on).",
@@ -407,8 +326,8 @@
   {
     "slug": "shoe-horn-shoe-shine",
     "name": "Shoe Horn & Shoe Polish",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Shoe horns and solid shoe wax are generally allowed; liquid/paste polish in carry-on must be 3.4 oz (100 ml) or less.",
@@ -459,64 +378,10 @@
     ]
   },
   {
-    "slug": "electrolyte-packets",
-    "name": "Electrolyte Powder Packets",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, dry electrolyte powder packets and tablets are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows dry hydration and electrolyte packets in carry-on and checked luggage without counting toward liquid limits (pre-mixed liquid electrolyte drinks in carry-on must follow the 3.4 oz rule).",
-    "packingTip": "Slip a few electrolyte packets into your personal item and mix them into water once past security.",
-    "amazonKeyword": "electrolyte powder packets variety travel",
-    "relatedSlugs": [
-      "reusable-water-bottle-empty",
-      "protein-powder",
-      "protein-bar-granola"
-    ],
-    "faqs": [
-      {
-        "question": "Do electrolyte powder packets count as liquids in carry-on?",
-        "answer": "No. Dry powder packets are not liquids and can be carried on without counting toward the 3.4 oz limit."
-      },
-      {
-        "question": "Can I pack electrolyte packets in checked bags?",
-        "answer": "Yes, they are allowed in checked luggage."
-      }
-    ]
-  },
-  {
-    "slug": "baby-monitor",
-    "name": "Baby Monitor",
-    "category": "Baby & Kids Travel",
-    "categorySlug": "baby-kids-travel",
-    "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Baby monitors (audio and video) are allowed in carry-on bags and can be checked, though carry-on is safer for lithium batteries and screens.",
-    "tsaRuleDetail": "TSA allows baby monitors in carry-on and checked luggage. If the parent unit or camera has a built-in lithium battery, keeping it in carry-on baggage is recommended for safety and impact protection.",
-    "packingTip": "Pack the camera, parent unit, and charging cables together in a padded pouch inside your carry-on.",
-    "amazonKeyword": "portable baby monitor travel case",
-    "relatedSlugs": [
-      "baby-formula-milk",
-      "stroller",
-      "diapers-wipes"
-    ],
-    "faqs": [
-      {
-        "question": "Can I take a baby monitor in my carry-on bag?",
-        "answer": "Yes, baby monitors are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can I pack a baby monitor in checked luggage?",
-        "answer": "Yes, though carry-on is safer for delicate screens and batteries."
-      }
-    ]
-  },
-  {
     "slug": "binoculars-opera-glasses",
     "name": "Opera Glasses & Compact Binoculars",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, opera glasses and compact binoculars are allowed in both carry-on and checked bags.",
@@ -542,8 +407,8 @@
   {
     "slug": "compass-map-gps",
     "name": "Compass & Handheld GPS",
-    "category": "Sports & Outdoor Gear",
-    "categorySlug": "sports-outdoor-gear",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, compasses and handheld GPS units are allowed in carry-on and checked bags (keep spare loose lithium batteries in carry-on).",
@@ -569,8 +434,8 @@
   {
     "slug": "wire-cutters-pliers-long",
     "name": "Wire Cutters & Heavy Pliers",
-    "category": "Tools & Sharp Items",
-    "categorySlug": "tools-sharp-items",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Wire cutters and pliers 7 inches or shorter may be allowed in carry-on; tools over 7 inches must go in checked bags.",
@@ -596,8 +461,8 @@
   {
     "slug": "lighter-fluid-fuel",
     "name": "Lighter Fluid & Fuel Refills",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
     "shortAnswer": "No, lighter fluid and flammable fuel refills are strictly prohibited in both carry-on and checked luggage.",
@@ -623,8 +488,8 @@
   {
     "slug": "nail-drill-e-file",
     "name": "Electric Nail Drill (E-File)",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Electric nail drills are generally allowed in carry-on and checked bags, with lithium battery rules if cordless and extra screening on sharp bits.",
@@ -650,8 +515,8 @@
   {
     "slug": "hair-diffuser",
     "name": "Hair Dryer Diffuser Attachment",
-    "category": "Personal Care & Grooming",
-    "categorySlug": "personal-care-grooming",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, collapsible and standard hair dryer diffusers are allowed in both carry-on and checked bags.",
@@ -704,8 +569,8 @@
   {
     "slug": "thermal-flask-food-jar",
     "name": "Insulated Food Jar (Thermos)",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Empty food jars are allowed anywhere; soups, sauces, or liquid foods inside in carry-on must follow the 3.4 oz rule (except declared infant/medical food).",
@@ -731,8 +596,8 @@
   {
     "slug": "sewing-scissors-embroidery",
     "name": "Embroidery & Craft Scissors",
-    "category": "Tools & Sharp Items",
-    "categorySlug": "tools-sharp-items",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Embroidery or craft scissors with blades under 4 inches from the pivot are allowed in carry-on; longer blades must go in checked bags.",
@@ -758,8 +623,8 @@
   {
     "slug": "binoculars-monocular",
     "name": "Pocket Monocular Telescope",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, pocket monoculars are allowed in both carry-on and checked bags (carry-on is safer for glass lenses).",

@@ -2,8 +2,8 @@
   {
     "slug": "shampoo-conditioner",
     "name": "Shampoo & Conditioner",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Shampoo and conditioner in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles can go in checked bags.",
@@ -29,8 +29,8 @@
   {
     "slug": "body-wash-soap",
     "name": "Body Wash & Bar Soap",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Bar soap is allowed anywhere; liquid or gel body wash in carry-on must be 3.4 oz (100 ml) or less.",
@@ -56,8 +56,8 @@
   {
     "slug": "hairspray-mousse",
     "name": "Hairspray & Hair Mousse",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Hairspray and styling mousse in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger cans can go in checked bags.",
@@ -83,8 +83,8 @@
   {
     "slug": "nail-polish-remover",
     "name": "Nail Polish & Nail Polish Remover",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Small nail polish bottles (3.4 oz or less) follow liquid rules; flammable removers like acetone face strict hazardous-materials limits.",
@@ -110,8 +110,8 @@
   {
     "slug": "insect-repellent-spray",
     "name": "Insect Repellent (Spray & Lotion)",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Insect repellent in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger containers can go in checked bags.",
@@ -216,64 +216,10 @@
     ]
   },
   {
-    "slug": "heating-pad",
-    "name": "Heating Pad (Electric & Chemical)",
-    "category": "Health & Medications",
-    "categorySlug": "health-medications",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, electric and disposable heat/heating pads are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits standard electric heating pads and disposable heat packs in carry-on and checked luggage. Follow standard battery rules if a cordless heating wrap uses a lithium battery.",
-    "packingTip": "Fold a fabric heating pad neatly and pack it in your carry-on or checked bag.",
-    "amazonKeyword": "portable heating pad travel",
-    "relatedSlugs": [
-      "travel-blanket",
-      "over-the-counter-medicine",
-      "prescription-medication"
-    ],
-    "faqs": [
-      {
-        "question": "Are heating pads allowed through TSA carry-on?",
-        "answer": "Yes, heating pads are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can I pack a heating pad in checked luggage?",
-        "answer": "Yes, heating pads are allowed in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "cpap-machine",
-    "name": "CPAP Machine",
-    "category": "Health & Medications",
-    "categorySlug": "health-medications",
-    "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, CPAP machines are allowed in carry-on bags (and typically do not count toward airline carry-on bag limits as medical devices).",
-    "tsaRuleDetail": "TSA allows CPAP machines through security checkpoints in carry-on baggage—most airlines do not count a medical CPAP bag toward your standard carry-on allowance when carried as medical equipment. If using a battery pack with lithium cells, lithium battery rules apply.",
-    "packingTip": "Keep your CPAP in its dedicated medical case and remove any distilled water before screening.",
-    "amazonKeyword": "cpap travel bag carrying case",
-    "relatedSlugs": [
-      "extension-cord",
-      "prescription-medication",
-      "earplugs"
-    ],
-    "faqs": [
-      {
-        "question": "Does a CPAP machine count as a carry-on bag?",
-        "answer": "Under US air travel rules, medical devices like CPAP machines generally do not count toward your carry-on bag limit when carried for medical use."
-      },
-      {
-        "question": "Can I pack a CPAP machine in checked luggage?",
-        "answer": "It is allowed in checked bags, though carry-on is strongly recommended to prevent damage or loss of essential therapy equipment."
-      }
-    ]
-  },
-  {
     "slug": "coffee-beans-ground",
     "name": "Coffee Beans & Ground Coffee",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, roasted coffee beans and ground coffee are allowed in both carry-on and checked bags (check customs rules on international flights).",
@@ -297,64 +243,10 @@
     ]
   },
   {
-    "slug": "tea-bags",
-    "name": "Tea Bags & Loose Leaf Tea",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, tea bags and loose-leaf tea are allowed in both carry-on and checked bags (check customs rules on international flights).",
-    "tsaRuleDetail": "TSA allows dry tea bags and loose-leaf tea in carry-on and checked luggage with no restrictions. On international arrivals, check destination customs rules regarding plant/herbal products.",
-    "packingTip": "Store loose tea or tea bags in a zip pouch or small tin so they stay dry and uncrushed.",
-    "amazonKeyword": "assorted tea bags travel tin",
-    "relatedSlugs": [
-      "coffee-beans-ground",
-      "coffee-mug-travel",
-      "reusable-water-bottle-empty"
-    ],
-    "faqs": [
-      {
-        "question": "Are tea bags allowed through TSA carry-on?",
-        "answer": "Yes, tea bags and loose tea are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can I pack tea in checked luggage?",
-        "answer": "Yes, tea is permitted in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "canned-food",
-    "name": "Canned Food",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Canned foods containing liquid, sauce, or gel in carry-on must be 3.4 oz (100 ml) or less; larger cans belong in checked bags.",
-    "tsaRuleDetail": "TSA treats canned food that contains liquid, broth, sauce, or gel (such as soup, canned fruit in syrup, or tuna in liquid) under the 3-1-1 liquid limit in carry-on luggage—cans over 3.4 oz (100 ml) are not permitted in carry-on and must go in checked baggage.",
-    "packingTip": "Pack cans larger than 3.4 oz in your checked luggage and wrap them in clothing to prevent dents.",
-    "amazonKeyword": "canned food travel protector pouch",
-    "relatedSlugs": [
-      "protein-bar-granola",
-      "chips-crackers",
-      "sandwiches-wraps"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a standard 14 oz can of soup in my carry-on?",
-        "answer": "No. Canned foods with liquid/sauce over 3.4 oz (100 ml) are not allowed in carry-on and must go in checked bags."
-      },
-      {
-        "question": "Can I pack canned food in checked luggage?",
-        "answer": "Yes, canned food is allowed in checked luggage."
-      }
-    ]
-  },
-  {
     "slug": "wine-alcohol-bottles",
     "name": "Wine & Alcohol Bottles",
-    "category": "Lighters, Liquids & Aerosols",
-    "categorySlug": "lighters-liquids-aerosols",
+    "category": "Toiletries & Grooming",
+    "categorySlug": "toiletries-grooming",
     "carryOnStatus": "NO",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Alcohol bottles over 3.4 oz are NOT allowed in carry-on; checked alcohol must comply with ABV limits (typically up to 5 liters within ABV caps) and airline rules.",
@@ -374,33 +266,6 @@
       {
         "question": "Is there an alcohol percentage limit for checked luggage?",
         "answer": "Yes. Beverages over 70% ABV are prohibited, 24% to 70% ABV are capped at 5 liters per person, and 24% ABV or less has no FAA volume cap."
-      }
-    ]
-  },
-  {
-    "slug": "corkscrew-bottle-opener",
-    "name": "Corkscrew & Bottle Opener",
-    "category": "Tools & Sharp Items",
-    "categorySlug": "tools-sharp-items",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Standard corkscrews (without a blade) and bottle openers are generally allowed in carry-on and checked bags—corkscrews with a built-in foil knife are prohibited in carry-on.",
-    "tsaRuleDetail": "TSA generally allows corkscrews without blades and standard bottle openers in carry-on and checked luggage. However, waiter-style corkscrews or wine openers with a fold-out knife blade are prohibited in carry-on and must go in checked baggage.",
-    "packingTip": "Choose a bladeless corkscrew or bottle opener for carry-on travel, or pack a waiter's knife in checked luggage.",
-    "amazonKeyword": "bladeless wine corkscrew bottle opener",
-    "relatedSlugs": [
-      "wine-alcohol-bottles",
-      "pocket-knife",
-      "scissors"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a corkscrew with a small knife blade in my carry-on?",
-        "answer": "No. Corkscrews with a blade are not allowed in carry-on baggage and must be packed in checked luggage."
-      },
-      {
-        "question": "Are simple bottle openers allowed in carry-on bags?",
-        "answer": "Yes, standard bottle openers without blades are allowed in carry-on and checked bags."
       }
     ]
   },
@@ -432,64 +297,10 @@
     ]
   },
   {
-    "slug": "luggage-scale",
-    "name": "Digital Luggage Scale",
-    "category": "Travel Comfort & Sleep",
-    "categorySlug": "travel-comfort-sleep",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, portable digital and hook luggage scales are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows handheld luggage scales in carry-on and checked luggage without restrictions.",
-    "packingTip": "Weigh your checked bag before leaving your hotel or home to avoid overweight baggage fees at check-in.",
-    "amazonKeyword": "digital luggage scale portable",
-    "relatedSlugs": [
-      "backpack",
-      "passport-documents",
-      "usb-hub-adapter"
-    ],
-    "faqs": [
-      {
-        "question": "Are luggage scales allowed through TSA carry-on?",
-        "answer": "Yes, digital and mechanical luggage scales are permitted in carry-on bags."
-      },
-      {
-        "question": "Can I pack a luggage scale in checked luggage?",
-        "answer": "Yes, it is allowed in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "packing-cubes",
-    "name": "Packing Cubes & Compression Bags",
-    "category": "Travel Comfort & Sleep",
-    "categorySlug": "travel-comfort-sleep",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, packing cubes and travel compression pouches are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows packing cubes, garment folders, and compression bags in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Group tops, bottoms, and undergarments into separate packing cubes so you can find items fast without unpacking everything.",
-    "amazonKeyword": "packing cubes set travel organizer",
-    "relatedSlugs": [
-      "backpack",
-      "cardigan-jacket",
-      "luggage-scale"
-    ],
-    "faqs": [
-      {
-        "question": "Can I use packing cubes in my carry-on bag?",
-        "answer": "Yes, packing cubes are allowed in carry-on and checked luggage."
-      },
-      {
-        "question": "Do packing cubes help prevent security delays?",
-        "answer": "They keep clothes organized if an officer inspects your bag, though electronics and liquids still follow normal screening rules."
-      }
-    ]
-  },
-  {
     "slug": "flashlight",
     "name": "Flashlight",
-    "category": "Tools & Sharp Items",
-    "categorySlug": "tools-sharp-items",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Standard flashlights are generally allowed in carry-on and checked bags, though very large/heavy tactical lights may face extra screening.",
@@ -567,37 +378,10 @@
     ]
   },
   {
-    "slug": "binoculars",
-    "name": "Binoculars",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, binoculars are allowed in both carry-on and checked bags, though carry-on is safer for optical alignment and lenses.",
-    "tsaRuleDetail": "TSA allows binoculars in carry-on and checked luggage with no restrictions. Because drops and impacts can knock prisms out of alignment, carry-on baggage is often preferred.",
-    "packingTip": "Keep lens caps on and store binoculars in a padded case inside your carry-on.",
-    "amazonKeyword": "compact binoculars travel case",
-    "relatedSlugs": [
-      "camera-lens",
-      "digital-camera",
-      "trekking-poles"
-    ],
-    "faqs": [
-      {
-        "question": "Can I take binoculars in my carry-on bag?",
-        "answer": "Yes, binoculars are permitted in carry-on luggage."
-      },
-      {
-        "question": "Can I pack binoculars in checked luggage?",
-        "answer": "Yes, though a padded case or carry-on is recommended to protect the optics."
-      }
-    ]
-  },
-  {
     "slug": "memory-cards-sd-usb",
     "name": "SD Memory Cards & USB Flash Drives",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, SD cards, microSD cards, and USB thumb drives are allowed in both carry-on and checked bags.",
@@ -623,8 +407,8 @@
   {
     "slug": "external-hard-drive-ssd",
     "name": "External Hard Drive & Portable SSD",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, external hard drives and portable SSDs are allowed in both carry-on and checked bags (carry-on is safer for data and shock protection).",
@@ -650,8 +434,8 @@
   {
     "slug": "gaming-console-handheld",
     "name": "Handheld Gaming Console (Switch / Steam Deck)",
-    "category": "Electronics & Cameras",
-    "categorySlug": "electronics-cameras",
+    "category": "Electronics",
+    "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Handheld gaming consoles are allowed in carry-on bags (and can be checked, though carry-on is much safer for lithium batteries and screens).",
@@ -702,37 +486,10 @@
     ]
   },
   {
-    "slug": "yoga-mat",
-    "name": "Yoga Mat",
-    "category": "Sports & Outdoor Gear",
-    "categorySlug": "sports-outdoor-gear",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, rolled or folded yoga mats are allowed in both carry-on and checked bags, subject to airline cabin size limits.",
-    "tsaRuleDetail": "TSA allows yoga mats in carry-on and checked luggage. Whether a rolled yoga mat fits inside or alongside your carry-on depends on your airline's cabin baggage size rules.",
-    "packingTip": "Use a thin travel yoga mat that folds flat inside your suitcase or backpack.",
-    "amazonKeyword": "travel yoga mat foldable thin",
-    "relatedSlugs": [
-      "backpack",
-      "water-bottle-insulated",
-      "cardigan-jacket"
-    ],
-    "faqs": [
-      {
-        "question": "Are yoga mats allowed through TSA carry-on?",
-        "answer": "Yes, yoga mats are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can I pack a yoga mat in checked luggage?",
-        "answer": "Yes, yoga mats are permitted in checked bags."
-      }
-    ]
-  },
-  {
     "slug": "water-bottle-insulated",
     "name": "Insulated Thermos & Flask (Empty)",
-    "category": "Food & Snacks",
-    "categorySlug": "food-snacks",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, empty insulated thermoses and flasks are allowed through carry-on and checked bags (any liquid inside must follow liquid rules).",
@@ -758,8 +515,8 @@
   {
     "slug": "binoculars-rangefinder",
     "name": "Golf & Hunting Rangefinder",
-    "category": "Sports & Outdoor Gear",
-    "categorySlug": "sports-outdoor-gear",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Laser rangefinders are allowed in carry-on bags and can be checked, though carry-on is safer for optics and any lithium batteries.",
@@ -785,8 +542,8 @@
   {
     "slug": "sewing-kit-needles",
     "name": "Sewing Kit & Sewing Needles",
-    "category": "Tools & Sharp Items",
-    "categorySlug": "tools-sharp-items",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, sewing needles, thread, and compact sewing kits are allowed in both carry-on and checked bags.",
