@@ -1,0 +1,812 @@
+[
+  {
+    "slug": "airpods-charging-case",
+    "name": "AirPods & Bluetooth Earbuds",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, AirPods and wireless earbuds are allowed in carry-on and on your person (keep the charging case in carry-on rather than checked bags).",
+    "tsaRuleDetail": "TSA allows AirPods and wireless earbuds through carry-on screening and in your pocket. Because the charging case contains a lithium-ion battery, keep it in your carry-on bag rather than checked luggage.",
+    "packingTip": "Clip a protective case with a carabiner to your backpack's inside pocket so your AirPods never slip out on the plane.",
+    "amazonKeyword": "airpods protective case travel carabiner",
+    "relatedSlugs": [
+      "wireless-earbuds",
+      "earbuds-headphones",
+      "smartphone"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need to take AirPods out of my bag at TSA?",
+        "answer": "No. Small electronics like AirPods can stay inside your carry-on bag during screening."
+      },
+      {
+        "question": "Can I put AirPods in checked luggage?",
+        "answer": "It is safest to keep AirPods and their lithium-battery charging case in your carry-on bag."
+      }
+    ]
+  },
+  {
+    "slug": "apple-watch-charger",
+    "name": "Smartwatch Charger & Charging Puck",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, Apple Watch chargers, magnetic pucks, and charging docks are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows smartwatch charging cables, magnetic pucks, and non-battery charging stands in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Use a 3-in-1 folding travel charger to charge your phone, watch, and earbuds from one outlet.",
+    "amazonKeyword": "3 in 1 foldable travel charger apple watch",
+    "relatedSlugs": [
+      "smartwatch",
+      "wireless-charger-stand",
+      "usb-hub-adapter"
+    ],
+    "faqs": [
+      {
+        "question": "Are smartwatch chargers allowed in carry-on bags?",
+        "answer": "Yes, watch chargers and cables are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "What if my watch charger has a built-in power bank?",
+        "answer": "Portable chargers with built-in lithium batteries must go in carry-on bags and are not allowed in checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "playstation-xbox-console",
+    "name": "PlayStation (PS5) & Xbox Gaming Console",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, full-size gaming consoles like PS5 and Xbox are allowed in carry-on and checked bags (carry-on is safer against rough handling).",
+    "tsaRuleDetail": "TSA allows home gaming consoles in carry-on and checked luggage. In standard security lanes, you may be asked to place large consoles in a separate bin for X-ray screening, similar to laptops.",
+    "packingTip": "Use a padded gaming console travel backpack in your carry-on and pack controllers and HDMI cables in separate pockets.",
+    "amazonKeyword": "ps5 xbox travel carrying case padded",
+    "relatedSlugs": [
+      "gaming-console",
+      "gaming-console-handheld",
+      "hdmi-cables"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a PS5 or Xbox in my carry-on bag?",
+        "answer": "Yes, full-size gaming consoles are allowed in carry-on luggage, provided the bag fits airline size limits."
+      },
+      {
+        "question": "Do I have to take my PS5 or Xbox out at TSA security?",
+        "answer": "In standard screening lanes, large electronics like gaming consoles usually need to be placed in a separate bin."
+      }
+    ]
+  },
+  {
+    "slug": "bluetooth-airplane-adapter",
+    "name": "Airplane Bluetooth Transmitter (AirFly)",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, Bluetooth audio transmitters for airplane seatback screens are allowed in carry-on bags (keep battery-powered adapters in carry-on).",
+    "tsaRuleDetail": "TSA allows Bluetooth audio transmitters in carry-on and checked luggage. Because they contain small rechargeable lithium batteries, keeping them in your carry-on is recommended.",
+    "packingTip": "Pair your AirPods or headphones with the transmitter at home before your flight so it connects instantly on board.",
+    "amazonKeyword": "airplane bluetooth transmitter airfly",
+    "relatedSlugs": [
+      "airpods-charging-case",
+      "headphones",
+      "wireless-earbuds"
+    ],
+    "faqs": [
+      {
+        "question": "Are Bluetooth airplane adapters allowed on flights?",
+        "answer": "Yes, Bluetooth audio transmitters are allowed through TSA and on board aircraft."
+      },
+      {
+        "question": "Can I pack a Bluetooth transmitter in checked luggage?",
+        "answer": "Carry-on is recommended since it contains a small rechargeable lithium battery."
+      }
+    ]
+  },
+  {
+    "slug": "surge-protector-cruise-flight",
+    "name": "Surge Protector Power Strip",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, standard surge protectors and power strips are allowed by TSA in carry-on and checked bags (note: cruise lines often ban surge protectors).",
+    "tsaRuleDetail": "TSA allows standard non-battery power strips and surge protectors in carry-on and checked luggage. If you are flying to board a cruise ship, note that most cruise lines prohibit surge-protected strips and only allow non-surge USB hubs.",
+    "packingTip": "If your trip includes a cruise, pack a compact non-surge USB charging hub instead of a surge protector.",
+    "amazonKeyword": "non surge travel power strip usb c",
+    "relatedSlugs": [
+      "power-strip",
+      "extension-cord",
+      "travel-adapter"
+    ],
+    "faqs": [
+      {
+        "question": "Does TSA allow surge protectors in carry-on bags?",
+        "answer": "Yes, TSA allows power strips and surge protectors in both carry-on and checked luggage."
+      },
+      {
+        "question": "Can I bring a surge protector on a cruise after my flight?",
+        "answer": "Most cruise lines ban surge protectors for fire safety—use a non-surge USB charger if cruising."
+      }
+    ]
+  },
+  {
+    "slug": "apple-airtag-battery-cr2032",
+    "name": "Coin Cell Batteries (CR2032 / Button Batteries)",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Spare lithium coin cell batteries (like CR2032) must travel in carry-on bags with terminals protected; installed coin batteries are allowed in checked bags.",
+    "tsaRuleDetail": "Under FAA rules, spare loose lithium metal batteries—including CR2032 coin cells—must be packed in carry-on baggage in their original blister packaging or taped to prevent short circuits. Devices with coin cells already installed (like AirTags or watches) are allowed in checked bags.",
+    "packingTip": "Keep spare CR2032 batteries sealed in their factory blister card inside your carry-on.",
+    "amazonKeyword": "cr2032 lithium coin battery pack",
+    "relatedSlugs": [
+      "airtag-tracker",
+      "battery-pack-aa-aaa",
+      "camera-battery"
+    ],
+    "faqs": [
+      {
+        "question": "Can I pack spare CR2032 coin batteries in checked luggage?",
+        "answer": "No. Spare loose lithium coin batteries must go in carry-on luggage in protective packaging."
+      },
+      {
+        "question": "Are AirTags with CR2032 batteries installed allowed in checked luggage?",
+        "answer": "Yes, devices with installed coin batteries are allowed in both checked and carry-on bags."
+      }
+    ]
+  },
+  {
+    "slug": "laptop-stand-folding",
+    "name": "Folding Laptop Stand",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, aluminum and plastic folding laptop stands are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows portable folding laptop stands and risers in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Choose a slim folding aluminum stand that slides flat into your laptop sleeve.",
+    "amazonKeyword": "foldable aluminum laptop stand travel",
+    "relatedSlugs": [
+      "laptop",
+      "laptop-cooling-pad",
+      "wireless-mouse-keyboard"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a metal laptop stand in my carry-on bag?",
+        "answer": "Yes, folding metal and plastic laptop stands are allowed in carry-on luggage."
+      },
+      {
+        "question": "Can a laptop stand go in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "camera-film-rolls-35mm",
+    "name": "35mm Camera Film & Polaroid Film",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, undeveloped camera film is allowed in carry-on—NEVER put undeveloped film in checked bags, and ask TSA for a hand inspection at CT X-ray lanes.",
+    "tsaRuleDetail": "TSA allows undeveloped 35mm, medium-format, and instant film in carry-on and checked bags, but checked-baggage X-ray machines and newer carry-on CT scanners can fog or ruin undeveloped film. Always pack film in carry-on and politely request a manual hand inspection.",
+    "packingTip": "Put all undeveloped film rolls out of their canisters into a clear zip bag so TSA officers can hand-inspect them quickly.",
+    "amazonKeyword": "35mm film travel case clear bag",
+    "relatedSlugs": [
+      "film-camera",
+      "digital-camera",
+      "camera-lens"
+    ],
+    "faqs": [
+      {
+        "question": "Will TSA X-ray machines ruin my 35mm or Polaroid film?",
+        "answer": "Checked-bag X-rays and modern carry-on CT scanners can damage undeveloped film. Always carry film on and request a hand check."
+      },
+      {
+        "question": "Will TSA hand-inspect camera film if I ask?",
+        "answer": "Yes. TSA officers honor hand-inspection requests for undeveloped camera film at the checkpoint."
+      }
+    ]
+  },
+  {
+    "slug": "measuring-tape-retractable",
+    "name": "Tape Measure (Retractable & Cloth)",
+    "category": "Tools & Sharp Items",
+    "categorySlug": "tools-sharp-items",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, retractable metal tape measures and soft sewing measuring tapes are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows standard cloth measuring tapes and compact retractable metal tape measures in carry-on and checked luggage.",
+    "packingTip": "A mini keychain tape measure is handy for checking bag dimensions or shopping abroad.",
+    "amazonKeyword": "mini retractable tape measure travel",
+    "relatedSlugs": [
+      "sewing-kit",
+      "screwdriver-tools",
+      "luggage-scale"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a metal tape measure in my carry-on bag?",
+        "answer": "Yes, standard retractable tape measures are allowed in carry-on luggage."
+      },
+      {
+        "question": "Can a tape measure go in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "zip-ties-cable-ties",
+    "name": "Zip Ties & Cable Ties",
+    "category": "Tools & Sharp Items",
+    "categorySlug": "tools-sharp-items",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, plastic zip ties and reusable velcro cable ties are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows plastic zip ties and cable organizers in carry-on and checked luggage without restriction.",
+    "packingTip": "Keep a few extra zip ties in your bag to secure zippers or broken straps in an emergency.",
+    "amazonKeyword": "reusable velcro cable ties travel",
+    "relatedSlugs": [
+      "duct-tape-packing-tape",
+      "padlock-tsa-lock",
+      "usb-hub-adapter"
+    ],
+    "faqs": [
+      {
+        "question": "Are plastic zip ties allowed in carry-on bags?",
+        "answer": "Yes, zip ties and cable ties are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Can I lock my checked luggage with zip ties?",
+        "answer": "Yes, though if TSA inspects your bag they will cut the zip tie—TSA-approved locks can be relocked."
+      }
+    ]
+  },
+  {
+    "slug": "super-glue-craft-glue",
+    "name": "Super Glue & Craft Glue",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Small tubes of non-flammable super glue or craft glue (3.4 oz or less) follow the 3-1-1 liquids rule in carry-on; flammable solvent glues are prohibited.",
+    "tsaRuleDetail": "TSA treats liquid glues and adhesives as liquids/gels in carry-on (3.4 oz / 100 ml or less in your quart liquids bag). Flammable solvent-based adhesives (such as rubber cement or flammable contact cement) are prohibited in both carry-on and checked luggage under FAA hazmat rules.",
+    "packingTip": "Pack a tiny 0.1 oz single-use super glue tube inside your liquids bag for emergency shoe or glasses repairs.",
+    "amazonKeyword": "mini super glue single use tubes",
+    "relatedSlugs": [
+      "duct-tape-packing-tape",
+      "sewing-kit",
+      "pen-pencil"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring super glue in my carry-on bag?",
+        "answer": "Yes, small non-flammable super glue tubes under 3.4 oz are allowed in carry-on inside your quart-sized liquids bag."
+      },
+      {
+        "question": "Is rubber cement allowed on a plane?",
+        "answer": "No. Flammable solvent glues like rubber cement are prohibited in both carry-on and checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "bicycle-bike-box",
+    "name": "Bicycle & Bike Tools",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "NO",
+    "checkedStatus": "YES",
+    "shortAnswer": "Bicycles must be checked in a bike box or travel case; bike tools over 7 inches and CO2 cartridges face carry-on restrictions.",
+    "tsaRuleDetail": "Bicycles cannot fit in carry-on and must be checked as sporting equipment according to airline rules (typically with handlebars turned, pedals removed, and tires partially deflated). Keep bike multi-tools over 7 inches in checked luggage, and check FAA limits on CO2 inflator cartridges.",
+    "packingTip": "Use a padded bike travel bag and verify your airline's bicycle baggage fee before flying.",
+    "amazonKeyword": "padded bike travel bag case",
+    "relatedSlugs": [
+      "bike-computer-gps",
+      "e-bike-battery",
+      "tools-screwdriver-wrench"
+    ],
+    "faqs": [
+      {
+        "question": "Can I check a bicycle on a plane?",
+        "answer": "Yes, non-electric bicycles are allowed as checked luggage in a bike box or case, subject to airline sporting-equipment policies."
+      },
+      {
+        "question": "Can I bring CO2 bike tire cartridges on a plane?",
+        "answer": "Small CO2 cartridges are strictly limited under FAA rules (typically up to 4 small cartridges with airline approval)—check before packing."
+      }
+    ]
+  },
+  {
+    "slug": "climbing-gear-carabiners",
+    "name": "Rock Climbing Gear (Harness, Chalk & Carabiners)",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Climbing harnesses, shoes, ropes, and carabiners are generally allowed in carry-on; ice axes, crampons, and heavy pitons must go in checked bags.",
+    "tsaRuleDetail": "TSA generally allows climbing harnesses, ropes, chalk bags (powders over 12 oz may get extra screening), and carabiners in carry-on luggage. Sharp or heavy mountaineering tools like ice axes, crampons, and hammers are prohibited in carry-on and must be checked.",
+    "packingTip": "Keep climbing chalk in a sealed zip bag to avoid mess and extra powder screening delays.",
+    "amazonKeyword": "climbing gear travel rope bag",
+    "relatedSlugs": [
+      "carabiner-hero-clip",
+      "trekking-poles",
+      "tent-sleeping-bag"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring climbing carabiners and a harness in my carry-on?",
+        "answer": "Yes, harnesses, ropes, and standard carabiners are generally allowed in carry-on bags."
+      },
+      {
+        "question": "Are crampons or ice axes allowed in carry-on?",
+        "answer": "No. Ice axes and crampons are prohibited in carry-on and must go in checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "bowling-ball-shoes",
+    "name": "Bowling Ball & Bowling Shoes",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, TSA allows bowling balls and shoes in carry-on and checked bags, though airlines may enforce carry-on weight limits.",
+    "tsaRuleDetail": "TSA permits bowling balls in carry-on and checked luggage. Because a bowling ball is heavy (10–16 lbs), check your airline's carry-on weight limit and place it securely under the seat rather than risking injury from an overhead bin.",
+    "packingTip": "Use a padded single-ball tote if carrying on, or a wheeled hard-shell roller bag if checking multiple balls.",
+    "amazonKeyword": "single bowling ball tote bag padded",
+    "relatedSlugs": [
+      "shoes-boots-sneakers",
+      "sports-ball-deflated",
+      "luggage-scale"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a bowling ball in my carry-on bag?",
+        "answer": "Yes, TSA allows bowling balls in carry-on bags, subject to your airline's weight and size limits."
+      },
+      {
+        "question": "Can bowling balls go in checked luggage?",
+        "answer": "Yes, bowling balls are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "fishing-lures-hooks",
+    "name": "Fishing Hooks & Lures",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Small flies and tiny hooks may be allowed in carry-on, but large or sharp fishing hooks and treble lures should be packed in checked bags.",
+    "tsaRuleDetail": "TSA states that expensive reels or fragile tackle like small flies may be carried on, while sharp or large fishing hooks that could pose a safety hazard should be packed in checked luggage. Final discretion rests with the TSA officer.",
+    "packingTip": "Pack all treble hooks, jig heads, and sharp lures inside a latching tackle tray in your checked bag.",
+    "amazonKeyword": "waterproof fishing tackle box tray travel",
+    "relatedSlugs": [
+      "fishing-rod",
+      "pocket-knife",
+      "multi-tool-pliers"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring fishing lures with hooks in my carry-on?",
+        "answer": "Small flies are often allowed, but sharp or large treble hooks can be confiscated—checked luggage is much safer."
+      },
+      {
+        "question": "Can fishing hooks go in checked luggage?",
+        "answer": "Yes, all fishing hooks and lures are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "yoga-blocks-strap",
+    "name": "Yoga Blocks & Stretching Strap",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, foam or cork yoga blocks and stretching straps are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows yoga blocks, straps, and lightweight exercise accessories in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Pack lightweight EVA foam blocks instead of heavy cork blocks to save weight.",
+    "amazonKeyword": "lightweight foam yoga block strap set",
+    "relatedSlugs": [
+      "yoga-mat",
+      "resistance-bands-jump-rope",
+      "stretching-strap-foam-roller"
+    ],
+    "faqs": [
+      {
+        "question": "Are yoga blocks allowed in carry-on bags?",
+        "answer": "Yes, foam and cork yoga blocks are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Can I bring a stretching strap on a plane?",
+        "answer": "Yes, yoga and stretching straps are allowed in carry-on and checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "dumbbells-weights-travel",
+    "name": "Dumbbells, Kettlebells & Ankle Weights",
+    "category": "Sports & Outdoor Gear",
+    "categorySlug": "sports-outdoor-gear",
+    "carryOnStatus": "NO",
+    "checkedStatus": "YES",
+    "shortAnswer": "Free weights like dumbbells and kettlebells are NOT allowed in carry-on (blunt-object risk) and must go in checked bags; resistance bands are better for carry-on.",
+    "tsaRuleDetail": "TSA prohibits heavy metal dumbbells and kettlebells in carry-on baggage because they can be used as blunt-force objects. They are permitted in checked luggage, subject to airline weight limits.",
+    "packingTip": "Pack lightweight resistance bands or water-fillable travel weights instead of solid metal dumbbells.",
+    "amazonKeyword": "travel resistance bands workout set",
+    "relatedSlugs": [
+      "resistance-bands-jump-rope",
+      "yoga-mat",
+      "luggage-scale"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring small dumbbells or ankle weights in my carry-on?",
+        "answer": "Metal dumbbells and kettlebells are prohibited in carry-on; soft sand-filled ankle weights may also face extra screening—checked luggage is safest."
+      },
+      {
+        "question": "Can dumbbells go in checked luggage?",
+        "answer": "Yes, free weights are allowed in checked bags, though watch out for airline 50 lb weight limits."
+      }
+    ]
+  },
+  {
+    "slug": "syringes-needles-medical",
+    "name": "Medical Syringes & Needles (Unused)",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, unused medical syringes and needles are allowed in carry-on when accompanied by injectable medication (declare them to the TSA officer).",
+    "tsaRuleDetail": "TSA allows unused syringes in carry-on baggage when accompanied by injectable medication (such as insulin or hormone therapy). Declare them to the TSA officer before screening; injectable medications should have a professional pharmaceutical label.",
+    "packingTip": "Pack syringes, alcohol swabs, and medication together in a dedicated medical travel case in your carry-on.",
+    "amazonKeyword": "insulin syringe travel cooler case",
+    "relatedSlugs": [
+      "insulin",
+      "prescription-medication",
+      "epipen"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring medical syringes in my carry-on bag?",
+        "answer": "Yes, unused syringes are allowed in carry-on when traveling with injectable medication. Declare them at screening."
+      },
+      {
+        "question": "Can syringes go in checked luggage?",
+        "answer": "Yes, packed in a hard-sided container to protect baggage handlers, though keeping essential medical supplies in carry-on is safer."
+      }
+    ]
+  },
+  {
+    "slug": "glucose-monitor-cgm-dexcom",
+    "name": "Continuous Glucose Monitor (CGM / Dexcom / Libre)",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, CGM sensors, transmitters, and readers are allowed on your body and in carry-on—you can request a pat-down instead of X-ray/body scanner if recommended by the manufacturer.",
+    "tsaRuleDetail": "TSA allows continuous glucose monitors (Dexcom, FreeStyle Libre, etc.) and spare sensors in carry-on luggage and worn on your body. Because some manufacturers advise against exposing sensors to body scanners or X-ray belts, you can inform the TSA officer and request a hand inspection and pat-down.",
+    "packingTip": "Keep all spare CGM sensors and receivers in your carry-on bag and let the TSA officer know before stepping into the scanner.",
+    "amazonKeyword": "cgm diabetes travel organizer case",
+    "relatedSlugs": [
+      "insulin",
+      "blood-sugar-glucometer",
+      "syringes-needles-medical"
+    ],
+    "faqs": [
+      {
+        "question": "Can I wear my Dexcom or FreeStyle Libre through TSA?",
+        "answer": "Yes. Inform the TSA officer before screening; you can request a pat-down instead of the body scanner if your manufacturer advises avoiding it."
+      },
+      {
+        "question": "Should spare CGM sensors go in carry-on or checked luggage?",
+        "answer": "Always pack spare CGM sensors in your carry-on bag and request a hand check if you want to avoid X-ray exposure."
+      }
+    ]
+  },
+  {
+    "slug": "nasal-spray-afrin-flonase",
+    "name": "Nasal Spray (Flonase / Afrin / Saline)",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, standard nasal sprays are well under 3.4 oz (100 ml) and allowed in carry-on (medically necessary sprays over 3.4 oz are also allowed when declared).",
+    "tsaRuleDetail": "Most OTC and prescription nasal spray bottles are 0.5 oz to 1.5 oz, easily fitting inside your carry-on quart-sized liquids bag. Larger medically necessary saline sprays over 3.4 oz are permitted in carry-on when declared to a TSA officer.",
+    "packingTip": "Keep saline nasal spray handy in your personal item to combat dry airplane cabin air.",
+    "amazonKeyword": "travel size saline nasal spray",
+    "relatedSlugs": [
+      "saline-nasal-rinse",
+      "allergy-medication",
+      "prescription-medication"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring nasal spray in my carry-on bag?",
+        "answer": "Yes, standard nasal sprays are under 3.4 oz and allowed in carry-on luggage."
+      },
+      {
+        "question": "Can I bring a large saline nasal spray bottle over 3.4 oz in carry-on?",
+        "answer": "Yes, if it is medically necessary and declared to the TSA officer before screening."
+      }
+    ]
+  },
+  {
+    "slug": "asthma-spacer-chamber",
+    "name": "Asthma Inhaler Spacer & Holding Chamber",
+    "category": "Health & Medications",
+    "categorySlug": "health-medications",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, asthma inhaler spacers and valved holding chambers are allowed in both carry-on and checked bags (keep them in carry-on with your inhaler).",
+    "tsaRuleDetail": "TSA allows asthma spacers, masks, and rescue inhalers in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Pack your spacer and inhaler together in a clean zip bag inside your personal item.",
+    "amazonKeyword": "asthma inhaler spacer travel case",
+    "relatedSlugs": [
+      "inhaler",
+      "nebulizer-portable",
+      "prescription-medication"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring an asthma spacer through TSA carry-on?",
+        "answer": "Yes, inhaler spacers and holding chambers are allowed in carry-on bags."
+      },
+      {
+        "question": "Should I pack my asthma spacer in carry-on or checked luggage?",
+        "answer": "Always keep your inhaler and spacer in your carry-on bag so you have immediate access during the flight."
+      }
+    ]
+  },
+  {
+    "slug": "essential-oils-aromatherapy",
+    "name": "Essential Oils & Roll-On Oils",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, essential oil bottles and roll-ons of 3.4 oz (100 ml) or less are allowed in carry-on inside your quart liquids bag, and in checked bags.",
+    "tsaRuleDetail": "TSA classifies essential oils as liquids under the 3-1-1 rule. Standard 10 ml to 30 ml dropper bottles and roll-ons are well under 3.4 oz and fit in your quart-sized liquids bag; larger bottles must go in checked luggage.",
+    "packingTip": "Tighten dropper caps firmly and store essential oil bottles upright in a padded pouch so they don't leak.",
+    "amazonKeyword": "essential oil travel carrying case",
+    "relatedSlugs": [
+      "perfume-rollerball-solid",
+      "vicks-vaporub",
+      "lotion"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring essential oils in my carry-on bag?",
+        "answer": "Yes, bottles of 3.4 oz (100 ml) or less are allowed in carry-on inside your quart-sized liquids bag."
+      },
+      {
+        "question": "Can essential oils go in checked luggage?",
+        "answer": "Yes, essential oils are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "cremation-ashes-urn",
+    "name": "Cremated Remains (Ashes & Urn)",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, cremated remains are allowed in carry-on, but the urn MUST be made of a scannable material (wood, plastic, cardboard)—TSA will not open an urn.",
+    "tsaRuleDetail": "TSA allows cremated remains in carry-on baggage, provided the container can be clearly X-rayed (such as plastic, wood, or cardboard). Metal, stone, or thick ceramic urns that produce an opaque X-ray image will NOT be permitted through carry-on screening because TSA officers will never open an urn out of respect. Check airline rules for checked bags.",
+    "packingTip": "Transport ashes in a temporary plastic or wood travel urn for the flight, and carry the cremation certificate.",
+    "amazonKeyword": "tsa approved temporary travel urn wood",
+    "relatedSlugs": [
+      "passport-holder-document-wallet",
+      "jewelry-watches",
+      "wedding-ring-box-gift"
+    ],
+    "faqs": [
+      {
+        "question": "What kind of urn is TSA-approved for flying?",
+        "answer": "Use a lightweight plastic, wood, or cardboard container that X-ray machines can see through; metal or stone urns may be denied in carry-on."
+      },
+      {
+        "question": "Will TSA open an urn of ashes?",
+        "answer": "No. TSA officers will not open a crematory container under any circumstances, even if requested."
+      }
+    ]
+  },
+  {
+    "slug": "flowers-bouquet-plants",
+    "name": "Fresh Flowers & Potted Plants",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "TSA allows fresh flowers and plants in carry-on and checked bags on domestic flights (drain water from stems; international and Hawaii flights have strict agricultural bans).",
+    "tsaRuleDetail": "TSA permits cut flowers and small plants in carry-on and checked luggage, provided they fit in the overhead bin or under the seat and have no excess liquid water over 3.4 oz. International arrivals and certain US states (like Hawaii and California) have strict agricultural quarantines on plants and soil.",
+    "packingTip": "Wrap cut flower stems in a damp paper towel inside a zip bag instead of carrying a vase with water.",
+    "amazonKeyword": "floral hydration wrap travel bouquet",
+    "relatedSlugs": [
+      "fresh-fruit-vegetables",
+      "wedding-dress-suit",
+      "wedding-ring-box-gift"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a bouquet of flowers through TSA carry-on?",
+        "answer": "Yes, cut flowers are allowed through TSA on domestic flights as long as there is no excess water over 3.4 oz."
+      },
+      {
+        "question": "Can I bring plants or flowers on an international flight?",
+        "answer": "Most countries prohibit or require permits for live plants, soil, and cut flowers at customs."
+      }
+    ]
+  },
+  {
+    "slug": "art-paint-acrylic-watercolor",
+    "name": "Acrylic, Watercolor & Oil Paints",
+    "category": "Documents, Books & Office",
+    "categorySlug": "documents-books-office",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Solid watercolor pans are allowed anywhere; liquid/tube acrylics in carry-on must be 3.4 oz or less, and flammable oil paint thinners/turpentine are prohibited.",
+    "tsaRuleDetail": "TSA allows dry watercolor pans and colored pencils in carry-on and checked bags. Liquid or tube acrylic and gouache paints in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag. Flammable oil paint solvents, turpentine, and mineral spirits are strictly prohibited in both carry-on and checked luggage.",
+    "packingTip": "Pack a solid half-pan watercolor travel set and water brushes for mess-free carry-on sketching.",
+    "amazonKeyword": "travel watercolor paint set pocket",
+    "relatedSlugs": [
+      "art-supplies-markers-sketchbook",
+      "pen-pencil",
+      "spray-paint-aerosol"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring tubes of acrylic or watercolor paint in my carry-on?",
+        "answer": "Yes, non-flammable paint tubes of 3.4 oz (100 ml) or less are allowed in carry-on inside your quart-sized liquids bag."
+      },
+      {
+        "question": "Are oil paint thinners or turpentine allowed in checked luggage?",
+        "answer": "No. Flammable paint thinners and solvents are prohibited in both carry-on and checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "crochet-hooks-yarn",
+    "name": "Crochet Hooks & Yarn",
+    "category": "Tools & Sharp Items",
+    "categorySlug": "tools-sharp-items",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, crochet hooks (plastic, wood, or metal) and yarn are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows crochet hooks and yarn in carry-on and checked luggage. Any yarn-cutting scissors packed in your carry-on project bag must have blades under 4 inches measured from the pivot point.",
+    "packingTip": "Pack a blunt plastic yarn needle and a mini folding scissor under 4 inches in your project pouch.",
+    "amazonKeyword": "crochet hook organizer case travel",
+    "relatedSlugs": [
+      "knitting-needles",
+      "sewing-scissors-embroidery",
+      "sewing-kit"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring metal crochet hooks in my carry-on bag?",
+        "answer": "Yes, TSA allows both metal and wooden/plastic crochet hooks in carry-on luggage."
+      },
+      {
+        "question": "Can I crochet on an airplane?",
+        "answer": "Yes, crocheting and knitting are popular and allowed in-flight activities."
+      }
+    ]
+  },
+  {
+    "slug": "passport-photo-documents-folder",
+    "name": "Travel Document Organizer & Folder",
+    "category": "Documents, Books & Office",
+    "categorySlug": "documents-books-office",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, document folders, printed itineraries, and visa paperwork are allowed in carry-on and checked bags (always keep important documents in carry-on).",
+    "tsaRuleDetail": "TSA allows paper documents, folders, and travel organizers in carry-on and checked luggage. Always keep passports, visas, and travel insurance papers in your carry-on.",
+    "packingTip": "Use a zippered waterproof document pouch to keep passports, boarding passes, and hotel confirmations together.",
+    "amazonKeyword": "family travel document organizer rfid",
+    "relatedSlugs": [
+      "passport-holder-document-wallet",
+      "books-magazines",
+      "pen-pencil"
+    ],
+    "faqs": [
+      {
+        "question": "Are travel document folders allowed in carry-on bags?",
+        "answer": "Yes, document organizers and folders are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Should I put printed travel documents in checked luggage?",
+        "answer": "Keep important travel documents, visas, and IDs in your carry-on bag so you have them at immigration."
+      }
+    ]
+  },
+  {
+    "slug": "portable-door-lock-hotel",
+    "name": "Portable Hotel Door Lock & Doorstop Alarm",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, portable hotel door locks and rubber doorstop alarms are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows compact metal or plastic portable door locks and doorstop alarms in carry-on and checked luggage without restriction.",
+    "packingTip": "Pack a lightweight portable door lock in your personal item for extra security in hotels or short-term rentals.",
+    "amazonKeyword": "portable hotel door lock travel security",
+    "relatedSlugs": [
+      "keychain-pepper-alarm-whistle",
+      "padlock-luggage",
+      "flashlight-headlamp"
+    ],
+    "faqs": [
+      {
+        "question": "Are portable hotel door locks allowed through TSA carry-on?",
+        "answer": "Yes, portable door locks and doorstop alarms are allowed in carry-on bags."
+      },
+      {
+        "question": "Can a portable door lock go in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "binoculars-night-vision",
+    "name": "Night Vision Goggles & Monocular",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, consumer night vision binoculars/monoculars are allowed in carry-on and checked bags on domestic flights (keep spare lithium batteries in carry-on; check export laws for international trips).",
+    "tsaRuleDetail": "TSA allows consumer night vision optics in carry-on and checked luggage. Keep spare lithium batteries in carry-on, and note that certain military-grade night vision devices are subject to US export control (ITAR) restrictions when traveling internationally.",
+    "packingTip": "Pack night vision optics in a padded hard case in your carry-on to protect the lenses and sensor.",
+    "amazonKeyword": "night vision monocular hard case travel",
+    "relatedSlugs": [
+      "binoculars",
+      "binoculars-monocular",
+      "camera-battery"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring night vision binoculars in my carry-on?",
+        "answer": "Yes, consumer night vision optics are allowed in carry-on bags on domestic flights."
+      },
+      {
+        "question": "Are there restrictions on taking night vision abroad?",
+        "answer": "Yes, certain advanced night vision devices fall under US export control regulations—verify before international travel."
+      }
+    ]
+  },
+  {
+    "slug": "luggage-wheels-replacement-kit",
+    "name": "Luggage Cover & Strap Protector",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, stretchy suitcase covers and bright luggage straps are allowed on both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows fabric luggage covers and straps on carry-on and checked suitcases. Note that if TSA needs to inspect a checked bag, officers may remove a strap or cover to open the zipper.",
+    "packingTip": "Choose a luggage cover with bottom Velcro and zipper access so it stays put on baggage carousels.",
+    "amazonKeyword": "washable suitcase protector cover luggage",
+    "relatedSlugs": [
+      "luggage-tags-straps",
+      "padlock-luggage",
+      "airtag-tracker"
+    ],
+    "faqs": [
+      {
+        "question": "Are suitcase covers allowed on checked luggage?",
+        "answer": "Yes, luggage covers and straps are allowed on checked and carry-on bags."
+      },
+      {
+        "question": "Will TSA cut off my luggage strap?",
+        "answer": "Use a buckle strap or TSA-approved locking strap so officers can unclip it without cutting if inspection is needed."
+      }
+    ]
+  }
+]

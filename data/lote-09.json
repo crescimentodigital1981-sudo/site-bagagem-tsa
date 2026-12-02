@@ -1,0 +1,812 @@
+[
+  {
+    "slug": "maple-syrup-agave",
+    "name": "Maple Syrup & Agave Nectar",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Maple syrup and agave in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles must go in checked bags.",
+    "tsaRuleDetail": "TSA classifies maple syrup, pancake syrup, and agave nectar as liquids under the 3-1-1 rule. Only mini bottles of 3.4 oz (100 ml) or less are allowed in carry-on; souvenir glass bottles over 3.4 oz must be packed in checked luggage.",
+    "packingTip": "Wrap glass maple syrup bottles in bubble wrap or padded bottle sleeves inside your checked suitcase.",
+    "amazonKeyword": "bottle protector sleeves checked luggage",
+    "relatedSlugs": [
+      "honey",
+      "jam-jelly-preserves",
+      "wine"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a bottle of Vermont or Canadian maple syrup in my carry-on?",
+        "answer": "Only if the bottle is 3.4 oz (100 ml) or less and fits in your quart-sized liquids bag; larger bottles must be checked."
+      },
+      {
+        "question": "Can maple syrup go in checked luggage?",
+        "answer": "Yes, full-size bottles of maple syrup are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "pizza-takeout-food",
+    "name": "Pizza & Leftover Takeout Food",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, solid pizza slices and dry takeout food are allowed through TSA carry-on (dipping sauces over 3.4 oz are not allowed in carry-on).",
+    "tsaRuleDetail": "TSA allows solid cooked foods—including pizza, burgers, burritos, and dry takeout—in carry-on and checked luggage. Any side cups of liquid sauce, salsa, or dressing over 3.4 oz must be left behind or checked.",
+    "packingTip": "Pack pizza slices in a flat zip bag or airtight container so the box doesn't take up overhead bin space.",
+    "amazonKeyword": "reusable silicone food storage bags travel",
+    "relatedSlugs": [
+      "sandwiches-wraps",
+      "snacks-solid-food",
+      "baked-goods-pie-cake"
+    ],
+    "faqs": [
+      {
+        "question": "Can I carry a whole pizza box through TSA security?",
+        "answer": "Yes, solid pizza is allowed through TSA, though airlines may count a large box toward your carry-on or personal item limit."
+      },
+      {
+        "question": "Are dipping sauces allowed with takeout food in carry-on?",
+        "answer": "Only if each sauce container is 3.4 oz (100 ml) or less and fits inside your quart-sized liquids bag."
+      }
+    ]
+  },
+  {
+    "slug": "seafood-lobster-frozen",
+    "name": "Fresh or Frozen Seafood & Lobster",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Fresh or frozen seafood is allowed in carry-on and checked bags if packed with frozen-solid ice packs (no loose wet ice; dry ice follows 5.5 lb FAA limits).",
+    "tsaRuleDetail": "TSA allows fresh or frozen meat and seafood in carry-on and checked luggage. If using gel ice packs in carry-on, they must be completely frozen solid at screening; loose melted ice is not allowed. Dry ice is limited to 5.5 lbs (2.5 kg) per passenger in a properly vented package with airline approval.",
+    "packingTip": "Use a leakproof insulated cooler bag and check your airline's live-seafood or dry-ice rules before flying.",
+    "amazonKeyword": "leakproof insulated travel cooler bag",
+    "relatedSlugs": [
+      "frozen-food-meat",
+      "ice-packs",
+      "cheese"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring frozen fish or shrimp in my carry-on bag?",
+        "answer": "Yes, as long as it is packed securely and any gel ice packs are frozen solid during TSA screening."
+      },
+      {
+        "question": "Can I use dry ice to pack seafood on a plane?",
+        "answer": "Yes, up to 5.5 lbs (2.5 kg) of dry ice is allowed per passenger in a vented container, subject to airline approval and labeling."
+      }
+    ]
+  },
+  {
+    "slug": "dry-ice-cooler",
+    "name": "Dry Ice (For Coolers & Perishables)",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Up to 5.5 lbs (2.5 kg) of dry ice is allowed in carry-on or checked bags with airline approval, provided the container is vented to release gas.",
+    "tsaRuleDetail": "Under FAA and TSA hazardous materials rules, passengers may carry up to 5.5 lbs (2.5 kg) of dry ice in carry-on or checked baggage to refrigerate perishables. The package must allow carbon dioxide gas to vent (never airtight), checked bags must be marked 'Dry Ice' with net weight, and airline approval is required.",
+    "packingTip": "Never seal dry ice in an airtight thermos or zip bag—it can burst. Always notify your airline at check-in.",
+    "amazonKeyword": "insulated shipping cooler box vented",
+    "relatedSlugs": [
+      "seafood-lobster-frozen",
+      "ice-packs",
+      "frozen-food-meat"
+    ],
+    "faqs": [
+      {
+        "question": "How much dry ice can I bring on a plane?",
+        "answer": "FAA rules allow up to 5.5 lbs (2.5 kg) of dry ice per passenger in carry-on or checked luggage with airline approval."
+      },
+      {
+        "question": "Does dry ice need special packaging for flights?",
+        "answer": "Yes. The container must be vented so carbon dioxide gas can escape, and checked packages must be labeled with the net weight of dry ice."
+      }
+    ]
+  },
+  {
+    "slug": "nutella-chocolate-spread",
+    "name": "Nutella & Chocolate Spread",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Nutella and spreadable chocolate in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; standard jars must go in checked bags.",
+    "tsaRuleDetail": "TSA treats Nutella, chocolate spreads, and nut butters as spreadable gels/creams under the 3-1-1 rule. Mini travel packs of 3.4 oz (100 ml) or less are allowed in carry-on, while full-size jars must be packed in checked luggage.",
+    "packingTip": "Pack mini single-serve Nutella cups for carry-on snacks, or cushion full jars in checked bags.",
+    "amazonKeyword": "nutella mini cups travel pack",
+    "relatedSlugs": [
+      "peanut-butter",
+      "chocolate",
+      "almond-oat-butter"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a jar of Nutella in my carry-on bag?",
+        "answer": "Only if the jar is 3.4 oz (100 ml) or less and fits inside your quart-sized liquids bag; standard jars must be checked."
+      },
+      {
+        "question": "Can Nutella go in checked luggage?",
+        "answer": "Yes, full-size jars of Nutella are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "coffee-pods-k-cups",
+    "name": "Coffee Pods & K-Cups (Nespresso / Keurig)",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, dry coffee pods, Keurig K-Cups, and Nespresso capsules are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows dry coffee pods and espresso capsules in carry-on and checked luggage with no liquid restrictions.",
+    "packingTip": "Pack coffee pods in a sturdy zip bag or travel case so the foil lids do not puncture.",
+    "amazonKeyword": "travel coffee pod holder case",
+    "relatedSlugs": [
+      "coffee-beans",
+      "tea-bags",
+      "coffee-mug-travel"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring K-Cups or Nespresso pods in my carry-on?",
+        "answer": "Yes, dry coffee pods and capsules are allowed in carry-on luggage."
+      },
+      {
+        "question": "Can coffee pods go in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "protein-shaker-bottle",
+    "name": "Protein Shaker Bottle (Empty)",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, empty protein shaker bottles and metal blender balls are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows empty shaker bottles and wire whisk balls in carry-on and checked luggage. You can carry dry protein powder separately and add water after passing security.",
+    "packingTip": "Store your dry protein powder packets inside the empty shaker bottle to save bag space.",
+    "amazonKeyword": "protein shaker bottle travel storage",
+    "relatedSlugs": [
+      "protein-powder",
+      "water-bottle",
+      "electrolyte-packets"
+    ],
+    "faqs": [
+      {
+        "question": "Are metal whisk balls inside shaker bottles allowed in carry-on?",
+        "answer": "Yes, shaker bottles and metal blender balls are allowed in carry-on luggage as long as the bottle is empty of liquid."
+      },
+      {
+        "question": "Can I bring a pre-mixed protein shake through TSA?",
+        "answer": "No. Pre-mixed liquid shakes over 3.4 oz (100 ml) are not allowed through carry-on screening."
+      }
+    ]
+  },
+  {
+    "slug": "portable-blender-usb",
+    "name": "Portable USB Blender (BlendJet)",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "NO",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Portable blenders with blades are NOT allowed in carry-on bags; pack the blade assembly in checked luggage (keep spare lithium batteries in carry-on).",
+    "tsaRuleDetail": "TSA prohibits blender blades in carry-on baggage. While a cordless blender with a built-in blade must go in checked luggage (powered off and protected from accidental activation), some travelers detach the blade base to check it and carry the battery base if detachable.",
+    "packingTip": "Check your portable blender powered off with the safety lock engaged, or leave it at home for carry-on-only trips.",
+    "amazonKeyword": "portable blender travel protective sleeve",
+    "relatedSlugs": [
+      "protein-shaker-bottle",
+      "protein-powder",
+      "power-bank"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a BlendJet or portable blender in my carry-on?",
+        "answer": "No. TSA prohibits blender blades in carry-on bags, so portable blenders must go in checked luggage."
+      },
+      {
+        "question": "Can a rechargeable portable blender go in checked luggage?",
+        "answer": "Yes, provided it is completely turned off, locked against accidental activation, and has no loose spare lithium batteries."
+      }
+    ]
+  },
+  {
+    "slug": "travel-utensils-cutlery",
+    "name": "Travel Utensils (Fork, Spoon & Butter Knife)",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Plastic or metal forks, spoons, and round-bladed butter knives are allowed in carry-on; sharp or serrated knives must go in checked bags.",
+    "tsaRuleDetail": "TSA allows forks, spoons, chopsticks, and round-bladed butter knives (non-serrated) in carry-on and checked luggage. Any sharp, pointed, or serrated dining/steak knives are prohibited in carry-on and must be checked.",
+    "packingTip": "Pack a compact bamboo or plastic travel utensil set without a serrated knife for carry-on meals.",
+    "amazonKeyword": "tsa approved travel utensil set case",
+    "relatedSlugs": [
+      "sandwiches-wraps",
+      "pocket-knife",
+      "reusable-water-bottle-empty"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a metal fork and spoon in my carry-on bag?",
+        "answer": "Yes, metal forks and spoons are allowed in carry-on luggage."
+      },
+      {
+        "question": "Are travel knives allowed in carry-on utensil sets?",
+        "answer": "Only non-serrated, round-bladed butter knives or plastic knives are allowed; serrated or sharp knives must go in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "reusable-straws-metal",
+    "name": "Reusable Straws (Metal & Silicone)",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, stainless steel, silicone, and collapsible reusable straws are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows reusable drinking straws (silicone, plastic, and metal) in carry-on and checked luggage without restriction.",
+    "packingTip": "Keep a collapsible straw and tiny cleaning brush inside a zippered pouch in your personal item.",
+    "amazonKeyword": "collapsible reusable travel straw case",
+    "relatedSlugs": [
+      "water-bottle",
+      "coffee-mug-travel",
+      "travel-utensils-cutlery"
+    ],
+    "faqs": [
+      {
+        "question": "Are metal reusable straws allowed through TSA carry-on?",
+        "answer": "Yes, stainless steel and silicone straws are allowed in carry-on bags."
+      },
+      {
+        "question": "Can reusable straws go in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "breast-pump-supplies",
+    "name": "Breast Pump & Pumping Supplies",
+    "category": "Baby & Kids Travel",
+    "categorySlug": "baby-kids-travel",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, breast pumps are allowed in carry-on bags (most airlines treat them as medical devices that don't count toward your carry-on limit).",
+    "tsaRuleDetail": "TSA allows manual and electric breast pumps, tubing, flanges, and cooler bags through carry-on screening. Most US airlines classify breast pumps as medical devices that do not count against your carry-on bag allowance, and expressed breast milk is exempt from the 3.4 oz liquid limit.",
+    "packingTip": "Keep your breast pump in its dedicated bag in your carry-on and inform the TSA officer if you are carrying expressed milk or gel ice packs.",
+    "amazonKeyword": "breast pump backpack travel cooler bag",
+    "relatedSlugs": [
+      "breast-milk",
+      "baby-formula",
+      "ice-packs"
+    ],
+    "faqs": [
+      {
+        "question": "Does a breast pump count as a carry-on bag?",
+        "answer": "Most airlines treat breast pumps as medical devices, meaning they do not count toward your standard carry-on allowance."
+      },
+      {
+        "question": "Can I bring a wearable battery breast pump in carry-on?",
+        "answer": "Yes, wearable rechargeable breast pumps are allowed in carry-on luggage."
+      }
+    ]
+  },
+  {
+    "slug": "diaper-bag-backpack",
+    "name": "Diaper Bag",
+    "category": "Baby & Kids Travel",
+    "categorySlug": "baby-kids-travel",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, diaper bags are allowed in carry-on (most airlines allow one diaper bag per child in addition to your carry-on allowance).",
+    "tsaRuleDetail": "TSA allows diaper bags through security screening. Any baby formula, breast milk, baby food, or liquid medication inside is exempt from the 3.4 oz limit in reasonable quantities when declared to an officer.",
+    "packingTip": "Organize formula, wipes, and spare clothes in clear pouches inside your diaper bag for fast checkpoint screening.",
+    "amazonKeyword": "travel diaper bag backpack organizer",
+    "relatedSlugs": [
+      "diapers-wipes",
+      "baby-formula",
+      "stroller"
+    ],
+    "faqs": [
+      {
+        "question": "Does a diaper bag count as a personal item on a flight?",
+        "answer": "Most airlines allow a diaper bag for a traveling infant in addition to your standard carry-on and personal item."
+      },
+      {
+        "question": "What should I take out of my diaper bag at TSA?",
+        "answer": "Declare any breast milk, formula, baby food pouches, or liquid medications over 3.4 oz before screening."
+      }
+    ]
+  },
+  {
+    "slug": "kids-scooter-folding",
+    "name": "Kids Kick Scooter (Non-Electric)",
+    "category": "Baby & Kids Travel",
+    "categorySlug": "baby-kids-travel",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Non-electric folding kick scooters are allowed in checked bags; carry-on depends on whether it fits airline cabin dimensions (electric scooters are prohibited).",
+    "tsaRuleDetail": "TSA allows non-electric folding kick scooters in checked luggage and in carry-on if they fit within airline overhead bin limits and pass screening. Electric scooters with large lithium batteries are prohibited on passenger aircraft.",
+    "packingTip": "Fold the scooter flat and pack it inside a checked duffel bag or suitcase to avoid gate-check surprises.",
+    "amazonKeyword": "folding kick scooter carry bag",
+    "relatedSlugs": [
+      "skateboard",
+      "stroller",
+      "e-bike-battery"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a folding kids scooter in my carry-on?",
+        "answer": "Only if it is non-electric, folds small enough for your airline's carry-on size limits, and clears checkpoint screening."
+      },
+      {
+        "question": "Are electric scooters allowed on airplanes?",
+        "answer": "No. Most electric scooters have lithium batteries over FAA limits and are prohibited in both carry-on and checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "duty-free-liquids-alcohol",
+    "name": "Duty-Free Alcohol & Perfume (Sealed STEB)",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Duty-free liquids over 3.4 oz are allowed in carry-on ONLY if sealed in an official tamper-evident bag (STEB) with receipt visible (within 48 hours for connecting flights).",
+    "tsaRuleDetail": "TSA allows duty-free liquids (such as alcohol or perfume) over 3.4 oz (100 ml) in carry-on baggage on connecting flights if they were purchased within the last 48 hours, remain sealed in a Security Tamper-Evident Bag (STEB) with the receipt inside, and pass bottle liquid screening. If a bottle cannot be screened (e.g., opaque/metallic bottles), it must go in checked luggage.",
+    "packingTip": "Do not open the sealed duty-free bag until you reach your final destination, especially if you have a connecting flight.",
+    "amazonKeyword": "padded wine bottle travel bag",
+    "relatedSlugs": [
+      "wine",
+      "alcohol",
+      "perfume"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring duty-free alcohol through TSA on a connecting flight?",
+        "answer": "Yes, if it is sealed in an official tamper-evident bag (STEB) with the receipt visible and purchased within 48 hours, provided it passes liquid screening."
+      },
+      {
+        "question": "What if my duty-free bottle is opaque or metallic?",
+        "answer": "Opaque, ceramic, or metallic bottles that cannot be screened by TSA liquid scanners must be placed in checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "olive-oil-cooking-oil",
+    "name": "Cooking Oil & Avocado Oil",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Cooking oils in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; full-size bottles must go in checked bags.",
+    "tsaRuleDetail": "TSA classifies all cooking oils (olive, avocado, coconut, truffle oil) as liquids under the 3-1-1 rule. Only containers of 3.4 oz (100 ml) or less are allowed in carry-on, while larger bottles are permitted in checked luggage.",
+    "packingTip": "Tape the cap shut and wrap glass oil bottles inside a leakproof padded sleeve in your checked bag.",
+    "amazonKeyword": "leakproof wine oil bottle travel sleeve",
+    "relatedSlugs": [
+      "olive-oil-vinegar",
+      "hot-sauce",
+      "maple-syrup-agave"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a bottle of olive oil or truffle oil in my carry-on?",
+        "answer": "Only if the bottle is 3.4 oz (100 ml) or less and fits in your quart-sized liquids bag; larger bottles must be checked."
+      },
+      {
+        "question": "Can cooking oil go in checked luggage?",
+        "answer": "Yes, full-size bottles of cooking oil are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "dip-salsa-guacamole",
+    "name": "Salsa, Dip & Queso",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Salsa, queso, and dips in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; full-size jars must go in checked bags.",
+    "tsaRuleDetail": "TSA treats salsa, queso, bean dip, and creamy dips as liquids/gels under the 3-1-1 rule in carry-on luggage. Containers over 3.4 oz (100 ml) must be packed in checked bags.",
+    "packingTip": "Pack glass salsa jars inside a sealed zip bag wrapped in clothes inside your checked suitcase.",
+    "amazonKeyword": "leakproof glass jar travel protector",
+    "relatedSlugs": [
+      "hummus-guacamole",
+      "tortilla-chips-salsa-kit",
+      "hot-sauce"
+    ],
+    "faqs": [
+      {
+        "question": "Does salsa count as a liquid for TSA?",
+        "answer": "Yes. Salsa and dips in carry-on must be 3.4 oz (100 ml) or less and fit in your quart-sized liquids bag."
+      },
+      {
+        "question": "Can I pack jars of salsa in checked luggage?",
+        "answer": "Yes, full-size jars of salsa are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "cake-cupcakes-frosting",
+    "name": "Cake, Cupcakes & Pies",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, cakes, cupcakes, and pies are allowed in carry-on and checked bags (check airline size rules for large boxes).",
+    "tsaRuleDetail": "TSA permits solid baked desserts such as cakes, cupcakes, and pies in carry-on and checked luggage. Extra-dense or creamy pies may undergo brief additional X-ray inspection at the checkpoint.",
+    "packingTip": "Carry delicate cakes or cupcakes flat in a sturdy box that fits under the seat in front of you.",
+    "amazonKeyword": "cupcake carrier travel container box",
+    "relatedSlugs": [
+      "baked-goods-pie-cake",
+      "cookies-pastries-baked",
+      "chocolate"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a birthday cake or cupcakes through TSA carry-on?",
+        "answer": "Yes, cakes, cupcakes, and pies are allowed through TSA carry-on screening."
+      },
+      {
+        "question": "Does frosting on cupcakes count as a liquid?",
+        "answer": "No, normal frosting on cakes or cupcakes is allowed; only separate jars/tubs of frosting over 3.4 oz are restricted."
+      }
+    ]
+  },
+  {
+    "slug": "eggs-fresh-hardboiled",
+    "name": "Fresh Eggs & Hard-Boiled Eggs",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, fresh eggs and hard-boiled eggs are allowed in carry-on and checked bags on domestic flights (international customs often prohibits eggs).",
+    "tsaRuleDetail": "TSA allows both fresh eggs in the shell and peeled or unpeeled hard-boiled eggs in carry-on and checked luggage. On international flights, agricultural customs rules frequently restrict or prohibit eggs.",
+    "packingTip": "Pack hard-boiled eggs in a sealed container with a frozen-solid ice pack to keep them fresh and odor-free.",
+    "amazonKeyword": "hard boiled egg travel container",
+    "relatedSlugs": [
+      "sandwiches-wraps",
+      "cheese",
+      "fresh-fruit"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring hard-boiled eggs in my carry-on bag?",
+        "answer": "Yes, hard-boiled eggs and fresh eggs are allowed through TSA carry-on on domestic flights."
+      },
+      {
+        "question": "Can I bring eggs on an international flight?",
+        "answer": "Most international arrival customs agencies prohibit or restrict fresh eggs—always check destination rules."
+      }
+    ]
+  },
+  {
+    "slug": "bread-bagels-muffins",
+    "name": "Bread, Bagels & Croissants",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, bread, bagels, croissants, and rolls are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA permits all solid baked breads, bagels, and pastries in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Keep cream cheese or jam spreads separate in 3.4 oz or smaller containers if carrying them on.",
+    "amazonKeyword": "reusable bread bag travel snack",
+    "relatedSlugs": [
+      "cookies-pastries-baked",
+      "sandwiches-wraps",
+      "tortillas-wraps-pita"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a dozen bagels in my carry-on bag?",
+        "answer": "Yes, bagels and bread are allowed in carry-on luggage with no quantity limit."
+      },
+      {
+        "question": "Can bread go in checked luggage?",
+        "answer": "Yes, bread and bagels are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "tortilla-chips-pretzels",
+    "name": "Pretzels & Tortilla Chips",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, pretzels, tortilla chips, and dry crunchy snacks are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows dry packaged snacks like pretzels, tortilla chips, and pita chips in carry-on and checked luggage.",
+    "packingTip": "Pack snack bags near the top of your carry-on so they don't get crushed under heavier items.",
+    "amazonKeyword": "pretzels snack packs travel variety",
+    "relatedSlugs": [
+      "chips-crackers-pretzels",
+      "nuts-trail-mix",
+      "dip-salsa-guacamole"
+    ],
+    "faqs": [
+      {
+        "question": "Are pretzels and tortilla chips allowed through TSA?",
+        "answer": "Yes, dry snacks like pretzels and tortilla chips are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Will sealed chip bags pop on an airplane?",
+        "answer": "They puff up due to lower cabin air pressure, but rarely pop unless squeezed tightly."
+      }
+    ]
+  },
+  {
+    "slug": "tea-kettle-immersion-heater",
+    "name": "Immersion Water Heater (Coil)",
+    "category": "Electronics & Cameras",
+    "categorySlug": "electronics-cameras",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, electric immersion water heaters are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows portable plug-in immersion water heaters in carry-on and checked luggage without restriction.",
+    "packingTip": "Make sure the metal coil is completely cool and dry before packing, and verify your destination's voltage.",
+    "amazonKeyword": "portable immersion water heater travel",
+    "relatedSlugs": [
+      "electric-kettle-travel",
+      "tea-bags",
+      "travel-adapter"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring an immersion water heater in my carry-on?",
+        "answer": "Yes, electric immersion heaters are allowed in carry-on luggage."
+      },
+      {
+        "question": "Can an immersion heater go in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "coffee-grinder-manual",
+    "name": "Manual Coffee Grinder & AeroPress",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, manual burr coffee grinders and travel coffee makers like AeroPress are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows manual coffee grinders, pour-over cones, and travel coffee presses in carry-on and checked luggage. Dense metal grinders may occasionally prompt a quick bag check.",
+    "packingTip": "Empty all loose coffee grounds before packing and tuck the hand crank inside the grinder body.",
+    "amazonKeyword": "manual travel coffee grinder compact",
+    "relatedSlugs": [
+      "coffee-beans",
+      "coffee-mug-travel",
+      "electric-kettle-travel"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a manual coffee grinder in my carry-on?",
+        "answer": "Yes, manual burr coffee grinders and travel coffee presses are allowed in carry-on bags."
+      },
+      {
+        "question": "Can a coffee grinder go in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "cork-wine-stopper",
+    "name": "Wine Stopper & Vacuum Sealer",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, silicone or metal wine stoppers and manual vacuum pumps are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows wine bottle stoppers and manual vacuum pumps in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Remember that opened bottles of wine over 3.4 oz cannot go in carry-on—only in checked luggage.",
+    "amazonKeyword": "silicone wine bottle stopper travel",
+    "relatedSlugs": [
+      "wine",
+      "corkscrew-bottle-opener",
+      "duty-free-liquids-alcohol"
+    ],
+    "faqs": [
+      {
+        "question": "Are wine stoppers allowed in carry-on luggage?",
+        "answer": "Yes, wine stoppers and vacuum pumps are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring an opened bottle of wine with a stopper in checked luggage?",
+        "answer": "TSA allows wine in checked bags, though opened bottles are prone to leaking—seal tightly in a leakproof sleeve."
+      }
+    ]
+  },
+  {
+    "slug": "baby-bottle-brush-soap",
+    "name": "Baby Bottle Brush & Travel Dish Soap",
+    "category": "Baby & Kids Travel",
+    "categorySlug": "baby-kids-travel",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Bottle brushes are allowed anywhere; liquid dish soap in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag.",
+    "tsaRuleDetail": "TSA permits bottle brushes and drying racks in carry-on and checked luggage. Liquid bottle wash or dish soap in carry-on must comply with the 3-1-1 rule (3.4 oz or less in your quart-sized bag).",
+    "packingTip": "Pack a compact travel bottle brush kit with a 2 oz bottle of unscented dish soap.",
+    "amazonKeyword": "travel baby bottle brush drying rack kit",
+    "relatedSlugs": [
+      "baby-formula",
+      "breast-pump-supplies",
+      "diaper-bag-backpack"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a baby bottle brush in my carry-on?",
+        "answer": "Yes, bottle brushes and travel drying racks are allowed in carry-on bags."
+      },
+      {
+        "question": "Does baby bottle dish soap count toward the 3.4 oz liquid limit?",
+        "answer": "Yes, liquid dish soap in carry-on must be 3.4 oz (100 ml) or less and fit in your quart-sized liquids bag."
+      }
+    ]
+  },
+  {
+    "slug": "pacifier-wipes-sanitizing",
+    "name": "Pacifier Wipes & Sterilizer Bags",
+    "category": "Baby & Kids Travel",
+    "categorySlug": "baby-kids-travel",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, pacifier wipes and microwave steam sterilizer bags are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows pre-moistened pacifier wipes (without pooled liquid) and dry steam sterilizer bags in carry-on and checked luggage.",
+    "packingTip": "Keep a pack of pacifier wipes in an outer pocket of your diaper bag for quick airport drops.",
+    "amazonKeyword": "pacifier wipes travel pack baby",
+    "relatedSlugs": [
+      "baby-pacifier-teether",
+      "baby-wipes",
+      "diaper-bag-backpack"
+    ],
+    "faqs": [
+      {
+        "question": "Do pacifier wipes count as liquids for TSA?",
+        "answer": "No, pre-moistened pacifier wipes do not count toward the 3.4 oz liquid bottle limit."
+      },
+      {
+        "question": "Can I pack microwave sterilizer bags in carry-on?",
+        "answer": "Yes, steam sterilizer bags are allowed in carry-on and checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "kids-headphones-volume-limited",
+    "name": "Kids Headphones (Wired & Wireless)",
+    "category": "Baby & Kids Travel",
+    "categorySlug": "baby-kids-travel",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, wired and wireless kids headphones are allowed in carry-on bags (keep battery-powered wireless models in carry-on).",
+    "tsaRuleDetail": "TSA allows children's headphones in carry-on and checked luggage. If the headphones use a rechargeable lithium battery, carry-on is recommended.",
+    "packingTip": "Bring a 3.5 mm audio cable or Bluetooth transmitter if your child wants to use the seatback entertainment screen.",
+    "amazonKeyword": "kids travel headphones volume limited foldable",
+    "relatedSlugs": [
+      "headphones",
+      "tablet-ipad",
+      "kids-coloring-book-crayons"
+    ],
+    "faqs": [
+      {
+        "question": "Can my child bring wireless headphones on a plane?",
+        "answer": "Yes, wireless and wired kids headphones are allowed in carry-on bags and on board flights."
+      },
+      {
+        "question": "Do airplane screens work with Bluetooth headphones?",
+        "answer": "Some newer planes support Bluetooth, but packing a wired backup cable or Bluetooth adapter ensures they work on any seat."
+      }
+    ]
+  },
+  {
+    "slug": "inflatable-toddler-airplane-bed",
+    "name": "Inflatable Toddler Airplane Bed & Seat Extender",
+    "category": "Baby & Kids Travel",
+    "categorySlug": "baby-kids-travel",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "TSA allows inflatable toddler seat extenders in carry-on and checked bags, but many airlines restrict or prohibit their use in flight—check airline policy first.",
+    "tsaRuleDetail": "TSA permits deflated inflatable travel footrests and toddler seat extenders through security checkpoints. However, individual airlines set their own cabin safety rules and several major carriers prohibit inflatable seat extenders during flights.",
+    "packingTip": "Always check your airline's official policy on inflatable seat extenders before packing one for a long-haul flight.",
+    "amazonKeyword": "toddler airplane seat extender travel",
+    "relatedSlugs": [
+      "travel-pillow-inflatable",
+      "car-seat-booster",
+      "stroller"
+    ],
+    "faqs": [
+      {
+        "question": "Does TSA allow inflatable airplane beds for toddlers?",
+        "answer": "Yes, TSA allows them in carry-on and checked bags, though your airline decides whether you can inflate and use them on board."
+      },
+      {
+        "question": "Can an inflatable seat extender go in checked luggage?",
+        "answer": "Yes, it is allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "dog-food-treats-dry",
+    "name": "Dog Food, Cat Food & Pet Treats",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Dry kibble and solid pet treats are allowed in carry-on and checked bags; wet canned or pouch pet food in carry-on must be 3.4 oz (100 ml) or less.",
+    "tsaRuleDetail": "TSA allows dry pet kibble and solid biscuits in carry-on and checked luggage. Wet canned or gravy pet food is treated as a liquid/gel under the 3-1-1 rule in carry-on (3.4 oz or less), while larger cans can go in checked bags. International flights have strict agricultural rules on pet food.",
+    "packingTip": "Portion dry kibble into zip bags for travel days and bring a collapsible silicone water bowl.",
+    "amazonKeyword": "collapsible dog travel bowl food bag",
+    "relatedSlugs": [
+      "pet-carrier",
+      "dog-leash-harness-waste-bags",
+      "canned-food"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring dry dog food in my carry-on bag?",
+        "answer": "Yes, dry kibble and solid pet treats are allowed in carry-on luggage."
+      },
+      {
+        "question": "Can I bring wet canned cat or dog food in my carry-on?",
+        "answer": "Only if each can or pouch is 3.4 oz (100 ml) or less and fits inside your quart-sized liquids bag."
+      }
+    ]
+  },
+  {
+    "slug": "collagen-creatine-powder",
+    "name": "Creatine & Collagen Peptides Powder",
+    "category": "Food & Snacks",
+    "categorySlug": "food-snacks",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, creatine and collagen powders are allowed in carry-on and checked bags (powders over 12 oz / 350 ml in carry-on may undergo extra screening).",
+    "tsaRuleDetail": "TSA allows supplement powders like creatine monohydrate and collagen peptides in carry-on and checked luggage. Powder containers larger than 12 oz (350 ml) in carry-on may need to be placed in a separate bin for additional screening.",
+    "packingTip": "Keep creatine or collagen in labeled original travel tubs or single-serve stick packs to speed up security checks.",
+    "amazonKeyword": "creatine travel packs single serve",
+    "relatedSlugs": [
+      "protein-powder",
+      "vitamins",
+      "electrolyte-packets"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring creatine powder in my carry-on bag?",
+        "answer": "Yes, creatine and collagen powders are allowed in carry-on bags, though amounts over 12 oz (350 ml) may get extra screening."
+      },
+      {
+        "question": "Should I keep creatine in its original container?",
+        "answer": "TSA does not strictly require it, but original labeled packaging or single-serve packets can reduce checkpoint delays."
+      }
+    ]
+  },
+  {
+    "slug": "energy-shot-5-hour",
+    "name": "Energy Shots (5-Hour Energy)",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, small 2 oz energy shots are allowed in carry-on inside your quart-sized liquids bag, and in checked bags.",
+    "tsaRuleDetail": "Because standard energy shots are about 1.93 fl oz (57 ml), they are under the 3.4 oz (100 ml) limit and allowed in carry-on luggage when placed inside your single quart-sized clear liquids bag.",
+    "packingTip": "Place energy shots inside your quart-sized liquids bag before reaching the X-ray belt.",
+    "amazonKeyword": "energy shots travel pack 2oz",
+    "relatedSlugs": [
+      "soda-energy-drinks",
+      "electrolyte-packets",
+      "coffee-beans"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring 5-Hour Energy shots in my carry-on?",
+        "answer": "Yes. Each bottle is under 3.4 oz (100 ml) and is allowed in carry-on inside your quart-sized liquids bag."
+      },
+      {
+        "question": "Can I pack energy shots in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  }
+]

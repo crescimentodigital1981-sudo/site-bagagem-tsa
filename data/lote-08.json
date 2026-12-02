@@ -1,0 +1,812 @@
+[
+  {
+    "slug": "foundation-liquid-makeup",
+    "name": "Liquid Foundation & Concealer (Makeup)",
+    "category": "Personal Care & Grooming",
+    "categorySlug": "personal-care-grooming",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Liquid or cream foundation and concealer in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; powder foundation has no liquid limit.",
+    "tsaRuleDetail": "TSA classifies liquid, cream, and serum foundations and concealers as liquids/gels under the 3-1-1 rule. Each bottle or tube in carry-on must be 3.4 oz (100 ml) or less and fit inside your single quart-sized clear bag, while larger sizes are allowed in checked luggage.",
+    "packingTip": "Most standard foundation bottles are 1 oz (30 ml), so they fit easily in your liquids bag—wrap glass bottles in a soft pouch.",
+    "amazonKeyword": "travel makeup bag leakproof tsa",
+    "relatedSlugs": [
+      "mascara",
+      "lip-balm",
+      "makeup-remover"
+    ],
+    "faqs": [
+      {
+        "question": "Does liquid foundation count as a liquid for TSA?",
+        "answer": "Yes. Liquid and cream foundation in carry-on must be 3.4 oz (100 ml) or less and fit in your quart-sized liquids bag."
+      },
+      {
+        "question": "Does powder foundation count toward the 3-1-1 liquid limit?",
+        "answer": "No. Pressed or loose powder makeup is not a liquid and does not need to go in your liquids bag."
+      }
+    ]
+  },
+  {
+    "slug": "setting-spray-makeup",
+    "name": "Makeup Setting Spray & Facial Mist",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Makeup setting spray in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles must go in checked bags.",
+    "tsaRuleDetail": "TSA applies the 3-1-1 liquids rule to liquid and aerosol setting sprays in carry-on baggage. Bottles over 3.4 oz (100 ml) are prohibited in carry-on and must be packed in checked luggage.",
+    "packingTip": "Buy a travel-size 1 oz setting spray or decant into a small mist bottle for carry-on trips.",
+    "amazonKeyword": "travel size makeup setting spray",
+    "relatedSlugs": [
+      "foundation-liquid-makeup",
+      "mascara",
+      "facial-toner-mist"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a 4 oz bottle of makeup setting spray in my carry-on?",
+        "answer": "No. Containers over 3.4 oz (100 ml) are not allowed in carry-on, even if partially empty."
+      },
+      {
+        "question": "Can setting spray go in checked luggage?",
+        "answer": "Yes, full-size bottles of setting spray are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "micellar-water",
+    "name": "Micellar Water (Makeup Remover)",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Micellar water in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles belong in checked bags.",
+    "tsaRuleDetail": "TSA treats micellar water as a liquid under the 3-1-1 rule. Carry-on bottles must be 3.4 oz (100 ml) or less and fit inside your quart-sized clear bag, while full-size bottles can go in checked luggage.",
+    "packingTip": "Use micellar cleansing wipes or a travel-size 3.3 oz bottle to save space in your carry-on.",
+    "amazonKeyword": "travel size micellar water bottle",
+    "relatedSlugs": [
+      "makeup-remover",
+      "face-wash-cleanser",
+      "cotton-pads"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a full-size bottle of micellar water in carry-on?",
+        "answer": "No. Bottles larger than 3.4 oz (100 ml) must be packed in checked luggage."
+      },
+      {
+        "question": "Are micellar water wipes allowed in carry-on without the 3.4 oz limit?",
+        "answer": "Yes, pre-moistened makeup wipes without pooled liquid are allowed in carry-on outside your liquids bag."
+      }
+    ]
+  },
+  {
+    "slug": "vaseline-petroleum-jelly",
+    "name": "Vaseline & Petroleum Jelly",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Vaseline and petroleum jelly in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger jars belong in checked bags.",
+    "tsaRuleDetail": "TSA classifies petroleum jelly as a gel/cream/paste subject to the 3-1-1 liquids rule in carry-on baggage. Mini jars and squeeze tubes of 3.4 oz (100 ml) or less are allowed in carry-on, while standard large tubs must be checked.",
+    "packingTip": "Pack a mini 0.25 oz lip therapy tin or travel tube instead of a full-size tub.",
+    "amazonKeyword": "vaseline travel size mini jar",
+    "relatedSlugs": [
+      "lip-balm",
+      "lotion",
+      "hand-cream-cuticle-oil"
+    ],
+    "faqs": [
+      {
+        "question": "Does Vaseline count as a liquid for TSA?",
+        "answer": "Yes. Petroleum jelly is treated as a gel/cream and must be 3.4 oz (100 ml) or less in carry-on bags."
+      },
+      {
+        "question": "Can I pack a large tub of Vaseline in checked luggage?",
+        "answer": "Yes, larger jars of petroleum jelly are permitted in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "waterpik-water-flosser",
+    "name": "Waterpik & Cordless Water Flosser",
+    "category": "Personal Care & Grooming",
+    "categorySlug": "personal-care-grooming",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Water flossers are allowed in carry-on and checked bags—empty the water tank before screening and keep spare lithium batteries in carry-on.",
+    "tsaRuleDetail": "TSA permits electric and cordless water flossers in carry-on and checked luggage. Make sure the water reservoir is completely empty before carry-on screening, and keep devices with rechargeable lithium batteries powered off or in carry-on.",
+    "packingTip": "Drain and air-dry the reservoir before packing and store the tips in a clean plastic bag.",
+    "amazonKeyword": "cordless travel water flosser case",
+    "relatedSlugs": [
+      "electric-toothbrush",
+      "toothpaste",
+      "floss-picks"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a Waterpik in my carry-on bag?",
+        "answer": "Yes, water flossers are allowed in carry-on bags as long as the water tank is empty."
+      },
+      {
+        "question": "Can I pack a cordless water flosser in checked luggage?",
+        "answer": "Yes, ensure it is switched off and protected from accidental activation, and keep any spare loose lithium batteries in carry-on."
+      }
+    ]
+  },
+  {
+    "slug": "hair-wax-clay-paste",
+    "name": "Hair Wax, Clay & Styling Paste",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Hair wax, clay, and styling paste in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger jars can go in checked bags.",
+    "tsaRuleDetail": "TSA treats hair clays, pastes, pomades, and soft waxes as gels/creams under the 3-1-1 rule. Jars of 3.4 oz (100 ml) or less are allowed in carry-on inside your quart-sized liquids bag, while larger containers belong in checked luggage.",
+    "packingTip": "Check the net weight on the jar—most standard styling paste jars are 2 oz to 3.4 oz and fit in carry-on.",
+    "amazonKeyword": "travel size hair styling clay paste",
+    "relatedSlugs": [
+      "hair-gel-pomade",
+      "hairspray-mousse",
+      "hair-brush-comb"
+    ],
+    "faqs": [
+      {
+        "question": "Does hair clay or paste count as a liquid in carry-on?",
+        "answer": "Yes. TSA treats styling pastes, clays, and waxes as gels/creams subject to the 3.4 oz (100 ml) limit."
+      },
+      {
+        "question": "Can I pack large hair styling jars in checked bags?",
+        "answer": "Yes, larger jars are allowed in checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "eyebrow-razor-trimmer",
+    "name": "Eyebrow Razor & Nose Hair Trimmer",
+    "category": "Personal Care & Grooming",
+    "categorySlug": "personal-care-grooming",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Electric nose/eyebrow trimmers are allowed anywhere; small plastic-guarded eyebrow razors are generally allowed in carry-on, though exposed blades must be checked.",
+    "tsaRuleDetail": "TSA allows electric grooming trimmers in carry-on and checked luggage. Small disposable eyebrow shapers with safety guards are generally permitted, but officers have final discretion if a blade appears exposed or easily removable—checked luggage is safest for sharp blades.",
+    "packingTip": "Keep protective caps on eyebrow razors and pack extra blades in checked luggage if checking a bag.",
+    "amazonKeyword": "electric nose eyebrow trimmer travel",
+    "relatedSlugs": [
+      "tweezers",
+      "electric-razor",
+      "facial-razor-dermaplaning"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a battery nose hair trimmer in my carry-on?",
+        "answer": "Yes, electric nose and eyebrow trimmers are allowed in carry-on bags."
+      },
+      {
+        "question": "Are folding eyebrow razors allowed through TSA?",
+        "answer": "Small guarded eyebrow razors are often permitted, but final screening discretion rests with the TSA officer; checked bags are guaranteed."
+      }
+    ]
+  },
+  {
+    "slug": "hair-rollers-curlers",
+    "name": "Hair Rollers & Heatless Curlers",
+    "category": "Personal Care & Grooming",
+    "categorySlug": "personal-care-grooming",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, foam, velcro, silk heatless curlers, and plug-in hot rollers are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA permits standard hair rollers, heatless curling ribbons, and corded electric hot rollers in carry-on and checked luggage without restriction.",
+    "packingTip": "Pack heatless silk curlers or velcro rollers in a mesh pouch so they do not snag sweaters or delicate fabrics.",
+    "amazonKeyword": "heatless hair curler travel set",
+    "relatedSlugs": [
+      "curling-iron",
+      "hair-dryer",
+      "hair-ties-clips-headbands"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring hot hair rollers in my carry-on bag?",
+        "answer": "Yes, corded hot rollers and standard hair rollers are allowed in carry-on luggage."
+      },
+      {
+        "question": "Can hair rollers go in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "cologne-sample-vials",
+    "name": "Perfume & Cologne Sample Vials",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, perfume and cologne sample vials are allowed in carry-on inside your quart-sized liquids bag, and in checked bags.",
+    "tsaRuleDetail": "Because sample vials contain liquid fragrance (typically 1.5 ml to 5 ml), they are well under the 3.4 oz (100 ml) cap and must be placed inside your single quart-sized clear liquids bag when carried on.",
+    "packingTip": "Keep tiny glass sample vials inside a small padded pouch inside your liquids bag so they do not crack.",
+    "amazonKeyword": "perfume sample vial travel case",
+    "relatedSlugs": [
+      "perfume",
+      "perfume-rollerball-solid",
+      "body-spray-mist"
+    ],
+    "faqs": [
+      {
+        "question": "Do tiny perfume sample vials need to go in my TSA liquids bag?",
+        "answer": "Yes. Even very small liquid vials should be placed inside your quart-sized clear liquids bag for carry-on screening."
+      },
+      {
+        "question": "Can I pack perfume samples in checked luggage?",
+        "answer": "Yes, sample vials are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "eyeliner-pencil-liquid",
+    "name": "Eyeliner (Pencil & Liquid)",
+    "category": "Personal Care & Grooming",
+    "categorySlug": "personal-care-grooming",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Solid eyeliner pencils are allowed anywhere; liquid or gel eyeliner in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag.",
+    "tsaRuleDetail": "TSA allows solid wooden or retractable eyeliner pencils in carry-on and checked bags without liquid restrictions. Liquid and gel eyeliners are subject to the 3-1-1 liquids rule in carry-on luggage.",
+    "packingTip": "Keep liquid eyeliner pens inside your quart-sized liquids bag and cap pencil liners tightly.",
+    "amazonKeyword": "waterproof eyeliner travel makeup pouch",
+    "relatedSlugs": [
+      "mascara",
+      "foundation-liquid-makeup",
+      "eyelash-curler"
+    ],
+    "faqs": [
+      {
+        "question": "Does liquid eyeliner count as a liquid for TSA?",
+        "answer": "Yes. Liquid and gel eyeliners should go inside your quart-sized liquids bag in carry-on."
+      },
+      {
+        "question": "Do eyeliner pencils count toward the 3-1-1 liquid limit?",
+        "answer": "No, solid eyeliner pencils do not count as liquids."
+      }
+    ]
+  },
+  {
+    "slug": "menstrual-cup-tampons",
+    "name": "Menstrual Cup, Tampons & Panty Liners",
+    "category": "Personal Care & Grooming",
+    "categorySlug": "personal-care-grooming",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, tampons, pads, panty liners, and silicone menstrual cups are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows all standard feminine hygiene products—including tampons, pads, period underwear, and reusable menstrual cups—in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Keep a discreet zippered pouch in your personal item with extra supplies for travel days.",
+    "amazonKeyword": "menstrual cup travel storage case",
+    "relatedSlugs": [
+      "feminine-care-pads",
+      "wet-wipes",
+      "pain-relievers-ibuprofen"
+    ],
+    "faqs": [
+      {
+        "question": "Are tampons and menstrual cups allowed in carry-on bags?",
+        "answer": "Yes, all feminine care items are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Can I bring menstrual cup wash in my carry-on?",
+        "answer": "Liquid washes must follow the 3.4 oz (100 ml) liquids rule in carry-on bags."
+      }
+    ]
+  },
+  {
+    "slug": "belt-leather-metal-buckle",
+    "name": "Belts (Leather & Metal Buckle)",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, belts are allowed in carry-on, checked bags, or worn through security (standard screening lanes usually ask you to remove metal belts).",
+    "tsaRuleDetail": "TSA permits standard belts in carry-on, checked luggage, and worn on your person. In standard security lanes, officers typically ask passengers to remove belts with metal buckles before walking through the scanner (TSA PreCheck lanes often allow keeping lightweight belts on unless they alarm).",
+    "packingTip": "Wear a travel-friendly nylon or plastic-buckle belt if you want to breeze through security without unbuckling.",
+    "amazonKeyword": "tsa friendly non metal travel belt",
+    "relatedSlugs": [
+      "cardigan-jacket",
+      "jewelry-watches",
+      "packing-cubes"
+    ],
+    "faqs": [
+      {
+        "question": "Do I have to take off my belt at TSA security?",
+        "answer": "In standard lanes, yes—you usually remove belts before screening. Non-metal travel belts can help avoid alarms."
+      },
+      {
+        "question": "Can I pack belts in carry-on or checked bags?",
+        "answer": "Yes, belts are allowed in both carry-on and checked luggage."
+      }
+    ]
+  },
+  {
+    "slug": "shoes-boots-sneakers",
+    "name": "Shoes, Boots & Sneakers",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, shoes, sneakers, sandals, and boots are allowed in carry-on and checked bags (wear your heaviest pair on the plane to save luggage space).",
+    "tsaRuleDetail": "TSA allows all standard footwear in carry-on and checked luggage. Footwear with metal shanks or steel toes is allowed, though you may need to remove shoes for X-ray screening in standard checkpoint lanes.",
+    "packingTip": "Stuff socks or chargers inside packed shoes and place each pair in a shoe bag to keep clothes clean.",
+    "amazonKeyword": "waterproof travel shoe bags set",
+    "relatedSlugs": [
+      "shoe-bags-travel",
+      "compression-socks",
+      "packing-cubes"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring steel-toe boots through TSA carry-on?",
+        "answer": "Yes, steel-toe boots are allowed in carry-on and checked luggage, though they must go through X-ray screening."
+      },
+      {
+        "question": "How many pairs of shoes can I pack in my carry-on?",
+        "answer": "TSA has no limit on the number of shoes; only your airline's carry-on size and weight rules apply."
+      }
+    ]
+  },
+  {
+    "slug": "hat-baseball-cap-beanie",
+    "name": "Hats, Baseball Caps & Beanies",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, baseball caps, sun hats, fedoras, and beanies are allowed in carry-on, checked bags, or worn on the plane.",
+    "tsaRuleDetail": "TSA allows hats and headwear in carry-on and checked luggage. You may be asked to remove bulky hats briefly at the checkpoint scanner, while religious headwear can stay on subject to standard screening protocols.",
+    "packingTip": "Use a hat clip on your backpack for structured sun hats or pack soft caps stuffed with socks so they hold their shape.",
+    "amazonKeyword": "magnetic travel hat clip for bag",
+    "relatedSlugs": [
+      "sunglasses-case",
+      "cardigan-jacket",
+      "backpack"
+    ],
+    "faqs": [
+      {
+        "question": "Can I wear a hat through TSA security?",
+        "answer": "You may be asked to place baseball caps or bulky hats in a bin for X-ray screening, though they are fully allowed."
+      },
+      {
+        "question": "Does a hat count as a personal item on a plane?",
+        "answer": "Wearing a hat on your head does not count as a carry-on or personal item."
+      }
+    ]
+  },
+  {
+    "slug": "towel-microfiber-beach",
+    "name": "Microfiber Travel Towel & Beach Towel",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, microfiber travel towels and beach towels are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows bath towels, beach towels, and quick-dry microfiber towels in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Choose a quick-dry microfiber towel that folds into a compact mesh pouch for hostels, gyms, or beaches.",
+    "amazonKeyword": "quick dry microfiber travel towel",
+    "relatedSlugs": [
+      "beach-blanket-sand-free",
+      "swimsuit-wet-bag",
+      "packing-cubes"
+    ],
+    "faqs": [
+      {
+        "question": "Can I pack a beach towel in my carry-on bag?",
+        "answer": "Yes, towels of any type are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Are damp towels allowed through TSA?",
+        "answer": "Yes, though packing a damp towel in a waterproof wet bag keeps the rest of your clothes dry."
+      }
+    ]
+  },
+  {
+    "slug": "laundry-pods-detergent",
+    "name": "Laundry Detergent Pods & Liquid Detergent",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Liquid detergent and liquid laundry pods in carry-on must follow the 3-1-1 liquids rule (3.4 oz or less); dry detergent sheets have no liquid limit.",
+    "tsaRuleDetail": "TSA treats liquid laundry detergent and liquid-filled detergent pods as liquids/gels in carry-on baggage—they must fit inside your quart-sized clear liquids bag (and liquid bottles must be 3.4 oz or less). Dry laundry detergent sheets or powder packets do not count as liquids.",
+    "packingTip": "Switch to dry laundry detergent sheets for carry-on trips so they never burst or take up liquid bag space.",
+    "amazonKeyword": "travel laundry detergent sheets pack",
+    "relatedSlugs": [
+      "laundry-detergent-sheets",
+      "stain-remover-pen",
+      "laundry-bag-hamper"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring Tide Pods in my carry-on bag?",
+        "answer": "Liquid detergent pods are treated as liquids/gels and should be placed in your quart-sized liquids bag; dry sheets are much easier."
+      },
+      {
+        "question": "Can I pack laundry pods in checked luggage?",
+        "answer": "Yes, laundry pods and liquid detergent are allowed in checked bags—seal them in a rigid container so they don't burst."
+      }
+    ]
+  },
+  {
+    "slug": "wrinkle-releaser-spray",
+    "name": "Wrinkle Releaser Spray (Downy)",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Wrinkle releaser spray in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles go in checked bags.",
+    "tsaRuleDetail": "TSA classifies fabric wrinkle releaser sprays as liquids under the 3-1-1 rule. Travel-size 3 oz spray bottles are allowed in carry-on inside your quart-sized bag, while full-size bottles must be checked.",
+    "packingTip": "Grab a 3 oz travel bottle of wrinkle releaser to refresh shirts and dresses without packing an iron.",
+    "amazonKeyword": "travel size wrinkle releaser spray 3oz",
+    "relatedSlugs": [
+      "clothes-steamer",
+      "packing-cubes",
+      "wedding-dress-suit"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring travel-size wrinkle releaser in my carry-on?",
+        "answer": "Yes, as long as the bottle is 3.4 oz (100 ml) or less and fits in your quart-sized liquids bag."
+      },
+      {
+        "question": "Can full-size wrinkle releaser go in checked luggage?",
+        "answer": "Yes, full-size bottles are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "keychain-pepper-alarm-whistle",
+    "name": "Personal Safety Alarm & Whistle Keychain",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, personal safety siren alarms and emergency whistles are allowed in both carry-on and checked bags (unlike pepper spray).",
+    "tsaRuleDetail": "TSA allows battery-powered personal safety alarms and whistles in carry-on and checked luggage. Avoid keychain self-defense weapons with pointed metal spikes or knuckles, which are prohibited in carry-on.",
+    "packingTip": "Clip a simple pull-pin siren alarm to your backpack strap for peace of mind without violating TSA rules.",
+    "amazonKeyword": "personal safety alarm keychain tsa approved",
+    "relatedSlugs": [
+      "pepper-spray",
+      "key-organizer-key-safe",
+      "flashlight-headlamp"
+    ],
+    "faqs": [
+      {
+        "question": "Are personal safety alarms allowed in carry-on bags?",
+        "answer": "Yes, siren alarms and emergency whistles are allowed in carry-on and checked luggage."
+      },
+      {
+        "question": "Are pointed self-defense keychains (kubotans) allowed in carry-on?",
+        "answer": "No. Pointed metal self-defense keychains and brass-knuckle style items are prohibited in carry-on bags."
+      }
+    ]
+  },
+  {
+    "slug": "car-keys-key-fob",
+    "name": "Car Keys & Key Fobs",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, house keys, car keys, and electronic key fobs are allowed in carry-on and checked bags (always keep them in your carry-on).",
+    "tsaRuleDetail": "TSA allows keys and electronic key fobs in carry-on and checked luggage. Keep keys in your carry-on or personal item so you are not locked out of your car or home if checked luggage is delayed.",
+    "packingTip": "Clip your keys to an internal tether inside your carry-on before security so they never fall out of a pocket.",
+    "amazonKeyword": "key organizer keychain holder travel",
+    "relatedSlugs": [
+      "key-organizer-key-safe",
+      "airtag-tracker",
+      "passport-holder-document-wallet"
+    ],
+    "faqs": [
+      {
+        "question": "Can I keep my car keys in my carry-on bag?",
+        "answer": "Yes, car keys and key fobs are allowed in carry-on luggage and should stay with you in the cabin."
+      },
+      {
+        "question": "Will my car key fob set off the metal detector?",
+        "answer": "Place keys and fobs inside your carry-on bag before walking through security to avoid metal detector alarms."
+      }
+    ]
+  },
+  {
+    "slug": "wedding-ring-box-gift",
+    "name": "Engagement Ring & Gift-Wrapped Items",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, engagement rings and gifts are allowed in carry-on and checked bags—keep valuable rings in carry-on and leave gifts unwrapped in case TSA inspects them.",
+    "tsaRuleDetail": "TSA allows jewelry and gifts in carry-on and checked luggage, but officers may have to unwrap gift-wrapped packages if an item triggers an alarm during X-ray screening. Keep engagement rings in your carry-on and discreetly ask for a private screening if traveling with a surprise.",
+    "packingTip": "Use a gift bag with tissue paper instead of taped wrapping paper so security can inspect it without ruining the presentation.",
+    "amazonKeyword": "slim engagement ring box travel",
+    "relatedSlugs": [
+      "jewelry-watches",
+      "wedding-dress-suit",
+      "cash-currency"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring wrapped gifts in my carry-on bag?",
+        "answer": "TSA allows wrapped gifts, but recommends leaving them unwrapped or using gift bags because officers may need to open them during inspection."
+      },
+      {
+        "question": "How do I carry an engagement ring through TSA without ruining the surprise?",
+        "answer": "Keep it in your carry-on bag (not checked) and you can discreetly slip a note to the TSA officer asking for a private check if needed."
+      }
+    ]
+  },
+  {
+    "slug": "perfume-atomizer-empty",
+    "name": "Refillable Perfume Atomizer (Empty or Filled)",
+    "category": "Lighters, Liquids & Aerosols",
+    "categorySlug": "lighters-liquids-aerosols",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, refillable travel perfume atomizers (usually 5 ml to 10 ml) are allowed in carry-on inside your quart liquids bag, and in checked bags.",
+    "tsaRuleDetail": "TSA allows refillable perfume atomizers in carry-on luggage as long as they hold 3.4 oz (100 ml) or less and are placed inside your single quart-sized clear liquids bag. Empty atomizers have no liquid restrictions.",
+    "packingTip": "Leave a tiny air gap at the top when filling an atomizer so cabin pressure changes do not cause leaks.",
+    "amazonKeyword": "refillable travel perfume atomizer 5ml",
+    "relatedSlugs": [
+      "perfume",
+      "cologne-sample-vials",
+      "perfume-rollerball-solid"
+    ],
+    "faqs": [
+      {
+        "question": "Are refillable perfume atomizers TSA-approved?",
+        "answer": "Yes. Standard 5 ml to 10 ml atomizers are well under the 3.4 oz limit and go inside your quart-sized liquids bag."
+      },
+      {
+        "question": "Can I pack a refillable atomizer in checked luggage?",
+        "answer": "Yes, atomizers are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "hair-extensions-clip-in",
+    "name": "Clip-In Hair Extensions & Hairpieces",
+    "category": "Personal Care & Grooming",
+    "categorySlug": "personal-care-grooming",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, clip-in hair extensions, wigs, and hairpieces are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA permits human and synthetic hair extensions, wigs, and clip-in pieces in carry-on and checked luggage with no restrictions.",
+    "packingTip": "Store clip-in extensions in a dedicated satin hanger bag so they stay tangle-free during transit.",
+    "amazonKeyword": "hair extensions storage bag travel",
+    "relatedSlugs": [
+      "hair-extensions-wigs",
+      "hair-brush-comb",
+      "hair-straightener"
+    ],
+    "faqs": [
+      {
+        "question": "Can I wear clip-in hair extensions through TSA security?",
+        "answer": "Yes, you can wear them or pack them in carry-on; metal clips rarely cause issues, though occasional additional screening can occur."
+      },
+      {
+        "question": "Can hair extensions go in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "lint-brush-sweater-comb",
+    "name": "Sweater Comb & Reusable Lint Brush",
+    "category": "Personal Care & Grooming",
+    "categorySlug": "personal-care-grooming",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, reusable lint brushes and wooden or plastic sweater combs are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA permits non-bladed garment care tools like lint brushes and cashmere sweater combs in carry-on and checked luggage.",
+    "packingTip": "A folding travel lint brush takes up less space than a paper roller and never runs out of sheets.",
+    "amazonKeyword": "folding travel lint brush mini",
+    "relatedSlugs": [
+      "lint-roller",
+      "clothes-steamer",
+      "wedding-dress-suit"
+    ],
+    "faqs": [
+      {
+        "question": "Are lint brushes allowed in carry-on luggage?",
+        "answer": "Yes, lint brushes and sweater combs are allowed in carry-on bags."
+      },
+      {
+        "question": "Can I pack a lint brush in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "shoelaces-insoles",
+    "name": "Shoe Insoles & Gel Inserts",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "YES",
+    "shortAnswer": "Foam and orthotic shoe insoles are allowed anywhere; liquid or gel-filled shoe inserts are NOT allowed in carry-on and must go in checked bags.",
+    "tsaRuleDetail": "TSA allows solid foam, leather, and rigid orthopedic insoles in carry-on and checked luggage. However, gel-filled shoe inserts are prohibited in carry-on baggage under TSA gel rules and must be packed in checked bags.",
+    "packingTip": "If you use gel insoles, swap them for foam insoles on flight days or pack the shoes with gel inserts in checked luggage.",
+    "amazonKeyword": "memory foam travel shoe insoles",
+    "relatedSlugs": [
+      "shoes-boots-sneakers",
+      "compression-socks",
+      "orthopedic-brace"
+    ],
+    "faqs": [
+      {
+        "question": "Are gel shoe insoles allowed through TSA carry-on?",
+        "answer": "No. TSA prohibits gel-filled shoe inserts in carry-on bags; pack them in checked luggage instead."
+      },
+      {
+        "question": "Are foam or custom orthotic insoles allowed in carry-on?",
+        "answer": "Yes, solid foam and rigid orthotic insoles are allowed in carry-on bags and inside your shoes."
+      }
+    ]
+  },
+  {
+    "slug": "umbrella-hat-sun-parasol",
+    "name": "UV Sun Umbrella & Travel Parasol",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, compact UV sun umbrellas and folding parasols are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows folding sun umbrellas and parasols in carry-on and checked luggage, subject to standard checkpoint inspection and airline cabin size limits.",
+    "packingTip": "Pick a lightweight folding UV umbrella that fits easily inside your daypack for sunny destinations.",
+    "amazonKeyword": "compact uv sun umbrella travel",
+    "relatedSlugs": [
+      "umbrella",
+      "sunscreen",
+      "sunglasses-case"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a UV sun umbrella in my carry-on?",
+        "answer": "Yes, folding UV umbrellas are allowed in carry-on luggage."
+      },
+      {
+        "question": "Can a sun parasol go in checked luggage?",
+        "answer": "Yes, umbrellas and parasols are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "hand-mirror-compact",
+    "name": "Compact Mirror & LED Travel Mirror",
+    "category": "Personal Care & Grooming",
+    "categorySlug": "personal-care-grooming",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Compact mirrors and LED travel mirrors are allowed in carry-on and checked bags (keep rechargeable lithium LED mirrors in carry-on).",
+    "tsaRuleDetail": "TSA permits compact mirrors and lighted travel mirrors in carry-on and checked luggage. If an LED mirror has a built-in rechargeable lithium battery, carry-on is recommended for battery safety and glass protection.",
+    "packingTip": "Slip a lighted mirror into a padded sleeve in your carry-on so the glass does not crack.",
+    "amazonKeyword": "lighted travel makeup mirror compact",
+    "relatedSlugs": [
+      "makeup-brushes",
+      "foundation-liquid-makeup",
+      "mascara"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a lighted LED makeup mirror in my carry-on?",
+        "answer": "Yes, compact and LED travel mirrors are allowed in carry-on bags."
+      },
+      {
+        "question": "Can a mirror go in checked luggage?",
+        "answer": "Yes, just pad it well—and keep rechargeable lithium-battery mirrors in carry-on when possible."
+      }
+    ]
+  },
+  {
+    "slug": "sleep-headphones-headband",
+    "name": "Bluetooth Sleep Headband Headphones",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, Bluetooth sleep headbands are allowed in carry-on bags (and can be checked, though carry-on is safer for lithium batteries).",
+    "tsaRuleDetail": "TSA allows wearable Bluetooth sleep headphones in carry-on and checked luggage. Because they contain small lithium batteries, keeping them in carry-on is recommended.",
+    "packingTip": "Charge your sleep headband before boarding an overnight flight so you can sleep comfortably against the window.",
+    "amazonKeyword": "bluetooth sleep headband headphones travel",
+    "relatedSlugs": [
+      "blackout-sleep-mask",
+      "earplugs-noise",
+      "earbuds-headphones"
+    ],
+    "faqs": [
+      {
+        "question": "Can I wear a Bluetooth sleep headband on a plane?",
+        "answer": "Yes, Bluetooth sleep headbands are allowed through TSA and on board flights."
+      },
+      {
+        "question": "Can I pack a sleep headband in checked luggage?",
+        "answer": "Yes, though carry-on is recommended for lithium-battery electronics."
+      }
+    ]
+  },
+  {
+    "slug": "travel-slippers-socks",
+    "name": "Folding Travel Slippers",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, folding travel slippers and cabin slippers are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA allows slippers and soft footwear in carry-on and checked luggage without restriction.",
+    "packingTip": "Pack washable folding slippers in your personal item for long-haul flights and hotel rooms.",
+    "amazonKeyword": "foldable travel slippers pouch flight",
+    "relatedSlugs": [
+      "compression-socks",
+      "shoes-boots-sneakers",
+      "travel-blanket"
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring slippers in my carry-on for a long flight?",
+        "answer": "Yes, travel slippers are allowed in carry-on bags and are great for long-haul flights."
+      },
+      {
+        "question": "Can slippers go in checked luggage?",
+        "answer": "Yes, they are allowed in checked bags."
+      }
+    ]
+  },
+  {
+    "slug": "money-belt-neck-pouch",
+    "name": "Money Belt & RFID Neck Pouch",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, money belts and hidden neck pouches are allowed in carry-on, checked bags, or worn under clothes (remove or empty before body scanner).",
+    "tsaRuleDetail": "TSA allows money belts and travel pouches. If wearing a money belt under your shirt, you will need to remove it and place it in your carry-on or bin before stepping into the body scanner to avoid a pat-down.",
+    "packingTip": "Put your money belt inside your personal item while going through security, then put it on after the checkpoint.",
+    "amazonKeyword": "rfid hidden travel money belt pouch",
+    "relatedSlugs": [
+      "passport-holder-document-wallet",
+      "cash-currency",
+      "belt-leather-metal-buckle"
+    ],
+    "faqs": [
+      {
+        "question": "Can I wear a hidden money belt through the TSA body scanner?",
+        "answer": "No—anything worn under clothes will trigger an alarm on the body scanner. Put it inside your carry-on bag for screening."
+      },
+      {
+        "question": "Are RFID neck pouches allowed in carry-on bags?",
+        "answer": "Yes, money belts and neck pouches are allowed in carry-on luggage."
+      }
+    ]
+  },
+  {
+    "slug": "garment-bag-foldable",
+    "name": "Foldable Garment Bag & Suit Carrier",
+    "category": "Travel Comfort & Sleep",
+    "categorySlug": "travel-comfort-sleep",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes, foldable garment bags and suit carriers are allowed as carry-on or checked bags, subject to your airline's carry-on size limits.",
+    "tsaRuleDetail": "TSA allows garment bags through security checkpoints and in checked luggage. Whether a garment bag counts as your main carry-on depends on its folded dimensions and your airline's baggage rules.",
+    "packingTip": "Choose a convertible tri-fold garment bag that meets standard 22 x 14 x 9 inch carry-on dimensions.",
+    "amazonKeyword": "carry on foldable garment bag suit",
+    "relatedSlugs": [
+      "wedding-dress-suit",
+      "clothes-steamer",
+      "packing-cubes"
+    ],
+    "faqs": [
+      {
+        "question": "Does a garment bag count as a carry-on bag?",
+        "answer": "Yes, most airlines count a garment bag as your standard carry-on item if it meets cabin size limits."
+      },
+      {
+        "question": "Can I check a garment bag as luggage?",
+        "answer": "Yes, garment bags can be checked, though a structured bag protects suits better."
+      }
+    ]
+  }
+]
