@@ -17,10 +17,10 @@ export default function ContactPage() {
       <p className="text-slate-700 leading-relaxed">
         You can reach our editorial team by email at:{" "}
         <a
-          href="mailto:contact.canibringthis@gmail.com"
+          href="mailto:canibringthisonplane@gmail.com"
           className="text-blue-700 font-semibold hover:underline"
         >
-          contact.canibringthis@gmail.com
+          canibringthisonplane@gmail.com
         </a>
       </p>
       <p className="text-sm text-slate-500 leading-relaxed">
