@@ -202,7 +202,7 @@
     "relatedSlugs": [
       "curling-iron",
       "hair-dryer",
-      "hair-ties-clips-headbands"
+      "shampoo"
     ],
     "faqs": [
       {
@@ -563,33 +563,6 @@
       {
         "question": "Can I pack a refillable atomizer in checked luggage?",
         "answer": "Yes, atomizers are allowed in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "hair-extensions-clip-in",
-    "name": "Clip-In Hair Extensions & Hairpieces",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, clip-in hair extensions, wigs, and hairpieces are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits human and synthetic hair extensions, wigs, and clip-in pieces in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Store clip-in extensions in a dedicated satin hanger bag so they stay tangle-free during transit.",
-    "amazonKeyword": "hair extensions storage bag travel",
-    "relatedSlugs": [
-      "hair-extensions-wigs",
-      "hair-brush-comb",
-      "hair-straightener"
-    ],
-    "faqs": [
-      {
-        "question": "Can I wear clip-in hair extensions through TSA security?",
-        "answer": "Yes, you can wear them or pack them in carry-on; metal clips rarely cause issues, though occasional additional screening can occur."
-      },
-      {
-        "question": "Can hair extensions go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
       }
     ]
   },

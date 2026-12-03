@@ -324,33 +324,6 @@
     ]
   },
   {
-    "slug": "ear-wax-removal-drops",
-    "name": "Earplugs for Flying (EarPlanes) & Ear Drops",
-    "category": "Health & Medications",
-    "categorySlug": "health-medications",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Pressure-regulating earplugs like EarPlanes are allowed anywhere; liquid ear drops in carry-on must be 3.4 oz (100 ml) or less in your liquids bag.",
-    "tsaRuleDetail": "TSA allows pressure-filtering earplugs in carry-on and checked bags. Liquid ear drops are typically 0.5 oz, easily fitting inside your carry-on quart-sized liquids bag.",
-    "packingTip": "Insert pressure-regulating earplugs right before takeoff and again 45 minutes before landing.",
-    "amazonKeyword": "earplanes flight pressure earplugs travel",
-    "relatedSlugs": [
-      "earplugs",
-      "ear-drops",
-      "gum-mints"
-    ],
-    "faqs": [
-      {
-        "question": "Are EarPlanes allowed through TSA carry-on?",
-        "answer": "Yes, flight earplugs are allowed in carry-on bags and on board."
-      },
-      {
-        "question": "Do liquid ear drops need to go in my liquids bag?",
-        "answer": "Yes, small liquid ear drop bottles should be placed inside your quart-sized clear liquids bag."
-      }
-    ]
-  },
-  {
     "slug": "dentures-retainer-case",
     "name": "Dentures, Night Guard & Retainer Case",
     "category": "Health & Medications",
@@ -471,8 +444,8 @@
     "amazonKeyword": "waterless portable essential oil diffuser travel",
     "relatedSlugs": [
       "essential-oils-aromatherapy",
-      "sleep-sound-machine",
-      "usb-hub-adapter"
+      "travel-blanket",
+      "cardigan-jacket"
     ],
     "faqs": [
       {
@@ -594,33 +567,6 @@
     ]
   },
   {
-    "slug": "golf-rangefinder-battery",
-    "name": "Golf Balls, Tees & Divot Tool",
-    "category": "Sports, Tools & Outdoor",
-    "categorySlug": "sports-tools-outdoor",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, golf balls, wooden/plastic tees, gloves, and standard divot repair tools are allowed in both carry-on and checked bags (golf clubs must be checked).",
-    "tsaRuleDetail": "TSA allows golf balls, tees, ball markers, and standard divot tools in carry-on and checked luggage. Avoid divot tools that contain a fold-out knife blade in carry-on.",
-    "packingTip": "Pack golf balls and tees in your checked golf bag so they don't add extra weight to your carry-on.",
-    "amazonKeyword": "golf accessories pouch travel tee holder",
-    "relatedSlugs": [
-      "golf-clubs",
-      "golf-balls-tees-glove",
-      "golf-rangefinder-laser"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring golf balls in my carry-on bag?",
-        "answer": "Yes, golf balls and tees are allowed in carry-on and checked luggage."
-      },
-      {
-        "question": "Are metal divot tools allowed through TSA carry-on?",
-        "answer": "Yes, standard bladeless divot repair tools are allowed in carry-on bags."
-      }
-    ]
-  },
-  {
     "slug": "baseball-glove-cleats",
     "name": "Baseball Glove, Softball & Cleats",
     "category": "Sports, Tools & Outdoor",
@@ -661,7 +607,7 @@
     "relatedSlugs": [
       "tent-sleeping-bag",
       "carabiner-hero-clip",
-      "trekking-poles"
+      "camping-stove-fuel"
     ],
     "faqs": [
       {
@@ -714,8 +660,8 @@
     "amazonKeyword": "bear bell hiking trail safety",
     "relatedSlugs": [
       "pepper-spray",
-      "trekking-poles",
-      "camping-stove-fuel"
+      "camping-stove-fuel",
+      "shampoo"
     ],
     "faqs": [
       {

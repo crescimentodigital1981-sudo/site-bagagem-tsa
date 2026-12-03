@@ -38,9 +38,9 @@
     "packingTip": "Use a hard plastic banana guard or pack sturdy apples in an outer pocket for easy snacking.",
     "amazonKeyword": "hard banana saver case travel",
     "relatedSlugs": [
-      "fresh-fruit",
       "avocado-fresh",
-      "snacks-solid-food"
+      "snacks-solid-food",
+      "peanut-butter"
     ],
     "faqs": [
       {
@@ -81,33 +81,6 @@
     ]
   },
   {
-    "slug": "tea-matcha-powder",
-    "name": "Loose Leaf Tea & Matcha Powder",
-    "category": "Food & Drink",
-    "categorySlug": "food-drink",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, loose leaf tea and matcha powder are allowed in carry-on and checked bags (powders over 12 oz / 350 ml in carry-on may get extra screening).",
-    "tsaRuleDetail": "TSA allows dry tea leaves and powdered matcha in carry-on and checked luggage. Powder containers larger than 12 oz (350 ml) in carry-on may require separate bin screening.",
-    "packingTip": "Keep matcha tins tightly sealed inside a zip bag so fine green powder doesn't spill.",
-    "amazonKeyword": "airtight matcha tea travel tin",
-    "relatedSlugs": [
-      "tea-bags",
-      "matcha-green-tea-powder",
-      "coffee-beans"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring matcha powder in my carry-on bag?",
-        "answer": "Yes, dry matcha powder is allowed in carry-on bags, with extra screening possible above 12 oz (350 ml)."
-      },
-      {
-        "question": "Can loose leaf tea go in checked luggage?",
-        "answer": "Yes, loose tea and matcha are allowed in checked bags."
-      }
-    ]
-  },
-  {
     "slug": "ketchup-mustard-condiments",
     "name": "Ketchup, Mustard & BBQ Sauce",
     "category": "Toiletries & Grooming",
@@ -121,7 +94,7 @@
     "relatedSlugs": [
       "hot-sauce",
       "salad-dressing-mayo",
-      "condiments-sauces-honey"
+      "shampoo"
     ],
     "faqs": [
       {
@@ -147,8 +120,8 @@
     "amazonKeyword": "leakproof travel bottle protector sleeve",
     "relatedSlugs": [
       "hot-sauce",
-      "olive-oil-cooking-oil",
-      "ketchup-mustard-condiments"
+      "ketchup-mustard-condiments",
+      "shampoo"
     ],
     "faqs": [
       {
@@ -158,33 +131,6 @@
       {
         "question": "Can soy sauce go in checked luggage?",
         "answer": "Yes, full-size bottles of soy sauce are allowed in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "pickles-jar-pouch",
-    "name": "Pickles & Olives (In Brine)",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Pickles or olives packed in liquid brine in carry-on must be 3.4 oz (100 ml) or less; larger jars must go in checked bags (dry-packed pouches without liquid may pass).",
-    "tsaRuleDetail": "TSA applies the 3-1-1 liquids rule to jars or pouches of pickles and olives packed in vinegar or brine. Containers over 3.4 oz (100 ml) must be placed in checked luggage.",
-    "packingTip": "Look for drained, liquid-free olive snack pouches for carry-on, or cushion glass jars in checked bags.",
-    "amazonKeyword": "olive snack pouches no liquid travel",
-    "relatedSlugs": [
-      "pickles-olives-jar",
-      "canned-food",
-      "snacks-solid-food"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a jar of pickles in my carry-on bag?",
-        "answer": "No. Jars of pickles in brine over 3.4 oz (100 ml) are not allowed in carry-on and must be checked."
-      },
-      {
-        "question": "Can I pack jars of pickles in checked luggage?",
-        "answer": "Yes, wrap glass jars tightly in bubble wrap or clothing inside a sealed zip bag."
       }
     ]
   },
@@ -239,33 +185,6 @@
       {
         "question": "Will tortillas trigger extra TSA screening?",
         "answer": "Dense stacks of tortillas occasionally prompt a quick bag check, but they are completely allowed."
-      }
-    ]
-  },
-  {
-    "slug": "salad-bowl-dressing",
-    "name": "Fresh Salad (Without Dressing Over 3.4 oz)",
-    "category": "Food & Drink",
-    "categorySlug": "food-drink",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, solid fresh salads are allowed in carry-on bags, as long as any salad dressing container is 3.4 oz (100 ml) or less in your liquids bag.",
-    "tsaRuleDetail": "TSA allows solid salads (greens, vegetables, grilled chicken, nuts) in carry-on luggage. Liquid salad dressings must follow the 3-1-1 rule (3.4 oz or less in your quart-sized bag).",
-    "packingTip": "Keep dressing in a 2 oz leakproof cup inside your liquids bag and toss the salad after passing security.",
-    "amazonKeyword": "leakproof salad dressing travel containers 2oz",
-    "relatedSlugs": [
-      "salad-dressing-mayo",
-      "sandwiches-wraps",
-      "fresh-fruit-vegetables"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a salad through TSA security?",
-        "answer": "Yes, solid salads are allowed in carry-on bags."
-      },
-      {
-        "question": "Can I bring salad dressing with my salad in carry-on?",
-        "answer": "Yes, as long as the dressing container is 3.4 oz (100 ml) or less and fits in your quart-sized liquids bag."
       }
     ]
   },
@@ -416,9 +335,9 @@
     "packingTip": "Use single-serve coconut oil packets or a 2 oz leakproof silicone jar for carry-on trips.",
     "amazonKeyword": "coconut oil travel packets single serve",
     "relatedSlugs": [
-      "olive-oil-cooking-oil",
       "lotion",
-      "vaseline-petroleum-jelly"
+      "vaseline-petroleum-jelly",
+      "shampoo"
     ],
     "faqs": [
       {
@@ -444,8 +363,8 @@
     "amazonKeyword": "apple cider vinegar gummies travel",
     "relatedSlugs": [
       "olive-oil-vinegar",
-      "olive-oil-cooking-oil",
-      "vitamins"
+      "vitamins",
+      "shampoo"
     ],
     "faqs": [
       {
@@ -472,7 +391,7 @@
     "relatedSlugs": [
       "baby-food-pouches",
       "yogurt-pudding",
-      "fresh-fruit"
+      "shampoo"
     ],
     "faqs": [
       {
@@ -482,33 +401,6 @@
       {
         "question": "Can I pack applesauce cups in checked luggage?",
         "answer": "Yes, applesauce cups and pouches are allowed in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "energy-chews-running-gels",
-    "name": "Running Gels & Marathon Fuel (GU / Maurten)",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, liquid running gels (typically 1.1 oz / 32 g each) are allowed in carry-on inside your quart-sized liquids bag, and in checked bags.",
-    "tsaRuleDetail": "TSA classifies endurance energy gels as gels/liquids under the 3-1-1 rule. Because individual packets are around 1–2 oz, they are allowed in carry-on as long as they fit inside your single quart-sized clear liquids bag.",
-    "packingTip": "If you are flying to a marathon with 15+ gels, put extra gels in checked luggage so they don't crowd your carry-on liquids bag.",
-    "amazonKeyword": "marathon running energy gels variety pack",
-    "relatedSlugs": [
-      "energy-gels-chews",
-      "electrolyte-packets",
-      "protein-bar-granola"
-    ],
-    "faqs": [
-      {
-        "question": "Do GU energy gels count as liquids for TSA?",
-        "answer": "Yes. Energy gels are treated as gels and must fit inside your quart-sized liquids bag in carry-on."
-      },
-      {
-        "question": "Do solid energy chews count as liquids?",
-        "answer": "No, solid gummy energy chews are not liquids and do not need to go in your liquids bag."
       }
     ]
   },
@@ -526,7 +418,7 @@
     "relatedSlugs": [
       "beef-jerky",
       "sausages-cured-meats",
-      "protein-bar-granola"
+      "peanut-butter"
     ],
     "faqs": [
       {
@@ -580,7 +472,7 @@
     "relatedSlugs": [
       "water-bottle",
       "ice-packs",
-      "water-bottle-insulated"
+      "peanut-butter"
     ],
     "faqs": [
       {
@@ -698,33 +590,6 @@
       {
         "question": "Are liquid-filled candies allowed through TSA?",
         "answer": "Standard small candies are fine, though novelty liquid candy tubes over 3.4 oz are restricted."
-      }
-    ]
-  },
-  {
-    "slug": "baby-puffs-teething-wafers",
-    "name": "Baby Puffs & Teething Wafers",
-    "category": "Baby & Kids Travel",
-    "categorySlug": "baby-kids-travel",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, baby puffs, yogurt melts, and teething biscuits are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows all solid baby and toddler snacks in carry-on and checked luggage without quantity limits.",
-    "packingTip": "Portion puffs into a spill-proof toddler snack catcher cup for mess-free plane entertainment.",
-    "amazonKeyword": "spill proof toddler snack cup travel",
-    "relatedSlugs": [
-      "baby-snacks-puffs",
-      "baby-food-pouches",
-      "diaper-bag-backpack"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring baby puffs and teething wafers in my carry-on?",
-        "answer": "Yes, solid baby snacks are allowed in carry-on bags with no restrictions."
-      },
-      {
-        "question": "Can baby snacks go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
       }
     ]
   },

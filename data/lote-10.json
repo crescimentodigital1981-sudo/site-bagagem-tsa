@@ -11,9 +11,9 @@
     "packingTip": "Clip a protective case with a carabiner to your backpack's inside pocket so your AirPods never slip out on the plane.",
     "amazonKeyword": "airpods protective case travel carabiner",
     "relatedSlugs": [
-      "wireless-earbuds",
       "earbuds-headphones",
-      "smartphone"
+      "smartphone",
+      "power-bank"
     ],
     "faqs": [
       {
@@ -40,7 +40,7 @@
     "relatedSlugs": [
       "smartwatch",
       "wireless-charger-stand",
-      "usb-hub-adapter"
+      "power-bank"
     ],
     "faqs": [
       {
@@ -66,8 +66,8 @@
     "amazonKeyword": "ps5 xbox travel carrying case padded",
     "relatedSlugs": [
       "gaming-console",
-      "gaming-console-handheld",
-      "hdmi-cables"
+      "hdmi-cables",
+      "power-bank"
     ],
     "faqs": [
       {
@@ -93,8 +93,8 @@
     "amazonKeyword": "airplane bluetooth transmitter airfly",
     "relatedSlugs": [
       "airpods-charging-case",
-      "headphones",
-      "wireless-earbuds"
+      "power-bank",
+      "laptop"
     ],
     "faqs": [
       {
@@ -148,7 +148,7 @@
     "relatedSlugs": [
       "airtag-tracker",
       "battery-pack-aa-aaa",
-      "camera-battery"
+      "power-bank"
     ],
     "faqs": [
       {
@@ -228,8 +228,8 @@
     "amazonKeyword": "mini retractable tape measure travel",
     "relatedSlugs": [
       "sewing-kit",
-      "screwdriver-tools",
-      "luggage-scale"
+      "luggage-scale",
+      "camping-stove-fuel"
     ],
     "faqs": [
       {
@@ -255,8 +255,8 @@
     "amazonKeyword": "reusable velcro cable ties travel",
     "relatedSlugs": [
       "duct-tape-packing-tape",
-      "padlock-tsa-lock",
-      "usb-hub-adapter"
+      "camping-stove-fuel",
+      "sports-ball-deflated"
     ],
     "faqs": [
       {
@@ -336,8 +336,8 @@
     "amazonKeyword": "climbing gear travel rope bag",
     "relatedSlugs": [
       "carabiner-hero-clip",
-      "trekking-poles",
-      "tent-sleeping-bag"
+      "tent-sleeping-bag",
+      "camping-stove-fuel"
     ],
     "faqs": [
       {
@@ -752,33 +752,6 @@
       {
         "question": "Can a portable door lock go in checked luggage?",
         "answer": "Yes, they are allowed in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "binoculars-night-vision",
-    "name": "Night Vision Goggles & Monocular",
-    "category": "Electronics",
-    "categorySlug": "electronics",
-    "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, consumer night vision binoculars/monoculars are allowed in carry-on and checked bags on domestic flights (keep spare lithium batteries in carry-on; check export laws for international trips).",
-    "tsaRuleDetail": "TSA allows consumer night vision optics in carry-on and checked luggage. Keep spare lithium batteries in carry-on, and note that certain military-grade night vision devices are subject to US export control (ITAR) restrictions when traveling internationally.",
-    "packingTip": "Pack night vision optics in a padded hard case in your carry-on to protect the lenses and sensor.",
-    "amazonKeyword": "night vision monocular hard case travel",
-    "relatedSlugs": [
-      "binoculars",
-      "binoculars-monocular",
-      "camera-battery"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring night vision binoculars in my carry-on?",
-        "answer": "Yes, consumer night vision optics are allowed in carry-on bags on domestic flights."
-      },
-      {
-        "question": "Are there restrictions on taking night vision abroad?",
-        "answer": "Yes, certain advanced night vision devices fall under US export control regulations—verify before international travel."
       }
     ]
   },

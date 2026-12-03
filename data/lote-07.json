@@ -1,59 +1,5 @@
 [
   {
-    "slug": "cheese-hard-soft",
-    "name": "Cheese (Hard & Soft)",
-    "category": "Food & Drink",
-    "categorySlug": "food-drink",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Hard cheeses are allowed in carry-on; soft/spreadable cheeses in carry-on must follow liquid/gel rules (3.4 oz or less), and international customs rules apply.",
-    "tsaRuleDetail": "TSA allows solid/hard cheeses (like cheddar, parmesan, or gouda) in carry-on and checked luggage. Spreadable, soft, or liquid-packed cheeses (like brie, cream cheese, or feta in brine) may be treated as liquids/gels in carry-on and limited to 3.4 oz (100 ml) or less. International arrivals often restrict dairy products.",
-    "packingTip": "Wrap cheese tightly in wax paper or a sealed container and keep it cool if traveling over several hours.",
-    "amazonKeyword": "cheese storage container airtight travel",
-    "relatedSlugs": [
-      "sandwiches-wraps",
-      "chips-crackers",
-      "fresh-fruit"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring hard cheese in my carry-on bag?",
-        "answer": "Yes, solid hard cheeses are allowed in carry-on luggage."
-      },
-      {
-        "question": "Are soft or spreadable cheeses subject to the 3.4 oz rule?",
-        "answer": "Spread or soft cheeses may be treated as liquids/gels in carry-on, and international customs often restricts dairy."
-      }
-    ]
-  },
-  {
-    "slug": "jerky-dried-meat",
-    "name": "Beef Jerky & Dried Snacks",
-    "category": "Food & Drink",
-    "categorySlug": "food-drink",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "TSA allows jerky and dried snacks in carry-on and checked bags, but international customs rules may restrict meat products.",
-    "tsaRuleDetail": "TSA allows packaged jerky and dried snacks in carry-on and checked luggage. However, many countries and customs authorities prohibit or restrict bringing beef, pork, or poultry products across international borders.",
-    "packingTip": "Check destination customs rules before carrying jerky on international trips, and keep packages sealed.",
-    "amazonKeyword": "beef jerky variety pack travel snack",
-    "relatedSlugs": [
-      "protein-bar-granola",
-      "nuts-trail-mix",
-      "chips-crackers"
-    ],
-    "faqs": [
-      {
-        "question": "Does TSA allow beef jerky in carry-on bags?",
-        "answer": "Yes, TSA allows jerky in carry-on and checked luggage."
-      },
-      {
-        "question": "Can I take beef jerky on an international flight?",
-        "answer": "International customs rules frequently restrict or prohibit meat products—always check before crossing borders."
-      }
-    ]
-  },
-  {
     "slug": "baby-wipes-warmer",
     "name": "Portable Baby Wipe Warmer",
     "category": "Baby & Kids Travel",
@@ -66,8 +12,8 @@
     "amazonKeyword": "travel baby wipe warmer pouch",
     "relatedSlugs": [
       "diapers-wipes",
-      "baby-formula-milk",
-      "stroller"
+      "stroller",
+      "baby-carrier"
     ],
     "faqs": [
       {
@@ -120,8 +66,8 @@
     "amazonKeyword": "hand saw blade guard protector",
     "relatedSlugs": [
       "hammer-wrench",
-      "screwdriver-tools",
-      "box-cutter-utility-knife"
+      "box-cutter-utility-knife",
+      "camping-stove-fuel"
     ],
     "faqs": [
       {
@@ -147,8 +93,8 @@
     "amazonKeyword": "pry bar tool pouch roll",
     "relatedSlugs": [
       "hammer-wrench",
-      "screwdriver-tools",
-      "saw-blades"
+      "saw-blades",
+      "camping-stove-fuel"
     ],
     "faqs": [
       {
@@ -173,9 +119,9 @@
     "packingTip": "Never pack fireworks or sparklers in any bag; purchase them legally at your destination if allowed.",
     "amazonKeyword": "glow sticks party pack travel",
     "relatedSlugs": [
-      "matches-lighter",
       "camping-stove-fuel",
-      "spray-paint-aerosol"
+      "spray-paint-aerosol",
+      "shampoo"
     ],
     "faqs": [
       {
@@ -201,8 +147,8 @@
     "amazonKeyword": "battery watt hour calculator label sticker",
     "relatedSlugs": [
       "power-bank",
-      "camera-battery",
-      "drone"
+      "drone",
+      "laptop"
     ],
     "faqs": [
       {
@@ -229,7 +175,7 @@
     "relatedSlugs": [
       "lithium-battery-over-160wh",
       "power-bank",
-      "skateboard-longboard"
+      "laptop"
     ],
     "faqs": [
       {
@@ -239,33 +185,6 @@
       {
         "question": "Are hoverboards allowed on flights?",
         "answer": "No. Lithium-ion hoverboards are prohibited in carry-on and checked luggage."
-      }
-    ]
-  },
-  {
-    "slug": "walkie-talkie-two-way-radio",
-    "name": "Walkie-Talkies & Two-Way Radios",
-    "category": "Electronics",
-    "categorySlug": "electronics",
-    "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Two-way radios and walkie-talkies are allowed in carry-on and checked bags (keep spare lithium batteries in carry-on).",
-    "tsaRuleDetail": "TSA permits walkie-talkies and two-way radios in carry-on and checked luggage. Keep any spare lithium batteries in your carry-on bag and avoid transmitting on board if prohibited by airline rules.",
-    "packingTip": "Pack walkie-talkies with batteries secured and keep spare lithium cells in your carry-on.",
-    "amazonKeyword": "two way walkie talkies rechargeable travel",
-    "relatedSlugs": [
-      "portable-speaker",
-      "power-bank",
-      "flashlight"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring walkie-talkies in my carry-on bag?",
-        "answer": "Yes, two-way radios are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can walkie-talkies go in checked luggage?",
-        "answer": "Yes, though spare loose lithium batteries belong in your carry-on."
       }
     ]
   },
@@ -351,60 +270,6 @@
     ]
   },
   {
-    "slug": "sleeping-pill-melatonin",
-    "name": "Melatonin & Sleep Aids",
-    "category": "Health & Medications",
-    "categorySlug": "health-medications",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, melatonin tablets, gummies, and over-the-counter sleep aids are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits melatonin and over-the-counter sleep aids in carry-on and checked luggage without restriction. Check destination rules if traveling internationally with specific prescription sedatives.",
-    "packingTip": "Keep melatonin or sleep aids in your carry-on if you plan to use them on an overnight flight or adjust to a new time zone.",
-    "amazonKeyword": "melatonin gummies tablets travel bottle",
-    "relatedSlugs": [
-      "earplugs",
-      "eye-mask",
-      "over-the-counter-medicine"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring melatonin in my carry-on bag?",
-        "answer": "Yes, melatonin pills and gummies are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can I pack melatonin in checked luggage?",
-        "answer": "Yes, it is allowed in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "binoculars-opera-glasses",
-    "name": "Opera Glasses & Compact Binoculars",
-    "category": "Electronics",
-    "categorySlug": "electronics",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, opera glasses and compact binoculars are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows opera glasses and compact binoculars in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Keep small optics in a soft or hard case inside your carry-on so lenses stay clean and scratch-free.",
-    "amazonKeyword": "compact opera glasses binoculars pouch",
-    "relatedSlugs": [
-      "binoculars",
-      "sunglasses-case",
-      "camera-lens"
-    ],
-    "faqs": [
-      {
-        "question": "Are opera glasses allowed through TSA carry-on?",
-        "answer": "Yes, opera glasses are allowed in carry-on bags."
-      },
-      {
-        "question": "Can I pack opera glasses in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
-      }
-    ]
-  },
-  {
     "slug": "compass-map-gps",
     "name": "Compass & Handheld GPS",
     "category": "Sports, Tools & Outdoor",
@@ -416,9 +281,9 @@
     "packingTip": "Pack a handheld GPS or compass in your daypack or outdoor gear pouch.",
     "amazonKeyword": "handheld gps compass outdoor travel",
     "relatedSlugs": [
-      "trekking-poles",
-      "flashlight",
-      "tent-sleeping-bag"
+      "tent-sleeping-bag",
+      "camping-stove-fuel",
+      "sports-ball-deflated"
     ],
     "faqs": [
       {
@@ -444,8 +309,8 @@
     "amazonKeyword": "wire cutters pliers tool pouch",
     "relatedSlugs": [
       "hammer-wrench",
-      "screwdriver-tools",
-      "crowbar-pry-bar"
+      "crowbar-pry-bar",
+      "camping-stove-fuel"
     ],
     "faqs": [
       {
@@ -470,9 +335,9 @@
     "packingTip": "Never pack lighter fluid or fuel refill canisters in carry-on or checked bags.",
     "amazonKeyword": "travel lighter case fireproof",
     "relatedSlugs": [
-      "matches-lighter",
       "camping-stove-fuel",
-      "spray-paint-aerosol"
+      "spray-paint-aerosol",
+      "shampoo"
     ],
     "faqs": [
       {
@@ -513,60 +378,6 @@
     ]
   },
   {
-    "slug": "hair-diffuser",
-    "name": "Hair Dryer Diffuser Attachment",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, collapsible and standard hair dryer diffusers are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows hair dryer diffuser attachments and concentrator nozzles in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Use a collapsible silicone diffuser if you want to save space inside your bag.",
-    "amazonKeyword": "collapsible silicone hair diffuser travel",
-    "relatedSlugs": [
-      "hair-dryer",
-      "hair-curling-iron",
-      "hair-ties-clips-headbands"
-    ],
-    "faqs": [
-      {
-        "question": "Are hair diffusers allowed through TSA carry-on?",
-        "answer": "Yes, diffuser attachments are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can I pack a hair diffuser in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "sleep-sound-machine",
-    "name": "Portable White Noise / Sound Machine",
-    "category": "Travel Comfort & Sleep",
-    "categorySlug": "travel-comfort-sleep",
-    "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Portable sound machines are allowed in carry-on bags (and can be checked, though carry-on is safer if it has a built-in lithium battery).",
-    "tsaRuleDetail": "TSA allows compact white noise and sound machines in carry-on and checked luggage. If the unit has a rechargeable lithium battery, keeping it in carry-on is recommended.",
-    "packingTip": "Turn the sound machine off or use a travel lock so it does not play inside your bag.",
-    "amazonKeyword": "portable white noise sound machine travel",
-    "relatedSlugs": [
-      "earplugs",
-      "eye-mask",
-      "neck-pillow"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a portable white noise machine in my carry-on?",
-        "answer": "Yes, travel sound machines are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can I pack a sound machine in checked luggage?",
-        "answer": "Yes, though carry-on is safer if it has a rechargeable lithium battery."
-      }
-    ]
-  },
-  {
     "slug": "thermal-flask-food-jar",
     "name": "Insulated Food Jar (Thermos)",
     "category": "Food & Drink",
@@ -578,9 +389,9 @@
     "packingTip": "Carry the food jar empty through security and fill it after passing the checkpoint.",
     "amazonKeyword": "insulated food jar thermos leakproof",
     "relatedSlugs": [
-      "water-bottle-insulated",
       "sandwiches-wraps",
-      "baby-food-pouches"
+      "baby-food-pouches",
+      "peanut-butter"
     ],
     "faqs": [
       {
@@ -606,8 +417,8 @@
     "amazonKeyword": "embroidery scissors sheath travel case",
     "relatedSlugs": [
       "scissors",
-      "sewing-kit-needles",
-      "pen-pencil"
+      "pen-pencil",
+      "camping-stove-fuel"
     ],
     "faqs": [
       {
@@ -617,60 +428,6 @@
       {
         "question": "Can large craft scissors go in checked luggage?",
         "answer": "Yes, scissors of any size are permitted in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "binoculars-monocular",
-    "name": "Pocket Monocular Telescope",
-    "category": "Electronics",
-    "categorySlug": "electronics",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, pocket monoculars are allowed in both carry-on and checked bags (carry-on is safer for glass lenses).",
-    "tsaRuleDetail": "TSA allows compact monoculars in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Keep a strap attached and store the monocular in a padded pouch inside your carry-on.",
-    "amazonKeyword": "monocular telescope waterproof travel pouch",
-    "relatedSlugs": [
-      "binoculars",
-      "camera-lens",
-      "trekking-poles"
-    ],
-    "faqs": [
-      {
-        "question": "Can I take a monocular in my carry-on bag?",
-        "answer": "Yes, pocket monoculars are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can a monocular go in checked luggage?",
-        "answer": "Yes, though padding it in carry-on helps protect the lenses."
-      }
-    ]
-  },
-  {
-    "slug": "travel-pillow-inflatable",
-    "name": "Inflatable Travel Pillow & Footrest",
-    "category": "Travel Comfort & Sleep",
-    "categorySlug": "travel-comfort-sleep",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, inflatable neck pillows and inflatable travel footrests are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows inflatable pillows and travel footrests in carry-on and checked luggage (check airline policy on using inflatable footrests in cabin seats).",
-    "packingTip": "Deflate it completely when packing so it takes up almost zero space in your bag.",
-    "amazonKeyword": "inflatable travel pillow footrest flight",
-    "relatedSlugs": [
-      "neck-pillow",
-      "eye-mask",
-      "earplugs"
-    ],
-    "faqs": [
-      {
-        "question": "Are inflatable travel pillows allowed through TSA carry-on?",
-        "answer": "Yes, inflatable pillows and footrests are allowed in carry-on bags."
-      },
-      {
-        "question": "Can I pack an inflatable pillow in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
       }
     ]
   }

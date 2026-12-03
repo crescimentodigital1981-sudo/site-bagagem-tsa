@@ -12,8 +12,8 @@
     "amazonKeyword": "100w gan usb c travel charger compact",
     "relatedSlugs": [
       "laptop",
-      "usb-hub-adapter",
-      "travel-adapter"
+      "travel-adapter",
+      "power-bank"
     ],
     "faqs": [
       {
@@ -23,33 +23,6 @@
       {
         "question": "Can laptop chargers go in checked luggage?",
         "answer": "Yes, chargers and cables are allowed in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "apple-pencil-stylus",
-    "name": "Apple Pencil & Stylus Pen",
-    "category": "Electronics",
-    "categorySlug": "electronics",
-    "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, Apple Pencils and rechargeable styluses are allowed in carry-on bags (keep them in carry-on with your tablet).",
-    "tsaRuleDetail": "TSA allows digital styluses and Apple Pencils in carry-on and checked luggage. Because they contain a tiny rechargeable lithium battery, keeping them attached to your tablet in carry-on is best.",
-    "packingTip": "Use a tablet case with a built-in Apple Pencil slot so the stylus doesn't detach inside your backpack.",
-    "amazonKeyword": "apple pencil protective travel case",
-    "relatedSlugs": [
-      "tablet-ipad",
-      "ebook-stylus-apple-pencil",
-      "laptop"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring an Apple Pencil in my carry-on bag?",
-        "answer": "Yes, Apple Pencils and digital styluses are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can an Apple Pencil go in checked luggage?",
-        "answer": "It is safer to keep it in your carry-on bag with your iPad."
       }
     ]
   },
@@ -65,9 +38,9 @@
     "packingTip": "Keep backup SSDs in a shockproof tech pouch inside your carry-on.",
     "amazonKeyword": "shockproof portable ssd travel case",
     "relatedSlugs": [
-      "external-hard-drive-ssd",
       "usb-flash-drive",
-      "laptop"
+      "laptop",
+      "power-bank"
     ],
     "faqs": [
       {
@@ -148,7 +121,7 @@
     "relatedSlugs": [
       "digital-camera",
       "camera-lens",
-      "camera-battery"
+      "power-bank"
     ],
     "faqs": [
       {
@@ -173,9 +146,9 @@
     "packingTip": "Organize thumbscrews, adhesive mounts, and housings in a small zippered hard case.",
     "amazonKeyword": "gopro accessories travel organizer case",
     "relatedSlugs": [
-      "gopro-action-camera",
       "selfie-stick",
-      "camera-battery"
+      "power-bank",
+      "laptop"
     ],
     "faqs": [
       {
@@ -228,8 +201,8 @@
     "amazonKeyword": "wireless presentation clicker travel case",
     "relatedSlugs": [
       "laptop",
-      "usb-hub-adapter",
-      "pen-pencil"
+      "pen-pencil",
+      "scissors"
     ],
     "faqs": [
       {
@@ -256,7 +229,7 @@
     "relatedSlugs": [
       "laptop",
       "passport-photo-documents-folder",
-      "usb-hub-adapter"
+      "scissors"
     ],
     "faqs": [
       {
@@ -309,8 +282,8 @@
     "amazonKeyword": "flat ethernet cable usb c adapter travel",
     "relatedSlugs": [
       "travel-router",
-      "usb-hub-adapter",
-      "hdmi-cable"
+      "power-bank",
+      "laptop"
     ],
     "faqs": [
       {
@@ -471,8 +444,8 @@
     "amazonKeyword": "6ft braided usb c travel charging cable",
     "relatedSlugs": [
       "macbook-charger-power-brick",
-      "usb-hub-adapter",
-      "power-bank"
+      "power-bank",
+      "laptop"
     ],
     "faqs": [
       {
@@ -497,9 +470,9 @@
     "packingTip": "Tuck the remote and clip into your Kindle sleeve so you can read hands-free under a flight blanket.",
     "amazonKeyword": "kindle page turner remote travel",
     "relatedSlugs": [
-      "e-reader-kindle",
       "tablet-ipad",
-      "travel-blanket"
+      "travel-blanket",
+      "power-bank"
     ],
     "faqs": [
       {
@@ -526,7 +499,7 @@
     "relatedSlugs": [
       "smartphone",
       "bluetooth-airplane-adapter",
-      "camera-tripod-mini"
+      "travel-blanket"
     ],
     "faqs": [
       {
@@ -606,8 +579,8 @@
     "amazonKeyword": "usb c sd card reader travel compact",
     "relatedSlugs": [
       "sd-memory-card",
-      "memory-cards-sd-usb",
-      "usb-hub-dock"
+      "usb-hub-dock",
+      "power-bank"
     ],
     "faqs": [
       {
@@ -713,9 +686,9 @@
     "packingTip": "Keep a pen clipped to your travel journal in your personal item for flight notes and customs forms.",
     "amazonKeyword": "hardcover travel journal notebook",
     "relatedSlugs": [
-      "book-magazine",
       "pen-pencil",
-      "passport-photo-documents-folder"
+      "passport-photo-documents-folder",
+      "scissors"
     ],
     "faqs": [
       {

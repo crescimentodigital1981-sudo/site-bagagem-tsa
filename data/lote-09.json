@@ -229,7 +229,7 @@
     "relatedSlugs": [
       "sandwiches-wraps",
       "pocket-knife",
-      "reusable-water-bottle-empty"
+      "peanut-butter"
     ],
     "faqs": [
       {
@@ -378,33 +378,6 @@
     ]
   },
   {
-    "slug": "olive-oil-cooking-oil",
-    "name": "Cooking Oil & Avocado Oil",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Cooking oils in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; full-size bottles must go in checked bags.",
-    "tsaRuleDetail": "TSA classifies all cooking oils (olive, avocado, coconut, truffle oil) as liquids under the 3-1-1 rule. Only containers of 3.4 oz (100 ml) or less are allowed in carry-on, while larger bottles are permitted in checked luggage.",
-    "packingTip": "Tape the cap shut and wrap glass oil bottles inside a leakproof padded sleeve in your checked bag.",
-    "amazonKeyword": "leakproof wine oil bottle travel sleeve",
-    "relatedSlugs": [
-      "olive-oil-vinegar",
-      "hot-sauce",
-      "maple-syrup-agave"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a bottle of olive oil or truffle oil in my carry-on?",
-        "answer": "Only if the bottle is 3.4 oz (100 ml) or less and fits in your quart-sized liquids bag; larger bottles must be checked."
-      },
-      {
-        "question": "Can cooking oil go in checked luggage?",
-        "answer": "Yes, full-size bottles of cooking oil are allowed in checked bags."
-      }
-    ]
-  },
-  {
     "slug": "dip-salsa-guacamole",
     "name": "Salsa, Dip & Queso",
     "category": "Toiletries & Grooming",
@@ -472,7 +445,7 @@
     "relatedSlugs": [
       "sandwiches-wraps",
       "cheese",
-      "fresh-fruit"
+      "peanut-butter"
     ],
     "faqs": [
       {
@@ -509,33 +482,6 @@
       {
         "question": "Can bread go in checked luggage?",
         "answer": "Yes, bread and bagels are allowed in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "tortilla-chips-pretzels",
-    "name": "Pretzels & Tortilla Chips",
-    "category": "Food & Drink",
-    "categorySlug": "food-drink",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, pretzels, tortilla chips, and dry crunchy snacks are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows dry packaged snacks like pretzels, tortilla chips, and pita chips in carry-on and checked luggage.",
-    "packingTip": "Pack snack bags near the top of your carry-on so they don't get crushed under heavier items.",
-    "amazonKeyword": "pretzels snack packs travel variety",
-    "relatedSlugs": [
-      "chips-crackers-pretzels",
-      "nuts-trail-mix",
-      "dip-salsa-guacamole"
-    ],
-    "faqs": [
-      {
-        "question": "Are pretzels and tortilla chips allowed through TSA?",
-        "answer": "Yes, dry snacks like pretzels and tortilla chips are allowed in carry-on and checked bags."
-      },
-      {
-        "question": "Will sealed chip bags pop on an airplane?",
-        "answer": "They puff up due to lower cabin air pressure, but rarely pop unless squeezed tightly."
       }
     ]
   },
@@ -686,9 +632,9 @@
     "packingTip": "Bring a 3.5 mm audio cable or Bluetooth transmitter if your child wants to use the seatback entertainment screen.",
     "amazonKeyword": "kids travel headphones volume limited foldable",
     "relatedSlugs": [
-      "headphones",
       "tablet-ipad",
-      "kids-coloring-book-crayons"
+      "kids-coloring-book-crayons",
+      "diapers-wipes"
     ],
     "faqs": [
       {
@@ -713,9 +659,9 @@
     "packingTip": "Always check your airline's official policy on inflatable seat extenders before packing one for a long-haul flight.",
     "amazonKeyword": "toddler airplane seat extender travel",
     "relatedSlugs": [
-      "travel-pillow-inflatable",
       "car-seat-booster",
-      "stroller"
+      "stroller",
+      "diapers-wipes"
     ],
     "faqs": [
       {

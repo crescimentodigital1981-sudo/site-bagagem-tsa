@@ -1,32 +1,5 @@
 [
   {
-    "slug": "cereal-oats",
-    "name": "Cereal & Rolled Oats",
-    "category": "Food & Drink",
-    "categorySlug": "food-drink",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, dry breakfast cereal and rolled oats are allowed in both carry-on and checked bags (check customs rules on international flights).",
-    "tsaRuleDetail": "TSA allows dry cereal, granola, and rolled oats in carry-on and checked luggage with no security restrictions. On international flights, check destination customs rules regarding grains and food items.",
-    "packingTip": "Pour oats or cereal into a resealable bag or container so the box does not split open.",
-    "amazonKeyword": "overnight oats travel container jar",
-    "relatedSlugs": [
-      "protein-bar-granola",
-      "nuts-trail-mix",
-      "chips-crackers"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring dry cereal or oatmeal packets in my carry-on?",
-        "answer": "Yes, dry cereal and oats are allowed in carry-on bags."
-      },
-      {
-        "question": "Can I pack cereal and oats in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
-      }
-    ]
-  },
-  {
     "slug": "cookies-pastries-baked",
     "name": "Cookies, Muffins & Baked Goods",
     "category": "Food & Drink",
@@ -38,9 +11,9 @@
     "packingTip": "Pack delicate pastries or cookies in a rigid container so they do not crumble.",
     "amazonKeyword": "bakery container travel food box",
     "relatedSlugs": [
-      "candy-chocolate",
-      "chips-crackers",
-      "sandwiches-wraps"
+      "sandwiches-wraps",
+      "peanut-butter",
+      "alcohol"
     ],
     "faqs": [
       {
@@ -81,33 +54,6 @@
     ]
   },
   {
-    "slug": "tennis-racket-pickleball",
-    "name": "Tennis Racket & Pickleball Paddles",
-    "category": "Sports, Tools & Outdoor",
-    "categorySlug": "sports-tools-outdoor",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Tennis rackets and pickleball paddles are generally allowed in carry-on and checked bags, subject to airline cabin size limits.",
-    "tsaRuleDetail": "TSA generally permits tennis rackets, pickleball paddles, and badminton rackets in carry-on and checked luggage. However, airlines enforce cabin size limits and may require long rackets to fit within carry-on dimensions or be checked.",
-    "packingTip": "Use a racket cover or padded sleeve and check your airline's carry-on length/dimension rules.",
-    "amazonKeyword": "pickleball paddle bag cover case",
-    "relatedSlugs": [
-      "sports-ball-deflated",
-      "backpack",
-      "water-bottle-insulated"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring pickleball paddles or a tennis racket in carry-on?",
-        "answer": "TSA generally allows them, provided they meet your airline's carry-on size limits and don't pose a hazard at screening."
-      },
-      {
-        "question": "Can I pack rackets and paddles in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
-      }
-    ]
-  },
-  {
     "slug": "swimsuit-goggles-fins",
     "name": "Swimsuit, Goggles & Swim Fins",
     "category": "Sports, Tools & Outdoor",
@@ -119,9 +65,9 @@
     "packingTip": "Pack a wet/dry bag if you have damp swim gear on the return trip.",
     "amazonKeyword": "swim goggles case travel wet bag",
     "relatedSlugs": [
-      "sunscreen-lotion",
       "packing-cubes",
-      "backpack"
+      "backpack",
+      "camping-stove-fuel"
     ],
     "faqs": [
       {
@@ -147,8 +93,8 @@
     "amazonKeyword": "multi tool sheath pouch belt case",
     "relatedSlugs": [
       "pocket-knife",
-      "screwdriver-tools",
-      "hammer-wrench"
+      "hammer-wrench",
+      "camping-stove-fuel"
     ],
     "faqs": [
       {
@@ -173,9 +119,9 @@
     "packingTip": "Remove spare lithium tool batteries and pack them in your carry-on with covered terminals while checking the tool body.",
     "amazonKeyword": "lithium battery protective case storage",
     "relatedSlugs": [
-      "screwdriver-tools",
       "hammer-wrench",
-      "power-bank"
+      "power-bank",
+      "camping-stove-fuel"
     ],
     "faqs": [
       {
@@ -201,8 +147,8 @@
     "amazonKeyword": "paint brush set travel art kit",
     "relatedSlugs": [
       "camping-stove-fuel",
-      "matches-lighter",
-      "hairspray-mousse"
+      "hairspray-mousse",
+      "shampoo"
     ],
     "faqs": [
       {
@@ -212,33 +158,6 @@
       {
         "question": "Are spray paints allowed in carry-on bags?",
         "answer": "No, spray paint is not allowed anywhere on an aircraft."
-      }
-    ]
-  },
-  {
-    "slug": "pepper-spray-self-defense",
-    "name": "Pepper Spray & Self-Defense Sprays",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "NO",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Pepper spray is NOT allowed in carry-on; one container up to 4 fl oz (118 ml) with a safety lock may be allowed in checked bags (inert training spray may have rules).",
-    "tsaRuleDetail": "TSA prohibits pepper spray and mace in carry-on baggage. In checked luggage, one container of self-defense spray (such as pepper spray) up to 4 fl oz (118 ml) by volume—not weight—equipped with a positive safety mechanism to prevent accidental discharge is generally allowed, subject to airline rules.",
-    "packingTip": "Never put pepper spray in your carry-on; if checking a qualifying 4 fl oz or smaller unit, verify safety lock and airline policy first.",
-    "amazonKeyword": "personal alarm keychain travel safety",
-    "relatedSlugs": [
-      "pocket-knife",
-      "flashlight",
-      "passport-documents"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring pepper spray in my carry-on bag?",
-        "answer": "No. Pepper spray is prohibited in carry-on luggage."
-      },
-      {
-        "question": "How much pepper spray is allowed in checked luggage?",
-        "answer": "TSA allows one container up to 4 fl oz (118 ml) with a safety lock in checked bags, subject to airline policies."
       }
     ]
   },
@@ -254,9 +173,9 @@
     "packingTip": "Check airline and destination laws carefully before attempting to check a stun device.",
     "amazonKeyword": "personal safety alarm siren keychain",
     "relatedSlugs": [
-      "pepper-spray-self-defense",
       "pocket-knife",
-      "flashlight"
+      "camping-stove-fuel",
+      "sports-ball-deflated"
     ],
     "faqs": [
       {
@@ -297,60 +216,6 @@
     ]
   },
   {
-    "slug": "air-tag-bluetooth-tracker",
-    "name": "Bluetooth Luggage Tracker (AirTag / Tile)",
-    "category": "Electronics",
-    "categorySlug": "electronics",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, Bluetooth trackers like AirTags and Tiles are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits small coin-cell or low-power Bluetooth item trackers in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Slip a tracker inside a hidden pocket of your checked bag and carry-on so you can monitor your luggage location.",
-    "amazonKeyword": "airtag luggage holder case hidden",
-    "relatedSlugs": [
-      "luggage-scale",
-      "padlock-tsa-lock",
-      "backpack"
-    ],
-    "faqs": [
-      {
-        "question": "Can I put an AirTag or Bluetooth tracker in checked luggage?",
-        "answer": "Yes, Bluetooth item trackers are allowed in both checked and carry-on bags."
-      },
-      {
-        "question": "Do I need to turn off a Bluetooth tracker on a flight?",
-        "answer": "No special TSA shutoff is required for standard Bluetooth luggage trackers."
-      }
-    ]
-  },
-  {
-    "slug": "portable-fan",
-    "name": "Portable Handheld or Neck Fan",
-    "category": "Travel Comfort & Sleep",
-    "categorySlug": "travel-comfort-sleep",
-    "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Portable fans are allowed in carry-on bags (and can be checked, though carry-on is safer for lithium batteries).",
-    "tsaRuleDetail": "TSA allows handheld, clip-on, and wearable neck fans in carry-on and checked luggage. If the fan has a built-in rechargeable lithium battery, keeping it in carry-on and preventing accidental power-on is recommended.",
-    "packingTip": "Turn the fan off or lock the switch so the blades do not spin inside your bag.",
-    "amazonKeyword": "portable rechargeable travel fan handheld",
-    "relatedSlugs": [
-      "neck-pillow",
-      "power-bank",
-      "umbrella"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a portable mini fan in my carry-on?",
-        "answer": "Yes, handheld and wearable fans are allowed in carry-on bags."
-      },
-      {
-        "question": "Can I pack a rechargeable fan in checked luggage?",
-        "answer": "Yes, though keeping lithium-battery devices in carry-on is generally safer."
-      }
-    ]
-  },
-  {
     "slug": "eyeglasses-contact-case",
     "name": "Prescription Glasses & Contact Case",
     "category": "Health & Medications",
@@ -362,9 +227,9 @@
     "packingTip": "Always carry a backup pair of glasses in your carry-on in case a contact lens irritates your eyes on a flight.",
     "amazonKeyword": "eyeglass case hard shell travel",
     "relatedSlugs": [
-      "contact-lenses-solution",
       "sunglasses-case",
-      "passport-documents"
+      "passport-documents",
+      "prescription-medication"
     ],
     "faqs": [
       {
@@ -389,9 +254,9 @@
     "packingTip": "Pack a couple of silicone bibs and a clean snack cup in your carry-on for easy mealtime cleanup.",
     "amazonKeyword": "silicone baby bib travel pouch",
     "relatedSlugs": [
-      "baby-formula-milk",
       "baby-food-pouches",
-      "diapers-wipes"
+      "diapers-wipes",
+      "baby-carrier"
     ],
     "faqs": [
       {
@@ -401,60 +266,6 @@
       {
         "question": "Are baby spoons and bibs allowed in carry-on bags?",
         "answer": "Yes, baby bibs and utensils are allowed in carry-on and checked luggage."
-      }
-    ]
-  },
-  {
-    "slug": "condiments-sauces-honey",
-    "name": "Sauces, Salad Dressing, Honey & Jam",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Sauces, dressings, honey, and spreads in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger jars/bottles belong in checked bags.",
-    "tsaRuleDetail": "TSA treats sauces, gravies, salad dressings, honey, peanut butter/spreads, and jams as liquids/gels/creams. In carry-on luggage, each container must be 3.4 oz (100 ml) or less and fit inside your quart-sized liquids bag; larger containers can go in checked luggage (subject to international customs rules on arrival).",
-    "packingTip": "Use single-serve packets or small travel jars under 3.4 oz for carry-on trips, and pack larger jars in checked bags.",
-    "amazonKeyword": "mini condiment containers leakproof travel",
-    "relatedSlugs": [
-      "sandwiches-wraps",
-      "canned-food",
-      "protein-bar-granola"
-    ],
-    "faqs": [
-      {
-        "question": "Is honey or peanut butter considered a liquid by TSA?",
-        "answer": "Yes. Honey, peanut butter, jams, and sauces in carry-on must be 3.4 oz (100 ml) or less and fit in your quart-sized liquids bag."
-      },
-      {
-        "question": "Can I pack a large jar of sauce or honey in checked luggage?",
-        "answer": "Yes, larger containers are permitted in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "camera-tripod-mini",
-    "name": "Tabletop Mini Tripod & Phone Mount",
-    "category": "Electronics",
-    "categorySlug": "electronics",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, compact tabletop tripods and phone mounts are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows small tabletop tripods and smartphone mounts in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Pack a lightweight mini tripod inside your camera or tech pouch for easy hotel or desk shots.",
-    "amazonKeyword": "mini tabletop tripod phone mount travel",
-    "relatedSlugs": [
-      "tripod",
-      "selfie-stick",
-      "smartphone"
-    ],
-    "faqs": [
-      {
-        "question": "Are mini tabletop tripods allowed in carry-on bags?",
-        "answer": "Yes, compact tabletop tripods and phone mounts are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can I pack a mini tripod in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
       }
     ]
   },
@@ -472,7 +283,7 @@
     "relatedSlugs": [
       "camera-lens",
       "digital-camera",
-      "memory-cards-sd-usb"
+      "power-bank"
     ],
     "faqs": [
       {
@@ -497,9 +308,9 @@
     "packingTip": "Allow the barrel to cool completely before packing it inside a heat-resistant pouch.",
     "amazonKeyword": "travel curling wand heat pouch",
     "relatedSlugs": [
-      "hair-curling-iron",
-      "hair-straightener-cordless",
-      "hair-dryer"
+      "hair-dryer",
+      "shampoo",
+      "razor"
     ],
     "faqs": [
       {
@@ -524,9 +335,9 @@
     "packingTip": "Wrap stone or glass rollers in a soft pouch or cloth so they do not chip or crack in transit.",
     "amazonKeyword": "gua sha facial roller travel pouch",
     "relatedSlugs": [
-      "facial-cleanser",
       "cotton-pads",
-      "lip-gloss"
+      "lip-gloss",
+      "shampoo"
     ],
     "faqs": [
       {
@@ -536,87 +347,6 @@
       {
         "question": "Can I pack a facial roller in checked luggage?",
         "answer": "Yes, just pad it well to prevent breakage."
-      }
-    ]
-  },
-  {
-    "slug": "razor-cartridges-disposable",
-    "name": "Disposable Razors & Razor Cartridges",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, disposable razors and razor cartridges are allowed in both carry-on and checked bags (loose safety razor blades must be checked).",
-    "tsaRuleDetail": "TSA permits disposable razors and cartridge razors in carry-on and checked luggage. Note that loose double-edge safety razor blades (without a cartridge/housing) are prohibited in carry-on and must go in checked baggage.",
-    "packingTip": "Keep plastic blade caps on disposable razors and pack loose safety blades in your checked bag.",
-    "amazonKeyword": "disposable razors travel pack caps",
-    "relatedSlugs": [
-      "electric-razor",
-      "shaving-cream",
-      "nail-clippers"
-    ],
-    "faqs": [
-      {
-        "question": "Are disposable razors allowed through TSA carry-on?",
-        "answer": "Yes, disposable razors and cartridge razors are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can loose safety razor blades go in carry-on?",
-        "answer": "No. Loose safety razor blades must be packed in checked luggage."
-      }
-    ]
-  },
-  {
-    "slug": "hair-ties-clips-headbands",
-    "name": "Hair Ties, Claw Clips & Headbands",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, hair ties, scrunchies, claw clips, bobby pins, and headbands are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows hair accessories—including hair elastics, claw clips, barrettes, bobby pins, and headbands—in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Store claw clips and hair elastics in a small pouch so plastic teeth do not snap under heavy pressure.",
-    "amazonKeyword": "hair claw clips organizer case travel",
-    "relatedSlugs": [
-      "hair-dryer",
-      "hair-curling-iron",
-      "sunglasses-case"
-    ],
-    "faqs": [
-      {
-        "question": "Are hair claw clips and bobby pins allowed in carry-on?",
-        "answer": "Yes, hair clips, bobby pins, and ties are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can hair accessories go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "umbrella-compact-mini",
-    "name": "Mini Pocket Umbrella",
-    "category": "Travel Comfort & Sleep",
-    "categorySlug": "travel-comfort-sleep",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, compact pocket umbrellas are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows compact folding umbrellas in carry-on and checked luggage, subject to airline cabin size rules and officer screening.",
-    "packingTip": "Slip a mini pocket umbrella into your backpack's side pocket or outer zip compartment.",
-    "amazonKeyword": "mini pocket umbrella lightweight travel",
-    "relatedSlugs": [
-      "umbrella",
-      "rain-jacket",
-      "backpack"
-    ],
-    "faqs": [
-      {
-        "question": "Can I take a mini folding umbrella in my carry-on?",
-        "answer": "Yes, compact umbrellas are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can I pack a mini umbrella in checked luggage?",
-        "answer": "Yes, it is allowed in checked bags."
       }
     ]
   }

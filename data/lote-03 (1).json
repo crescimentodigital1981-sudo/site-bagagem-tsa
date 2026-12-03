@@ -11,9 +11,9 @@
     "packingTip": "Wrap sandwiches in foil or parchment inside a flat container so they stay intact during travel.",
     "amazonKeyword": "reusable sandwich bag travel container",
     "relatedSlugs": [
-      "protein-bar-granola",
-      "chips-crackers",
-      "fresh-fruit"
+      "peanut-butter",
+      "alcohol",
+      "water-bottle"
     ],
     "faqs": [
       {
@@ -23,60 +23,6 @@
       {
         "question": "Can I take a sandwich on an international flight?",
         "answer": "TSA allows it on departure, but many countries restrict bringing meat, cheese, or fresh produce across borders."
-      }
-    ]
-  },
-  {
-    "slug": "fresh-fruit",
-    "name": "Fresh Fruit",
-    "category": "Food & Drink",
-    "categorySlug": "food-drink",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "TSA allows fresh fruit in carry-on and checked bags, but international or state agricultural rules may restrict it.",
-    "tsaRuleDetail": "TSA permits solid fresh fruit in carry-on and checked luggage (fruit cups with liquid must follow liquid rules). However, customs and agricultural agencies—especially on international flights or flights to places like Hawaii—often prohibit fresh fruit to prevent pests and plant disease.",
-    "packingTip": "Pack sturdy fruit like apples or bananas in a hard-sided case so they do not bruise.",
-    "amazonKeyword": "hard fruit protector case travel",
-    "relatedSlugs": [
-      "sandwiches-wraps",
-      "nuts-trail-mix",
-      "protein-bar-granola"
-    ],
-    "faqs": [
-      {
-        "question": "Does TSA allow fresh fruit in carry-on bags?",
-        "answer": "Yes, TSA allows solid fresh fruit in carry-on bags, though agricultural restrictions may apply on certain routes."
-      },
-      {
-        "question": "Can I bring fresh fruit into the US or another country from abroad?",
-        "answer": "Often no—international arrivals have strict agricultural rules on fresh fruit and require declaration."
-      }
-    ]
-  },
-  {
-    "slug": "baby-formula-milk",
-    "name": "Baby Formula & Breast Milk",
-    "category": "Baby & Kids Travel",
-    "categorySlug": "baby-kids-travel",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, baby formula, breast milk, and baby food/juice are allowed in carry-on in reasonable quantities above 3.4 oz, subject to extra screening.",
-    "tsaRuleDetail": "TSA exempts breast milk, infant formula, and baby food/juice in reasonable quantities for a traveling child from the standard 3.4 oz (100 ml) liquid limit. Let the TSA officer know at the start of screening; containers may be opened for vapor or liquid testing without contaminating the milk or formula.",
-    "packingTip": "Pack formula and milk in clear or easy-to-access bottles/pouches and inform the officer before your bag enters the X-ray.",
-    "amazonKeyword": "baby bottle cooler bag travel",
-    "relatedSlugs": [
-      "stroller",
-      "diapers-wipes",
-      "baby-carrier"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring more than 3.4 oz of breast milk or baby formula in carry-on?",
-        "answer": "Yes. TSA allows reasonable quantities of breast milk, formula, and baby food/juice in carry-on bags beyond the 3.4 oz limit."
-      },
-      {
-        "question": "Will TSA open my baby milk or formula bottles?",
-        "answer": "Officers may screen the liquid using non-contact or vapor testing, and if a container must be opened, they use sterile procedures when requested."
       }
     ]
   },
@@ -92,9 +38,9 @@
     "packingTip": "Pack extra diapers and a travel wipe pack in your carry-on along with a zip bag for quick changes.",
     "amazonKeyword": "portable diaper changing pad travel",
     "relatedSlugs": [
-      "baby-formula-milk",
       "stroller",
-      "wet-wipes"
+      "wet-wipes",
+      "baby-carrier"
     ],
     "faqs": [
       {
@@ -120,8 +66,8 @@
     "amazonKeyword": "ergonomic baby carrier travel",
     "relatedSlugs": [
       "stroller",
-      "baby-formula-milk",
-      "diapers-wipes"
+      "diapers-wipes",
+      "baby-pacifier-teether"
     ],
     "faqs": [
       {
@@ -131,33 +77,6 @@
       {
         "question": "Can a baby carrier go in checked luggage?",
         "answer": "Yes, it is allowed in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "trekking-poles",
-    "name": "Trekking Poles & Hiking Sticks",
-    "category": "Sports, Tools & Outdoor",
-    "categorySlug": "sports-tools-outdoor",
-    "carryOnStatus": "NO",
-    "checkedStatus": "YES",
-    "shortAnswer": "No, trekking poles and hiking sticks are NOT allowed in carry-on bags and must go in checked luggage.",
-    "tsaRuleDetail": "TSA prohibits trekking poles, hiking poles, and walking sticks with metal tips in carry-on baggage. They must be packed in checked luggage.",
-    "packingTip": "Collapse trekking poles down to their shortest length and pack them inside your checked bag or gear bag.",
-    "amazonKeyword": "collapsible trekking poles hiking",
-    "relatedSlugs": [
-      "camping-stove-fuel",
-      "baseball-bat",
-      "golf-clubs"
-    ],
-    "faqs": [
-      {
-        "question": "Are trekking poles allowed in carry-on luggage?",
-        "answer": "No. TSA prohibits trekking poles in carry-on bags; pack them in checked luggage."
-      },
-      {
-        "question": "Can I pack trekking poles in checked bags?",
-        "answer": "Yes, trekking poles are allowed in checked luggage."
       }
     ]
   },
@@ -173,9 +92,9 @@
     "packingTip": "Buy fuel canisters at your destination and plan to travel without used fuel stoves on flights.",
     "amazonKeyword": "backpacking titanium pot mug",
     "relatedSlugs": [
-      "trekking-poles",
-      "matches-lighter",
-      "pocket-knife"
+      "pocket-knife",
+      "sports-ball-deflated",
+      "box-cutter-utility-knife"
     ],
     "faqs": [
       {
@@ -185,114 +104,6 @@
       {
         "question": "Can I bring a camping stove on a plane?",
         "answer": "Fuel canisters are not allowed anywhere. Used fuel stoves are generally prohibited due to fuel vapors, and policies on clean stoves vary strictly by airline."
-      }
-    ]
-  },
-  {
-    "slug": "screwdriver-tools",
-    "name": "Screwdrivers & Hand Tools",
-    "category": "Sports, Tools & Outdoor",
-    "categorySlug": "sports-tools-outdoor",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Small screwdrivers and tools 7 inches or shorter are generally allowed in carry-on; tools over 7 inches must go in checked bags.",
-    "tsaRuleDetail": "TSA generally allows screwdrivers, wrenches, and hand tools measuring 7 inches (17.8 cm) or less in length in carry-on baggage. Tools longer than 7 inches—as well as saws, drills, and heavy hammers—are prohibited in carry-on and must go in checked luggage.",
-    "packingTip": "Measure your screwdriver from tip to end of handle, and pack any tool over 7 inches in your checked bag.",
-    "amazonKeyword": "precision screwdriver set compact",
-    "relatedSlugs": [
-      "pocket-knife",
-      "scissors",
-      "stapler"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a small screwdriver in my carry-on?",
-        "answer": "TSA generally allows screwdrivers and hand tools 7 inches or shorter in carry-on luggage, subject to officer inspection."
-      },
-      {
-        "question": "What happens if a tool is longer than 7 inches?",
-        "answer": "Tools over 7 inches are not allowed in carry-on and must be placed in checked baggage."
-      }
-    ]
-  },
-  {
-    "slug": "matches-lighter",
-    "name": "Lighters & Safety Matches",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "NO",
-    "shortAnswer": "One book of safety matches or one standard lighter (without fuel) is generally allowed on your person/carry-on, while lighters are NOT allowed in checked bags.",
-    "tsaRuleDetail": "TSA prohibits lighters in checked baggage. In carry-on or on your person, one book of safety matches or a standard lighter (such as a disposable bic-style lighter) is generally allowed, whereas torch lighters, strike-anywhere matches, and fuel refills are prohibited.",
-    "packingTip": "Never put a lighter in checked luggage, and leave torch lighters or refill cans at home.",
-    "amazonKeyword": "fireproof lighter pouch travel",
-    "relatedSlugs": [
-      "camping-stove-fuel",
-      "vape-e-cigarette",
-      "perfume-cologne"
-    ],
-    "faqs": [
-      {
-        "question": "Can I pack a lighter in my checked bag?",
-        "answer": "No. Lighters are prohibited in checked luggage."
-      },
-      {
-        "question": "Are torch lighters allowed in carry-on bags?",
-        "answer": "No. Torch lighters are not permitted in carry-on or checked baggage."
-      }
-    ]
-  },
-  {
-    "slug": "perfume-cologne",
-    "name": "Perfume & Cologne",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Perfume and cologne in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles can go in checked bags.",
-    "tsaRuleDetail": "TSA treats liquid perfume and cologne as liquids/aerosols. In carry-on luggage, each bottle must be 3.4 oz (100 ml) or less and fit comfortably inside your single quart-sized clear liquids bag. Larger bottles are permitted in checked baggage.",
-    "packingTip": "Use a travel atomizer or travel-size spray bottle for carry-on trips and cushion glass bottles in checked bags.",
-    "amazonKeyword": "refillable perfume atomizer travel spray",
-    "relatedSlugs": [
-      "deodorant-spray",
-      "lip-gloss",
-      "facial-cleanser"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a 5 oz bottle of cologne in my carry-on?",
-        "answer": "No. Carry-on liquid and aerosol containers must be 3.4 oz (100 ml) or less."
-      },
-      {
-        "question": "Can I put large perfume bottles in checked luggage?",
-        "answer": "Yes, larger perfume and cologne bottles are allowed in checked bags."
-      }
-    ]
-  },
-  {
-    "slug": "deodorant-spray",
-    "name": "Deodorant (Stick, Gel & Spray)",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Solid stick deodorant is allowed anywhere; gel or aerosol spray deodorant in carry-on must be 3.4 oz (100 ml) or less.",
-    "tsaRuleDetail": "TSA allows solid stick deodorant in carry-on and checked bags without liquid size limits. Gel roll-ons and aerosol spray deodorants in carry-on must be 3.4 oz (100 ml) or less and fit in your quart-sized liquids bag, while larger sizes can go in checked bags.",
-    "packingTip": "Switch to a solid stick if you want to skip the liquids bag limit for your deodorant.",
-    "amazonKeyword": "travel size deodorant sticks",
-    "relatedSlugs": [
-      "perfume-cologne",
-      "toothpaste",
-      "wet-wipes"
-    ],
-    "faqs": [
-      {
-        "question": "Does solid deodorant count toward the 3.4 oz liquid limit?",
-        "answer": "No. Solid stick deodorant is not a liquid or gel and is allowed in carry-on without the 3.4 oz cap."
-      },
-      {
-        "question": "Can I pack aerosol spray deodorant in checked luggage?",
-        "answer": "Yes, spray deodorant is allowed in checked bags."
       }
     ]
   },
@@ -309,8 +120,8 @@
     "amazonKeyword": "lipstick organizer case travel",
     "relatedSlugs": [
       "mascara",
-      "perfume-cologne",
-      "false-eyelashes"
+      "false-eyelashes",
+      "shampoo"
     ],
     "faqs": [
       {
@@ -320,33 +131,6 @@
       {
         "question": "Can I pack lip gloss and lipstick in checked bags?",
         "answer": "Yes, both are allowed in checked luggage."
-      }
-    ]
-  },
-  {
-    "slug": "facial-cleanser",
-    "name": "Facial Cleanser & Toner",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Liquid/gel facial cleansers and toners in carry-on must be 3.4 oz (100 ml) or less; larger bottles belong in checked bags.",
-    "tsaRuleDetail": "TSA applies the 3-1-1 rule to liquid, gel, and foam facial cleansers and toners in carry-on baggage—each bottle must be 3.4 oz (100 ml) or less and fit in one quart-sized clear bag. Larger sizes are allowed in checked luggage.",
-    "packingTip": "Use travel-size bottles or decant into TSA-approved containers under 3.4 oz for carry-on trips.",
-    "amazonKeyword": "travel size skincare bottles set",
-    "relatedSlugs": [
-      "perfume-cologne",
-      "wet-wipes",
-      "cotton-pads"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a full-size facial cleanser in my carry-on?",
-        "answer": "No. Containers over 3.4 oz (100 ml) are not allowed in carry-on and must go in checked luggage."
-      },
-      {
-        "question": "Can I pack large skincare bottles in checked bags?",
-        "answer": "Yes, larger facial cleanser and toner bottles are allowed in checked bags."
       }
     ]
   },
@@ -364,7 +148,7 @@
     "relatedSlugs": [
       "diapers-wipes",
       "cotton-pads",
-      "facial-cleanser"
+      "shampoo"
     ],
     "faqs": [
       {
@@ -389,9 +173,9 @@
     "packingTip": "Keep your passport and ID in an easily accessible wallet or zippered pocket on your person or personal item.",
     "amazonKeyword": "rfid passport holder travel wallet",
     "relatedSlugs": [
-      "book-magazine",
       "pen-pencil",
-      "prescription-medication"
+      "prescription-medication",
+      "scissors"
     ],
     "faqs": [
       {
@@ -401,114 +185,6 @@
       {
         "question": "Do I need a passport for domestic US flights?",
         "answer": "A valid REAL ID-compliant state ID or driver's license works for domestic US flights, while a passport is required for international flights."
-      }
-    ]
-  },
-  {
-    "slug": "e-reader-kindle",
-    "name": "E-Reader (Kindle)",
-    "category": "Electronics",
-    "categorySlug": "electronics",
-    "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "E-readers are allowed in carry-on bags and can also go in checked bags (though carry-on is safer for the screen and battery).",
-    "tsaRuleDetail": "TSA allows e-readers like Kindles in carry-on and checked luggage. Because e-readers contain lithium batteries and fragile screens, carry-on baggage is generally recommended.",
-    "packingTip": "Use a flip cover to protect the e-ink screen from pressure in your bag.",
-    "amazonKeyword": "kindle e-reader protective case",
-    "relatedSlugs": [
-      "tablet",
-      "book-magazine",
-      "smartwatch"
-    ],
-    "faqs": [
-      {
-        "question": "Can I take an e-reader in my carry-on?",
-        "answer": "Yes, e-readers are allowed in carry-on bags."
-      },
-      {
-        "question": "Can I pack an e-reader in checked luggage?",
-        "answer": "Yes, though carry-on is safer to protect the screen and lithium battery."
-      }
-    ]
-  },
-  {
-    "slug": "tablet",
-    "name": "Tablet (iPad)",
-    "category": "Electronics",
-    "categorySlug": "electronics",
-    "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Tablets are allowed in carry-on bags and can be checked, though carry-on is safer for lithium batteries and screens.",
-    "tsaRuleDetail": "TSA permits tablets in carry-on and checked luggage. Follow screening instructions for electronics in your lane, and keep lithium-battery devices powered off if packed in checked bags.",
-    "packingTip": "Slide your tablet into a padded sleeve or protective case inside your personal item.",
-    "amazonKeyword": "ipad tablet sleeve case travel",
-    "relatedSlugs": [
-      "laptop",
-      "e-reader-kindle",
-      "smartwatch"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring a tablet in my carry-on?",
-        "answer": "Yes, tablets are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can I put a tablet in checked luggage?",
-        "answer": "Yes, though carrying it in the cabin is safer for impact protection and battery safety."
-      }
-    ]
-  },
-  {
-    "slug": "wireless-earbuds",
-    "name": "Wireless Earbuds & Charging Case",
-    "category": "Electronics",
-    "categorySlug": "electronics",
-    "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Wireless earbuds and their charging case are allowed in carry-on bags; keep them in your carry-on rather than checked bags.",
-    "tsaRuleDetail": "TSA allows wireless earbuds and charging cases in carry-on luggage. Because earbud cases contain lithium batteries, keep them with you in the cabin rather than in checked baggage.",
-    "packingTip": "Keep your earbuds case in an easy-to-reach pocket for the flight.",
-    "amazonKeyword": "wireless earbuds protective case",
-    "relatedSlugs": [
-      "headphones",
-      "smartwatch",
-      "smartphone"
-    ],
-    "faqs": [
-      {
-        "question": "Can I take wireless earbuds in my carry-on?",
-        "answer": "Yes, wireless earbuds and their charging case are allowed in carry-on bags."
-      },
-      {
-        "question": "Can I put wireless earbuds in checked luggage?",
-        "answer": "It is best to keep lithium-battery earbud cases in your carry-on bag rather than checked luggage."
-      }
-    ]
-  },
-  {
-    "slug": "headphones",
-    "name": "Over-Ear Headphones",
-    "category": "Electronics",
-    "categorySlug": "electronics",
-    "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Wired and wireless over-ear headphones are allowed in carry-on and checked bags (keep battery models in carry-on).",
-    "tsaRuleDetail": "TSA allows over-ear headphones in carry-on and checked luggage. If your headphones have a built-in rechargeable lithium battery, keep them in carry-on baggage for safety and protection.",
-    "packingTip": "Store headphones in a hard shell case so the headband and earcups don't get crushed.",
-    "amazonKeyword": "hard headphones travel case",
-    "relatedSlugs": [
-      "wireless-earbuds",
-      "earplugs",
-      "tablet"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring headphones in my carry-on bag?",
-        "answer": "Yes, headphones are allowed in carry-on luggage."
-      },
-      {
-        "question": "Can headphones go in checked luggage?",
-        "answer": "Yes, though a hard case is recommended—and carry-on is better for battery-powered headphones."
       }
     ]
   },
@@ -525,8 +201,8 @@
     "amazonKeyword": "phone charging cable travel pouch",
     "relatedSlugs": [
       "smartwatch",
-      "wireless-earbuds",
-      "power-bank"
+      "power-bank",
+      "laptop"
     ],
     "faqs": [
       {
