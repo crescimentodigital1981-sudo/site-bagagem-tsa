@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import "./globals.css";
 import { SITE_NAME, SITE_URL } from "@/lib/config";
 
@@ -20,6 +21,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <Script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2567556697944742"
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
+      </head>
       <body className="min-h-screen flex flex-col antialiased">
         <header className="bg-white border-b border-slate-200">
           <div className="max-w-4xl mx-auto px-4 py-4 flex items-center justify-between">
@@ -65,9 +74,8 @@ export default function RootLayout({
               </Link>
             </div>
           </div>
-          <p className="text-xs text-slate-500 text-center sm:text-left mt-3">As an Amazon Associate I earn from qualifying purchases.</p>   
+          <p className="text-xs text-slate-500 text-center sm:text-left mt-3">As an Amazon Associate I earn from qualifying purchases.</p>
         </footer>
-    
       </body>
     </html>
   );
