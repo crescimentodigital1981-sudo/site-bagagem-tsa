@@ -1,0 +1,752 @@
+[
+  {
+    "slug": "portable-induction-heater-dab-pen",
+    "name": "Portable Induction Heater",
+    "categorySlug": "electronics",
+    "category": "Electronics",
+    "carryOnAllowed": true,
+    "checkedAllowed": false,
+    "quickAnswer": "Carry-On Only (Battery Rules Apply)",
+    "summary": "Battery-powered induction heating units used for heating small metal tips or concentrates must stay in carry-on baggage due to lithium battery rules.",
+    "keyRules": [
+      "Lithium-ion cells must be packed in cabin bags rather than checked luggage.",
+      "Power switches and safety locks should be engaged to prevent accidental activation."
+    ],
+    "tips": [
+      "Check watt-hour ratings before flying if the unit uses swappable high-drain cells.",
+      "Keep the device in a rigid case so buttons cannot be pressed during security screening."
+    ],
+    "amazonKeyword": "portable induction heater travel case",
+    "relatedSlugs": [
+      "power-bank",
+      "travel-adapter",
+      "usb-c-cable-power-cord",
+      "portable-ssd-nvme"
+    ]
+  },
+  {
+    "slug": "fm-transmitter-car-bluetooth",
+    "name": "Car FM Bluetooth Transmitter",
+    "categorySlug": "electronics",
+    "category": "Electronics",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Compact cigarette-lighter or USB-C FM transmitters for older vehicle stereos are permitted in both cabin and checked baggage.",
+    "keyRules": [
+      "No special TSA quantity cap applies to standard low-power car audio transmitters.",
+      "Any integrated backup battery is subject to standard lithium battery carriage rules."
+    ],
+    "tips": [
+      "Pack loose adapters inside a zippered tech pouch so they do not tangle with charging cords.",
+      "Carry spare fuses for 12V plug transmitters in a small parts organizer."
+    ],
+    "amazonKeyword": "car bluetooth fm transmitter usb c",
+    "relatedSlugs": [
+      "bluetooth-airplane-adapter",
+      "travel-adapter",
+      "car-keys-key-fob",
+      "usb-flash-drive"
+    ]
+  },
+  {
+    "slug": "walkie-talkie-handheld-radio",
+    "name": "Handheld Two-Way Radio (Walkie-Talkie)",
+    "categorySlug": "electronics",
+    "category": "Electronics",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed (Lithium Battery Rules Apply)",
+    "summary": "FRS/GMRS two-way walkie-talkies are allowed in carry-on and checked bags, though units with lithium batteries are safer in the cabin.",
+    "keyRules": [
+      "Loose or installed lithium-ion battery packs belong in carry-on baggage.",
+      "Keep antennas secured and power off so radios do not transmit accidentally."
+    ],
+    "tips": [
+      "Verify destination country radio frequency regulations before traveling internationally.",
+      "Bring a dual charging dock if traveling with a pair of radios for family trips."
+    ],
+    "amazonKeyword": "rechargeable two way walkie talkie set",
+    "relatedSlugs": [
+      "walkie-talkie",
+      "battery-pack-aa-aaa",
+      "gps-device",
+      "hiking-poles"
+    ]
+  },
+  {
+    "slug": "dmx-lighting-controller-stage",
+    "name": "Compact DMX Lighting Controller",
+    "categorySlug": "electronics",
+    "category": "Electronics",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Portable stage and DJ DMX lighting consoles without large unapproved batteries can travel in carry-on or checked luggage.",
+    "keyRules": [
+      "Subject to airline size and weight limits for carry-on or checked cases.",
+      "Any internal lithium battery must comply with FAA/TSA watt-hour limits."
+    ],
+    "tips": [
+      "Protect faders and rotary encoders with a deck saver or padded foam insert.",
+      "Coil XLR/DMX cables neatly with velcro straps to prevent strain on jacks."
+    ],
+    "amazonKeyword": "portable dmx controller hard case",
+    "relatedSlugs": [
+      "microphone-podcast",
+      "usb-hub-dock",
+      "extension-cord",
+      "bluetooth-speaker"
+    ]
+  },
+  {
+    "slug": "retro-handheld-game-emulator",
+    "name": "Retro Handheld Game Console",
+    "categorySlug": "electronics",
+    "category": "Electronics",
+    "carryOnAllowed": true,
+    "checkedAllowed": false,
+    "quickAnswer": "Carry-On Only (Lithium Battery)",
+    "summary": "Pocket retro gaming handhelds run on internal lithium batteries and should be kept in carry-on bags with other personal electronics.",
+    "keyRules": [
+      "Treat handheld emulators like other battery-powered electronics at security checkpoints.",
+      "Avoid packing lithium-powered devices in checked bags where thermal events cannot be monitored."
+    ],
+    "tips": [
+      "Load games onto a microSD card ahead of time so you can play offline in flight mode.",
+      "Pack a compact USB-C cable for topping up on long-haul flights."
+    ],
+    "amazonKeyword": "retro handheld game console travel pouch",
+    "relatedSlugs": [
+      "gaming-console",
+      "sd-memory-card",
+      "earbuds-headphones",
+      "power-bank"
+    ]
+  },
+  {
+    "slug": "konjac-sponge-facial",
+    "name": "Konjac Facial Sponge",
+    "categorySlug": "toiletries-grooming",
+    "category": "Toiletries & Grooming",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Dry or slightly damp plant-fiber konjac sponges are solid grooming items and do not count toward the 3-1-1 liquid limit when free of excess water.",
+    "keyRules": [
+      "Squeeze out excess liquid before packing so the sponge is not treated as a liquid container.",
+      "No blades or sharp hardware are involved."
+    ],
+    "tips": [
+      "Pack a breathable mesh pouch so the konjac sponge dries between hotel stays.",
+      "Avoid sealing a wet sponge in an airtight bag for days to prevent mildew."
+    ],
+    "amazonKeyword": "konjac facial sponge travel",
+    "relatedSlugs": [
+      "facial-roller-gua-sha",
+      "face-wash-cleanser",
+      "cotton-pads",
+      "shower-cap-loofah"
+    ]
+  },
+  {
+    "slug": "boar-bristle-beard-brush",
+    "name": "Boar Bristle Beard Brush",
+    "categorySlug": "toiletries-grooming",
+    "category": "Toiletries & Grooming",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Wooden or plastic beard brushes with natural or synthetic bristles are allowed in both carry-on and checked bags.",
+    "keyRules": [
+      "Brushes without sharp metal combs or hidden blades pass TSA screening routinely.",
+      "Pair any beard oil or balm with your liquids bag if carrying on."
+    ],
+    "tips": [
+      "Use a bristle cover or small draw-string bag to keep pocket lint off the bristles.",
+      "A mini pocket brush saves space in a weekend dopp kit."
+    ],
+    "amazonKeyword": "boar bristle beard brush travel",
+    "relatedSlugs": [
+      "beard-oil-balm",
+      "hair-brush-comb",
+      "hair-trimmer",
+      "aftershave-balm"
+    ]
+  },
+  {
+    "slug": "saline-eye-wash-ampoules",
+    "name": "Single-Use Saline Eye Wash Vials",
+    "categorySlug": "toiletries-grooming",
+    "category": "Toiletries & Grooming",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "3.4 oz Limit Applies Unless Medically Exempt",
+    "summary": "Sterile saline eye rinse vials follow standard TSA liquid rules unless declared as medically necessary eye care.",
+    "keyRules": [
+      "Individual liquid vials count toward the 3.4 oz (100 ml) carry-on liquid limit unless exempt for medical need.",
+      "Larger bottles can go in checked luggage."
+    ],
+    "tips": [
+      "Notify the TSA officer at the checkpoint if you are carrying medical eye rinses above 3.4 oz.",
+      "Single-use plastic ampoules prevent leaks caused by cabin pressure changes."
+    ],
+    "amazonKeyword": "sterile saline eye wash vials travel",
+    "relatedSlugs": [
+      "eye-drops",
+      "contact-lens-solution",
+      "eyeglasses-contact-case",
+      "saline-nasal-rinse"
+    ]
+  },
+  {
+    "slug": "foot-pumice-sponge-block",
+    "name": "Pumice Foot Scrubber Block",
+    "categorySlug": "toiletries-grooming",
+    "category": "Toiletries & Grooming",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Abrasive pumice blocks and foot-smoothing sponges are permitted in carry-on and checked bags.",
+    "keyRules": [
+      "Non-blade abrasive stones and sponges are allowed in cabin baggage.",
+      "Keep dry before packing to avoid dampness in your toiletry bag."
+    ],
+    "tips": [
+      "Choose a lightweight synthetic pumice block if you are watching checked-bag weight.",
+      "Store separately from delicate silk or knit garments."
+    ],
+    "amazonKeyword": "pumice foot scrubber block",
+    "relatedSlugs": [
+      "pumice-stone-foot-file",
+      "foot-cream-heel-balm",
+      "body-scrub-exfoliant",
+      "travel-slippers-socks"
+    ]
+  },
+  {
+    "slug": "tahini-sesame-paste-jar",
+    "name": "Tahini Sesame Paste",
+    "categorySlug": "food-drink",
+    "category": "Food & Drink",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Paste / Spread — 3.4 oz Limit in Carry-On",
+    "summary": "Tahini has a thick spreadable consistency and is treated like nut butters and dips under TSA liquid and gel rules.",
+    "keyRules": [
+      "Containers over 3.4 oz (100 ml) must go in checked baggage rather than carry-on.",
+      "Glass jars in checked bags should be padded to prevent breakage."
+    ],
+    "tips": [
+      "Opt for a squeeze pouch or travel-size container if traveling with carry-on only.",
+      "Seal the lid tightly and place inside a zip-top bag in case of oil separation."
+    ],
+    "amazonKeyword": "organic tahini squeeze pouch",
+    "relatedSlugs": [
+      "peanut-butter",
+      "hummus-guacamole",
+      "nutella-chocolate-spread",
+      "olive-oil-vinegar"
+    ]
+  },
+  {
+    "slug": "granola-cereal-clusters",
+    "name": "Granola & Oat Clusters",
+    "categorySlug": "food-drink",
+    "category": "Food & Drink",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Dry granola and baked oat clusters are solid snacks allowed in both carry-on and checked luggage.",
+    "keyRules": [
+      "Dry cereal and granola are not subject to the 3.4 oz liquid restriction.",
+      "International agricultural customs rules may still restrict certain seeds or ingredients abroad."
+    ],
+    "tips": [
+      "Pack granola in a resealable pouch or rigid container so it does not crush into crumbs.",
+      "Bring single-serve bags for quick cabin snacks."
+    ],
+    "amazonKeyword": "granola clusters snack pouch",
+    "relatedSlugs": [
+      "cereal-oatmeal",
+      "protein-bars",
+      "cereal-bars-poptarts",
+      "nuts-trail-mix"
+    ]
+  },
+  {
+    "slug": "powdered-drink-mix-sticks",
+    "name": "Powdered Drink Mix Packets",
+    "categorySlug": "food-drink",
+    "category": "Food & Drink",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Dry powdered drink mix packets (lemonade, iced tea, coffee, or sports mixes) are permitted in carry-on and checked bags.",
+    "keyRules": [
+      "Dry powders are generally allowed in carry-on bags, though large volumes of powder may receive extra screening.",
+      "Liquid drink packets or ready-to-drink bottles follow the 3.4 oz limit."
+    ],
+    "tips": [
+      "Keep factory-sealed stick packs in one clear pouch for quick inspection.",
+      "Fill your reusable bottle at a water fountain after passing security."
+    ],
+    "amazonKeyword": "sugar free drink mix packets variety",
+    "relatedSlugs": [
+      "electrolyte-packets",
+      "lemonade-iced-tea-mix",
+      "water-bottle",
+      "matcha-green-tea-powder"
+    ]
+  },
+  {
+    "slug": "seaweed-snacks-nori",
+    "name": "Roasted Seaweed Snacks",
+    "categorySlug": "food-drink",
+    "category": "Food & Drink",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Crisp roasted seaweed and nori snack packs are solid foods permitted in both carry-on and checked baggage.",
+    "keyRules": [
+      "Dry packaged seaweed sheets are treated as solid snacks by TSA.",
+      "Check customs rules when crossing international borders with food items."
+    ],
+    "tips": [
+      "Place flimsy foil packs inside a small box or packing cube so they do not rip.",
+      "Keep a couple of packs handy for light salty cravings during flights."
+    ],
+    "amazonKeyword": "roasted seaweed snacks multipack",
+    "relatedSlugs": [
+      "chips-crackers-pretzels",
+      "snacks-solid-food",
+      "sushi-onigiri-rice-balls",
+      "dried-fruit-raisins"
+    ]
+  },
+  {
+    "slug": "compression-calf-sleeves",
+    "name": "Compression Calf Sleeves",
+    "categorySlug": "health-medications",
+    "category": "Health & Medications",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Elastic compression calf sleeves are allowed in both carry-on and checked bags and can be worn during the flight.",
+    "keyRules": [
+      "No TSA restrictions apply to fabric or elastic compression sleeves.",
+      "Wearable medical support items can stay on unless a checkpoint alarm triggers."
+    ],
+    "tips": [
+      "Put calf sleeves on before boarding if you tend to get lower-leg swelling on long flights.",
+      "Avoid rolling the top edge tightly so it does not dig into your leg."
+    ],
+    "amazonKeyword": "compression calf sleeves running travel",
+    "relatedSlugs": [
+      "compression-socks",
+      "compression-arm-sleeve-gloves",
+      "orthopedic-brace",
+      "travel-slippers-socks"
+    ]
+  },
+  {
+    "slug": "antacid-chewable-tablets",
+    "name": "Chewable Antacid Tablets",
+    "categorySlug": "health-medications",
+    "category": "Health & Medications",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Solid chewable antacid tablets are permitted in both carry-on and checked luggage without the 3.4 oz liquid cap.",
+    "keyRules": [
+      "Solid tablets and blister packs do not count toward the carry-on liquids bag.",
+      "Liquid antacid suspension is subject to standard liquid rules unless medically exempt."
+    ],
+    "tips": [
+      "Keep tablets in their original labeled bottle or blister strip for clarity.",
+      "Pack a small roll in your personal item for easy reach after meals."
+    ],
+    "amazonKeyword": "chewable antacid tablets travel pack",
+    "relatedSlugs": [
+      "antacids-tums",
+      "over-the-counter-medicine",
+      "pain-relievers-ibuprofen",
+      "probiotics-digestive"
+    ]
+  },
+  {
+    "slug": "portable-pill-vial-keychain",
+    "name": "Keychain Pill Holder Vial",
+    "categorySlug": "health-medications",
+    "category": "Health & Medications",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Small metal or plastic keychain pill containers are allowed in carry-on and checked bags.",
+    "keyRules": [
+      "Solid medications in small portable containers are permitted in cabin baggage.",
+      "For controlled substances or international trips, carry original pharmacy labeling or documentation."
+    ],
+    "tips": [
+      "Check that the O-ring gasket is seated properly so moisture does not enter.",
+      "Do not rely on a tiny vial for multi-week trips where you need full dosage info."
+    ],
+    "amazonKeyword": "waterproof keychain pill holder",
+    "relatedSlugs": [
+      "pill-organizer-weekly",
+      "pill-cutter-crusher",
+      "prescription-medication",
+      "key-organizer-key-safe"
+    ]
+  },
+  {
+    "slug": "saline-wound-spray-canister",
+    "name": "Sterile Saline Wound Spray",
+    "categorySlug": "health-medications",
+    "category": "Health & Medications",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Medical / Liquid Rules Apply",
+    "summary": "Pressurized or pump sterile saline wound sprays are permitted, though non-exempt cans over 3.4 oz face carry-on liquid limits.",
+    "keyRules": [
+      "Standard carry-on liquid limits apply unless declared as a medically necessary item.",
+      "Checked luggage is an easy option for larger first-aid sprays."
+    ],
+    "tips": [
+      "Separate medical supplies at the checkpoint and inform the officer if traveling with a larger medical spray.",
+      "Check the label for propellant warnings before packing."
+    ],
+    "amazonKeyword": "sterile saline wound wash spray",
+    "relatedSlugs": [
+      "saline-wound-wash",
+      "first-aid-kit",
+      "bandages-gauze",
+      "antibiotic-ointment"
+    ]
+  },
+  {
+    "slug": "rfid-blocking-card-sleeve",
+    "name": "RFID Blocking Card Sleeve",
+    "categorySlug": "personal-gear",
+    "category": "Personal & Gear",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Slim cardholders and RFID-blocking sleeves are allowed in both carry-on and checked luggage.",
+    "keyRules": [
+      "No TSA restrictions apply to wallets, card sleeves, or RFID-shielded accessories.",
+      "Keep IDs and boarding documents easy to access at the checkpoint."
+    ],
+    "tips": [
+      "Store backup cards and cash in a separate bag in case your main wallet is misplaced.",
+      "Use a slim front-pocket sleeve to reduce bulk while traveling."
+    ],
+    "amazonKeyword": "slim rfid blocking card wallet",
+    "relatedSlugs": [
+      "passport-holder-document-wallet",
+      "passport-documents",
+      "money-belt-neck-pouch",
+      "cash-currency"
+    ]
+  },
+  {
+    "slug": "luggage-handle-wrap-grip",
+    "name": "Neoprene Luggage Handle Wrap",
+    "categorySlug": "personal-gear",
+    "category": "Personal & Gear",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Padded handle wraps and bright grip covers for suitcases and duffels are allowed in both carry-on and checked bags.",
+    "keyRules": [
+      "Fabric and neoprene handle covers have no TSA restrictions.",
+      "They do not replace official bag tags required by airlines."
+    ],
+    "tips": [
+      "Pick a high-visibility color so you can spot your bag quickly on the carousel.",
+      "Make sure the wrap does not block telescoping handle release buttons."
+    ],
+    "amazonKeyword": "neoprene luggage handle wrap",
+    "relatedSlugs": [
+      "luggage-tags-straps",
+      "padlock-luggage",
+      "luggage-scale",
+      "backpack"
+    ]
+  },
+  {
+    "slug": "collapsible-silicone-bowl-pet",
+    "name": "Collapsible Travel Pet Bowl",
+    "categorySlug": "personal-gear",
+    "category": "Personal & Gear",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Foldable silicone food and water bowls for pets are allowed in both carry-on and checked luggage.",
+    "keyRules": [
+      "Empty collapsible bowls are solid travel gear with no TSA restrictions.",
+      "Any pet food or treats packed alongside them must follow food and liquid rules."
+    ],
+    "tips": [
+      "Rinse and dry the bowl thoroughly after use so odors stay out of your bag.",
+      "Clip a folded bowl to a backpack or pet carrier with a small clip."
+    ],
+    "amazonKeyword": "collapsible silicone travel pet bowl",
+    "relatedSlugs": [
+      "pet-carrier",
+      "dog-food-treats-dry",
+      "dog-leash-harness-waste-bags",
+      "water-bottle"
+    ]
+  },
+  {
+    "slug": "safety-pins-assortment-pack",
+    "name": "Safety Pins Assortment",
+    "categorySlug": "personal-gear",
+    "category": "Personal & Gear",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Standard clothing safety pins are permitted in both carry-on and checked baggage.",
+    "keyRules": [
+      "Small safety pins are allowed in carry-on and checked bags.",
+      "Keep sharp points secured inside a closed case or organizer."
+    ],
+    "tips": [
+      "Keep a few safety pins in a small tin for quick hem or strap fixes on the road.",
+      "Avoid oversized heavy-duty pins if you want to minimize checkpoint questions."
+    ],
+    "amazonKeyword": "assorted safety pins travel case",
+    "relatedSlugs": [
+      "sewing-kit",
+      "sewing-scissors-embroidery",
+      "garment-bag-foldable",
+      "wedding-dress-suit"
+    ]
+  },
+  {
+    "slug": "retractable-badge-reel-lanyard",
+    "name": "Retractable Badge Reel & Lanyard",
+    "categorySlug": "personal-gear",
+    "category": "Personal & Gear",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "ID lanyards, neck straps, and retractable badge reels are allowed in both carry-on and checked bags.",
+    "keyRules": [
+      "Lanyards and badge reels pass through security in carry-on or checked luggage.",
+      "Remove lanyards if wearing them through walk-through metal detectors or body scanners."
+    ],
+    "tips": [
+      "Keep conference or work badges clipped inside your bag until you arrive.",
+      "Choose a quick-release buckle style for added convenience."
+    ],
+    "amazonKeyword": "retractable badge reel lanyard",
+    "relatedSlugs": [
+      "business-cards-holder",
+      "passport-photo-documents-folder",
+      "carabiner-hero-clip",
+      "key-organizer-key-safe"
+    ]
+  },
+  {
+    "slug": "footrest-hammock-airplane",
+    "name": "Airplane Footrest Sling Hammock",
+    "categorySlug": "travel-comfort-sleep",
+    "category": "Travel Comfort & Sleep",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Hanging fabric footrest slings that loop over a tray table are allowed in carry-on and checked bags, subject to airline seat etiquette.",
+    "keyRules": [
+      "Fabric foot slings have no TSA restrictions in carry-on or checked luggage.",
+      "Some airlines discourage attaching devices to seatbacks or tray tables during flight."
+    ],
+    "tips": [
+      "Ask the passenger in front before setting up a tray-table footrest so you do not jostle their seat.",
+      "Pack it in an outer pocket for easy access once at cruising altitude."
+    ],
+    "amazonKeyword": "airplane footrest hammock travel",
+    "relatedSlugs": [
+      "travel-blanket",
+      "inflatable-neck-pillow",
+      "travel-slippers-socks",
+      "blackout-sleep-mask"
+    ]
+  },
+  {
+    "slug": "inflatable-seat-cushion-travel",
+    "name": "Inflatable Travel Seat Cushion",
+    "categorySlug": "travel-comfort-sleep",
+    "category": "Travel Comfort & Sleep",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Deflatable or foam travel seat cushions are permitted in carry-on and checked luggage.",
+    "keyRules": [
+      "Seat cushions are allowed in cabin and checked baggage.",
+      "Inflate only after boarding and deflate before landing if required by cabin crew."
+    ],
+    "tips": [
+      "Avoid over-inflating air cushions at high cabin altitude so they stay comfortable and supple.",
+      "Keep floor aisles clear during takeoff and landing."
+    ],
+    "amazonKeyword": "inflatable travel seat cushion",
+    "relatedSlugs": [
+      "inflatable-neck-pillow",
+      "travel-blanket",
+      "compression-socks",
+      "blackout-sleep-mask"
+    ]
+  },
+  {
+    "slug": "chin-strap-sleep-support",
+    "name": "Sleep Chin Strap Support",
+    "categorySlug": "travel-comfort-sleep",
+    "category": "Travel Comfort & Sleep",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Soft fabric sleep chin straps used to keep the mouth closed while resting are allowed in carry-on and checked bags.",
+    "keyRules": [
+      "Fabric sleep straps have no TSA restrictions.",
+      "Can be kept in your personal item or worn while sleeping on the plane."
+    ],
+    "tips": [
+      "Pair with noise-reducing earplugs and a sleep mask for a complete rest kit.",
+      "Hand-wash or spot-clean periodically on longer trips."
+    ],
+    "amazonKeyword": "sleep chin strap anti snore travel",
+    "relatedSlugs": [
+      "earplugs-noise",
+      "blackout-sleep-mask",
+      "sleep-headphones-headband",
+      "white-noise-machine"
+    ]
+  },
+  {
+    "slug": "baby-sun-hat-uv-infant",
+    "name": "Infant Sun Hat",
+    "categorySlug": "baby-kids-travel",
+    "category": "Baby & Kids Travel",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Infant and toddler sun hats are permitted in carry-on bags, checked luggage, or worn by the child.",
+    "keyRules": [
+      "Children's hats and clothing have no TSA restrictions.",
+      "Remove hats if requested during security screening."
+    ],
+    "tips": [
+      "Pick a chin-strap hat for beach or stroller outings so wind does not blow it away.",
+      "Pack it flat or lightly stuffed to keep the brim shape."
+    ],
+    "amazonKeyword": "toddler sun hat uv protection",
+    "relatedSlugs": [
+      "baby-carrier",
+      "stroller",
+      "baby-wipes",
+      "kids-coloring-book-crayons"
+    ]
+  },
+  {
+    "slug": "silicone-bottle-sleeve-baby",
+    "name": "Silicone Baby Bottle Sleeve",
+    "categorySlug": "baby-kids-travel",
+    "category": "Baby & Kids Travel",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Protective silicone bottle sleeves and grip bands are allowed in carry-on and checked bags.",
+    "keyRules": [
+      "Silicone bottle sleeves are solid accessories with no liquid limits.",
+      "Any milk, formula, or juice inside the bottle follows infant liquid rules."
+    ],
+    "tips": [
+      "Slip the sleeve on before packing so glass or plastic bottles get extra bump protection.",
+      "Bring extra grip bands if your toddler likes holding their own cup."
+    ],
+    "amazonKeyword": "silicone baby bottle sleeve",
+    "relatedSlugs": [
+      "baby-formula",
+      "breast-milk",
+      "baby-bottle-warmer",
+      "baby-bottle-brush-soap"
+    ]
+  },
+  {
+    "slug": "crib-sheet-travel-bassinet",
+    "name": "Travel Crib & Bassinet Sheet",
+    "categorySlug": "baby-kids-travel",
+    "category": "Baby & Kids Travel",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed in Carry-On and Checked Bags",
+    "summary": "Fitted sheets for portable cribs, pack-and-plays, and travel bassinets are allowed in carry-on and checked bags.",
+    "keyRules": [
+      "Bedding and fitted sheets are permitted in both cabin and checked luggage.",
+      "Subject to standard baggage space allowances."
+    ],
+    "tips": [
+      "Pack a spare fitted sheet in your carry-on in case of spills during transit.",
+      "Pre-wash new sheets before the trip for softness against baby skin."
+    ],
+    "amazonKeyword": "pack and play fitted sheet cotton",
+    "relatedSlugs": [
+      "portable-crib-travel-bed",
+      "diapers-wipes",
+      "baby-bibs-utensils",
+      "travel-high-chair-booster"
+    ]
+  },
+  {
+    "slug": "paracord-survival-cordage",
+    "name": "Paracord Utility Rope (550 Cord)",
+    "categorySlug": "sports-tools-outdoor",
+    "category": "Sports, Tools & Outdoor",
+    "carryOnAllowed": true,
+    "checkedAllowed": true,
+    "quickAnswer": "Allowed (Check Length & Knots)",
+    "summary": "Braided nylon paracord is generally allowed in carry-on and checked bags, though long ropes may draw extra inspection.",
+    "keyRules": [
+      "Short lengths of utility cord are typically allowed, while very long ropes or heavy rigging gear may be flagged for review.",
+      "Sharp knives or hooks packed with cordage must follow blade/point rules."
+    ],
+    "tips": [
+      "Coil paracord neatly and keep it accessible in case security inspects it.",
+      "Avoid tying complex nooses or heavy rigging loops that look unusual on X-ray."
+    ],
+    "amazonKeyword": "550 paracord utility rope spool",
+    "relatedSlugs": [
+      "camping-hammock-straps",
+      "carabiner-hero-clip",
+      "tent-sleeping-bag",
+      "flashlight-headlamp"
+    ]
+  },
+  {
+    "slug": "golf-divot-tool-ball-marker",
+    "name": "Golf Divot Repair Tool & Marker",
+    "categorySlug": "sports-tools-outdoor",
+    "category": "Sports, Tools & Outdoor",
+    "carryOnAllowed": false,
+    "checkedAllowed": true,
+    "quickAnswer": "Checked Bag Recommended (Sharp Prongs)",
+    "summary": "Metal golf divot tools with pointed prongs are often treated like small sharp objects and are safest in checked baggage.",
+    "keyRules": [
+      "Pointed metal prongs on divot tools can be restricted in carry-on bags at TSA checkpoints.",
+      "Plastic markers or flat non-pointed tools have fewer issues, though checked bags are safest."
+    ],
+    "tips": [
+      "Pack divot tools, tees, and balls together in your checked golf bag or suitcase.",
+      "Check local course rules before traveling with gear."
+    ],
+    "amazonKeyword": "golf divot tool magnetic ball marker",
+    "relatedSlugs": [
+      "golf-balls-tees-glove",
+      "golf-clubs",
+      "golf-rangefinder-laser",
+      "baseball-glove-cleats"
+    ]
+  }
+]
