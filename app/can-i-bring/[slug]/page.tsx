@@ -8,12 +8,16 @@ import {
   type TsaStatus,
 } from "@/lib/items";
 import { AMAZON_TAG, SITE_NAME, SITE_URL } from "@/lib/config";
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return allItems.map((item) => ({
-    slug: item.slug,
-  }));
+  const list = Array.isArray(allItems) ? allItems : [];
+  return list
+    .filter((item) => item && typeof item.slug === "string" && item.slug.length > 0)
+    .map((item) => ({
+      slug: item.slug,
+    }));
 }
 
 export async function generateMetadata({
@@ -26,10 +30,15 @@ export async function generateMetadata({
   if (!item) return {};
 
   const url = `${SITE_URL}/can-i-bring/${item.slug}`;
+  const description =
+    item.shortAnswer ||
+    (item as unknown as { quickAnswer?: string }).quickAnswer ||
+    (item as unknown as { summary?: string }).summary ||
+    `TSA carry-on and checked bag rules for ${item.name}.`;
 
   return {
-    title: `Can You Bring ${item.name} on a Plane? (TSA Rules)`,
-    description: item.shortAnswer,
+    title: `Can You Bring ${item.name} on a Plane? (TSA Rules) | ${SITE_NAME}`,
+    description,
     alternates: {
       canonical: url,
     },
@@ -43,6 +52,11 @@ function StatusCard({
   title: string;
   status: TsaStatus;
 }) {
+  const safeStatus: TsaStatus =
+    status === "YES" || status === "LIMITED" || status === "NO"
+      ? status
+      : "LIMITED";
+
   const styles: Record<TsaStatus, { bg: string; badge: string; text: string }> = {
     YES: {
       bg: "bg-emerald-50 border-emerald-200",
@@ -61,14 +75,14 @@ function StatusCard({
     },
   };
 
-  const style = styles[status];
+  const style = styles[safeStatus];
 
   return (
     <div className={`rounded-xl border p-5 ${style.bg}`}>
       <p className="text-sm font-medium text-slate-600">{title}</p>
       <div className="mt-2 flex items-center gap-2">
         <span className={`px-3 py-1 rounded-full text-sm font-bold ${style.badge}`}>
-          {status}
+          {safeStatus}
         </span>
         <span className="text-sm font-medium text-slate-800">{style.text}</span>
       </div>
@@ -88,9 +102,59 @@ export default async function ItemPage({
     notFound();
   }
 
-  const relatedItems = getRelatedItems(item.relatedSlugs);
+  const rawItem = item as unknown as {
+    shortAnswer?: string;
+    quickAnswer?: string;
+    summary?: string;
+    tsaRuleDetail?: string;
+    keyRules?: string[];
+    packingTip?: string;
+    tips?: string[];
+    carryOnStatus?: TsaStatus;
+    carryOnAllowed?: boolean;
+    checkedStatus?: TsaStatus;
+    checkedAllowed?: boolean;
+    faqs?: Array<{ question: string; answer: string }>;
+    relatedSlugs?: string[];
+    amazonKeyword?: string;
+  };
+
+  const shortAnswerText =
+    rawItem.shortAnswer ||
+    rawItem.quickAnswer ||
+    rawItem.summary ||
+    `Check current TSA screening rules for ${item.name}.`;
+
+  const carryStatus: TsaStatus =
+    rawItem.carryOnStatus || (rawItem.carryOnAllowed === false ? "NO" : "YES");
+
+  const checkedStatus: TsaStatus =
+    rawItem.checkedStatus || (rawItem.checkedAllowed === false ? "NO" : "YES");
+
+  const ruleDetailText =
+    rawItem.tsaRuleDetail ||
+    rawItem.summary ||
+    (Array.isArray(rawItem.keyRules) && rawItem.keyRules.length > 0
+      ? rawItem.keyRules.join(" ")
+      : `TSA screening rules apply to ${item.name} in carry-on and checked luggage.`);
+
+  const packingTipText =
+    rawItem.packingTip ||
+    (Array.isArray(rawItem.tips) && rawItem.tips.length > 0
+      ? rawItem.tips.join(" ")
+      : `Keep ${item.name} easy to access or packed securely for airport screening.`);
+
+  const faqsList = Array.isArray(rawItem.faqs)
+    ? rawItem.faqs.filter((f) => f && f.question && f.answer)
+    : [];
+
+  const relatedItems = Array.isArray(rawItem.relatedSlugs)
+    ? getRelatedItems(rawItem.relatedSlugs)
+    : [];
+
+  const keyword = rawItem.amazonKeyword || `${item.name} travel essentials`;
   const amazonUrl = `https://www.amazon.com/s?k=${encodeURIComponent(
-    item.amazonKeyword
+    keyword
   )}&tag=${AMAZON_TAG}`;
 
   const breadcrumbSchema = {
@@ -118,18 +182,21 @@ export default async function ItemPage({
     ],
   };
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: item.faqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: faq.answer,
-      },
-    })),
-  };
+  const faqSchema =
+    faqsList.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: faqsList.map((faq) => ({
+            "@type": "Question",
+            name: faq.question,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: faq.answer,
+            },
+          })),
+        }
+      : null;
 
   return (
     <article className="space-y-8">
@@ -137,10 +204,12 @@ export default async function ItemPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
 
       <nav aria-label="Breadcrumb" className="text-sm text-slate-500 flex flex-wrap gap-1">
         <Link href="/" className="hover:text-slate-900">
@@ -163,26 +232,26 @@ export default async function ItemPage({
         </h1>
         <p className="text-lg text-slate-700 bg-white border border-slate-200 rounded-xl p-4">
           <strong className="text-slate-900">Quick Answer:</strong>{" "}
-          {item.shortAnswer}
+          {shortAnswerText}
         </p>
       </header>
 
       <section className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <StatusCard title="Carry-On Bag" status={item.carryOnStatus} />
-        <StatusCard title="Checked Bag" status={item.checkedStatus} />
+        <StatusCard title="Carry-On Bag" status={carryStatus} />
+        <StatusCard title="Checked Bag" status={checkedStatus} />
       </section>
 
       <section className="bg-white border border-slate-200 rounded-xl p-6 space-y-3">
         <h2 className="text-xl font-bold text-slate-900">
           Official TSA Rules for {item.name}
         </h2>
-        <p className="text-slate-700 leading-relaxed">{item.tsaRuleDetail}</p>
+        <p className="text-slate-700 leading-relaxed">{ruleDetailText}</p>
       </section>
 
       <section className="bg-blue-50 border border-blue-200 rounded-xl p-6 space-y-4">
         <div className="space-y-2">
           <h2 className="text-xl font-bold text-slate-900">Packing Tip</h2>
-          <p className="text-slate-700 leading-relaxed">{item.packingTip}</p>
+          <p className="text-slate-700 leading-relaxed">{packingTipText}</p>
         </div>
         <div>
           <a
@@ -196,24 +265,26 @@ export default async function ItemPage({
         </div>
       </section>
 
-      <section className="space-y-4">
-        <h2 className="text-xl font-bold text-slate-900">
-          Frequently Asked Questions
-        </h2>
-        <div className="space-y-3">
-          {item.faqs.map((faq, idx) => (
-            <div
-              key={idx}
-              className="bg-white border border-slate-200 rounded-xl p-5 space-y-1.5"
-            >
-              <h3 className="font-semibold text-slate-900">{faq.question}</h3>
-              <p className="text-sm text-slate-700 leading-relaxed">
-                {faq.answer}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
+      {faqsList.length > 0 && (
+        <section className="space-y-4">
+          <h2 className="text-xl font-bold text-slate-900">
+            Frequently Asked Questions
+          </h2>
+          <div className="space-y-3">
+            {faqsList.map((faq, idx) => (
+              <div
+                key={idx}
+                className="bg-white border border-slate-200 rounded-xl p-5 space-y-1.5"
+              >
+                <h3 className="font-semibold text-slate-900">{faq.question}</h3>
+                <p className="text-sm text-slate-700 leading-relaxed">
+                  {faq.answer}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {relatedItems.length > 0 && (
         <section className="space-y-4 pt-4 border-t border-slate-200">
