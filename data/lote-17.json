@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "m0-6x0-15-metric-tap-drill-size",
+    "threadSize": "M0.6 x 0.15",
+    "system": "ISO Metric Miniature",
+    "tapDrill": "0.45 mm Drill / Bore",
+    "tapDrillInches": "0.0177 in",
+    "tapDrillMm": "0.45 mm",
+    "clearanceDrillNormal": "0.8 mm (0.0315 in)",
+    "clearanceDrillClose": "0.7 mm (0.0276 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M0.6 x 0.15 (ISO Metric Miniature) thread specified for Swiss watch movements, hearing aids, and micro-medical implants. Pre-drill or bore to 0.45 mm (0.0177 in) before threading.",
+    "guideNotes": [
+      "Drill 0.45 mm (#77 US wire bit is 0.457 mm) using a high-speed precision micro-spindle with zero runout.",
+      "Use a dedicated horological micro-tap held in a jeweler's pin vise under stereo magnification.",
+      "Apply minimal synthetic watch oil and back out after every quarter turn."
+    ],
+    "amazonSearchTerm": "M0.6 x 0.15 micro tap"
+  },
+  {
+    "slug": "m0-8x0-2-metric-tap-drill-size",
+    "threadSize": "M0.8 x 0.2",
+    "system": "ISO Metric Miniature",
+    "tapDrill": "0.6 mm Drill / Bore",
+    "tapDrillInches": "0.0236 in",
+    "tapDrillMm": "0.60 mm",
+    "clearanceDrillNormal": "1 mm (0.0394 in)",
+    "clearanceDrillClose": "0.9 mm (0.0354 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M0.8 x 0.2 (ISO Metric Miniature) thread specified for luxury watch bezels, smartphone camera modules, and micro-optical mounts. Pre-drill or bore to 0.6 mm (0.0236 in) before threading.",
+    "guideNotes": [
+      "A 0.60 mm carbide micro-drill (#73 US bit is 0.610 mm) is the ISO standard for M0.8 x 0.2.",
+      "In titanium or 316L watch cases, step up to 0.63 mm to prevent micro-tap fracture.",
+      "Keep blind holes shallow (1.5x diameter) and blow out micro-chips with dry air."
+    ],
+    "amazonSearchTerm": "M0.8 x 0.2 micro tap and 0.6mm drill"
+  },
+  {
+    "slug": "m0-9x0-225-metric-tap-drill-size",
+    "threadSize": "M0.9 x 0.225",
+    "system": "ISO Metric Miniature",
+    "tapDrill": "0.68 mm Drill / Bore",
+    "tapDrillInches": "0.0268 in",
+    "tapDrillMm": "0.68 mm",
+    "clearanceDrillNormal": "1.1 mm (0.0433 in)",
+    "clearanceDrillClose": "1 mm (0.0394 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M0.9 x 0.225 (ISO Metric Miniature) thread specified for precision watch bridges, micro-surgical instruments, and miniature optical prisms. Pre-drill or bore to 0.68 mm (0.0268 in) before threading.",
+    "guideNotes": [
+      "Use a 0.68 mm or 0.70 mm drill bit (#70 US wire bit is 0.711 mm) in brass or steel.",
+      "Confirm 0.225 mm pitch carefully so M0.9 is not mixed with M0.8 or M1.0 hardware.",
+      "Turn strictly with light fingertip pressure and zero side load."
+    ],
+    "amazonSearchTerm": "M0.9 x 0.225 micro tap"
+  },
+  {
+    "slug": "m1-1x0-25-metric-tap-drill-size",
+    "threadSize": "M1.1 x 0.25",
+    "system": "ISO Metric Miniature",
+    "tapDrill": "0.85 mm Drill / Bore",
+    "tapDrillInches": "0.0335 in",
+    "tapDrillMm": "0.85 mm",
+    "clearanceDrillNormal": "1.3 mm (0.0512 in)",
+    "clearanceDrillClose": "1.2 mm (0.0472 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M1.1 x 0.25 (ISO Metric Miniature) thread specified for eyeglass nose-pad arms, miniature watch clasps, and compact electronic relays. Pre-drill or bore to 0.85 mm (0.0335 in) before threading.",
+    "guideNotes": [
+      "A 0.85 mm drill bit (#66 US wire bit is 0.838 mm) matches ISO M1.1 x 0.25 cleanly.",
+      "Do not confuse M1.1 x 0.25 with M1.0 x 0.25 or M1.2 x 0.25—measure OD with a micrometer.",
+      "Use a micro spiral-point tap for through-holes in stainless eyewear hinges."
+    ],
+    "amazonSearchTerm": "M1.1 x 0.25 micro tap"
+  },
+  {
+    "slug": "m1-7x0-35-metric-tap-drill-size",
+    "threadSize": "M1.7 x 0.35",
+    "system": "ISO Metric Miniature (JIS)",
+    "tapDrill": "1.35 mm Drill / Bore",
+    "tapDrillInches": "0.0531 in",
+    "tapDrillMm": "1.35 mm",
+    "clearanceDrillNormal": "1.9 mm (0.0748 in)",
+    "clearanceDrillClose": "1.8 mm (0.0709 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M1.7 x 0.35 (ISO Metric Miniature (JIS)) thread specified for Japanese laptop hinges, camera bodies, and miniature PCB standoffs. Pre-drill or bore to 1.35 mm (0.0531 in) before threading.",
+    "guideNotes": [
+      "A 1.35 mm drill bit (#55 US wire bit is 1.321 mm) is the JIS/ISO tap drill for M1.7 x 0.35.",
+      "M1.7 x 0.35 is extremely common in Asian consumer electronics alongside M1.6 and M2.0.",
+      "In stainless brackets, a 1.40 mm bit lowers tap breakage risk significantly."
+    ],
+    "amazonSearchTerm": "M1.7 x 0.35 tap and 1.35mm drill bit"
+  },
+  {
+    "slug": "m2-3x0-4-metric-tap-drill-size",
+    "threadSize": "M2.3 x 0.4",
+    "system": "ISO Metric Miniature (JIS)",
+    "tapDrill": "1.9 mm Drill / Bore",
+    "tapDrillInches": "0.0748 in",
+    "tapDrillMm": "1.90 mm",
+    "clearanceDrillNormal": "2.5 mm (0.0984 in)",
+    "clearanceDrillClose": "2.4 mm (0.0945 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M2.3 x 0.4 (ISO Metric Miniature (JIS)) thread specified for vintage Japanese optical lenses, miniature servo horns, and legacy electronics. Pre-drill or bore to 1.9 mm (0.0748 in) before threading.",
+    "guideNotes": [
+      "A 1.90 mm drill bit (#48 US bit is 1.930 mm) is the standard tap drill for M2.3 x 0.4.",
+      "Measure carefully because M2.3 x 0.4 sits right between standard M2.0 x 0.4 and M2.5 x 0.45.",
+      "Start with a vertical tapping block so the fine 0.40 mm pitch tracks straight."
+    ],
+    "amazonSearchTerm": "M2.3 x 0.4 tap and 1.9mm drill bit"
+  },
+  {
+    "slug": "m38x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M38 x 2",
+    "system": "ISO Metric Fine",
+    "tapDrill": "36 mm Drill / Bore",
+    "tapDrillInches": "1.4173 in",
+    "tapDrillMm": "36.00 mm",
+    "clearanceDrillNormal": "40 mm (1.5748 in)",
+    "clearanceDrillClose": "39 mm (1.5354 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M38 x 2 (ISO Metric Fine) thread specified for heavy European axle locknuts, hydraulic cylinder glands, and machine-tool spindles. Pre-drill or bore to 36 mm (1.4173 in) before threading.",
+    "guideNotes": [
+      "Bore to 36.0 mm (1-27/64 in is 36.12 mm) on a lathe or CNC mill before threading M38 x 2.0.",
+      "Confirm 2.0 mm pitch carefully against M38 x 1.5 fine.",
+      "Use flood coolant and a 60-degree full-profile 2.0 mm insert for smooth flank finish."
+    ],
+    "amazonSearchTerm": "M38 x 2.0 tap"
+  },
+  {
+    "slug": "m40x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M40 x 2",
+    "system": "ISO Metric Fine",
+    "tapDrill": "38 mm Drill / Bore",
+    "tapDrillInches": "1.4961 in",
+    "tapDrillMm": "38.00 mm",
+    "clearanceDrillNormal": "42 mm (1.6535 in)",
+    "clearanceDrillClose": "41 mm (1.6142 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M40 x 2 (ISO Metric Fine) thread specified for heavy hydraulic cylinder caps, KM8 shaft bearing locknuts, and industrial actuators. Pre-drill or bore to 38 mm (1.4961 in) before threading.",
+    "guideNotes": [
+      "Bore to 38.0 mm (1-1/2 in is 38.10 mm) for ISO M40 x 2.0 internal threads.",
+      "Verify 2.0 mm pitch against M40 x 1.5 conduit/KM8 locknut threads before cutting.",
+      "Apply molybdenum anti-seize on steel-to-steel gland caps during assembly."
+    ],
+    "amazonSearchTerm": "M40 x 2.0 tap"
+  },
+  {
+    "slug": "m40x3-0-metric-fine-tap-drill-size",
+    "threadSize": "M40 x 3",
+    "system": "ISO Metric Fine",
+    "tapDrill": "37 mm Drill / Bore",
+    "tapDrillInches": "1.4567 in",
+    "tapDrillMm": "37.00 mm",
+    "clearanceDrillNormal": "42 mm (1.6535 in)",
+    "clearanceDrillClose": "41 mm (1.6142 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M40 x 3 (ISO Metric Fine) thread specified for heavy-duty European machinery tie-rods, press rams, and crane linkages. Pre-drill or bore to 37 mm (1.4567 in) before threading.",
+    "guideNotes": [
+      "Bore to 37.0 mm (1-29/64 in is 36.91 mm) prior to threading M40 x 3.0.",
+      "Single-point threading or helical CNC thread milling is strongly preferred over hand tapping at 40 mm.",
+      "Take a light spring pass at the end to eliminate tool-deflection taper."
+    ],
+    "amazonSearchTerm": "M40 x 3.0 tap"
+  },
+  {
+    "slug": "m42x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M42 x 2",
+    "system": "ISO Metric Fine (ISO 6149 Hydraulic)",
+    "tapDrill": "40 mm Drill / Bore",
+    "tapDrillInches": "1.5748 in",
+    "tapDrillMm": "40.00 mm",
+    "clearanceDrillNormal": "44 mm (1.7323 in)",
+    "clearanceDrillClose": "43 mm (1.6929 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M42 x 2 (ISO Metric Fine (ISO 6149 Hydraulic)) thread specified for large ISO 6149-1 hydraulic O-ring ports, heavy excavator valves, and DIN 2353 fittings. Pre-drill or bore to 40 mm (1.5748 in) before threading.",
+    "guideNotes": [
+      "Bore to 40.0 mm (1-37/64 in is 40.08 mm) and machine the ISO 6149 O-ring chamfer at the port mouth.",
+      "Confirm 2.0 mm pitch against coarse M42 x 4.5 and M42 x 3.0 before machining.",
+      "Flush all hydraulic manifold passages thoroughly after thread milling."
+    ],
+    "amazonSearchTerm": "M42 x 2.0 tap"
+  },
+  {
+    "slug": "m42x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M42 x 1.5",
+    "system": "ISO Metric Extra-Fine",
+    "tapDrill": "40.5 mm Drill / Bore",
+    "tapDrillInches": "1.5945 in",
+    "tapDrillMm": "40.50 mm",
+    "clearanceDrillNormal": "44 mm (1.7323 in)",
+    "clearanceDrillClose": "43 mm (1.6929 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M42 x 1.5 (ISO Metric Extra-Fine) thread specified for precision bearing locknuts, thin-wall hydraulic sleeves, and large instrument rings. Pre-drill or bore to 40.5 mm (1.5945 in) before threading.",
+    "guideNotes": [
+      "Bore to 40.5 mm (1-19/32 in is 40.48 mm) for M42 x 1.5 internal threads.",
+      "Do not confuse M42 x 1.5 with M42 x 1.0 Pentax camera lens mounts or M42 x 0.75 T-mounts.",
+      "Use a sharp 1.5 mm pitch carbide threading insert with flood coolant."
+    ],
+    "amazonSearchTerm": "M42 x 1.5 tap"
+  },
+  {
+    "slug": "m45x3-0-metric-fine-tap-drill-size",
+    "threadSize": "M45 x 3",
+    "system": "ISO Metric Fine",
+    "tapDrill": "42 mm Drill / Bore",
+    "tapDrillInches": "1.6535 in",
+    "tapDrillMm": "42.00 mm",
+    "clearanceDrillNormal": "47 mm (1.8504 in)",
+    "clearanceDrillClose": "46 mm (1.8110 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M45 x 3 (ISO Metric Fine) thread specified for heavy industrial shaft nuts, forging press tie-rods, and marine rudder linkages. Pre-drill or bore to 42 mm (1.6535 in) before threading.",
+    "guideNotes": [
+      "Bore to 42.0 mm (1-21/32 in is 42.07 mm) prior to CNC thread milling or lathe threading M45 x 3.0.",
+      "Check pitch against coarse M45 x 4.5 before starting the cut.",
+      "Chamfer the entrance at 45 degrees deeper than 2.0 mm to prevent burr rolling."
+    ],
+    "amazonSearchTerm": "M45 x 3.0 tap"
+  },
+  {
+    "slug": "m45x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M45 x 2",
+    "system": "ISO Metric Fine",
+    "tapDrill": "43 mm Drill / Bore",
+    "tapDrillInches": "1.6929 in",
+    "tapDrillMm": "43.00 mm",
+    "clearanceDrillNormal": "47 mm (1.8504 in)",
+    "clearanceDrillClose": "46 mm (1.8110 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M45 x 2 (ISO Metric Fine) thread specified for heavy hydraulic piston-rod eyes, industrial bearing retainers, and press glands. Pre-drill or bore to 43 mm (1.6929 in) before threading.",
+    "guideNotes": [
+      "Bore to 43.0 mm (1-11/16 in is 42.86 mm) for clean 75% engagement in M45 x 2.0.",
+      "Fine 2.0 mm pitch resists shock-load loosening on heavy hydraulic cylinders.",
+      "Inspect pitch diameter with a calibrated M45 x 2.0 6H thread plug gauge."
+    ],
+    "amazonSearchTerm": "M45 x 2.0 tap"
+  },
+  {
+    "slug": "m45x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M45 x 1.5",
+    "system": "ISO Metric Extra-Fine (KM9 Locknut)",
+    "tapDrill": "43.5 mm Drill / Bore",
+    "tapDrillInches": "1.7126 in",
+    "tapDrillMm": "43.50 mm",
+    "clearanceDrillNormal": "47 mm (1.8504 in)",
+    "clearanceDrillClose": "46 mm (1.8110 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M45 x 1.5 (ISO Metric Extra-Fine (KM9 Locknut)) thread specified for KM9 precision shaft bearing locknuts, spindle adjusting collars, and optical barrels. Pre-drill or bore to 43.5 mm (1.7126 in) before threading.",
+    "guideNotes": [
+      "Bore to 43.5 mm (1-23/32 in is 43.66 mm) prior to threading M45 x 1.5.",
+      "Standard SKF/FAG KM9 bearing locknuts use M45 x 1.5 fine threads.",
+      "Keep spindle alignment within 0.01 mm so bearing locknuts seat square against the race."
+    ],
+    "amazonSearchTerm": "M45 x 1.5 tap"
+  },
+  {
+    "slug": "m48x3-0-metric-fine-tap-drill-size",
+    "threadSize": "M48 x 3",
+    "system": "ISO Metric Fine",
+    "tapDrill": "45 mm Drill / Bore",
+    "tapDrillInches": "1.7717 in",
+    "tapDrillMm": "45.00 mm",
+    "clearanceDrillNormal": "50 mm (1.9685 in)",
+    "clearanceDrillClose": "49 mm (1.9291 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M48 x 3 (ISO Metric Fine) thread specified for heavy crane hook blocks, wind-turbine pitch bearings, and industrial press columns. Pre-drill or bore to 45 mm (1.7717 in) before threading.",
+    "guideNotes": [
+      "Bore to 45.0 mm (1-49/64 in is 44.85 mm) before cutting M48 x 3.0 internal threads.",
+      "Verify 3.0 mm pitch against coarse M48 x 5.0 and M48 x 2.0 ISO 6149 hydraulic ports.",
+      "Use a multi-tooth 3.0 mm carbide thread mill for fast, accurate production."
+    ],
+    "amazonSearchTerm": "M48 x 3.0 tap"
+  },
+  {
+    "slug": "m48x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M48 x 2",
+    "system": "ISO Metric Fine (ISO 6149 Hydraulic)",
+    "tapDrill": "46 mm Drill / Bore",
+    "tapDrillInches": "1.8110 in",
+    "tapDrillMm": "46.00 mm",
+    "clearanceDrillNormal": "50 mm (1.9685 in)",
+    "clearanceDrillClose": "49 mm (1.9291 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M48 x 2 (ISO Metric Fine (ISO 6149 Hydraulic)) thread specified for extra-large ISO 6149-1 hydraulic O-ring ports, mining excavator manifolds, and heavy glands. Pre-drill or bore to 46 mm (1.8110 in) before threading.",
+    "guideNotes": [
+      "Bore to 46.0 mm (1-13/16 in is 46.04 mm) and machine the ISO 6149 O-ring sealing bevel.",
+      "Never use pipe tape on ISO 6149 O-ring ports; sealing relies strictly on the elastomeric O-ring.",
+      "Deburr the port entrance smoothly so the O-ring is not nicked on installation."
+    ],
+    "amazonSearchTerm": "M48 x 2.0 tap"
+  },
+  {
+    "slug": "m50x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M50 x 2",
+    "system": "ISO Metric Fine",
+    "tapDrill": "48 mm Drill / Bore",
+    "tapDrillInches": "1.8898 in",
+    "tapDrillMm": "48.00 mm",
+    "clearanceDrillNormal": "52 mm (2.0472 in)",
+    "clearanceDrillClose": "51 mm (2.0079 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M50 x 2 (ISO Metric Fine) thread specified for heavy hydraulic cylinder head nuts, industrial press adjusters, and large bearing sleeves. Pre-drill or bore to 48 mm (1.8898 in) before threading.",
+    "guideNotes": [
+      "Bore to 48.0 mm (1-57/64 in is 48.02 mm) for M50 x 2.0 internal threads.",
+      "Verify 2.0 mm pitch against M50 x 1.5 electrical conduit / KM10 locknut threads.",
+      "Use extreme-pressure flood coolant when cutting 4140 or 4340 alloy steel."
+    ],
+    "amazonSearchTerm": "M50 x 2.0 tap"
+  },
+  {
+    "slug": "m50x3-0-metric-fine-tap-drill-size",
+    "threadSize": "M50 x 3",
+    "system": "ISO Metric Fine",
+    "tapDrill": "47 mm Drill / Bore",
+    "tapDrillInches": "1.8504 in",
+    "tapDrillMm": "47.00 mm",
+    "clearanceDrillNormal": "52 mm (2.0472 in)",
+    "clearanceDrillClose": "51 mm (2.0079 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M50 x 3 (ISO Metric Fine) thread specified for heavy steel-mill tie-rods, large marine couplings, and heavy machinery drawbars. Pre-drill or bore to 47 mm (1.8504 in) before threading.",
+    "guideNotes": [
+      "Bore to 47.0 mm (1-27/32 in is 46.83 mm) prior to CNC thread milling or lathe threading.",
+      "Maintain rigid toolholding to avoid taper over deep 50 mm thread lengths.",
+      "Check class 6H fit with a calibrated M50 x 3.0 GO/NO-GO plug gauge."
+    ],
+    "amazonSearchTerm": "M50 x 3.0 tap"
+  },
+  {
+    "slug": "m52x5-0-metric-tap-drill-size",
+    "threadSize": "M52 x 5",
+    "system": "ISO Metric Coarse",
+    "tapDrill": "47 mm Drill / Bore",
+    "tapDrillInches": "1.8504 in",
+    "tapDrillMm": "47.00 mm",
+    "clearanceDrillNormal": "54 mm (2.1260 in)",
+    "clearanceDrillClose": "53 mm (2.0866 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M52 x 5 (ISO Metric Coarse) thread specified for massive structural anchor bolts, wind-tower base flanges, and heavy shipyard machinery. Pre-drill or bore to 47 mm (1.8504 in) before threading.",
+    "guideNotes": [
+      "Bore to 47.0 mm (1-27/32 in is 46.83 mm) before single-point threading M52 x 5.0.",
+      "At 5.0 mm pitch, use modified flank infeed on a CNC lathe to prevent insert chipping.",
+      "Chamfer the entrance at 45 degrees deeper than 3.5 mm to guide massive M52 studs cleanly."
+    ],
+    "amazonSearchTerm": "M52 x 5.0 thread gauge"
+  },
+  {
+    "slug": "m52x3-0-metric-fine-tap-drill-size",
+    "threadSize": "M52 x 3",
+    "system": "ISO Metric Fine",
+    "tapDrill": "49 mm Drill / Bore",
+    "tapDrillInches": "1.9291 in",
+    "tapDrillMm": "49.00 mm",
+    "clearanceDrillNormal": "54 mm (2.1260 in)",
+    "clearanceDrillClose": "53 mm (2.0866 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M52 x 3 (ISO Metric Fine) thread specified for heavy hydraulic cylinder rods, industrial press nuts, and earthmoving linkages. Pre-drill or bore to 49 mm (1.9291 in) before threading.",
+    "guideNotes": [
+      "Bore to 49.0 mm (1-15/16 in is 49.21 mm) prior to threading M52 x 3.0.",
+      "Confirm 3.0 mm pitch against coarse M52 x 5.0 and fine M52 x 2.0.",
+      "Apply nickel or molybdenum anti-seize on heavy alloy steel studs during assembly."
+    ],
+    "amazonSearchTerm": "M52 x 3.0 tap"
+  },
+  {
+    "slug": "m52x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M52 x 2",
+    "system": "ISO Metric Fine",
+    "tapDrill": "50 mm Drill / Bore",
+    "tapDrillInches": "1.9685 in",
+    "tapDrillMm": "50.00 mm",
+    "clearanceDrillNormal": "54 mm (2.1260 in)",
+    "clearanceDrillClose": "53 mm (2.0866 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M52 x 2 (ISO Metric Fine) thread specified for heavy hydraulic gland caps, large DIN couplings, and industrial spindle retainers. Pre-drill or bore to 50 mm (1.9685 in) before threading.",
+    "guideNotes": [
+      "Bore to 50.0 mm (1-31/32 in is 50.01 mm) for M52 x 2.0 internal threads.",
+      "CNC helical thread milling produces burr-free crests and precise pitch diameter at 52 mm.",
+      "Deburr the entry thread cleanly to protect O-rings during cylinder reassembly."
+    ],
+    "amazonSearchTerm": "M52 x 2.0 tap"
+  },
+  {
+    "slug": "m56x5-5-metric-tap-drill-size",
+    "threadSize": "M56 x 5.5",
+    "system": "ISO Metric Coarse",
+    "tapDrill": "50.5 mm Drill / Bore",
+    "tapDrillInches": "1.9882 in",
+    "tapDrillMm": "50.50 mm",
+    "clearanceDrillNormal": "58 mm (2.2835 in)",
+    "clearanceDrillClose": "57 mm (2.2441 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M56 x 5.5 (ISO Metric Coarse) thread specified for heavy bridge anchorages, offshore oil-rig flanges, and massive forging press columns. Pre-drill or bore to 50.5 mm (1.9882 in) before threading.",
+    "guideNotes": [
+      "Bore to 50.5 mm (1-63/64 in is 50.40 mm) prior to single-point lathe or CNC threading M56 x 5.5.",
+      "At 5.5 mm coarse pitch, take multiple light radial passes with heavy flood coolant.",
+      "Verify thread form with a calibrated M56 x 5.5 6H plug gauge."
+    ],
+    "amazonSearchTerm": "M56 x 5.5 thread gauge"
+  },
+  {
+    "slug": "m56x4-0-metric-fine-tap-drill-size",
+    "threadSize": "M56 x 4",
+    "system": "ISO Metric Fine",
+    "tapDrill": "52 mm Drill / Bore",
+    "tapDrillInches": "2.0472 in",
+    "tapDrillMm": "52.00 mm",
+    "clearanceDrillNormal": "58 mm (2.2835 in)",
+    "clearanceDrillClose": "57 mm (2.2441 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M56 x 4 (ISO Metric Fine) thread specified for heavy turbine casing bolts, industrial hydraulic rams, and crane slewing rings. Pre-drill or bore to 52 mm (2.0472 in) before threading.",
+    "guideNotes": [
+      "Bore to 52.0 mm (2-3/64 in is 51.99 mm) for M56 x 4.0 internal threads.",
+      "Fine 4.0 mm pitch provides higher tensile stress area and finer preload control than M56 x 5.5.",
+      "Use a carbide thread mill or rigid boring bar with 60-degree 4.0 mm insert."
+    ],
+    "amazonSearchTerm": "M56 x 4.0 thread gauge"
+  },
+  {
+    "slug": "m56x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M56 x 2",
+    "system": "ISO Metric Fine",
+    "tapDrill": "54 mm Drill / Bore",
+    "tapDrillInches": "2.1260 in",
+    "tapDrillMm": "54.00 mm",
+    "clearanceDrillNormal": "58 mm (2.2835 in)",
+    "clearanceDrillClose": "57 mm (2.2441 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M56 x 2 (ISO Metric Fine) thread specified for large hydraulic cylinder head glands, KM11 bearing locknuts, and precision collars. Pre-drill or bore to 54 mm (2.1260 in) before threading.",
+    "guideNotes": [
+      "Bore to 54.0 mm (2-1/8 in is 53.98 mm) prior to threading M56 x 2.0.",
+      "Check pitch against KM11 locknut specs (M55 x 2.0 vs M56 x 2.0) before machining.",
+      "Take a clean spring pass to ensure uniform pitch diameter across the bore."
+    ],
+    "amazonSearchTerm": "M56 x 2.0 tap"
+  },
+  {
+    "slug": "m60x5-5-metric-tap-drill-size",
+    "threadSize": "M60 x 5.5",
+    "system": "ISO Metric Coarse",
+    "tapDrill": "54.5 mm Drill / Bore",
+    "tapDrillInches": "2.1457 in",
+    "tapDrillMm": "54.50 mm",
+    "clearanceDrillNormal": "62 mm (2.4409 in)",
+    "clearanceDrillClose": "61 mm (2.4016 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M60 x 5.5 (ISO Metric Coarse) thread specified for massive civil structural tie-rods, heavy marine propulsion shafts, and mining crushers. Pre-drill or bore to 54.5 mm (2.1457 in) before threading.",
+    "guideNotes": [
+      "Bore to 54.5 mm (2-9/64 in is 54.37 mm) before cutting M60 x 5.5 internal threads.",
+      "Single-point threading on a rigid CNC lathe with alternating flank infeed is standard at 60 mm.",
+      "Chamfer the entrance deeply at 45 degrees to protect lead threads during heavy stud insertion."
+    ],
+    "amazonSearchTerm": "M60 x 5.5 thread gauge"
+  },
+  {
+    "slug": "m60x4-0-metric-fine-tap-drill-size",
+    "threadSize": "M60 x 4",
+    "system": "ISO Metric Fine",
+    "tapDrill": "56 mm Drill / Bore",
+    "tapDrillInches": "2.2047 in",
+    "tapDrillMm": "56.00 mm",
+    "clearanceDrillNormal": "62 mm (2.4409 in)",
+    "clearanceDrillClose": "61 mm (2.4016 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M60 x 4 (ISO Metric Fine) thread specified for heavy hydraulic press columns, steam-turbine studs, and industrial mill housings. Pre-drill or bore to 56 mm (2.2047 in) before threading.",
+    "guideNotes": [
+      "Bore to 56.0 mm (2-13/64 in is 55.96 mm) prior to CNC thread milling M60 x 4.0.",
+      "Confirm 4.0 mm pitch carefully against coarse M60 x 5.5 and ISO 6149 M60 x 2.0.",
+      "Lubricate finished alloy studs with high-pressure anti-seize compound."
+    ],
+    "amazonSearchTerm": "M60 x 4.0 thread gauge"
+  },
+  {
+    "slug": "m60x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M60 x 2",
+    "system": "ISO Metric Fine (ISO 6149 / KM12)",
+    "tapDrill": "58 mm Drill / Bore",
+    "tapDrillInches": "2.2835 in",
+    "tapDrillMm": "58.00 mm",
+    "clearanceDrillNormal": "62 mm (2.4409 in)",
+    "clearanceDrillClose": "61 mm (2.4016 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M60 x 2 (ISO Metric Fine (ISO 6149 / KM12)) thread specified for KM12 bearing locknuts, giant ISO 6149 hydraulic ports, and heavy cylinder glands. Pre-drill or bore to 58 mm (2.2835 in) before threading.",
+    "guideNotes": [
+      "Bore to 58.0 mm (2-9/32 in is 57.94 mm) for M60 x 2.0 internal threads.",
+      "SKF/FAG KM12 shaft locknuts standardize on M60 x 2.0 fine threads.",
+      "Machine the mating face perpendicular within 0.02 mm for accurate bearing preload."
+    ],
+    "amazonSearchTerm": "M60 x 2.0 tap"
+  },
+  {
+    "slug": "m64x6-0-metric-tap-drill-size",
+    "threadSize": "M64 x 6",
+    "system": "ISO Metric Coarse",
+    "tapDrill": "58 mm Drill / Bore",
+    "tapDrillInches": "2.2835 in",
+    "tapDrillMm": "58.00 mm",
+    "clearanceDrillNormal": "66 mm (2.5984 in)",
+    "clearanceDrillClose": "65 mm (2.5591 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M64 x 6 (ISO Metric Coarse) thread specified for mega-scale wind turbine anchors, hydroelectric dam gates, and heavy shipyard presses. Pre-drill or bore to 58 mm (2.2835 in) before threading.",
+    "guideNotes": [
+      "Bore to 58.0 mm (2-9/32 in is 57.94 mm) prior to single-point threading M64 x 6.0.",
+      "At 6.0 mm pitch, use a positive-rake full-profile carbide insert with flood coolant.",
+      "Verify pitch diameter with thread wires or a certified M64 x 6.0 plug gauge."
+    ],
+    "amazonSearchTerm": "M64 x 6.0 thread gauge"
+  },
+  {
+    "slug": "m64x4-0-metric-fine-tap-drill-size",
+    "threadSize": "M64 x 4",
+    "system": "ISO Metric Fine",
+    "tapDrill": "60 mm Drill / Bore",
+    "tapDrillInches": "2.3622 in",
+    "tapDrillMm": "60.00 mm",
+    "clearanceDrillNormal": "66 mm (2.5984 in)",
+    "clearanceDrillClose": "65 mm (2.5591 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M64 x 4 (ISO Metric Fine) thread specified for heavy steel-mill rolls, large marine engine tie-bolts, and hydraulic press tie-rods. Pre-drill or bore to 60 mm (2.3622 in) before threading.",
+    "guideNotes": [
+      "Bore to 60.0 mm (2-23/64 in is 59.93 mm) before cutting M64 x 4.0 internal threads.",
+      "Helical CNC thread milling avoids tool deflection on deep 64 mm bores.",
+      "Deburr thread crests cleanly so heavy nuts spin on smoothly by hand."
+    ],
+    "amazonSearchTerm": "M64 x 4.0 thread gauge"
+  },
+  {
+    "slug": "m64x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M64 x 2",
+    "system": "ISO Metric Fine",
+    "tapDrill": "62 mm Drill / Bore",
+    "tapDrillInches": "2.4409 in",
+    "tapDrillMm": "62.00 mm",
+    "clearanceDrillNormal": "66 mm (2.5984 in)",
+    "clearanceDrillClose": "65 mm (2.5591 in)",
+    "engagementTarget": "75% ISO 68-1 metric thread engagement",
+    "summary": "ISO metric M64 x 2 (ISO Metric Fine) thread specified for large hydraulic cylinder gland nuts, precision spindle collars, and heavy filter housings. Pre-drill or bore to 62 mm (2.4409 in) before threading.",
+    "guideNotes": [
+      "Bore to 62.0 mm (2-7/16 in is 61.91 mm) prior to cutting M64 x 2.0.",
+      "Shallow 2.0 mm pitch preserves cylinder wall thickness while providing massive holding area.",
+      "Test-fit with the mating gland nut before removing the cylinder barrel from the lathe."
+    ],
+    "amazonSearchTerm": "M64 x 2.0 thread gauge"
+  }
+]

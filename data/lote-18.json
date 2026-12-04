@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "1-16-27-npsf-tap-drill-size",
+    "threadSize": "1/16-27 NPSF",
+    "system": "Dryseal Fuel Internal Straight Pipe (ASME B1.20.3)",
+    "tapDrill": "C Drill Bit (0.2420 in)",
+    "tapDrillInches": "0.2420 in",
+    "tapDrillMm": "6.15 mm",
+    "clearanceDrillNormal": "0.3281 in (8.33 mm)",
+    "clearanceDrillClose": "0.3125 in (7.94 mm)",
+    "engagementTarget": "Dryseal crest-to-root interference fit (no sealant required)",
+    "summary": "Dryseal Fuel Internal Straight Pipe thread (1/16-27 NPSF) engineered to seal against external 1/16-27 NPTF tapered fittings in soft cast aluminum or brass fuel/hydraulic blocks. Drill with a Letter C bit (0.2420 in / 6.15 mm).",
+    "guideNotes": [
+      "NPSF uses a straight (non-tapered) internal thread that crushes the tapered NPTF male crests for a metal-to-metal seal.",
+      "Do not substitute a standard 1/16 NPT tap—NPSF requires a dedicated Dryseal straight tap.",
+      "In harder steel manifolds, switch to tapered 1/16-27 NPTF instead of straight NPSF."
+    ],
+    "amazonSearchTerm": "1/16-27 NPSF dryseal tap"
+  },
+  {
+    "slug": "1-8-27-npsf-tap-drill-size",
+    "threadSize": "1/8-27 NPSF",
+    "system": "Dryseal Fuel Internal Straight Pipe (ASME B1.20.3)",
+    "tapDrill": "Q Drill Bit (0.3320 in)",
+    "tapDrillInches": "0.3320 in",
+    "tapDrillMm": "8.43 mm",
+    "clearanceDrillNormal": "0.4219 in (10.72 mm)",
+    "clearanceDrillClose": "0.4062 in (10.32 mm)",
+    "engagementTarget": "Dryseal crest-to-root interference fit (automotive fuel / oil)",
+    "summary": "Most widely used Dryseal straight internal pipe thread (1/8-27 NPSF), found in automotive oil-pressure sender ports, carburetors, and aluminum fuel rails. Drill with a Letter Q bit (0.3320 in / 8.43 mm).",
+    "guideNotes": [
+      "Notice that 1/8 NPSF uses Letter Q (0.3320 in), slightly smaller than 1/8 NPT (Letter R, 0.3390 in), to guarantee dryseal interference.",
+      "Never use a standard 1/8 NPSM tap in place of 1/8 NPSF; NPSM has clearance crests and will leak fuel.",
+      "Check gauging depth with an ASME B1.20.5 L1 Dryseal plug gauge."
+    ],
+    "amazonSearchTerm": "1/8-27 NPSF dryseal tap and Letter Q drill"
+  },
+  {
+    "slug": "1-4-18-npsf-tap-drill-size",
+    "threadSize": "1/4-18 NPSF",
+    "system": "Dryseal Fuel Internal Straight Pipe (ASME B1.20.3)",
+    "tapDrill": "7/16 in Drill Bit (0.4375 in)",
+    "tapDrillInches": "0.4375 in",
+    "tapDrillMm": "11.11 mm",
+    "clearanceDrillNormal": "0.5625 in (14.29 mm)",
+    "clearanceDrillClose": "0.5469 in (13.89 mm)",
+    "engagementTarget": "Dryseal crest-to-root interference fit (fuel / pneumatic manifold)",
+    "summary": "Straight Dryseal internal pipe thread (1/4-18 NPSF) designed for mating with external 1/4-18 NPTF tapered fittings in cast-iron, brass, or aluminum fuel and air blocks. Drill with a 7/16 in bit (0.4375 in / 11.11 mm).",
+    "guideNotes": [
+      "An 11.1 mm metric drill matches 7/16 in (11.11 mm) closely for 1/4-18 NPSF.",
+      "Because NPSF is straight, it is faster to tap in thin-wall castings than tapered NPTF.",
+      "Verify sharp crest truncation per ASME B1.20.3 for leak-free dryseal assembly."
+    ],
+    "amazonSearchTerm": "1/4-18 NPSF dryseal tap and 7/16 drill"
+  },
+  {
+    "slug": "3-8-18-npsf-tap-drill-size",
+    "threadSize": "3/8-18 NPSF",
+    "system": "Dryseal Fuel Internal Straight Pipe (ASME B1.20.3)",
+    "tapDrill": "37/64 in Drill Bit (0.5781 in)",
+    "tapDrillInches": "0.5781 in",
+    "tapDrillMm": "14.68 mm",
+    "clearanceDrillNormal": "0.7031 in (17.86 mm)",
+    "clearanceDrillClose": "0.6875 in (17.46 mm)",
+    "engagementTarget": "Dryseal crest-to-root interference fit (hydraulic / fuel block)",
+    "summary": "Dryseal straight internal pipe thread (3/8-18 NPSF) used in automotive transmission cases, diesel fuel filter heads, and pneumatic valves to seal 3/8-18 NPTF fittings. Drill with a 37/64 in bit (0.5781 in / 14.68 mm).",
+    "guideNotes": [
+      "A 14.7 mm metric bit matches 37/64 in cleanly in aluminum and brass castings.",
+      "Keep tapping alignment strictly vertical so the mating tapered NPTF fitting seals evenly around 360 degrees.",
+      "Clean blind ports thoroughly so aluminum chips do not score the dryseal crests."
+    ],
+    "amazonSearchTerm": "3/8-18 NPSF dryseal tap"
+  },
+  {
+    "slug": "1-2-14-npsf-tap-drill-size",
+    "threadSize": "1/2-14 NPSF",
+    "system": "Dryseal Fuel Internal Straight Pipe (ASME B1.20.3)",
+    "tapDrill": "45/64 in Drill Bit (0.7031 in)",
+    "tapDrillInches": "0.7031 in",
+    "tapDrillMm": "17.86 mm",
+    "clearanceDrillNormal": "0.8750 in (22.23 mm)",
+    "clearanceDrillClose": "0.8594 in (21.83 mm)",
+    "engagementTarget": "Dryseal crest-to-root interference fit (heavy fuel / hydraulic)",
+    "summary": "Largest standard Dryseal Fuel Internal Straight Pipe thread (1/2-14 NPSF) for mating with 1/2-14 NPTF tapered fittings in soft cast manifolds. Drill with a 45/64 in bit (0.7031 in / 17.86 mm).",
+    "guideNotes": [
+      "Notice 1/2 NPSF uses 45/64 in (0.7031 in), slightly smaller than 1/2 NPT (23/32 in, 0.7188 in).",
+      "Above 1/2-inch pipe size, ASME recommends tapered NPTF rather than straight NPSF.",
+      "Use dedicated aluminum tapping fluid to prevent galling in cast housings."
+    ],
+    "amazonSearchTerm": "1/2-14 NPSF dryseal tap"
+  },
+  {
+    "slug": "1-2-14-npsl-tap-drill-size",
+    "threadSize": "1/2-14 NPSL",
+    "system": "American Standard Loose-Fit Pipe / Conduit (ASME B1.20.1)",
+    "tapDrill": "49/64 in Drill Bit (0.7656 in)",
+    "tapDrillInches": "0.7656 in",
+    "tapDrillMm": "19.45 mm",
+    "clearanceDrillNormal": "0.8750 in (22.23 mm)",
+    "clearanceDrillClose": "0.8594 in (21.83 mm)",
+    "engagementTarget": "Loose-fit mechanical locknut / electrical conduit",
+    "summary": "Straight loose-fit pipe thread (1/2-14 NPSL) used for electrical conduit locknuts, bulkhead nipples, and tank-wall clamping nuts that screw onto standard 1/2-inch NPT conduit. Drill with a 49/64 in bit (0.7656 in / 19.45 mm).",
+    "guideNotes": [
+      "NPSL pitch diameter is intentionally oversized so locknuts spin freely over the largest end of tapered 1/2-inch NPT conduit.",
+      "Never use NPSL threads for pressure-tight fluid sealing without a separate gasket or O-ring.",
+      "A 19.5 mm drill bit (0.7677 in) matches 49/64 in closely."
+    ],
+    "amazonSearchTerm": "1/2-14 NPSL conduit locknut tap"
+  },
+  {
+    "slug": "3-4-14-npsl-tap-drill-size",
+    "threadSize": "3/4-14 NPSL",
+    "system": "American Standard Loose-Fit Pipe / Conduit (ASME B1.20.1)",
+    "tapDrill": "31/32 in Drill Bit (0.9688 in)",
+    "tapDrillInches": "0.9688 in",
+    "tapDrillMm": "24.61 mm",
+    "clearanceDrillNormal": "1.0938 in (27.78 mm)",
+    "clearanceDrillClose": "1.0781 in (27.38 mm)",
+    "engagementTarget": "Loose-fit mechanical locknut / electrical conduit",
+    "summary": "Loose-fit straight pipe thread (3/4-14 NPSL) designed for 3/4-inch electrical conduit locknuts, bulkhead fittings, and non-pressure mechanical collars. Drill with a 31/32 in bit (0.9688 in / 24.61 mm).",
+    "guideNotes": [
+      "Do not confuse 3/4 NPSL (31/32 in tap drill) with 3/4 NPT (59/64 in) or 3/4 NPSM (15/16 in).",
+      "A 24.5 mm bore works cleanly when machining custom bulkhead locknuts.",
+      "Seal tank bulkheads using a thick EPDM or Viton flange gasket compressed by the NPSL nut."
+    ],
+    "amazonSearchTerm": "3/4-14 NPSL conduit locknut tap"
+  },
+  {
+    "slug": "1-11-5-npsl-tap-drill-size",
+    "threadSize": "1-11.5 NPSL",
+    "system": "American Standard Loose-Fit Pipe / Conduit (ASME B1.20.1)",
+    "tapDrill": "1-13/64 in Drill / Bore",
+    "tapDrillInches": "1.2031 in",
+    "tapDrillMm": "30.56 mm",
+    "clearanceDrillNormal": "1.3438 in (34.13 mm)",
+    "clearanceDrillClose": "1.3281 in (33.73 mm)",
+    "engagementTarget": "Loose-fit mechanical locknut / electrical conduit",
+    "summary": "Straight 1-inch loose-fit pipe thread (1-11.5 NPSL) used on rigid metallic conduit (RMC) locknuts, electrical panel hubs, and industrial tank bulkheads. Bore to 1-13/64 in (1.2031 in / 30.56 mm).",
+    "guideNotes": [
+      "Oversized NPSL tolerance lets the locknut clear the full taper of 1-11.5 NPT conduit.",
+      "Bore to 30.5 mm on a lathe when machining custom brass or stainless bulkhead nuts.",
+      "Check fit directly on a standard 1-inch rigid conduit nipple."
+    ],
+    "amazonSearchTerm": "1-11.5 NPSL tap"
+  },
+  {
+    "slug": "1-1-4-11-5-npsl-tap-drill-size",
+    "threadSize": "1-1/4-11.5 NPSL",
+    "system": "American Standard Loose-Fit Pipe / Conduit (ASME B1.20.1)",
+    "tapDrill": "1-35/64 in Bore",
+    "tapDrillInches": "1.5469 in",
+    "tapDrillMm": "39.29 mm",
+    "clearanceDrillNormal": "1.6875 in (42.86 mm)",
+    "clearanceDrillClose": "1.6719 in (42.47 mm)",
+    "engagementTarget": "Loose-fit mechanical locknut / electrical conduit",
+    "summary": "Straight 1-1/4 inch loose-fit pipe thread (1-1/4-11.5 NPSL) for commercial electrical conduit locknuts and industrial enclosure hubs. Bore to 1-35/64 in (1.5469 in / 39.29 mm).",
+    "guideNotes": [
+      "Verify loose-fit NPSL pitch diameter per ASME B1.20.1 so locknuts do not bind on NPT conduit.",
+      "Machine on a lathe or CNC mill with an 11.5 TPI 60-degree threading insert.",
+      "Deburr sharp crest edges to prevent damaging electrical wire insulation."
+    ],
+    "amazonSearchTerm": "1-1/4-11.5 NPSL locknut"
+  },
+  {
+    "slug": "1-1-2-11-5-npsl-tap-drill-size",
+    "threadSize": "1-1/2-11.5 NPSL",
+    "system": "American Standard Loose-Fit Pipe / Conduit (ASME B1.20.1)",
+    "tapDrill": "1-25/32 in Bore",
+    "tapDrillInches": "1.7812 in",
+    "tapDrillMm": "45.24 mm",
+    "clearanceDrillNormal": "1.9375 in (49.21 mm)",
+    "clearanceDrillClose": "1.9219 in (48.82 mm)",
+    "engagementTarget": "Loose-fit mechanical locknut / electrical conduit",
+    "summary": "Straight 1-1/2 inch loose-fit pipe thread (1-1/2-11.5 NPSL) used on heavy electrical panel locknuts, pool/spa bulkhead nuts, and tank adapters. Bore to 1-25/32 in (1.7812 in / 45.24 mm).",
+    "guideNotes": [
+      "Single-point threading or helical thread milling is standard at 1-1/2 inch NPSL.",
+      "Always pair with a sealing washer or O-ring when passing through liquid tank walls.",
+      "Confirm 11.5 TPI against 11 TPI British BSPP locknuts."
+    ],
+    "amazonSearchTerm": "1-1/2-11.5 NPSL locknut"
+  },
+  {
+    "slug": "2-11-5-npsl-tap-drill-size",
+    "threadSize": "2-11.5 NPSL",
+    "system": "American Standard Loose-Fit Pipe / Conduit (ASME B1.20.1)",
+    "tapDrill": "2-1/4 in Bore",
+    "tapDrillInches": "2.2500 in",
+    "tapDrillMm": "57.15 mm",
+    "clearanceDrillNormal": "2.4062 in (61.12 mm)",
+    "clearanceDrillClose": "2.3906 in (60.72 mm)",
+    "engagementTarget": "Loose-fit mechanical locknut / electrical conduit",
+    "summary": "Large 2-inch loose-fit straight pipe thread (2-11.5 NPSL) used on industrial switchgear conduit locknuts, drum-bung adapters, and large tank bulkheads. Bore to 2-1/4 in (2.2500 in / 57.15 mm).",
+    "guideNotes": [
+      "Bore to 2.250 in (57.15 mm) on a lathe before single-point threading 11.5 TPI.",
+      "NPSL allows locknuts to thread completely past the standard L1 NPT gauge plane.",
+      "Test-fit on a standard 2-inch NPT steel nipple before unclamping."
+    ],
+    "amazonSearchTerm": "2-11.5 NPSL locknut"
+  },
+  {
+    "slug": "3-4-8-nh-fire-hose-tap-drill-size",
+    "threadSize": "3/4-8 NH (NST Fire Hose)",
+    "system": "National Fire Hose Thread (NFPA 1963)",
+    "tapDrill": "1-7/32 in Bore (1.2188 in)",
+    "tapDrillInches": "1.2188 in",
+    "tapDrillMm": "30.96 mm",
+    "clearanceDrillNormal": "1.4062 in (35.72 mm)",
+    "clearanceDrillClose": "1.3906 in (35.32 mm)",
+    "engagementTarget": "NFPA 1963 fire-hose coupling (blunt-start Higbee cut)",
+    "summary": "Standard 3/4-inch National Hose (NH / NST) fire-fighting booster-hose coupling (1.375 in major OD, 8 TPI). Bore female swivel couplings to 1-7/32 in (1.2188 in / 30.96 mm).",
+    "guideNotes": [
+      "Do not confuse 3/4-8 NH fire hose (1.375 in OD, 8 TPI) with 3/4-11.5 GHT garden hose (1.0625 in OD, 11.5 TPI).",
+      "Include a Higbee blunt-start cut on the first thread so firefighters can couple hoses rapidly without cross-threading.",
+      "Sealing is achieved by an internal flat rubber swivel gasket, not thread interference."
+    ],
+    "amazonSearchTerm": "3/4 NH fire hose coupling"
+  },
+  {
+    "slug": "2-1-2-7-5-nh-fire-hose-tap-drill-size",
+    "threadSize": "2-1/2-7.5 NH (NST Fire Hydrant)",
+    "system": "National Fire Hose Thread (NFPA 1963)",
+    "tapDrill": "2-57/64 in Bore (2.8906 in)",
+    "tapDrillInches": "2.8906 in",
+    "tapDrillMm": "73.42 mm",
+    "clearanceDrillNormal": "3.1094 in (78.98 mm)",
+    "clearanceDrillClose": "3.0938 in (78.58 mm)",
+    "engagementTarget": "NFPA 1963 municipal fire hydrant / attack-hose coupling",
+    "summary": "The universal US municipal fire-hydrant side-nozzle and 2-1/2 inch attack-hose coupling (3.0686 in major OD, 7.5 TPI). Bore female swivel couplings to 2-57/64 in (2.8906 in / 73.42 mm).",
+    "guideNotes": [
+      "7.5 TPI (0.1333 in pitch) is unique to 2-1/2 NH fire couplings—always single-point thread on a CNC lathe.",
+      "Machine a clean Higbee blunt-start lead on both male and female threads per NFPA 1963.",
+      "Check fit with a certified 2-1/2-7.5 NH plug gauge and inspect the internal gasket recess."
+    ],
+    "amazonSearchTerm": "2-1/2 NH fire hydrant adapter"
+  },
+  {
+    "slug": "3-6-nh-fire-hose-tap-drill-size",
+    "threadSize": "3-6 NH (NST Fire Hose)",
+    "system": "National Fire Hose Thread (NFPA 1963)",
+    "tapDrill": "3-13/32 in Bore (3.4062 in)",
+    "tapDrillInches": "3.4062 in",
+    "tapDrillMm": "86.52 mm",
+    "clearanceDrillNormal": "3.6562 in (92.87 mm)",
+    "clearanceDrillClose": "3.6406 in (92.47 mm)",
+    "engagementTarget": "NFPA 1963 large-diameter fire supply hose",
+    "summary": "Heavy 3-inch National Hose (NH / NST) fire supply-line coupling (3.6239 in major OD, 6 TPI). Bore female swivel couplings to 3-13/32 in (3.4062 in / 86.52 mm).",
+    "guideNotes": [
+      "Single-point thread on a CNC lathe with a 60-degree 6 TPI insert and flood coolant.",
+      "Machine the NFPA 1963 Higbee cut at the thread entrance to prevent cross-threading under emergency pressure.",
+      "Anodize aluminum fire couplings hard-coat Type III to prevent galling."
+    ],
+    "amazonSearchTerm": "3 inch NH fire hose coupling"
+  },
+  {
+    "slug": "4-4-nh-fire-hose-tap-drill-size",
+    "threadSize": "4-4 NH (NST Fire Hydrant Steamer)",
+    "system": "National Fire Hose Thread (NFPA 1963)",
+    "tapDrill": "4-11/16 in Bore (4.6875 in)",
+    "tapDrillInches": "4.6875 in",
+    "tapDrillMm": "119.06 mm",
+    "clearanceDrillNormal": "5.0469 in (128.19 mm)",
+    "clearanceDrillClose": "5.0312 in (127.79 mm)",
+    "engagementTarget": "NFPA 1963 hydrant steamer / pumper suction port",
+    "summary": "Large 4-inch National Hose (NH / NST) fire-hydrant pumper/steamer nozzle thread (5.0109 in major OD, 4 TPI). Bore female suction couplings to 4-11/16 in (4.6875 in / 119.06 mm).",
+    "guideNotes": [
+      "Notice the 4-inch NH major diameter is 5.0109 in (not 4.5 in like 4-inch NPT).",
+      "Cut on a heavy CNC lathe with alternating flank infeed to manage the deep 4 TPI profile.",
+      "Always verify the municipal hydrant specification, as some cities use 4-1/2-4 NH instead of 4-4 NH."
+    ],
+    "amazonSearchTerm": "4 inch NH fire hydrant adapter"
+  },
+  {
+    "slug": "m37x0-75-camera-filter-tap-drill-size",
+    "threadSize": "M37 x 0.75 Camera Filter",
+    "system": "Optical Filter Thread (ISO)",
+    "tapDrill": "36.2 mm Bore (1.4252 in)",
+    "tapDrillInches": "1.4252 in",
+    "tapDrillMm": "36.20 mm",
+    "clearanceDrillNormal": "37.8 mm (1.4882 in)",
+    "clearanceDrillClose": "37.4 mm (1.4724 in)",
+    "engagementTarget": "75% fine optical bezel engagement",
+    "summary": "Compact M37 x 0.75 lens filter thread used on Micro Four Thirds prime lenses, camcorders, and machine-vision optics. Bore to 36.2 mm (1.4252 in) prior to single-point lathe threading.",
+    "guideNotes": [
+      "Hold thin aluminum lens bezels in a custom expanding collet or soft jaws to prevent 3-jaw lobing.",
+      "Use a sharp 60-degree 0.75 mm carbide threading insert with kerosene or light aluminum oil.",
+      "Test-fit a standard M37 UV filter before removing the bezel from the lathe."
+    ],
+    "amazonSearchTerm": "M37 camera filter step up ring"
+  },
+  {
+    "slug": "m55x0-75-camera-filter-tap-drill-size",
+    "threadSize": "M55 x 0.75 Camera Filter",
+    "system": "Optical Filter Thread (ISO)",
+    "tapDrill": "54.2 mm Bore (2.1339 in)",
+    "tapDrillInches": "2.1339 in",
+    "tapDrillMm": "54.20 mm",
+    "clearanceDrillNormal": "55.8 mm (2.1969 in)",
+    "clearanceDrillClose": "55.4 mm (2.1811 in)",
+    "engagementTarget": "75% fine optical bezel engagement",
+    "summary": "Popular M55 x 0.75 camera lens filter thread found on Sony FE, Nikon, and classic Minolta prime lenses. Bore to 54.2 mm (2.1339 in) before single-point internal threading.",
+    "guideNotes": [
+      "All standard camera filter diameters share the constant 0.75 mm pitch for crisp, shallow engagement.",
+      "Take light 0.05 mm radial passes so thin anodized-aluminum rings do not chatter.",
+      "Black-anodize finished optical adapters to eliminate internal flare."
+    ],
+    "amazonSearchTerm": "M55 camera filter ring"
+  },
+  {
+    "slug": "m62x0-75-camera-filter-tap-drill-size",
+    "threadSize": "M62 x 0.75 Camera Filter",
+    "system": "Optical Filter Thread (ISO)",
+    "tapDrill": "61.2 mm Bore (2.4094 in)",
+    "tapDrillInches": "2.4094 in",
+    "tapDrillMm": "61.20 mm",
+    "clearanceDrillNormal": "62.8 mm (2.4724 in)",
+    "clearanceDrillClose": "62.4 mm (2.4567 in)",
+    "engagementTarget": "75% fine optical bezel engagement",
+    "summary": "Mid-size M62 x 0.75 optical filter thread common on wide-angle zooms, cinema matte-box adapters, and industrial machine-vision lenses. Bore to 61.2 mm (2.4094 in).",
+    "guideNotes": [
+      "Never attempt to hand-tap a 62 mm x 0.75 mm ring; single-point lathe threading or CNC thread milling is mandatory.",
+      "Deburr the entry thread carefully with a brass brush so filter threads never bind.",
+      "Clean all machining lubricant thoroughly before mounting optical glass."
+    ],
+    "amazonSearchTerm": "M62 camera filter ring"
+  },
+  {
+    "slug": "m72x0-75-camera-filter-tap-drill-size",
+    "threadSize": "M72 x 0.75 Camera Filter",
+    "system": "Optical Filter Thread (ISO)",
+    "tapDrill": "71.2 mm Bore (2.8031 in)",
+    "tapDrillInches": "2.8031 in",
+    "tapDrillMm": "71.20 mm",
+    "clearanceDrillNormal": "72.8 mm (2.8661 in)",
+    "clearanceDrillClose": "72.4 mm (2.8504 in)",
+    "engagementTarget": "75% fine optical bezel engagement",
+    "summary": "Large M72 x 0.75 professional lens filter thread found on fast f/2.8 zooms, cinema lenses, and telephoto optics. Bore to 71.2 mm (2.8031 in) prior to single-point threading.",
+    "guideNotes": [
+      "Use a rigid short boring bar to prevent vibration marks across the 72 mm diameter.",
+      "Pair aluminum male adapters with brass female filter rings to prevent galling.",
+      "Verify fit with a calibrated M72 filter before unclamping."
+    ],
+    "amazonSearchTerm": "M72 camera filter ring"
+  },
+  {
+    "slug": "m77x0-75-camera-filter-tap-drill-size",
+    "threadSize": "M77 x 0.75 Camera Filter",
+    "system": "Optical Filter Thread (ISO)",
+    "tapDrill": "76.2 mm Bore (3.0000 in)",
+    "tapDrillInches": "3.0000 in",
+    "tapDrillMm": "76.20 mm",
+    "clearanceDrillNormal": "77.8 mm (3.0630 in)",
+    "clearanceDrillClose": "77.4 mm (3.0472 in)",
+    "engagementTarget": "75% fine optical bezel engagement",
+    "summary": "Flagship M77 x 0.75 professional camera filter standard used on 24-70mm and 70-200mm f/2.8 lenses and cinema matte boxes. Bore to exactly 76.2 mm (3.0000 in).",
+    "guideNotes": [
+      "A 3.000 in bore is an exact match for 76.2 mm minor diameter on M77 x 0.75.",
+      "Take two light spring passes at the end to guarantee uniform circularity.",
+      "Test-fit a brass-framed M77 polarizer to verify smooth thread feel."
+    ],
+    "amazonSearchTerm": "M77 camera filter ring"
+  },
+  {
+    "slug": "m82x0-75-camera-filter-tap-drill-size",
+    "threadSize": "M82 x 0.75 Camera Filter",
+    "system": "Optical Filter Thread (ISO)",
+    "tapDrill": "81.2 mm Bore (3.1969 in)",
+    "tapDrillInches": "3.1969 in",
+    "tapDrillMm": "81.20 mm",
+    "clearanceDrillNormal": "82.8 mm (3.2598 in)",
+    "clearanceDrillClose": "82.4 mm (3.2441 in)",
+    "engagementTarget": "75% fine optical bezel engagement",
+    "summary": "Extra-large M82 x 0.75 cinema and wide-angle f/2.8 lens filter thread used on flagship full-frame zoom lenses and variable ND systems. Bore to 81.2 mm (3.1969 in).",
+    "guideNotes": [
+      "At 82 mm diameter with a tiny 0.75 mm pitch, even 0.05 mm out-of-roundness causes filters to bind—use full-wrap soft jaws.",
+      "Use a polished PCD or razor-sharp uncoated carbide insert in 6061-T6 aluminum.",
+      "Anodize matte black after threading, accounting for ~0.015 mm coating buildup."
+    ],
+    "amazonSearchTerm": "M82 camera filter ring"
+  },
+  {
+    "slug": "3-16-40-me-model-engineering-tap-drill-size",
+    "threadSize": "3/16-40 ME",
+    "system": "British Model Engineering (55-deg ME)",
+    "tapDrill": "#20 Drill Bit (0.1610 in)",
+    "tapDrillInches": "0.1610 in",
+    "tapDrillMm": "4.09 mm",
+    "clearanceDrillNormal": "0.2031 in (5.16 mm)",
+    "clearanceDrillClose": "0.1960 in (4.98 mm)",
+    "engagementTarget": "75% thread engagement (55-degree live-steam fitting)",
+    "summary": "Classic British Model Engineering 3/16-40 ME thread (55-degree Whitworth form, 40 TPI) used on miniature live-steam boiler fittings, sight glasses, and union nuts. Drill with a #20 bit (0.1610 in / 4.09 mm) or 4.1 mm bit.",
+    "guideNotes": [
+      "A 4.1 mm metric drill bit (0.1614 in) is virtually identical to #20.",
+      "Model Engineering 40 TPI keeps thread depth shallow so thin copper and bronze steam pipes retain wall strength.",
+      "Use straight cutting oil in bronze and turn with a tailstock tap guide on the lathe."
+    ],
+    "amazonSearchTerm": "3/16-40 ME model engineering tap"
+  },
+  {
+    "slug": "7-32-40-me-model-engineering-tap-drill-size",
+    "threadSize": "7/32-40 ME",
+    "system": "British Model Engineering (55-deg ME)",
+    "tapDrill": "#11 Drill Bit (0.1910 in)",
+    "tapDrillInches": "0.1910 in",
+    "tapDrillMm": "4.85 mm",
+    "clearanceDrillNormal": "0.2344 in (5.95 mm)",
+    "clearanceDrillClose": "0.2280 in (5.79 mm)",
+    "engagementTarget": "75% thread engagement (55-degree live-steam fitting)",
+    "summary": "Miniature 7/32-40 ME thread widely specified in British live-steam locomotive drawings for check valves, clack boxes, and steam-gauge unions. Drill with a #11 bit (0.1910 in / 4.85 mm) or 4.85 mm bit.",
+    "guideNotes": [
+      "A 4.8 mm or 4.9 mm drill bit works cleanly in C360 brass and phosphor bronze.",
+      "Do not confuse 55-degree ME 40 TPI with 60-degree UNS 40 TPI.",
+      "De-burr internal steam passages so shavings never jam miniature boiler check balls."
+    ],
+    "amazonSearchTerm": "7/32-40 ME model engineering tap"
+  },
+  {
+    "slug": "9-32-32-me-model-engineering-tap-drill-size",
+    "threadSize": "9/32-32 ME",
+    "system": "British Model Engineering (55-deg ME)",
+    "tapDrill": "1/4 in Drill Bit (0.2500 in)",
+    "tapDrillInches": "0.2500 in",
+    "tapDrillMm": "6.35 mm",
+    "clearanceDrillNormal": "0.2969 in (7.54 mm)",
+    "clearanceDrillClose": "0.2900 in (7.37 mm)",
+    "engagementTarget": "75% thread engagement (55-degree live-steam boiler bush)",
+    "summary": "Popular 9/32-32 ME Model Engineering thread used on miniature steam boiler bushes, water-gauge glands, and injector fittings. Drill with a standard 1/4 in bit (0.2500 in / 6.35 mm).",
+    "guideNotes": [
+      "A standard 1/4 in (6.35 mm) drill bit matches the 0.249 in ideal tap drill for 9/32-32 ME.",
+      "In silver-soldered bronze boiler bushes, run a plug tap through after brazing to remove flux scale.",
+      "Verify 32 TPI against 9/32-40 ME before cutting."
+    ],
+    "amazonSearchTerm": "9/32-32 ME model engineering tap"
+  },
+  {
+    "slug": "5-16-40-me-model-engineering-tap-drill-size",
+    "threadSize": "5/16-40 ME",
+    "system": "British Model Engineering (55-deg ME)",
+    "tapDrill": "L Drill Bit (0.2900 in)",
+    "tapDrillInches": "0.2900 in",
+    "tapDrillMm": "7.37 mm",
+    "clearanceDrillNormal": "0.3281 in (8.33 mm)",
+    "clearanceDrillClose": "0.3230 in (8.20 mm)",
+    "engagementTarget": "75% thread engagement (55-degree live-steam gland)",
+    "summary": "Fine 5/16-40 ME Model Engineering thread used on live-steam packing glands, pressure-relief valves, and miniature steam-whistle unions. Drill with a Letter L bit (0.2900 in / 7.37 mm) or 7.3 mm bit.",
+    "guideNotes": [
+      "A 7.3 mm or 7.4 mm metric drill bit matches Letter L cleanly in bronze.",
+      "Use a lathe tailstock die/tap holder to guarantee concentric packing-gland alignment.",
+      "Reverse every half turn to break tough bronze chips."
+    ],
+    "amazonSearchTerm": "5/16-40 ME model engineering tap"
+  },
+  {
+    "slug": "7-16-32-me-model-engineering-tap-drill-size",
+    "threadSize": "7/16-32 ME",
+    "system": "British Model Engineering (55-deg ME)",
+    "tapDrill": "Y Drill Bit (0.4040 in)",
+    "tapDrillInches": "0.4040 in",
+    "tapDrillMm": "10.26 mm",
+    "clearanceDrillNormal": "0.4531 in (11.51 mm)",
+    "clearanceDrillClose": "0.4450 in (11.30 mm)",
+    "engagementTarget": "75% thread engagement (55-degree live-steam boiler plug)",
+    "summary": "Medium-size 7/16-32 ME Model Engineering thread found on model locomotive washout plugs, regulator glands, and larger boiler bushes. Drill with a Letter Y bit (0.4040 in / 10.26 mm) or 10.25 mm bit.",
+    "guideNotes": [
+      "A 10.25 mm or 10.3 mm metric drill bit is an exact match to Letter Y (0.4040 in).",
+      "Chamfer the entrance lightly so the fine 32 TPI lead starts without burring.",
+      "Seal steam boiler plugs with PTFE tape or copper crush washers after hydrostatic testing."
+    ],
+    "amazonSearchTerm": "7/16-32 ME model engineering tap"
+  },
+  {
+    "slug": "m36x24-tpi-italian-bottom-bracket-tap-drill-size",
+    "threadSize": "36 mm x 24 TPI (Italian BB)",
+    "system": "Bicycle Italian Bottom Bracket (ITA)",
+    "tapDrill": "34.9 mm Bore (1.3740 in)",
+    "tapDrillInches": "1.3740 in",
+    "tapDrillMm": "34.90 mm",
+    "clearanceDrillNormal": "36.5 mm (1.4370 in)",
+    "clearanceDrillClose": "36.2 mm (1.4252 in)",
+    "engagementTarget": "75% bicycle bottom-bracket shell engagement",
+    "summary": "Classic Italian bicycle bottom-bracket shell thread (36 mm OD x 24 TPI / 1.058 mm pitch, 55-degree profile, RIGHT-HAND on BOTH sides) used on Pinarello, Colnago, and vintage Italian road frames. Bore shell to 34.9 mm (1.3740 in).",
+    "guideNotes": [
+      "Unlike BSA/English bottom brackets (1.370 in x 24 TPI, LH drive side), Italian shells are 36 mm OD and right-hand threaded on BOTH sides.",
+      "Always use a piloted bicycle bottom-bracket facing and chasing tool so both cups align coaxially.",
+      "Apply medium-strength threadlocker or grease per crankset specs so the right-hand drive cup does not unthread under pedaling."
+    ],
+    "amazonSearchTerm": "Italian 36x24 bottom bracket tap"
+  },
+  {
+    "slug": "m35x1-0-french-bottom-bracket-tap-drill-size",
+    "threadSize": "M35 x 1.0 (French BB)",
+    "system": "Bicycle French Bottom Bracket (FRA)",
+    "tapDrill": "34.0 mm Bore (1.3386 in)",
+    "tapDrillInches": "1.3386 in",
+    "tapDrillMm": "34.00 mm",
+    "clearanceDrillNormal": "35.5 mm (1.3976 in)",
+    "clearanceDrillClose": "35.2 mm (1.3858 in)",
+    "engagementTarget": "75% vintage French bicycle shell engagement",
+    "summary": "Vintage French bicycle bottom-bracket shell thread (M35 x 1.0 mm, right-hand on both sides) found on classic Peugeot, Motobecane, and Gitane frames. Bore to 34.0 mm (1.3386 in).",
+    "guideNotes": [
+      "Confirm right-hand drive-side threading carefully—Swiss bottom brackets share M35 x 1.0 but use a LEFT-HAND drive cup.",
+      "Use copious cutting oil when chasing steel bottom-bracket shells to preserve the fine 1.0 mm pitch.",
+      "Face both sides of the 68 mm shell squarely before installing cartridge bottom brackets."
+    ],
+    "amazonSearchTerm": "M35 x 1.0 French bottom bracket tap"
+  },
+  {
+    "slug": "5-8-27-uns-microphone-stand-tap-drill-size",
+    "threadSize": "5/8-27 UNS (Microphone Stand)",
+    "system": "Pro-Audio Stand Mount (US Standard)",
+    "tapDrill": "19/32 in Drill Bit (0.5938 in)",
+    "tapDrillInches": "0.5938 in",
+    "tapDrillMm": "15.08 mm",
+    "clearanceDrillNormal": "0.6562 in (16.67 mm)",
+    "clearanceDrillClose": "0.6406 in (16.27 mm)",
+    "engagementTarget": "75% thread engagement (US audio boom / shockmount)",
+    "summary": "Universal North American microphone stand, boom-arm, and shockmount thread (5/8-27 UNS). Drill with a 19/32 in bit (0.5938 in / 15.08 mm) or 15.0 mm metric bit.",
+    "guideNotes": [
+      "A 15.0 mm drill bit (0.5906 in) is a very close metric equivalent in aluminum or brass microphone clips.",
+      "European mic stands use 3/8-16 UNC; most pro audio adapters convert 5/8-27 female to 3/8-16 male.",
+      "Use a bottoming tap when threading shallow microphone-clip bases."
+    ],
+    "amazonSearchTerm": "5/8-27 UNS microphone stand tap"
+  },
+  {
+    "slug": "3-8-27-uns-lamp-pipe-tap-drill-size",
+    "threadSize": "3/8-27 UNS (1/8 IP Lamp Pipe)",
+    "system": "US Lighting & Lamp Fixture (1/8 IPS)",
+    "tapDrill": "11/32 in Drill Bit (0.3438 in)",
+    "tapDrillInches": "0.3438 in",
+    "tapDrillMm": "8.73 mm",
+    "clearanceDrillNormal": "0.4062 in (10.32 mm)",
+    "clearanceDrillClose": "0.3906 in (9.92 mm)",
+    "engagementTarget": "75% thread engagement (lamp harp / socket nipple)",
+    "summary": "Universal US lamp-making and chandelier nipple thread (known as 1/8 IP or 1/8 IPS lamp pipe, measuring 3/8 in OD x 27 TPI straight). Drill with an 11/32 in bit (0.3438 in / 8.73 mm) or Letter S (0.3480 in).",
+    "guideNotes": [
+      "Despite being called '1/8 IP' in lighting stores, the actual outer diameter is 3/8 in (0.375 in) and the thread is straight 3/8-27 UNS (not tapered 1/8 NPT).",
+      "A Letter S drill (0.3480 in) or 8.8 mm bit reduces tapping torque in brass lamp sockets and steel finials.",
+      "Verify straight 27 TPI fit with a standard 1/8 IP threaded hollow lamp rod."
+    ],
+    "amazonSearchTerm": "1/8 IP 3/8-27 lamp pipe tap"
+  }
+]
