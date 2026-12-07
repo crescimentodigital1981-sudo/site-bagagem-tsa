@@ -24,6 +24,15 @@ export interface TravelItem {
   faqs: FaqItem[];
 }
 
+function makeSafeSlug(text: string): string {
+  return text
+    .toLowerCase()
+    .trim()
+    .replace(/&/g, "and")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
 function loadAllTravelItems(): TravelItem[] {
   const seenSlugs = new Set<string>();
   const merged: TravelItem[] = [];
@@ -34,8 +43,26 @@ function loadAllTravelItems(): TravelItem[] {
       if (!raw || typeof raw !== "object") continue;
       const item = raw as TravelItem;
       if (!item.slug || seenSlugs.has(item.slug)) continue;
+
+      const safeCategory =
+        typeof item.category === "string" && item.category.trim().length > 0
+          ? item.category.trim()
+          : "Personal & Gear";
+
+      const safeCategorySlug =
+        typeof item.categorySlug === "string" && item.categorySlug.trim().length > 0
+          ? makeSafeSlug(item.categorySlug)
+          : makeSafeSlug(safeCategory);
+
       seenSlugs.add(item.slug);
-      merged.push(item);
+      merged.push({
+        ...item,
+        category: safeCategory,
+        categorySlug: safeCategorySlug || "personal-and-gear",
+        relatedSlugs: Array.isArray(item.relatedSlugs)
+          ? item.relatedSlugs.filter((s) => s && s !== item.slug)
+          : [],
+      });
     }
   };
 
@@ -78,6 +105,7 @@ export function getItemsByCategory(categorySlug: string): TravelItem[] {
 export function getAllCategories(): { name: string; slug: string; count: number }[] {
   const map = new Map<string, { name: string; slug: string; count: number }>();
   for (const item of allItems) {
+    if (!item.categorySlug) continue;
     const existing = map.get(item.categorySlug);
     if (existing) {
       existing.count += 1;
@@ -93,6 +121,7 @@ export function getAllCategories(): { name: string; slug: string; count: number 
 }
 
 export function getRelatedItems(slugs: string[]): TravelItem[] {
+  if (!Array.isArray(slugs)) return [];
   return slugs
     .map((slug) => getItemBySlug(slug))
     .filter((item): item is TravelItem => Boolean(item));
