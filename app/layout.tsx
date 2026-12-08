@@ -67,6 +67,12 @@ export default function RootLayout({
               <Link href="/disclaimer" className="hover:text-slate-900">
                 Disclaimer
               </Link>
+              <Link href="/terms" className="hover:text-slate-900">
+                Terms of Use
+              </Link>
+              <Link href="/affiliate-disclosure" className="hover:text-slate-900">
+                Affiliate Disclosure
+              </Link>
               <Link href="/contact" className="hover:text-slate-900">
                 Contact
               </Link>
