@@ -4,818 +4,809 @@
     "name": "Portable Record Player",
     "category": "Electronics",
     "categorySlug": "electronics",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, you can bring a portable record player in both carry-on and checked bags, though carry-on is safer for the fragile turntable mechanism and stylus.",
-    "carryOnRule": "Allowed in carry-on luggage. Because it is larger than a standard cell phone, TSA officers may ask you to remove it from your bag and place it in a separate bin for X-ray screening.",
-    "checkedRule": "Allowed in checked luggage, but baggage handling can easily damage the tonearm or internal motor. If it has a built-in rechargeable lithium battery, keep it in your carry-on.",
-    "packingTips": [
-      "Lock the tonearm in place and put the protective plastic cover back over the stylus needle before packing.",
-      "Wrap the turntable in bubble wrap or soft clothing if you must place it inside a suitcase.",
-      "Check if your model runs on a lithium-ion battery—spare or removable batteries must stay in your carry-on."
+    "tsaRuleDetail": "Allowed in carry-on luggage. Because it is larger than a standard cell phone, TSA officers may ask you to remove it from your bag and place it in a separate bin for X-ray screening. Allowed in checked luggage, but baggage handling can easily damage the tonearm or internal motor. If it has a built-in rechargeable lithium battery, keep it in your carry-on.",
+    "packingTip": "Lock the tonearm in place and put the protective plastic cover back over the stylus needle before packing. Wrap the turntable in bubble wrap or soft clothing if you must place it inside a suitcase. Check if your model runs on a lithium-ion battery—spare or removable batteries must stay in your carry-on.",
+    "amazonKeyword": "hard shell travel case for portable record player",
+    "relatedSlugs": [
+      "vinyl-records-lp",
+      "bluetooth-speaker",
+      "laptop"
     ],
     "faqs": [
       {
-        "q": "Do I need to take a portable record player out at TSA?",
-        "a": "Often yes. Electronic devices larger than a smartphone typically need to be placed in their own screening bin unless you are in a TSA PreCheck lane."
+        "question": "Do I need to take a portable record player out at TSA?",
+        "answer": "Often yes. Electronic devices larger than a smartphone typically need to be placed in their own screening bin unless you are in a TSA PreCheck lane."
       },
       {
-        "q": "Can I bring a suitcase record player as my carry-on bag?",
-        "a": "Yes, as long as its dimensions fit within your airline's carry-on size limits and it fits in the overhead bin or under the seat."
+        "question": "Can I bring a suitcase record player as my carry-on bag?",
+        "answer": "Yes, as long as its dimensions fit within your airline's carry-on size limits and it fits in the overhead bin or under the seat."
       }
-    ],
-    "amazonKeyword": "hard shell travel case for portable record player",
-    "relatedSlugs": ["vinyl-records-lp", "bluetooth-speaker", "laptop"]
+    ]
   },
   {
     "slug": "portable-cassette-player",
     "name": "Portable Cassette Player",
     "category": "Electronics",
     "categorySlug": "electronics",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, a portable cassette player is allowed in both carry-on and checked luggage with no special TSA restrictions.",
-    "carryOnRule": "Allowed in carry-on bags. Its compact size means it usually stays inside your bag during X-ray screening.",
-    "checkedRule": "Allowed in checked bags. If it uses standard AA alkaline batteries, you can leave them installed or pack them in either bag.",
-    "packingTips": [
-      "Remove any cassette tape from the player before flying so the tape ribbon does not snag or unspool.",
-      "Pack spare AA batteries in their original retail packaging or a small plastic battery case.",
-      "Keep wired headphones coiled in a pouch so the jack does not bend during transit."
+    "tsaRuleDetail": "Allowed in carry-on bags. Its compact size means it usually stays inside your bag during X-ray screening. Allowed in checked bags. If it uses standard AA alkaline batteries, you can leave them installed or pack them in either bag.",
+    "packingTip": "Remove any cassette tape from the player before flying so the tape ribbon does not snag or unspool. Pack spare AA batteries in their original retail packaging or a small plastic battery case. Keep wired headphones coiled in a pouch so the jack does not bend during transit.",
+    "amazonKeyword": "portable cassette player travel case",
+    "relatedSlugs": [
+      "earbuds-headphones",
+      "battery-pack-aa-aaa",
+      "digital-voice-recorder"
     ],
     "faqs": [
       {
-        "q": "Will airport X-ray scanners erase my cassette tapes?",
-        "a": "No. Standard airport X-ray machines do not use strong magnetic fields and will not damage or erase magnetic cassette tapes."
+        "question": "Will airport X-ray scanners erase my cassette tapes?",
+        "answer": "No. Standard airport X-ray machines do not use strong magnetic fields and will not damage or erase magnetic cassette tapes."
       },
       {
-        "q": "Can I use a cassette player during the flight?",
-        "a": "Yes, portable audio players can be used during the flight with headphones, as long as you follow crew instructions during takeoff and landing."
+        "question": "Can I use a cassette player during the flight?",
+        "answer": "Yes, portable audio players can be used during the flight with headphones, as long as you follow crew instructions during takeoff and landing."
       }
-    ],
-    "amazonKeyword": "portable cassette player travel case",
-    "relatedSlugs": ["earbuds-headphones", "battery-pack-aa-aaa", "digital-voice-recorder"]
+    ]
   },
   {
     "slug": "handheld-metal-detector",
     "name": "Handheld Metal Detector",
     "category": "Electronics",
     "categorySlug": "electronics",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, a handheld metal detector or pinpointer wand is permitted in both carry-on and checked baggage.",
-    "carryOnRule": "Allowed in carry-on luggage, though its wand shape may prompt a quick manual inspection by a TSA officer at the checkpoint.",
-    "checkedRule": "Allowed in checked bags. Larger full-size metal detectors with long shafts should be disassembled and placed in checked luggage.",
-    "packingTips": [
-      "Remove the 9V or AA batteries before packing so the device cannot turn on and buzz inside your bag.",
-      "Keep any digging trowels or sharp recovery tools in your checked luggage, never in your carry-on.",
-      "Place the pinpointer near the top of your carry-on so security can inspect it quickly if needed."
+    "tsaRuleDetail": "Allowed in carry-on luggage, though its wand shape may prompt a quick manual inspection by a TSA officer at the checkpoint. Allowed in checked bags. Larger full-size metal detectors with long shafts should be disassembled and placed in checked luggage.",
+    "packingTip": "Remove the 9V or AA batteries before packing so the device cannot turn on and buzz inside your bag. Keep any digging trowels or sharp recovery tools in your checked luggage, never in your carry-on. Place the pinpointer near the top of your carry-on so security can inspect it quickly if needed.",
+    "amazonKeyword": "padded travel bag for handheld metal detector",
+    "relatedSlugs": [
+      "battery-pack-aa-aaa",
+      "flashlight-headlamp",
+      "tools-screwdriver-wrench"
     ],
     "faqs": [
       {
-        "q": "Are metal detecting digging tools allowed in carry-on?",
-        "a": "No. Metal digging trowels, scoops with serrated edges, and long shafts must go in checked baggage."
+        "question": "Are metal detecting digging tools allowed in carry-on?",
+        "answer": "No. Metal digging trowels, scoops with serrated edges, and long shafts must go in checked baggage."
       },
       {
-        "q": "Can I bring a full-size metal detector on a plane?",
-        "a": "The control box and search coil can go in your carry-on, while the long metal shaft and digging accessories should be checked."
+        "question": "Can I bring a full-size metal detector on a plane?",
+        "answer": "The control box and search coil can go in your carry-on, while the long metal shaft and digging accessories should be checked."
       }
-    ],
-    "amazonKeyword": "padded travel bag for handheld metal detector",
-    "relatedSlugs": ["battery-pack-aa-aaa", "flashlight-headlamp", "tools-screwdriver-wrench"]
+    ]
   },
   {
     "slug": "clip-on-guitar-tuner",
     "name": "Clip-On Guitar Tuner",
     "category": "Electronics",
     "categorySlug": "electronics",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, a clip-on guitar tuner is allowed in both carry-on and checked bags without any issues.",
-    "carryOnRule": "Allowed in carry-on luggage or tucked inside your instrument gig bag pocket.",
-    "checkedRule": "Allowed in checked luggage. Most clip-on tuners use a tiny CR2032 coin battery, which is safe in either bag when installed.",
-    "packingTips": [
-      "Unclip the tuner from the guitar headstock before flying so it does not snap off or scratch the finish.",
-      "Store it inside a small zippered pouch with your guitar picks and capo.",
-      "If your tuner is USB-rechargeable, keep it in your carry-on bag."
+    "tsaRuleDetail": "Allowed in carry-on luggage or tucked inside your instrument gig bag pocket. Allowed in checked luggage. Most clip-on tuners use a tiny CR2032 coin battery, which is safe in either bag when installed.",
+    "packingTip": "Unclip the tuner from the guitar headstock before flying so it does not snap off or scratch the finish. Store it inside a small zippered pouch with your guitar picks and capo. If your tuner is USB-rechargeable, keep it in your carry-on bag.",
+    "amazonKeyword": "clip on guitar tuner hard travel pouch",
+    "relatedSlugs": [
+      "guitar-musical-instrument",
+      "apple-airtag-battery-cr2032",
+      "microphone-podcast"
     ],
     "faqs": [
       {
-        "q": "Are spare CR2032 tuner batteries allowed in carry-on?",
-        "a": "Yes. Spare lithium coin batteries should be kept in your carry-on bag in their original blister pack."
+        "question": "Are spare CR2032 tuner batteries allowed in carry-on?",
+        "answer": "Yes. Spare lithium coin batteries should be kept in your carry-on bag in their original blister pack."
       },
       {
-        "q": "Can I bring extra guitar strings in my carry-on?",
-        "a": "Yes, coiled guitar strings are generally permitted in carry-on luggage, though wire cutters longer than 7 inches must be checked."
+        "question": "Can I bring extra guitar strings in my carry-on?",
+        "answer": "Yes, coiled guitar strings are generally permitted in carry-on luggage, though wire cutters longer than 7 inches must be checked."
       }
-    ],
-    "amazonKeyword": "clip on guitar tuner hard travel pouch",
-    "relatedSlugs": ["guitar-musical-instrument", "apple-airtag-battery-cr2032", "microphone-podcast"]
+    ]
   },
   {
     "slug": "oil-blotting-papers",
     "name": "Oil Blotting Papers",
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, oil blotting papers are completely dry and allowed in unlimited quantities in both carry-on and checked bags.",
-    "carryOnRule": "Allowed in carry-on luggage. Because they are dry paper sheets with no liquid, they do not count toward your 3-1-1 liquids bag.",
-    "checkedRule": "Allowed in checked bags with no restrictions.",
-    "packingTips": [
-      "Keep the booklet in an outer purse or seat-back pocket for quick touch-ups before landing.",
-      "Store them away from liquids or damp wipes so the sheets do not stick together."
+    "tsaRuleDetail": "Allowed in carry-on luggage. Because they are dry paper sheets with no liquid, they do not count toward your 3-1-1 liquids bag. Allowed in checked bags with no restrictions.",
+    "packingTip": "Keep the booklet in an outer purse or seat-back pocket for quick touch-ups before landing. Store them away from liquids or damp wipes so the sheets do not stick together.",
+    "amazonKeyword": "travel oil blotting papers compact mirror case",
+    "relatedSlugs": [
+      "face-wash-cleanser",
+      "sheet-face-mask",
+      "hand-mirror-compact"
     ],
     "faqs": [
       {
-        "q": "Do oil blotting sheets need to go in my quart-sized TSA liquid bag?",
-        "a": "No. They are completely dry paper products and can stay loose in your makeup bag or pocket."
+        "question": "Do oil blotting sheets need to go in my quart-sized TSA liquid bag?",
+        "answer": "No. They are completely dry paper products and can stay loose in your makeup bag or pocket."
       },
       {
-        "q": "Are powdered blotting papers allowed in carry-on?",
-        "a": "Yes, standard booklets contain only a trace amount of powder and pass through TSA screening with no issues."
+        "question": "Are powdered blotting papers allowed in carry-on?",
+        "answer": "Yes, standard booklets contain only a trace amount of powder and pass through TSA screening with no issues."
       }
-    ],
-    "amazonKeyword": "travel oil blotting papers compact mirror case",
-    "relatedSlugs": ["face-wash-cleanser", "sheet-face-mask", "hand-mirror-compact"]
+    ]
   },
   {
     "slug": "powder-eyeshadow-palette",
     "name": "Powder Eyeshadow Palette",
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, pressed powder eyeshadow palettes are allowed in both carry-on and checked bags and do not count as liquids.",
-    "carryOnRule": "Allowed in carry-on luggage. Pressed powders do not need to be placed in your 3-1-1 quart-sized liquids bag.",
-    "checkedRule": "Allowed in checked bags, though pressed powder pans can shatter easily if your suitcase is tossed around.",
-    "packingTips": [
-      "Place a flat cotton pad or folded tissue inside the palette before closing it to cushion the powder pans.",
-      "Pack fragile palettes in your carry-on bag rather than checked luggage to prevent broken shadows.",
-      "Note that liquid or cream eyeshadows must follow the 3.4 oz (100 ml) liquid rule."
+    "tsaRuleDetail": "Allowed in carry-on luggage. Pressed powders do not need to be placed in your 3-1-1 quart-sized liquids bag. Allowed in checked bags, though pressed powder pans can shatter easily if your suitcase is tossed around.",
+    "packingTip": "Place a flat cotton pad or folded tissue inside the palette before closing it to cushion the powder pans. Pack fragile palettes in your carry-on bag rather than checked luggage to prevent broken shadows. Note that liquid or cream eyeshadows must follow the 3.4 oz (100 ml) liquid rule.",
+    "amazonKeyword": "padded travel makeup case for eyeshadow palettes",
+    "relatedSlugs": [
+      "makeup-brushes",
+      "mascara",
+      "foundation-liquid-makeup"
     ],
     "faqs": [
       {
-        "q": "Does a pressed eyeshadow palette count toward the TSA powder limit?",
-        "a": "No. The 12 oz (350 ml) powder screening rule applies to loose powders, and even large eyeshadow palettes contain far less than 12 oz."
+        "question": "Does a pressed eyeshadow palette count toward the TSA powder limit?",
+        "answer": "No. The 12 oz (350 ml) powder screening rule applies to loose powders, and even large eyeshadow palettes contain far less than 12 oz."
       },
       {
-        "q": "Can I bring a palette with a built-in mirror in my carry-on?",
-        "a": "Yes, compact mirrors built into makeup palettes are completely allowed in carry-on bags."
+        "question": "Can I bring a palette with a built-in mirror in my carry-on?",
+        "answer": "Yes, compact mirrors built into makeup palettes are completely allowed in carry-on bags."
       }
-    ],
-    "amazonKeyword": "padded travel makeup case for eyeshadow palettes",
-    "relatedSlugs": ["makeup-brushes", "mascara", "foundation-liquid-makeup"]
+    ]
   },
   {
     "slug": "powder-blush-bronzer",
     "name": "Powder Blush and Bronzer",
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, pressed or loose powder blush and bronzer are allowed in both carry-on and checked luggage.",
-    "carryOnRule": "Allowed in carry-on bags without going into your liquids bag. Loose powder containers larger than 12 oz (350 ml) may require extra screening, though standard makeup compacts are much smaller.",
-    "checkedRule": "Allowed in checked bags with no size limit, but wrap compacts carefully to avoid cracking.",
-    "packingTips": [
-      "Keep cream blush sticks or liquid bronzer drops inside your 3-1-1 quart-sized bag, as TSA treats creams and gels as liquids.",
-      "Tighten the sifter lid on loose mineral bronzers and tape it shut to prevent spills."
+    "tsaRuleDetail": "Allowed in carry-on bags without going into your liquids bag. Loose powder containers larger than 12 oz (350 ml) may require extra screening, though standard makeup compacts are much smaller. Allowed in checked bags with no size limit, but wrap compacts carefully to avoid cracking.",
+    "packingTip": "Keep cream blush sticks or liquid bronzer drops inside your 3-1-1 quart-sized bag, as TSA treats creams and gels as liquids. Tighten the sifter lid on loose mineral bronzers and tape it shut to prevent spills.",
+    "amazonKeyword": "travel compact organizer for blush and bronzer",
+    "relatedSlugs": [
+      "powder-eyeshadow-palette",
+      "makeup-brushes",
+      "setting-spray-makeup"
     ],
     "faqs": [
       {
-        "q": "Is cream blush considered a liquid by TSA?",
-        "a": "Yes. Cream, gel, and liquid blushes must be 3.4 oz (100 ml) or less and fit inside your quart-sized carry-on liquids bag."
+        "question": "Is cream blush considered a liquid by TSA?",
+        "answer": "Yes. Cream, gel, and liquid blushes must be 3.4 oz (100 ml) or less and fit inside your quart-sized carry-on liquids bag."
       },
       {
-        "q": "Can I pack a blush brush in my carry-on?",
-        "a": "Yes, makeup brushes of any size are allowed in both carry-on and checked luggage."
+        "question": "Can I pack a blush brush in my carry-on?",
+        "answer": "Yes, makeup brushes of any size are allowed in both carry-on and checked luggage."
       }
-    ],
-    "amazonKeyword": "travel compact organizer for blush and bronzer",
-    "relatedSlugs": ["powder-eyeshadow-palette", "makeup-brushes", "setting-spray-makeup"]
+    ]
   },
   {
     "slug": "lip-liner-pencil",
     "name": "Lip Liner Pencil",
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, wooden or retractable lip liner pencils are solid items and are allowed in both carry-on and checked bags.",
-    "carryOnRule": "Allowed in carry-on luggage. Solid makeup pencils do not need to be placed in your 3-1-1 quart-sized liquids bag.",
-    "checkedRule": "Allowed in checked bags with no restrictions.",
-    "packingTips": [
-      "Keep the cap firmly snapped on so the wax tip does not melt or mark the inside of your makeup bag.",
-      "Small plastic cosmetic pencil sharpeners with enclosed blades are also permitted in carry-on bags."
+    "tsaRuleDetail": "Allowed in carry-on luggage. Solid makeup pencils do not need to be placed in your 3-1-1 quart-sized liquids bag. Allowed in checked bags with no restrictions.",
+    "packingTip": "Keep the cap firmly snapped on so the wax tip does not melt or mark the inside of your makeup bag. Small plastic cosmetic pencil sharpeners with enclosed blades are also permitted in carry-on bags.",
+    "amazonKeyword": "slim cosmetic pencil pouch for travel",
+    "relatedSlugs": [
+      "eyeliner-pencil-liquid",
+      "lip-balm",
+      "lip-gloss"
     ],
     "faqs": [
       {
-        "q": "Can I bring a makeup pencil sharpener in my carry-on?",
-        "a": "Yes. Small enclosed cosmetic sharpeners are allowed by TSA in carry-on luggage."
+        "question": "Can I bring a makeup pencil sharpener in my carry-on?",
+        "answer": "Yes. Small enclosed cosmetic sharpeners are allowed by TSA in carry-on luggage."
       },
       {
-        "q": "Does lip liner count as a liquid?",
-        "a": "No, solid wax lip pencils are not liquids and can stay in your regular cosmetic pouch."
+        "question": "Does lip liner count as a liquid?",
+        "answer": "No, solid wax lip pencils are not liquids and can stay in your regular cosmetic pouch."
       }
-    ],
-    "amazonKeyword": "slim cosmetic pencil pouch for travel",
-    "relatedSlugs": ["eyeliner-pencil-liquid", "lip-balm", "lip-gloss"]
+    ]
   },
   {
     "slug": "loose-leaf-tea-infuser",
     "name": "Loose Leaf Tea Infuser",
     "category": "Food & Drink",
     "categorySlug": "food-drink",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, metal or silicone loose leaf tea infusers are allowed in both carry-on and checked luggage.",
-    "carryOnRule": "Allowed in carry-on bags. Make sure the infuser is completely empty and dry before passing through security.",
-    "checkedRule": "Allowed in checked luggage with no restrictions.",
-    "packingTips": [
-      "Store your tea infuser inside a small tin or silicone pouch so the fine mesh does not get crushed.",
-      "Pack dry loose leaf tea in a sealed zip-top bag or tin; once past security, you can ask a coffee shop or flight attendant for hot water."
+    "tsaRuleDetail": "Allowed in carry-on bags. Make sure the infuser is completely empty and dry before passing through security. Allowed in checked luggage with no restrictions.",
+    "packingTip": "Store your tea infuser inside a small tin or silicone pouch so the fine mesh does not get crushed. Pack dry loose leaf tea in a sealed zip-top bag or tin; once past security, you can ask a coffee shop or flight attendant for hot water.",
+    "amazonKeyword": "stainless steel travel loose leaf tea infuser with case",
+    "relatedSlugs": [
+      "tea-bags",
+      "coffee-mug-travel",
+      "matcha-green-tea-powder"
     ],
     "faqs": [
       {
-        "q": "Can I bring loose leaf tea in my carry-on?",
-        "a": "Yes, dry loose leaf tea is allowed in carry-on bags, though large bags of finely ground tea over 12 oz may be screened separately."
+        "question": "Can I bring loose leaf tea in my carry-on?",
+        "answer": "Yes, dry loose leaf tea is allowed in carry-on bags, though large bags of finely ground tea over 12 oz may be screened separately."
       },
       {
-        "q": "Are stainless steel tea balls allowed through TSA?",
-        "a": "Yes, stainless steel mesh tea balls and basket infusers are completely permitted in carry-on bags."
+        "question": "Are stainless steel tea balls allowed through TSA?",
+        "answer": "Yes, stainless steel mesh tea balls and basket infusers are completely permitted in carry-on bags."
       }
-    ],
-    "amazonKeyword": "stainless steel travel loose leaf tea infuser with case",
-    "relatedSlugs": ["tea-bags", "coffee-mug-travel", "matcha-green-tea-powder"]
+    ]
   },
   {
     "slug": "silicone-food-storage-bags",
     "name": "Silicone Food Storage Bags",
     "category": "Food & Drink",
     "categorySlug": "food-drink",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, reusable silicone food storage bags are allowed in both carry-on and checked bags, either empty or filled with solid snacks.",
-    "carryOnRule": "Allowed in carry-on luggage. If you fill them with solid snacks like pretzels or sliced fruit, they pass easily; liquids or dips inside must follow the 3.4 oz rule.",
-    "checkedRule": "Allowed in checked bags with no restrictions.",
-    "packingTips": [
-      "Use a clear quart-sized silicone bag to organize dry snacks or even as a reusable 3-1-1 toiletries pouch if it is transparent.",
-      "Press the pinch-lock seal firmly so crumbs do not spill into your backpack."
+    "tsaRuleDetail": "Allowed in carry-on luggage. If you fill them with solid snacks like pretzels or sliced fruit, they pass easily; liquids or dips inside must follow the 3.4 oz rule. Allowed in checked bags with no restrictions.",
+    "packingTip": "Use a clear quart-sized silicone bag to organize dry snacks or even as a reusable 3-1-1 toiletries pouch if it is transparent. Press the pinch-lock seal firmly so crumbs do not spill into your backpack.",
+    "amazonKeyword": "reusable clear silicone food storage bags travel set",
+    "relatedSlugs": [
+      "snacks-solid-food",
+      "nuts-trail-mix",
+      "lunch-box-insulated"
     ],
     "faqs": [
       {
-        "q": "Can I use a reusable silicone bag for my TSA 3-1-1 liquids?",
-        "a": "Yes, as long as the bag is clear (transparent), roughly one quart in size, and seals securely at the top."
+        "question": "Can I use a reusable silicone bag for my TSA 3-1-1 liquids?",
+        "answer": "Yes, as long as the bag is clear (transparent), roughly one quart in size, and seals securely at the top."
       },
       {
-        "q": "Are Stasher bags allowed through airport security?",
-        "a": "Yes, Stasher and similar reusable silicone bags are permitted in both carry-on and checked luggage."
+        "question": "Are Stasher bags allowed through airport security?",
+        "answer": "Yes, Stasher and similar reusable silicone bags are permitted in both carry-on and checked luggage."
       }
-    ],
-    "amazonKeyword": "reusable clear silicone food storage bags travel set",
-    "relatedSlugs": ["snacks-solid-food", "nuts-trail-mix", "lunch-box-insulated"]
+    ]
   },
   {
     "slug": "freeze-dried-camping-meals",
     "name": "Freeze-Dried Camping Meals",
     "category": "Food & Drink",
     "categorySlug": "food-drink",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, factory-sealed freeze-dried camping meals are allowed in both carry-on and checked luggage on U.S. domestic flights.",
-    "carryOnRule": "Allowed in carry-on bags. Because they are dry solid food pouches, they do not count as liquids. However, pouches containing flameless ration heaters (MREs) are prohibited.",
-    "checkedRule": "Allowed in checked luggage. For international flights, check destination customs rules regarding meat or dairy ingredients.",
-    "packingTips": [
-      "Keep meals in their original unopened foil pouches so TSA officers can easily identify the contents.",
-      "Remove any chemical flameless heating packets before flying, as they are banned on airplanes.",
-      "Place dense food pouches in an easy-to-reach compartment in case TSA wants to swab them."
+    "tsaRuleDetail": "Allowed in carry-on bags. Because they are dry solid food pouches, they do not count as liquids. However, pouches containing flameless ration heaters (MREs) are prohibited. Allowed in checked luggage. For international flights, check destination customs rules regarding meat or dairy ingredients.",
+    "packingTip": "Keep meals in their original unopened foil pouches so TSA officers can easily identify the contents. Remove any chemical flameless heating packets before flying, as they are banned on airplanes. Place dense food pouches in an easy-to-reach compartment in case TSA wants to swab them.",
+    "amazonKeyword": "freeze dried backpacking meals variety pack",
+    "relatedSlugs": [
+      "camping-stove",
+      "instant-noodles-ramen",
+      "travel-utensils-cutlery"
     ],
     "faqs": [
       {
-        "q": "Can I bring MRE heaters on a plane?",
-        "a": "No. Flameless ration heaters (FRHs) contain magnesium and iron that react with water to create heat and hydrogen gas, so they are strictly prohibited in both carry-on and checked bags."
+        "question": "Can I bring MRE heaters on a plane?",
+        "answer": "No. Flameless ration heaters (FRHs) contain magnesium and iron that react with water to create heat and hydrogen gas, so they are strictly prohibited in both carry-on and checked bags."
       },
       {
-        "q": "Do freeze-dried meals count as powders at TSA?",
-        "a": "Usually no, because they contain chunkier dehydrated ingredients, though TSA officers may occasionally perform a quick secondary check on thick foil pouches."
+        "question": "Do freeze-dried meals count as powders at TSA?",
+        "answer": "Usually no, because they contain chunkier dehydrated ingredients, though TSA officers may occasionally perform a quick secondary check on thick foil pouches."
       }
-    ],
-    "amazonKeyword": "freeze dried backpacking meals variety pack",
-    "relatedSlugs": ["camping-stove", "instant-noodles-ramen", "travel-utensils-cutlery"]
+    ]
   },
   {
     "slug": "bamboo-matcha-whisk",
     "name": "Bamboo Matcha Whisk",
     "category": "Food & Drink",
     "categorySlug": "food-drink",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, a bamboo matcha whisk (chasen) is allowed in both carry-on and checked luggage.",
-    "carryOnRule": "Allowed in carry-on bags. It is made of lightweight bamboo with no sharp blades.",
-    "checkedRule": "Allowed in checked bags, though the delicate bamboo tines can easily bend or snap if not protected inside a hard tube.",
-    "packingTips": [
-      "Keep the whisk inside its original clear plastic cylinder tube to protect the fragile prongs.",
-      "If you are also carrying matcha powder in your carry-on, keep containers under 12 oz (350 ml) to avoid extra powder screening."
+    "tsaRuleDetail": "Allowed in carry-on bags. It is made of lightweight bamboo with no sharp blades. Allowed in checked bags, though the delicate bamboo tines can easily bend or snap if not protected inside a hard tube.",
+    "packingTip": "Keep the whisk inside its original clear plastic cylinder tube to protect the fragile prongs. If you are also carrying matcha powder in your carry-on, keep containers under 12 oz (350 ml) to avoid extra powder screening.",
+    "amazonKeyword": "bamboo matcha whisk with protective travel tube",
+    "relatedSlugs": [
+      "matcha-green-tea-powder",
+      "tea-bags",
+      "coffee-grinder-manual"
     ],
     "faqs": [
       {
-        "q": "Can I bring a metal milk frother wand in my carry-on too?",
-        "a": "Yes, handheld battery-powered milk frothers are allowed in both carry-on and checked bags."
+        "question": "Can I bring a metal milk frother wand in my carry-on too?",
+        "answer": "Yes, handheld battery-powered milk frothers are allowed in both carry-on and checked bags."
       },
       {
-        "q": "Is a bamboo whisk allowed on international flights?",
-        "a": "Yes, finished and treated bamboo kitchen utensils are generally allowed, though you should declare wooden items if asked by customs."
+        "question": "Is a bamboo whisk allowed on international flights?",
+        "answer": "Yes, finished and treated bamboo kitchen utensils are generally allowed, though you should declare wooden items if asked by customs."
       }
-    ],
-    "amazonKeyword": "bamboo matcha whisk with protective travel tube",
-    "relatedSlugs": ["matcha-green-tea-powder", "tea-bags", "coffee-grinder-manual"]
+    ]
   },
   {
     "slug": "diabetic-test-strips",
     "name": "Diabetic Test Strips",
     "category": "Health & Medications",
     "categorySlug": "health-medications",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, diabetic blood glucose test strips are allowed in unlimited quantities in both carry-on and checked bags, and should always be kept in your carry-on.",
-    "carryOnRule": "Allowed in carry-on luggage. Medical supplies are exempt from standard baggage limits, and keeping them with you protects them from extreme cargo temperatures.",
-    "checkedRule": "Allowed in checked bags, but not recommended because extreme heat or cold in the cargo hold can ruin strip accuracy.",
-    "packingTips": [
-      "Keep test strips tightly sealed in their original vial to protect them from humidity and cabin pressure changes.",
-      "Pack all diabetic supplies together in a dedicated medical pouch for smooth TSA screening.",
-      "Bring extra vials in case of flight delays."
+    "tsaRuleDetail": "Allowed in carry-on luggage. Medical supplies are exempt from standard baggage limits, and keeping them with you protects them from extreme cargo temperatures. Allowed in checked bags, but not recommended because extreme heat or cold in the cargo hold can ruin strip accuracy.",
+    "packingTip": "Keep test strips tightly sealed in their original vial to protect them from humidity and cabin pressure changes. Pack all diabetic supplies together in a dedicated medical pouch for smooth TSA screening. Bring extra vials in case of flight delays.",
+    "amazonKeyword": "insulated diabetic travel organizer case for strips and meter",
+    "relatedSlugs": [
+      "blood-sugar-glucometer",
+      "insulin",
+      "medical-lancets-diabetes"
     ],
     "faqs": [
       {
-        "q": "Will airport X-ray machines damage diabetic test strips?",
-        "a": "No. Standard carry-on X-ray scanners do not affect blood glucose test strips."
+        "question": "Will airport X-ray machines damage diabetic test strips?",
+        "answer": "No. Standard carry-on X-ray scanners do not affect blood glucose test strips."
       },
       {
-        "q": "Do I need a doctor's note for diabetic test strips?",
-        "a": "No, TSA does not require a prescription or doctor's note for test strips, though keeping them in original packaging helps."
+        "question": "Do I need a doctor's note for diabetic test strips?",
+        "answer": "No, TSA does not require a prescription or doctor's note for test strips, though keeping them in original packaging helps."
       }
-    ],
-    "amazonKeyword": "insulated diabetic travel organizer case for strips and meter",
-    "relatedSlugs": ["blood-sugar-glucometer", "insulin", "medical-lancets-diabetes"]
+    ]
   },
   {
     "slug": "medical-lancets-diabetes",
     "name": "Medical Lancets for Diabetes",
     "category": "Health & Medications",
     "categorySlug": "health-medications",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, capped medical lancets and lancing devices are allowed in both carry-on and checked luggage.",
-    "carryOnRule": "Allowed in carry-on bags as long as the lancets are capped and accompanied by a blood glucose meter bearing the manufacturer's name.",
-    "checkedRule": "Allowed in checked luggage, though carrying your daily diabetes kit in your carry-on is always safer.",
-    "packingTips": [
-      "Keep unused lancets in their sealed sterile packaging or capped inside your lancing device.",
-      "Bring a small travel sharps container to safely dispose of used lancets during your trip.",
-      "Notify the TSA officer at the start of screening that you are carrying medical lancets."
+    "tsaRuleDetail": "Allowed in carry-on bags as long as the lancets are capped and accompanied by a blood glucose meter bearing the manufacturer's name. Allowed in checked luggage, though carrying your daily diabetes kit in your carry-on is always safer.",
+    "packingTip": "Keep unused lancets in their sealed sterile packaging or capped inside your lancing device. Bring a small travel sharps container to safely dispose of used lancets during your trip. Notify the TSA officer at the start of screening that you are carrying medical lancets.",
+    "amazonKeyword": "compact travel sharps container for diabetic lancets",
+    "relatedSlugs": [
+      "diabetic-test-strips",
+      "blood-sugar-glucometer",
+      "syringes-needles-medical"
     ],
     "faqs": [
       {
-        "q": "Can I bring a travel sharps container in my carry-on?",
-        "a": "Yes, compact hard-plastic sharps disposal containers are allowed in carry-on luggage for used lancets and pen needles."
+        "question": "Can I bring a travel sharps container in my carry-on?",
+        "answer": "Yes, compact hard-plastic sharps disposal containers are allowed in carry-on luggage for used lancets and pen needles."
       },
       {
-        "q": "Will TSA confiscate my lancing device?",
-        "a": "No, lancing devices are recognized medical equipment and are permitted through security when properly capped."
+        "question": "Will TSA confiscate my lancing device?",
+        "answer": "No, lancing devices are recognized medical equipment and are permitted through security when properly capped."
       }
-    ],
-    "amazonKeyword": "compact travel sharps container for diabetic lancets",
-    "relatedSlugs": ["diabetic-test-strips", "blood-sugar-glucometer", "syringes-needles-medical"]
+    ]
   },
   {
     "slug": "travel-acupressure-mat",
     "name": "Travel Acupressure Mat",
     "category": "Health & Medications",
     "categorySlug": "health-medications",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, a rolled acupressure mat with plastic spikes is allowed in both carry-on and checked bags.",
-    "carryOnRule": "Allowed in carry-on luggage. Although the plastic rosettes look spiky on an X-ray, they are blunt plastic and are permitted by TSA.",
-    "checkedRule": "Allowed in checked bags, which is often more convenient if you have a full-size mat and neck pillow set.",
-    "packingTips": [
-      "Roll the mat with the plastic spikes facing inward and place it inside its zippered fabric carry bag.",
-      "Pack it near the top of your carry-on in case a TSA officer wants to visually confirm the spikes are plastic."
+    "tsaRuleDetail": "Allowed in carry-on luggage. Although the plastic rosettes look spiky on an X-ray, they are blunt plastic and are permitted by TSA. Allowed in checked bags, which is often more convenient if you have a full-size mat and neck pillow set.",
+    "packingTip": "Roll the mat with the plastic spikes facing inward and place it inside its zippered fabric carry bag. Pack it near the top of your carry-on in case a TSA officer wants to visually confirm the spikes are plastic.",
+    "amazonKeyword": "compact foldable travel acupressure mat with carry bag",
+    "relatedSlugs": [
+      "yoga-mat",
+      "massage-gun-theragun",
+      "heating-pad"
     ],
     "faqs": [
       {
-        "q": "Will TSA consider an acupressure mat a weapon?",
-        "a": "No. The short plastic pressure points are not sharp blades and are routinely cleared by TSA."
+        "question": "Will TSA consider an acupressure mat a weapon?",
+        "answer": "No. The short plastic pressure points are not sharp blades and are routinely cleared by TSA."
       },
       {
-        "q": "Can I use an acupressure mat on the airplane seat?",
-        "a": "Yes, compact travel acupressure mats or pillows can be used against your lower back or neck during a flight."
+        "question": "Can I use an acupressure mat on the airplane seat?",
+        "answer": "Yes, compact travel acupressure mats or pillows can be used against your lower back or neck during a flight."
       }
-    ],
-    "amazonKeyword": "compact foldable travel acupressure mat with carry bag",
-    "relatedSlugs": ["yoga-mat", "massage-gun-theragun", "heating-pad"]
+    ]
   },
   {
     "slug": "vinyl-records-lp",
     "name": "Vinyl Records (LPs)",
     "category": "Personal & Gear",
     "categorySlug": "personal-gear",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, vinyl records are allowed in both carry-on and checked bags, and carry-on is strongly recommended to prevent warping or cracking.",
-    "carryOnRule": "Allowed in carry-on luggage. Standard 12-inch LPs fit easily in a sturdy tote bag or record mailer that slides under the seat or into the overhead bin.",
-    "checkedRule": "Allowed in checked bags, but cargo hold temperature swings and rough baggage handling can warp or snap vinyl records.",
-    "packingTips": [
-      "Remove each record from its outer cardboard jacket (keeping it in the inner sleeve) to prevent seam splits during transit.",
-      "Sandwich the records between two stiff corrugated cardboard pads inside a dedicated record bag.",
-      "Keep records upright rather than stacked flat under heavy suitcases."
+    "tsaRuleDetail": "Allowed in carry-on luggage. Standard 12-inch LPs fit easily in a sturdy tote bag or record mailer that slides under the seat or into the overhead bin. Allowed in checked bags, but cargo hold temperature swings and rough baggage handling can warp or snap vinyl records.",
+    "packingTip": "Remove each record from its outer cardboard jacket (keeping it in the inner sleeve) to prevent seam splits during transit. Sandwich the records between two stiff corrugated cardboard pads inside a dedicated record bag. Keep records upright rather than stacked flat under heavy suitcases.",
+    "amazonKeyword": "padded 12 inch vinyl record travel carry bag",
+    "relatedSlugs": [
+      "portable-record-player",
+      "books-magazines",
+      "tote-bag-foldable-shopping"
     ],
     "faqs": [
       {
-        "q": "Will airport X-ray scanners damage vinyl records?",
-        "a": "No. X-ray machines have zero effect on vinyl records."
+        "question": "Will airport X-ray scanners damage vinyl records?",
+        "answer": "No. X-ray machines have zero effect on vinyl records."
       },
       {
-        "q": "Do vinyl records fit under an airplane seat?",
-        "a": "Yes, a standard 12-inch LP tote or mailer easily fits flat or angled under most airplane seats."
+        "question": "Do vinyl records fit under an airplane seat?",
+        "answer": "Yes, a standard 12-inch LP tote or mailer easily fits flat or angled under most airplane seats."
       }
-    ],
-    "amazonKeyword": "padded 12 inch vinyl record travel carry bag",
-    "relatedSlugs": ["portable-record-player", "books-magazines", "tote-bag-foldable-shopping"]
+    ]
   },
   {
     "slug": "chewing-tobacco-nicotine-pouches",
     "name": "Chewing Tobacco and Nicotine Pouches",
     "category": "Personal & Gear",
     "categorySlug": "personal-gear",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, smokeless chewing tobacco, snus, and nicotine pouches (like Zyn) are allowed in both carry-on and checked luggage.",
-    "carryOnRule": "Allowed in carry-on bags with no TSA quantity limit for personal use on domestic flights.",
-    "checkedRule": "Allowed in checked luggage. For international travel, check your destination country's duty-free tobacco limits.",
-    "packingTips": [
-      "Keep tins sealed in their original retail cans so security can quickly see what they are.",
-      "Check your airline's policy before using smokeless tobacco on board, as some U.S. airlines prohibit chewing tobacco during flights."
+    "tsaRuleDetail": "Allowed in carry-on bags with no TSA quantity limit for personal use on domestic flights. Allowed in checked luggage. For international travel, check your destination country's duty-free tobacco limits.",
+    "packingTip": "Keep tins sealed in their original retail cans so security can quickly see what they are. Check your airline's policy before using smokeless tobacco on board, as some U.S. airlines prohibit chewing tobacco during flights.",
+    "amazonKeyword": "metal travel can holder for nicotine pouches",
+    "relatedSlugs": [
+      "vape-e-cigarette",
+      "cigars-travel-humidor",
+      "gum-mints"
     ],
     "faqs": [
       {
-        "q": "Can I bring Zyn nicotine pouches on a plane?",
-        "a": "Yes, Zyn and other tobacco-free nicotine pouches are completely allowed in both carry-on and checked bags."
+        "question": "Can I bring Zyn nicotine pouches on a plane?",
+        "answer": "Yes, Zyn and other tobacco-free nicotine pouches are completely allowed in both carry-on and checked bags."
       },
       {
-        "q": "Do nicotine pouch cans need to go in my liquids bag?",
-        "a": "No. Dry or moistened nicotine pouches are solid items and do not count toward the 3-1-1 liquid rule."
+        "question": "Do nicotine pouch cans need to go in my liquids bag?",
+        "answer": "No. Dry or moistened nicotine pouches are solid items and do not count toward the 3-1-1 liquid rule."
       }
-    ],
-    "amazonKeyword": "metal travel can holder for nicotine pouches",
-    "relatedSlugs": ["vape-e-cigarette", "cigars-travel-humidor", "gum-mints"]
+    ]
   },
   {
     "slug": "cigars-travel-humidor",
     "name": "Cigars and Travel Humidor",
     "category": "Personal & Gear",
     "categorySlug": "personal-gear",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, cigars and a travel humidor case are allowed in both carry-on and checked luggage.",
-    "carryOnRule": "Allowed in carry-on bags. If your travel humidor uses a humidity pack (like Boveda) or gel bead tube, keep liquid or gel humidifiers under 3.4 oz (100 ml).",
-    "checkedRule": "Allowed in checked bags, though keeping a crushproof travel humidor in your carry-on protects cigars from extreme cargo temperatures.",
-    "packingTips": [
-      "Use a 2-way humidity control pouch (such as a small Boveda pack) instead of loose distilled water.",
-      "Do not pack a torch lighter with your cigars—torch lighters are strictly banned in both carry-on and checked bags."
+    "tsaRuleDetail": "Allowed in carry-on bags. If your travel humidor uses a humidity pack (like Boveda) or gel bead tube, keep liquid or gel humidifiers under 3.4 oz (100 ml). Allowed in checked bags, though keeping a crushproof travel humidor in your carry-on protects cigars from extreme cargo temperatures.",
+    "packingTip": "Use a 2-way humidity control pouch (such as a small Boveda pack) instead of loose distilled water. Do not pack a torch lighter with your cigars—torch lighters are strictly banned in both carry-on and checked bags.",
+    "amazonKeyword": "crushproof waterproof 5 cigar travel humidor case",
+    "relatedSlugs": [
+      "cigar-cutter-guillotine",
+      "lighters",
+      "matches"
     ],
     "faqs": [
       {
-        "q": "Are Boveda humidity packs allowed in carry-on?",
-        "a": "Yes, small Boveda packs are well under the 3.4 oz limit and pass through TSA smoothly inside your humidor or liquids bag."
+        "question": "Are Boveda humidity packs allowed in carry-on?",
+        "answer": "Yes, small Boveda packs are well under the 3.4 oz limit and pass through TSA smoothly inside your humidor or liquids bag."
       },
       {
-        "q": "Can I bring a butane torch lighter for my cigars?",
-        "a": "No. Blue-flame torch lighters are banned in both carry-on and checked luggage. Bring a standard disposable Bic lighter in your carry-on instead."
+        "question": "Can I bring a butane torch lighter for my cigars?",
+        "answer": "No. Blue-flame torch lighters are banned in both carry-on and checked luggage. Bring a standard disposable Bic lighter in your carry-on instead."
       }
-    ],
-    "amazonKeyword": "crushproof waterproof 5 cigar travel humidor case",
-    "relatedSlugs": ["cigar-cutter-guillotine", "lighters", "matches"]
+    ]
   },
   {
     "slug": "cigar-cutter-guillotine",
     "name": "Cigar Cutter",
     "category": "Personal & Gear",
     "categorySlug": "personal-gear",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, cigar cutters are generally allowed in both carry-on and checked luggage, though final approval at the checkpoint is always up to the TSA officer.",
-    "carryOnRule": "Allowed in carry-on bags by TSA guidelines, but because guillotine cutters contain sharp enclosed blades, an individual officer can still disallow an expensive cutter.",
-    "checkedRule": "Allowed in checked luggage—this is the safest place for expensive stainless steel guillotine or V-cutters.",
-    "packingTips": [
-      "Pack high-end or sentimental cigar cutters in your checked suitcase so you never risk losing them at security.",
-      "If flying carry-on only, bring an inexpensive plastic guillotine cutter or a simple cigar punch."
+    "tsaRuleDetail": "Allowed in carry-on bags by TSA guidelines, but because guillotine cutters contain sharp enclosed blades, an individual officer can still disallow an expensive cutter. Allowed in checked luggage—this is the safest place for expensive stainless steel guillotine or V-cutters.",
+    "packingTip": "Pack high-end or sentimental cigar cutters in your checked suitcase so you never risk losing them at security. If flying carry-on only, bring an inexpensive plastic guillotine cutter or a simple cigar punch.",
+    "amazonKeyword": "stainless steel travel cigar punch keychain",
+    "relatedSlugs": [
+      "cigars-travel-humidor",
+      "lighters",
+      "nail-clippers"
     ],
     "faqs": [
       {
-        "q": "Is a cigar punch safer for carry-on than a guillotine cutter?",
-        "a": "Both are listed as permitted by TSA, though a small keychain cigar punch tends to draw less scrutiny than a double-blade guillotine."
+        "question": "Is a cigar punch safer for carry-on than a guillotine cutter?",
+        "answer": "Both are listed as permitted by TSA, though a small keychain cigar punch tends to draw less scrutiny than a double-blade guillotine."
       },
       {
-        "q": "Can TSA confiscate my cigar cutter?",
-        "a": "Yes, TSA officers always have final discretion on any item with a sharp blade, which is why checked baggage is safer for pricey cutters."
+        "question": "Can TSA confiscate my cigar cutter?",
+        "answer": "Yes, TSA officers always have final discretion on any item with a sharp blade, which is why checked baggage is safer for pricey cutters."
       }
-    ],
-    "amazonKeyword": "stainless steel travel cigar punch keychain",
-    "relatedSlugs": ["cigars-travel-humidor", "lighters", "nail-clippers"]
+    ]
   },
   {
     "slug": "satin-sleep-bonnet",
     "name": "Satin Sleep Bonnet",
     "category": "Travel Comfort & Sleep",
     "categorySlug": "travel-comfort-sleep",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, a satin or silk sleep bonnet is allowed in both carry-on and checked bags, and you can wear it on the plane.",
-    "carryOnRule": "Allowed in carry-on luggage with zero restrictions. You may be asked to remove headwear briefly if you wear it through the airport body scanner.",
-    "checkedRule": "Allowed in checked bags with no restrictions.",
-    "packingTips": [
-      "Tuck your bonnet into a small breathable pouch inside your personal item so it stays clean until you board.",
-      "Put it on after passing through TSA security if you want to avoid removing it at the checkpoint."
+    "tsaRuleDetail": "Allowed in carry-on luggage with zero restrictions. You may be asked to remove headwear briefly if you wear it through the airport body scanner. Allowed in checked bags with no restrictions.",
+    "packingTip": "Tuck your bonnet into a small breathable pouch inside your personal item so it stays clean until you board. Put it on after passing through TSA security if you want to avoid removing it at the checkpoint.",
+    "amazonKeyword": "silk satin sleep bonnet with travel pouch",
+    "relatedSlugs": [
+      "silk-pillowcase-travel",
+      "silk-sleep-mask-eye-cover",
+      "hair-scrunchie-headband-clips"
     ],
     "faqs": [
       {
-        "q": "Can I wear a satin bonnet through TSA security?",
-        "a": "You can, though TSA may ask you to remove it or undergo a quick pat-down if it triggers an alert on the body scanner."
+        "question": "Can I wear a satin bonnet through TSA security?",
+        "answer": "You can, though TSA may ask you to remove it or undergo a quick pat-down if it triggers an alert on the body scanner."
       },
       {
-        "q": "Are silk hair wraps allowed on flights?",
-        "a": "Yes, silk scarves, bonnets, and sleep caps are completely allowed in the cabin."
+        "question": "Are silk hair wraps allowed on flights?",
+        "answer": "Yes, silk scarves, bonnets, and sleep caps are completely allowed in the cabin."
       }
-    ],
-    "amazonKeyword": "silk satin sleep bonnet with travel pouch",
-    "relatedSlugs": ["silk-pillowcase-travel", "silk-sleep-mask-eye-cover", "hair-scrunchie-headband-clips"]
+    ]
   },
   {
     "slug": "disposable-steam-eye-masks",
     "name": "Disposable Steam Eye Masks",
     "category": "Travel Comfort & Sleep",
     "categorySlug": "travel-comfort-sleep",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, self-heating disposable steam eye masks are allowed in both carry-on and checked luggage.",
-    "carryOnRule": "Allowed in carry-on bags. They use air-activated iron powder (similar to hand warmers) and contain no liquid.",
-    "checkedRule": "Allowed in checked bags with no quantity restrictions.",
-    "packingTips": [
-      "Keep each mask sealed in its individual foil packet until you are seated on the plane, as exposure to air starts the heating reaction.",
-      "Pack unscented versions if you are sensitive to fragrances in an enclosed airplane cabin."
+    "tsaRuleDetail": "Allowed in carry-on bags. They use air-activated iron powder (similar to hand warmers) and contain no liquid. Allowed in checked bags with no quantity restrictions.",
+    "packingTip": "Keep each mask sealed in its individual foil packet until you are seated on the plane, as exposure to air starts the heating reaction. Pack unscented versions if you are sensitive to fragrances in an enclosed airplane cabin.",
+    "amazonKeyword": "unscented disposable self heating steam eye masks travel pack",
+    "relatedSlugs": [
+      "blackout-sleep-mask",
+      "hand-warmers",
+      "contoured-3d-eye-mask"
     ],
     "faqs": [
       {
-        "q": "Do self-heating steam eye masks count as liquids?",
-        "a": "No. They are completely dry inside the packet and do not need to go in your 3-1-1 liquids bag."
+        "question": "Do self-heating steam eye masks count as liquids?",
+        "answer": "No. They are completely dry inside the packet and do not need to go in your 3-1-1 liquids bag."
       },
       {
-        "q": "Are air-activated warming eye masks safe on airplanes?",
-        "a": "Yes, TSA allows air-activated warming masks and hand warmers in both carry-on and checked luggage."
+        "question": "Are air-activated warming eye masks safe on airplanes?",
+        "answer": "Yes, TSA allows air-activated warming masks and hand warmers in both carry-on and checked luggage."
       }
-    ],
-    "amazonKeyword": "unscented disposable self heating steam eye masks travel pack",
-    "relatedSlugs": ["blackout-sleep-mask", "hand-warmers", "contoured-3d-eye-mask"]
+    ]
   },
   {
     "slug": "airplane-seat-belt-extender",
     "name": "Airplane Seat Belt Extender",
     "category": "Travel Comfort & Sleep",
     "categorySlug": "travel-comfort-sleep",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, TSA allows personal airplane seat belt extenders in carry-on and checked bags, but most airlines prohibit using personal extenders and require you to use theirs.",
-    "carryOnRule": "Allowed through TSA security in carry-on bags. However, FAA and airline safety rules usually require passengers to use an airline-provided, certified extender on board.",
-    "checkedRule": "Allowed in checked luggage.",
-    "packingTips": [
-      "Simply ask a flight attendant discreetly as you board for a complimentary airline-certified seat belt extender.",
-      "Note that Southwest Airlines uses a different buckle type (Type B) than most other U.S. carriers (Type A), so personal extenders often do not fit anyway."
+    "tsaRuleDetail": "Allowed through TSA security in carry-on bags. However, FAA and airline safety rules usually require passengers to use an airline-provided, certified extender on board. Allowed in checked luggage.",
+    "packingTip": "Simply ask a flight attendant discreetly as you board for a complimentary airline-certified seat belt extender. Note that Southwest Airlines uses a different buckle type (Type B) than most other U.S. carriers (Type A), so personal extenders often do not fit anyway.",
+    "amazonKeyword": "padded airplane seat cushion for long flights",
+    "relatedSlugs": [
+      "inflatable-seat-cushion-travel",
+      "travel-pillow-lumbar-cushion",
+      "footrest-hammock-airplane"
     ],
     "faqs": [
       {
-        "q": "Do airlines charge for seat belt extenders?",
-        "a": "No. Every major U.S. airline provides seat belt extenders free of charge upon request."
+        "question": "Do airlines charge for seat belt extenders?",
+        "answer": "No. Every major U.S. airline provides seat belt extenders free of charge upon request."
       },
       {
-        "q": "Will TSA confiscate my personal seat belt extender?",
-        "a": "No, TSA allows them through security, though flight attendants may ask you to swap it for an airline-issued one during the flight."
+        "question": "Will TSA confiscate my personal seat belt extender?",
+        "answer": "No, TSA allows them through security, though flight attendants may ask you to swap it for an airline-issued one during the flight."
       }
-    ],
-    "amazonKeyword": "padded airplane seat cushion for long flights",
-    "relatedSlugs": ["inflatable-seat-cushion-travel", "travel-pillow-lumbar-cushion", "footrest-hammock-airplane"]
+    ]
   },
   {
     "slug": "airplane-tray-table-cover",
     "name": "Airplane Tray Table Cover",
     "category": "Travel Comfort & Sleep",
     "categorySlug": "travel-comfort-sleep",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, fabric or disposable airplane tray table covers are allowed in both carry-on and checked luggage.",
-    "carryOnRule": "Allowed in carry-on bags. They fold flat and take up almost no space in a personal item.",
-    "checkedRule": "Allowed in checked bags with no restrictions.",
-    "packingTips": [
-      "Keep the cover in the front pocket of your backpack so you can slip it onto the tray table right after boarding.",
-      "Bring a small zip-top bag to store the used fabric cover until you can machine-wash it at home."
+    "tsaRuleDetail": "Allowed in carry-on bags. They fold flat and take up almost no space in a personal item. Allowed in checked bags with no restrictions.",
+    "packingTip": "Keep the cover in the front pocket of your backpack so you can slip it onto the tray table right after boarding. Bring a small zip-top bag to store the used fabric cover until you can machine-wash it at home.",
+    "amazonKeyword": "washable airplane tray table cover with organizer pockets",
+    "relatedSlugs": [
+      "antibacterial-hand-wipes-travel",
+      "phone-mount-airplane-seat",
+      "travel-blanket"
     ],
     "faqs": [
       {
-        "q": "Do airlines allow tray table covers with storage pockets?",
-        "a": "Yes, slip-on tray table covers are allowed during cruise, though you must fold the tray table up and stow loose items for takeoff and landing."
+        "question": "Do airlines allow tray table covers with storage pockets?",
+        "answer": "Yes, slip-on tray table covers are allowed during cruise, though you must fold the tray table up and stow loose items for takeoff and landing."
       },
       {
-        "q": "Are disposable adhesive tray covers allowed?",
-        "a": "Yes, just be sure to peel them off cleanly and throw them in the cabin trash before deplaning."
+        "question": "Are disposable adhesive tray covers allowed?",
+        "answer": "Yes, just be sure to peel them off cleanly and throw them in the cabin trash before deplaning."
       }
-    ],
-    "amazonKeyword": "washable airplane tray table cover with organizer pockets",
-    "relatedSlugs": ["antibacterial-hand-wipes-travel", "phone-mount-airplane-seat", "travel-blanket"]
+    ]
   },
   {
     "slug": "infant-swaddle-blanket",
     "name": "Infant Swaddle Blanket",
     "category": "Baby & Kids Travel",
     "categorySlug": "baby-kids-travel",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, muslin, cotton, or Velcro infant swaddle blankets are completely allowed in both carry-on and checked bags.",
-    "carryOnRule": "Allowed in carry-on luggage or diaper bags with no restrictions.",
-    "checkedRule": "Allowed in checked bags with no restrictions.",
-    "packingTips": [
-      "Pack at least two lightweight muslin swaddles in your diaper bag—they double as a nursing cover, burp cloth, or makeshift changing surface.",
-      "Remember that babies must be unswaddled from any carrier or held properly according to crew instructions during takeoff and landing."
+    "tsaRuleDetail": "Allowed in carry-on luggage or diaper bags with no restrictions. Allowed in checked bags with no restrictions.",
+    "packingTip": "Pack at least two lightweight muslin swaddles in your diaper bag—they double as a nursing cover, burp cloth, or makeshift changing surface. Remember that babies must be unswaddled from any carrier or held properly according to crew instructions during takeoff and landing.",
+    "amazonKeyword": "lightweight muslin baby swaddle blanket travel set",
+    "relatedSlugs": [
+      "diaper-bag-backpack",
+      "baby-carrier",
+      "crib-sheet-travel-bassinet"
     ],
     "faqs": [
       {
-        "q": "Are weighted baby sleep sacks allowed in carry-on?",
-        "a": "Yes, weighted sleep sacks are permitted, though the dense bead filling may trigger a quick manual bag check at TSA."
+        "question": "Are weighted baby sleep sacks allowed in carry-on?",
+        "answer": "Yes, weighted sleep sacks are permitted, though the dense bead filling may trigger a quick manual bag check at TSA."
       },
       {
-        "q": "Does a diaper bag count as a carry-on?",
-        "a": "Most major U.S. airlines allow one diaper bag per traveling infant in addition to your standard carry-on allowance."
+        "question": "Does a diaper bag count as a carry-on?",
+        "answer": "Most major U.S. airlines allow one diaper bag per traveling infant in addition to your standard carry-on allowance."
       }
-    ],
-    "amazonKeyword": "lightweight muslin baby swaddle blanket travel set",
-    "relatedSlugs": ["diaper-bag-backpack", "baby-carrier", "crib-sheet-travel-bassinet"]
+    ]
   },
   {
     "slug": "toddler-harness-backpack",
     "name": "Toddler Harness Backpack",
     "category": "Baby & Kids Travel",
     "categorySlug": "baby-kids-travel",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, a toddler safety harness backpack with a detachable tether strap is allowed in both carry-on and checked luggage.",
-    "carryOnRule": "Allowed in carry-on bags. Your toddler can wear it through the airport, though it must be removed and sent through the X-ray belt at TSA security.",
-    "checkedRule": "Allowed in checked bags with no restrictions.",
-    "packingTips": [
-      "Detach the tether strap before stepping up to the TSA conveyor belt so it does not snag on the rollers.",
-      "Fill the mini backpack with lightweight snacks and a favorite small toy to keep your toddler engaged at the gate."
+    "tsaRuleDetail": "Allowed in carry-on bags. Your toddler can wear it through the airport, though it must be removed and sent through the X-ray belt at TSA security. Allowed in checked bags with no restrictions.",
+    "packingTip": "Detach the tether strap before stepping up to the TSA conveyor belt so it does not snag on the rollers. Fill the mini backpack with lightweight snacks and a favorite small toy to keep your toddler engaged at the gate.",
+    "amazonKeyword": "toddler safety harness mini backpack with detachable leash",
+    "relatedSlugs": [
+      "kids-snack-cup-spill-proof",
+      "stroller",
+      "kids-coloring-book-crayons"
     ],
     "faqs": [
       {
-        "q": "Can my child wear a harness backpack through the metal detector?",
-        "a": "No. Like all backpacks, it must be removed and placed on the X-ray belt for screening."
+        "question": "Can my child wear a harness backpack through the metal detector?",
+        "answer": "No. Like all backpacks, it must be removed and placed on the X-ray belt for screening."
       },
       {
-        "q": "Does a toddler's mini backpack count as a personal item?",
-        "a": "If your toddler has their own paid seat, they get their own personal item allowance. For lap infants, it may count toward the parent's allowance."
+        "question": "Does a toddler's mini backpack count as a personal item?",
+        "answer": "If your toddler has their own paid seat, they get their own personal item allowance. For lap infants, it may count toward the parent's allowance."
       }
-    ],
-    "amazonKeyword": "toddler safety harness mini backpack with detachable leash",
-    "relatedSlugs": ["kids-snack-cup-spill-proof", "stroller", "kids-coloring-book-crayons"]
+    ]
   },
   {
     "slug": "baby-nasal-aspirator",
     "name": "Baby Nasal Aspirator",
     "category": "Baby & Kids Travel",
     "categorySlug": "baby-kids-travel",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, manual bulb syringes, NoseFrida tube aspirators, and battery-powered baby nasal aspirators are allowed in both carry-on and checked bags.",
-    "carryOnRule": "Allowed in carry-on luggage and diaper bags. If it is rechargeable with a lithium battery, keep it in your carry-on.",
-    "checkedRule": "Allowed in checked bags (remove or keep lithium batteries in carry-on).",
-    "packingTips": [
-      "Store the aspirator and extra hygiene filters inside a clean zippered pouch in your diaper bag.",
-      "If you pack baby saline nasal drops alongside it, keep the bottle 3.4 oz or under—or declare medically necessary saline at TSA."
+    "tsaRuleDetail": "Allowed in carry-on luggage and diaper bags. If it is rechargeable with a lithium battery, keep it in your carry-on. Allowed in checked bags (remove or keep lithium batteries in carry-on).",
+    "packingTip": "Store the aspirator and extra hygiene filters inside a clean zippered pouch in your diaper bag. If you pack baby saline nasal drops alongside it, keep the bottle 3.4 oz or under—or declare medically necessary saline at TSA.",
+    "amazonKeyword": "portable baby nasal aspirator with travel case",
+    "relatedSlugs": [
+      "saline-nasal-rinse",
+      "baby-wipes",
+      "diaper-bag-backpack"
     ],
     "faqs": [
       {
-        "q": "Can I bring a NoseFrida on an airplane?",
-        "a": "Yes, NoseFrida and similar manual suction aspirators are completely allowed in carry-on bags."
+        "question": "Can I bring a NoseFrida on an airplane?",
+        "answer": "Yes, NoseFrida and similar manual suction aspirators are completely allowed in carry-on bags."
       },
       {
-        "q": "Are electric baby nasal aspirators allowed in carry-on?",
-        "a": "Yes, battery-operated and USB-rechargeable nasal aspirators are permitted in carry-on luggage."
+        "question": "Are electric baby nasal aspirators allowed in carry-on?",
+        "answer": "Yes, battery-operated and USB-rechargeable nasal aspirators are permitted in carry-on luggage."
       }
-    ],
-    "amazonKeyword": "portable baby nasal aspirator with travel case",
-    "relatedSlugs": ["saline-nasal-rinse", "baby-wipes", "diaper-bag-backpack"]
+    ]
   },
   {
     "slug": "pickleball-paddle-balls",
     "name": "Pickleball Paddle and Balls",
     "category": "Sports, Tools & Outdoor",
     "categorySlug": "sports-tools-outdoor",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, pickleball paddles and plastic pickleballs are allowed in both carry-on and checked luggage.",
-    "carryOnRule": "Allowed in carry-on bags. Unlike baseball bats or golf clubs, TSA specifically permits pickleball paddles in the cabin.",
-    "checkedRule": "Allowed in checked bags with no restrictions.",
-    "packingTips": [
-      "Slip a neoprene paddle cover over the face of your paddle to prevent scratches from zippers or other gear.",
-      "Pack pickleballs inside your shoes or a mesh pocket so they do not get crushed flat in a soft duffel."
+    "tsaRuleDetail": "Allowed in carry-on bags. Unlike baseball bats or golf clubs, TSA specifically permits pickleball paddles in the cabin. Allowed in checked bags with no restrictions.",
+    "packingTip": "Slip a neoprene paddle cover over the face of your paddle to prevent scratches from zippers or other gear. Pack pickleballs inside your shoes or a mesh pocket so they do not get crushed flat in a soft duffel.",
+    "amazonKeyword": "neoprene pickleball paddle cover and travel sling bag",
+    "relatedSlugs": [
+      "tennis-racket",
+      "sports-ball-deflated",
+      "gym-duffel-shoe-compartment"
     ],
     "faqs": [
       {
-        "q": "Can I bring two pickleball paddles in my carry-on backpack?",
-        "a": "Yes, you can carry multiple pickleball paddles in your carry-on as long as your bag meets airline size limits."
+        "question": "Can I bring two pickleball paddles in my carry-on backpack?",
+        "answer": "Yes, you can carry multiple pickleball paddles in your carry-on as long as your bag meets airline size limits."
       },
       {
-        "q": "Are carbon fiber pickleball paddles allowed by TSA?",
-        "a": "Yes, wooden, fiberglass, and carbon fiber pickleball paddles are all permitted in carry-on luggage."
+        "question": "Are carbon fiber pickleball paddles allowed by TSA?",
+        "answer": "Yes, wooden, fiberglass, and carbon fiber pickleball paddles are all permitted in carry-on luggage."
       }
-    ],
-    "amazonKeyword": "neoprene pickleball paddle cover and travel sling bag",
-    "relatedSlugs": ["tennis-racket", "sports-ball-deflated", "gym-duffel-shoe-compartment"]
+    ]
   },
   {
     "slug": "badminton-racket-shuttlecocks",
     "name": "Badminton Racket and Shuttlecocks",
     "category": "Sports, Tools & Outdoor",
     "categorySlug": "sports-tools-outdoor",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, badminton rackets and shuttlecocks are allowed in both carry-on and checked bags, though long rackets must fit within your airline's overhead bin limits.",
-    "carryOnRule": "Allowed through TSA security in carry-on luggage. Verify your airline's maximum length for carry-on items, as standard rackets are about 26 inches long.",
-    "checkedRule": "Allowed in checked luggage—use a hard-sided suitcase or rigid racket case so the thin frame does not snap.",
-    "packingTips": [
-      "Keep feather or nylon shuttlecocks inside their rigid cylindrical tube so the skirts do not get crushed.",
-      "Place rackets inside a padded racket cover and pack soft clothes around the shaft if checking them."
+    "tsaRuleDetail": "Allowed through TSA security in carry-on luggage. Verify your airline's maximum length for carry-on items, as standard rackets are about 26 inches long. Allowed in checked luggage—use a hard-sided suitcase or rigid racket case so the thin frame does not snap.",
+    "packingTip": "Keep feather or nylon shuttlecocks inside their rigid cylindrical tube so the skirts do not get crushed. Place rackets inside a padded racket cover and pack soft clothes around the shaft if checking them.",
+    "amazonKeyword": "padded badminton racket travel bag with shuttlecock tube pocket",
+    "relatedSlugs": [
+      "tennis-racket",
+      "pickleball-paddle-balls",
+      "gym-duffel-shoe-compartment"
     ],
     "faqs": [
       {
-        "q": "Are feather shuttlecocks allowed on international flights?",
-        "a": "Usually yes for commercially manufactured shuttlecocks, though some countries with strict agricultural customs may inspect bird feathers."
+        "question": "Are feather shuttlecocks allowed on international flights?",
+        "answer": "Usually yes for commercially manufactured shuttlecocks, though some countries with strict agricultural customs may inspect bird feathers."
       },
       {
-        "q": "Can I carry a badminton racket bag as my personal item?",
-        "a": "Most airlines count a racket bag as your full-size carry-on rather than a personal item due to its length."
+        "question": "Can I carry a badminton racket bag as my personal item?",
+        "answer": "Most airlines count a racket bag as your full-size carry-on rather than a personal item due to its length."
       }
-    ],
-    "amazonKeyword": "padded badminton racket travel bag with shuttlecock tube pocket",
-    "relatedSlugs": ["tennis-racket", "pickleball-paddle-balls", "gym-duffel-shoe-compartment"]
+    ]
   },
   {
     "slug": "frisbee-disc-golf-discs",
     "name": "Frisbee and Disc Golf Discs",
     "category": "Sports, Tools & Outdoor",
     "categorySlug": "sports-tools-outdoor",
-    "carryOn": "Yes",
-    "checked": "Yes",
+    "carryOnStatus": "YES",
+    "checkedStatus": "YES",
     "shortAnswer": "Yes, standard frisbees and plastic disc golf discs are allowed in both carry-on and checked luggage.",
-    "carryOnRule": "Allowed in carry-on bags with no TSA restrictions. A disc golf backpack can easily serve as your personal item or carry-on.",
-    "checkedRule": "Allowed in checked bags with no restrictions.",
-    "packingTips": [
-      "Stack discs tightly together in your bag so they support each other and do not warp under pressure.",
-      "Keep discs away from hot surfaces or heavy metal items that could dent the rim."
+    "tsaRuleDetail": "Allowed in carry-on bags with no TSA restrictions. A disc golf backpack can easily serve as your personal item or carry-on. Allowed in checked bags with no restrictions.",
+    "packingTip": "Stack discs tightly together in your bag so they support each other and do not warp under pressure. Keep discs away from hot surfaces or heavy metal items that could dent the rim.",
+    "amazonKeyword": "compact disc golf travel backpack bag",
+    "relatedSlugs": [
+      "pickleball-paddle-balls",
+      "backpack",
+      "beach-blanket-sand-free"
     ],
     "faqs": [
       {
-        "q": "Will TSA flag a stack of disc golf discs on the X-ray?",
-        "a": "Rarely, though a dense stack of 15+ plastic discs can sometimes prompt a quick peek inside your bag."
+        "question": "Will TSA flag a stack of disc golf discs on the X-ray?",
+        "answer": "Rarely, though a dense stack of 15+ plastic discs can sometimes prompt a quick peek inside your bag."
       },
       {
-        "q": "Can I bring a disc golf retriever pole in my carry-on?",
-        "a": "Long extendable metal retriever poles should go in checked luggage, as TSA may view long rigid poles as bludgeoning items."
+        "question": "Can I bring a disc golf retriever pole in my carry-on?",
+        "answer": "Long extendable metal retriever poles should go in checked luggage, as TSA may view long rigid poles as bludgeoning items."
       }
-    ],
-    "amazonKeyword": "compact disc golf travel backpack bag",
-    "relatedSlugs": ["pickleball-paddle-balls", "backpack", "beach-blanket-sand-free"]
+    ]
   },
   {
     "slug": "hiking-microspikes-crampons",
     "name": "Hiking Microspikes and Crampons",
     "category": "Sports, Tools & Outdoor",
     "categorySlug": "sports-tools-outdoor",
-    "carryOn": "No",
-    "checked": "Yes",
+    "carryOnStatus": "NO",
+    "checkedStatus": "YES",
     "shortAnswer": "No, hiking microspikes and metal crampons are not allowed in carry-on bags due to their sharp metal spikes and must be packed in checked luggage.",
-    "carryOnRule": "Not allowed in carry-on luggage. Sharp metal traction spikes and ice crampons are prohibited in the aircraft cabin.",
-    "checkedRule": "Allowed in checked bags. Wrap them in a thick pouch or hard case so the spikes do not puncture your suitcase or tear your clothes.",
-    "packingTips": [
-      "Store microspikes inside a heavy-duty zippered nylon tote or hard plastic box inside your checked bag.",
-      "Dry them thoroughly before packing so the steel chains and spikes do not rust during transit."
+    "tsaRuleDetail": "Not allowed in carry-on luggage. Sharp metal traction spikes and ice crampons are prohibited in the aircraft cabin. Allowed in checked bags. Wrap them in a thick pouch or hard case so the spikes do not puncture your suitcase or tear your clothes.",
+    "packingTip": "Store microspikes inside a heavy-duty zippered nylon tote or hard plastic box inside your checked bag. Dry them thoroughly before packing so the steel chains and spikes do not rust during transit.",
+    "amazonKeyword": "heavy duty zippered storage pouch for hiking microspikes",
+    "relatedSlugs": [
+      "hiking-poles",
+      "climbing-gear-carabiners",
+      "shoes-boots-sneakers"
     ],
     "faqs": [
       {
-        "q": "Are rubber Yaktrax with coils allowed in carry-on?",
-        "a": "Coil-style traction cleats without sharp spikes are sometimes allowed, but TSA officers often treat all ice traction cleats strictly—checking them is the safest choice."
+        "question": "Are rubber Yaktrax with coils allowed in carry-on?",
+        "answer": "Coil-style traction cleats without sharp spikes are sometimes allowed, but TSA officers often treat all ice traction cleats strictly—checking them is the safest choice."
       },
       {
-        "q": "Can I bring ice axes in checked luggage?",
-        "a": "Yes, ice axes and mountaineering crampons are allowed in checked bags only, with sharp points securely sheathed."
+        "question": "Can I bring ice axes in checked luggage?",
+        "answer": "Yes, ice axes and mountaineering crampons are allowed in checked bags only, with sharp points securely sheathed."
       }
-    ],
-    "amazonKeyword": "heavy duty zippered storage pouch for hiking microspikes",
-    "relatedSlugs": ["hiking-poles", "climbing-gear-carabiners", "shoes-boots-sneakers"]
+    ]
   }
 ]
