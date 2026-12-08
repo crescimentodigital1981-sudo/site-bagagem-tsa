@@ -1508,10 +1508,10 @@
     "name": "Hiking & Trekking Poles",
     "category": "Personal & Gear",
     "categorySlug": "personal-gear",
-    "carryOnStatus": "NO",
+    "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "No, hiking poles and trekking poles are prohibited in carry-on luggage and must be packed in checked bags.",
-    "tsaRuleDetail": "TSA prohibits all hiking poles, trekking poles, and ski poles in carry-on luggage—even collapsible carbon-fiber poles with rubber tips—because they are classified as blunt or pointed objects that could be used as weapons. You must pack your trekking poles inside your checked suitcase or duffel bag. The only exception is a medical walking cane or mobility aid needed by a passenger with a disability or injury, which is always allowed through security and into the cabin. Always place rubber tip protectors over sharp tungsten pole tips before packing them in checked luggage.",
+    "shortAnswer": "Yes, with limits: TSA allows blunt-tipped hiking and trekking poles in carry-on bags, but sharp-tipped poles must go in checked luggage.",
+    "tsaRuleDetail": "According to TSA, blunt-tipped hiking poles are allowed in carry-on or checked bags and must be screened like other property, while sharp-tipped hiking poles are not allowed as carry-on items. The TSA officer at the checkpoint makes the final decision, and your airline may have its own rules about long items in the cabin, so check with your carrier before you fly. If your poles have sharp carbide or metal tips, pack them in your checked bag. Medical walking canes and mobility aids are handled separately and are allowed through the checkpoint.",
     "packingTip": "Collapse your trekking poles to their shortest length, snap rubber covers over the carbide tips, and slide them into a padded pole bag diagonally inside your checked suitcase so they do not puncture your clothing or gear.",
     "amazonKeyword": "collapsible trekking poles travel carry bag",
     "relatedSlugs": [
@@ -1523,7 +1523,7 @@
     "faqs": [
       {
         "question": "Can I bring collapsible trekking poles in my carry-on if they fit in my backpack?",
-        "answer": "No. Even fully collapsed hiking poles are banned in carry-on bags and will be confiscated at TSA checkpoints."
+        "answer": "Only if the tips are blunt. TSA allows blunt-tipped hiking poles in carry-on bags, but sharp-tipped poles must be checked, and the officer at the checkpoint has the final say."
       },
       {
         "question": "Are walking canes allowed through airport security?",
@@ -6630,8 +6630,8 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Skis, snowboards, and ski poles are prohibited in carry-on bags and must be checked, while ski boots, goggles, and helmets are allowed in carry-on luggage.",
-    "tsaRuleDetail": "TSA prohibits skis, snowboards, and ski poles in carry-on luggage because of their size and blunt-object risk—they must be checked at the airline counter. However, ski boots, snowboard boots, helmets, gloves, and ski goggles are completely allowed in your carry-on bag (and carrying your custom-fitted boots on board is wise in case your ski bag is delayed). Most major US airlines count one ski/snowboard bag plus one separate boot bag as a single standard checked bag as long as their combined weight stays under 50 lbs.",
+    "shortAnswer": "TSA allows snowboards in carry-on and checked bags, but ski poles are not allowed in carry-on bags. Ski boots, helmets, and goggles can go in your carry-on; skis and boards are usually checked because of airline size limits.",
+    "tsaRuleDetail": "TSA lists snowboards as allowed in both carry-on and checked bags, but ski poles are prohibited in carry-on luggage and must be checked. In practice, skis and snowboards are far larger than airline carry-on size limits, so most travelers check them at the airline counter in a padded ski or board bag. Ski boots, snowboard boots, helmets, gloves, and goggles can travel in your carry-on, which is a smart move in case your checked ski bag is delayed. Airline fees and size rules for ski and snowboard bags vary, so confirm with your carrier before you fly.",
     "packingTip": "Pack your skis or snowboard inside a padded wheeled ski travel bag and carry your ski boots, goggles, and avalanche beacon (lithium battery) inside a carry-on boot backpack so a delayed bag never ruins day one on the mountain.",
     "amazonKeyword": "padded wheeled ski snowboard travel bag boot backpack",
     "relatedSlugs": [
