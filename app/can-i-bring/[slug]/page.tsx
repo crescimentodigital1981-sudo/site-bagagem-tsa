@@ -37,7 +37,7 @@ export async function generateMetadata({
     `TSA carry-on and checked bag rules for ${item.name}.`;
 
   return {
-    title: `Can You Bring ${item.name} on a Plane? (TSA Rules) | ${SITE_NAME}`,
+    title: `Can You Bring ${item.name} on a Plane? (TSA Rules)`,
     description,
     alternates: {
       canonical: url,
