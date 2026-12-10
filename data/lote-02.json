@@ -135,33 +135,6 @@
     ]
   },
   {
-    "slug": "dental-floss",
-    "name": "Dental Floss & Floss Picks",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, dental floss spools and floss picks are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows standard dental floss dispensers and plastic floss picks in both carry-on and checked luggage.",
-    "packingTip": "Tuck a small dispenser of floss or a few floss picks into your personal item for long flights.",
-    "amazonKeyword": "dental floss picks travel pack",
-    "relatedSlugs": [
-      "toothbrush",
-      "toothpaste",
-      "mouthwash"
-    ],
-    "faqs": [
-      {
-        "question": "Are dental floss picks allowed through TSA carry-on?",
-        "answer": "Yes, dental floss and floss picks are allowed in carry-on bags."
-      },
-      {
-        "question": "Can I put dental floss in checked luggage?",
-        "answer": "Yes, dental floss is allowed in checked bags."
-      }
-    ]
-  },
-  {
     "slug": "denture-adhesive",
     "name": "Denture Adhesive",
     "category": "Toiletries & Grooming",

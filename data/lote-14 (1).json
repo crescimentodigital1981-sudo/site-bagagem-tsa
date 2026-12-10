@@ -448,34 +448,6 @@
     ]
   },
   {
-    "slug": "saline-wound-spray-canister",
-    "name": "Sterile Saline Wound Spray",
-    "category": "Health & Medications",
-    "categorySlug": "health-medications",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Pressurized or pump sterile saline wound sprays are permitted, though non-exempt cans over 3.4 oz face carry-on liquid limits.",
-    "tsaRuleDetail": "Standard carry-on liquid limits apply unless declared as a medically necessary item. Checked luggage is an easy option for larger first-aid sprays.",
-    "packingTip": "Separate medical supplies at the checkpoint and inform the officer if traveling with a larger medical spray. Check the label for propellant warnings before packing.",
-    "amazonKeyword": "sterile saline wound wash spray",
-    "relatedSlugs": [
-      "saline-wound-wash",
-      "first-aid-kit",
-      "bandages-gauze",
-      "antibiotic-ointment"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring Sterile Saline Wound Spray in my carry-on bag?",
-        "answer": "Yes, with limits. Standard carry-on liquid limits apply unless declared as a medically necessary item. Checked luggage is an easy option for larger first-aid sprays."
-      },
-      {
-        "question": "Can I pack Sterile Saline Wound Spray in checked luggage?",
-        "answer": "Yes. Pressurized or pump sterile saline wound sprays are permitted, though non-exempt cans over 3.4 oz face carry-on liquid limits."
-      }
-    ]
-  },
-  {
     "slug": "rfid-blocking-card-sleeve",
     "name": "RFID Blocking Card Sleeve",
     "category": "Personal & Gear",

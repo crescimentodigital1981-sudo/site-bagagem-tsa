@@ -27,33 +27,6 @@
     ]
   },
   {
-    "slug": "nail-polish-remover",
-    "name": "Nail Polish & Nail Polish Remover",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "LIMITED",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Small nail polish bottles (3.4 oz or less) follow liquid rules; flammable removers like acetone face strict hazardous-materials limits.",
-    "tsaRuleDetail": "TSA treats nail polish as a liquid/gel (3.4 oz or less in carry-on liquids bag, or allowed in checked bags). Flammable liquid removers containing acetone or hazardous solvents are restricted under FAA/TSA hazardous materials rules—non-flammable remover pads/wipes are often easier for travel.",
-    "packingTip": "Use acetone-free remover pads or wipe packets instead of glass bottles of liquid solvent.",
-    "amazonKeyword": "acetone free nail polish remover wipes",
-    "relatedSlugs": [
-      "nail-clippers",
-      "nail-file",
-      "cotton-pads"
-    ],
-    "faqs": [
-      {
-        "question": "Can I bring nail polish in my carry-on bag?",
-        "answer": "Yes, if the bottle is 3.4 oz (100 ml) or less and fits inside your quart-sized liquids bag."
-      },
-      {
-        "question": "Is liquid acetone allowed in checked luggage?",
-        "answer": "Flammable solvents and removers are restricted under FAA/TSA hazardous materials rules; check current restrictions and prefer non-flammable wipes."
-      }
-    ]
-  },
-  {
     "slug": "insect-repellent-spray",
     "name": "Insect Repellent (Spray & Lotion)",
     "category": "Toiletries & Grooming",
