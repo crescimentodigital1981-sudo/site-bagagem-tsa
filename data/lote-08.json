@@ -87,9 +87,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Vaseline and petroleum jelly in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger jars belong in checked bags.",
-    "tsaRuleDetail": "TSA classifies petroleum jelly as a gel/cream/paste subject to the 3-1-1 liquids rule in carry-on baggage. Mini jars and squeeze tubes of 3.4 oz (100 ml) or less are allowed in carry-on, while standard large tubs must be checked.",
-    "packingTip": "Pack a mini 0.25 oz lip therapy tin or travel tube instead of a full-size tub.",
+    "shortAnswer": "Vaseline counts as a gel at TSA: carry-on jars and tubes must be 3.4 oz (100 ml) or less in your quart bag. Bigger tubs are fine in checked bags.",
+    "tsaRuleDetail": "Petroleum jelly is a gel, cream or paste, so it follows TSA's 3-1-1 rule in carry-on bags. Each jar or tube must hold 3.4 oz (100 ml) or less, and it must fit in your single quart-sized, clear, zip-top bag together with your other liquids. Lip tins, mini jars and travel tubes are the easy choice. A standard large tub goes in your checked bag, where there is no 3.4 oz limit. If you need a larger amount for a medical reason, such as wound care or a skin condition, TSA allows medically necessary creams over 3.4 oz in reasonable quantities in your carry-on; tell the officer and have it screened separately.",
+    "packingTip": "Bring a small lip tin or travel tube for the flight and leave the big tub in your checked bag. Put the tub in a zip-top bag so the lid cannot leak onto your clothes.",
     "amazonKeyword": "vaseline travel size mini jar",
     "relatedSlugs": [
       "lip-balm",
@@ -98,12 +98,24 @@
     ],
     "faqs": [
       {
-        "question": "Does Vaseline count as a liquid for TSA?",
-        "answer": "Yes. Petroleum jelly is treated as a gel/cream and must be 3.4 oz (100 ml) or less in carry-on bags."
+        "question": "Does Vaseline count as a liquid at TSA?",
+        "answer": "Yes. Petroleum jelly is treated as a gel or cream, so carry-on containers must be 3.4 oz (100 ml) or less."
       },
       {
-        "question": "Can I pack a large tub of Vaseline in checked luggage?",
-        "answer": "Yes, larger jars of petroleum jelly are permitted in checked bags."
+        "question": "Can I bring a big tub of Vaseline in my checked bag?",
+        "answer": "Yes. Large jars and tubs of petroleum jelly are allowed in checked luggage."
+      },
+      {
+        "question": "Does Vaseline lip therapy need to go in my liquids bag?",
+        "answer": "Yes. Lip tins of petroleum jelly are small gels, so place them in your quart-sized bag."
+      },
+      {
+        "question": "Can I bring more than 3.4 oz of Vaseline for medical use?",
+        "answer": "Yes, if it is medically necessary and in a reasonable amount. Declare it to the TSA officer for separate screening."
+      },
+      {
+        "question": "How many small Vaseline tubes can I bring?",
+        "answer": "As many as fit in your one quart-sized liquids bag, with each one 3.4 oz (100 ml) or less."
       }
     ]
   },

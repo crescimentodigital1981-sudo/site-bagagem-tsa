@@ -422,9 +422,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Mini bottles of 3.4 oz (100 ml) or less are allowed in carry-on bags, while full-size bottles (under 70% ABV) must go in checked luggage.",
-    "tsaRuleDetail": "TSA allows miniature alcohol bottles (typically 50 ml / 1.7 oz) in your carry-on bag as long as they fit comfortably inside your single quart-sized liquids bag and are under 70% alcohol by volume (140 proof). However, FAA regulations strictly prohibit drinking your own alcohol on board an airplane—only alcohol served by a flight attendant may be consumed in flight. In checked luggage, unopened retail bottles under 24% ABV (like wine and beer) have no quantity limit, while spirits between 24% and 70% ABV are limited to 5 liters (1.3 gallons) per passenger. Alcohol over 70% ABV (140 proof), such as Everclear, is banned in both bags.",
-    "packingTip": "When packing liquor bottles in checked luggage, slide each glass bottle into an inflatable or padded leak-proof bottle protector sleeve and place it in the center of your suitcase surrounded by soft clothing so a rough baggage drop never ruins your wardrobe.",
+    "shortAnswer": "Yes, with limits. Carry-on: mini bottles of 3.4 oz (100 ml) or less in your quart bag. Checked: 24-70% ABV capped at 5 liters, unopened. Over 140 proof is banned.",
+    "tsaRuleDetail": "TSA and the FAA sort alcohol by strength (alcohol by volume, or ABV). In your carry-on, any drink - beer, wine or liquor - must be in a container of 3.4 oz (100 ml) or less that fits in your single quart-sized liquids bag, so the 50 ml 'airplane bottles' are the only practical option. In checked bags, drinks of 24% ABV or less (most beer and wine) have no FAA quantity limit. Drinks over 24% and up to 70% ABV (48 to 140 proof, which covers vodka, whiskey, rum, tequila and gin) are limited to 5 liters (1.3 gallons) per passenger and must stay in unopened retail packaging. Anything over 70% ABV (over 140 proof), such as grain alcohol or 151-proof rum, is forbidden in both carry-on and checked bags under FAA rule 49 CFR 175.10(a)(4). Bringing it through security is not the same as drinking it: FAA regulations prohibit drinking alcohol on board unless a flight attendant serves it, so your mini bottles must stay closed during the flight. Flying back to the US from abroad? Declare alcohol to CBP. A returning resident who is at least 21 can usually include one liter in the duty-free personal exemption; extra liters are dutiable and state laws still apply.",
+    "packingTip": "Put glass liquor bottles in padded leak-proof sleeves, seal each one in a zip-top bag, and pack them in the middle of your checked suitcase with clothes on every side. Keep the bottles unopened - opened spirits over 24% ABV lose the FAA allowance.",
     "amazonKeyword": "wine bottle travel protector sleeves checked luggage",
     "relatedSlugs": [
       "wine",
@@ -434,16 +434,28 @@
     ],
     "faqs": [
       {
-        "question": "Can I drink mini liquor bottles I brought through TSA on the plane?",
-        "answer": "No. Federal law prohibits passengers from consuming personal alcohol aboard a commercial aircraft unless served by flight crew."
+        "question": "Can I bring mini liquor bottles in my carry-on?",
+        "answer": "Yes. Mini bottles of 3.4 oz (100 ml) or less are allowed if they fit in your one quart-sized liquids bag along with your other liquids."
       },
       {
-        "question": "How much hard liquor can I put in checked luggage?",
-        "answer": "Unopened retail bottles of spirits between 24% and 70% ABV are limited to 5 liters (1.3 gallons) per passenger in checked luggage."
+        "question": "Can I drink my own mini bottles on the plane?",
+        "answer": "No. FAA regulations prohibit drinking alcohol on board unless it is served by a flight attendant."
       },
       {
-        "question": "Can I bring duty-free alcohol in my carry-on?",
-        "answer": "Yes, full-size duty-free bottles are allowed in carry-on if purchased after security and sealed in a tamper-evident bag with the receipt inside."
+        "question": "How much liquor can I pack in a checked bag?",
+        "answer": "Spirits between 24% and 70% ABV are limited to 5 liters (1.3 gallons) per passenger, in unopened retail packaging. Beer and wine at 24% ABV or less have no FAA limit."
+      },
+      {
+        "question": "Is Everclear or 151-proof rum allowed on a plane?",
+        "answer": "No. Alcohol over 70% ABV (over 140 proof) is forbidden in both carry-on and checked bags."
+      },
+      {
+        "question": "Do I have to declare alcohol when flying back to the US?",
+        "answer": "Yes. Declare it to CBP. Returning residents age 21 or older can usually include one liter in the duty-free personal exemption; the rest is dutiable."
+      },
+      {
+        "question": "Can I bring a full bottle of wine in my carry-on?",
+        "answer": "Not through a US security checkpoint - a standard 750 ml bottle is over 3.4 oz, so pack it in your checked bag."
       }
     ]
   },
@@ -1222,9 +1234,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, body lotion, hand cream, and facial moisturizers are allowed in carry-on bags in containers of 3.4 oz (100 ml) or less, and full-size in checked bags.",
-    "tsaRuleDetail": "All liquid lotions, body butters, hand creams, serums, and facial moisturizers fall under the TSA 3-1-1 liquids, gels, and aerosols rule. Every tube, jar, or pump bottle in your carry-on luggage must hold 3.4 oz (100 ml) or less and fit inside your single quart-sized clear plastic bag. Remember that TSA measures the printed capacity of the container, not how much cream is left inside. Full-size lotion bottles and large moisturizer tubs are permitted in checked luggage, while solid lotion bars are exempt from carry-on liquid limits.",
-    "packingTip": "Decant thick face creams and body lotions into small 1 oz or 2 oz leak-proof travel jars with wide mouths so you can scoop out every bit easily without wasting space in your quart-sized liquids bag.",
+    "shortAnswer": "Yes. Lotion and face cream are allowed in carry-on bags in containers of 3.4 oz (100 ml) or less inside your quart bag. Full-size bottles go in checked bags.",
+    "tsaRuleDetail": "TSA names lotion as one of the common items that must follow the 3-1-1 liquids rule. That rule covers liquids, gels, creams and pastes, so body lotion, hand cream, face moisturizer, body butter and night cream all count. In your carry-on, each container must hold 3.4 oz (100 ml) or less, and all of them must fit in one quart-sized, clear, zip-top bag per passenger. Full-size lotion bottles and big tubs of cream are fine in checked bags. A simple test from TSA: if you can spill it, spread it, spray it, pump it or pour it and it is larger than 3.4 oz, it belongs in your checked bag. Prescription or medically necessary creams (for example, eczema or burn creams) can be larger than 3.4 oz in reasonable quantities, but you must tell the TSA officer and screen them separately.",
+    "packingTip": "Pour your daily lotion into 2 oz or 3 oz leak-proof travel bottles and fill them only about 80% full so the cream does not leak when cabin pressure changes. Keep them together in the quart bag so you can pull it out in one move at the checkpoint.",
     "amazonKeyword": "tsa approved leak proof travel cream jars",
     "relatedSlugs": [
       "sunscreen",
@@ -1234,16 +1246,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a 3.4 oz bottle of hand lotion on a plane?",
-        "answer": "Yes, 3.4 oz (100 ml) is the exact maximum container size allowed inside your quart-sized carry-on liquids bag."
+        "question": "Can I bring a 3.4 oz bottle of lotion on a plane?",
+        "answer": "Yes. 3.4 oz (100 ml) is the maximum container size allowed in your carry-on quart-sized liquids bag."
       },
       {
-        "question": "Is solid lotion bar considered a liquid by TSA?",
-        "answer": "No. Solid lotion bars are not liquids and do not need to go inside your 3-1-1 clear plastic bag."
+        "question": "How many travel-size lotions can I bring in my carry-on?",
+        "answer": "As many as fit in one quart-sized, clear, zip-top bag. TSA allows one liquids bag per passenger."
       },
       {
-        "question": "Can I bring prescription hydrocortisone or eczema cream over 3.4 oz?",
-        "answer": "Yes, medically necessary prescription creams over 3.4 oz are allowed in carry-on bags if you declare them to the TSA officer."
+        "question": "Is face cream or moisturizer a liquid for TSA?",
+        "answer": "Yes. Creams and pastes follow the same 3-1-1 rule as liquids in carry-on bags."
+      },
+      {
+        "question": "Can I bring prescription cream over 3.4 oz in my carry-on?",
+        "answer": "Yes. Medically necessary creams are allowed in larger, reasonable quantities if you declare them to the TSA officer for separate screening."
+      },
+      {
+        "question": "Is there a limit on lotion in checked luggage?",
+        "answer": "Regular full-size lotion bottles are allowed in checked bags. Pack them in a zip-top bag in case the cap opens."
       }
     ]
   },
@@ -1317,10 +1337,10 @@
     "category": "Electronics",
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, corded hair straighteners are allowed in both carry-on and checked bags, while cordless battery models face strict carry-on restrictions.",
-    "tsaRuleDetail": "Standard plug-in hair straighteners and flat irons are completely allowed in both carry-on and checked luggage on US and international flights with no size restrictions. However, cordless straighteners follow stricter FAA safety rules. Cordless flat irons powered by butane or gas cartridges are only permitted in carry-on bags with a safety cover securely fitted over the heating element, and spare fuel cartridges are banned. Cordless models with lithium-ion batteries (like the Dyson Corrale) must generally go in carry-on bags only if the battery has a removable flight-mode disconnect—many airlines ban non-removable lithium battery straighteners altogether.",
-    "packingTip": "Slide your flat iron into a heat-resistant silicone travel pouch so you can pack it safely even if you just finished styling your hair before heading to the airport, and check for dual-voltage support before international trips.",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Corded flat irons: yes in carry-on and checked bags. Cordless straighteners with a lithium battery or butane: carry-on only, with a safety cover. No spare gas refills.",
+    "tsaRuleDetail": "The rule depends on how your straightener gets its heat. Corded flat irons that plug into the wall are not restricted, so you can pack them in your carry-on or your checked bag. Cordless hair straighteners that run on a lithium-ion or lithium-metal battery, or on butane gas, are allowed in carry-on bags only - TSA does not allow them in checked luggage. For cordless models, TSA requires a safety cover fitted securely over the heating plates, and the device must be protected from turning on by accident. For butane straighteners, the FAA allows one per person, and spare gas refill cartridges are not allowed in carry-on or checked bags. The final decision is always made by the TSA officer at the checkpoint. If you are flying internationally, check the voltage printed on your flat iron before you plug it in abroad.",
+    "packingTip": "Let the plates cool down, then slide the straightener into a heat-resistant pouch. For a cordless model, use the cap that came with it and turn on the travel lock (if it has one) so it cannot switch on in your bag.",
     "amazonKeyword": "heat resistant travel pouch for flat iron",
     "relatedSlugs": [
       "curling-iron",
@@ -1330,16 +1350,24 @@
     ],
     "faqs": [
       {
-        "question": "Do I need to take my hair straightener out of my bag at TSA?",
-        "answer": "No, corded flat irons can stay inside your carry-on bag during X-ray screening unless an officer requests a closer look."
+        "question": "Can I pack a hair straightener in my checked bag?",
+        "answer": "A corded plug-in straightener, yes. A cordless straightener with a lithium battery or butane is not allowed in checked bags - keep it in your carry-on."
       },
       {
         "question": "Are cordless hair straighteners allowed on planes?",
-        "answer": "Only in carry-on bags if they meet strict FAA safety-lock or removable battery rules; always check your specific airline's policy before flying."
+        "answer": "Yes, in carry-on bags only. They need a safety cover over the heating element and must be protected from turning on accidentally."
       },
       {
-        "question": "Can I pack a hair straightener in my checked suitcase?",
-        "answer": "Yes, corded plug-in hair straighteners are completely allowed in checked luggage."
+        "question": "Can I bring spare butane cartridges for my straightener?",
+        "answer": "No. Gas refills are not allowed in carry-on or checked bags."
+      },
+      {
+        "question": "My corded straightener also has a battery. Which rule applies?",
+        "answer": "TSA says corded irons are not restricted unless they also include batteries or gas cartridges. If yours has a battery, follow the cordless rules and keep it in your carry-on."
+      },
+      {
+        "question": "How many butane straighteners can I bring?",
+        "answer": "The FAA allows one butane-fueled hair styler per person, in your carry-on."
       }
     ]
   },
@@ -4870,9 +4898,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, solid bath bombs and Epsom salts are allowed in carry-on and checked bags, though powder salt containers over 12 oz require extra screening.",
-    "tsaRuleDetail": "TSA allows solid bath bombs, bubble bars, and dry Epsom bath salts in both carry-on and checked luggage because they are not liquids. However, under TSA's powder-screening rule, loose bath salts or granular powders in carry-on containers larger than 12 oz (350 ml) must be placed in a separate bin for additional inspection. Liquid bubble bath and bath oils remain subject to the 3.4 oz (100 ml) carry-on liquid limit.",
-    "packingTip": "Wrap individual bath bombs in tissue paper inside a hard snack container or pack single-use travel pouches of Epsom salts under 12 oz so they do not crumble or slow down security screening.",
+    "shortAnswer": "Yes. Bath bombs and bath salts are allowed in carry-on and checked bags. Loose salts over 12 oz (350 ml) in a carry-on need a separate bin at TSA.",
+    "tsaRuleDetail": "Bath bombs, bubble bars and dry bath salts are not liquids, so they do not go in your 3-1-1 bag. They are allowed in both carry-on and checked luggage. Loose, granular bath salts and Epsom salt can be screened under TSA's rule for powder-like substances: containers larger than 12 oz (350 ml) in a carry-on must be placed in a separate bin for X-ray screening, may need extra screening, and may have to be opened. TSA encourages travelers to put non-essential powders over 12 oz in checked bags. On flights to the US from an international airport, powders over 12 oz that cannot be cleared at the checkpoint are not allowed in the cabin and are thrown away. Liquid bubble bath and bath oil are liquids, so in your carry-on they must be 3.4 oz (100 ml) or less and fit in your quart bag.",
+    "packingTip": "Keep bath salts in carry-on containers of 12 oz or less, or pack the big bag in your checked suitcase. Wrap each bath bomb in tissue and pack them in a hard box so they do not crumble.",
     "amazonKeyword": "travel size epsom bath salts single use pouches",
     "relatedSlugs": [
       "body-wash",
@@ -4882,16 +4910,24 @@
     ],
     "faqs": [
       {
-        "question": "Do bath bombs count as liquids at TSA?",
-        "answer": "No, solid bath bombs are not liquids and do not need to go inside your quart-sized liquids bag."
+        "question": "Are bath bombs a liquid at TSA?",
+        "answer": "No. Solid bath bombs do not go in your quart-sized liquids bag."
       },
       {
-        "question": "Will bath bombs trigger extra X-ray screening?",
-        "answer": "Dense mineral bath bombs can occasionally look like organic blocks on X-ray, so keeping them easy to reach speeds up inspection."
+        "question": "Can I bring a big bag of Epsom salt in my carry-on?",
+        "answer": "Yes, but containers over 12 oz (350 ml) must go in a separate bin, may need extra screening and may be opened. A checked bag is easier."
       },
       {
-        "question": "Can I bring a big bag of Epsom salts in my carry-on?",
-        "answer": "Bags over 12 oz (350 ml) will require separate powder screening; packing large bags in checked luggage is much easier."
+        "question": "Can I bring bath salts on an international flight to the US?",
+        "answer": "Yes, but powders over 12 oz in your carry-on that cannot be cleared at the checkpoint will not be allowed on board."
+      },
+      {
+        "question": "Is bubble bath allowed in my carry-on?",
+        "answer": "Only in containers of 3.4 oz (100 ml) or less inside your quart-sized liquids bag."
+      },
+      {
+        "question": "Can I pack bath bombs in my checked bag?",
+        "answer": "Yes. Bath bombs and bath salts are allowed in checked luggage."
       }
     ]
   },
@@ -5030,9 +5066,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Jam, jelly, marmalade, and fruit preserves are treated as gels by TSA, so carry-on jars must be 3.4 oz (100 ml) or less; full jars go in checked bags.",
-    "tsaRuleDetail": "TSA classifies fruit jams, jellies, marmalades, apple butter, and lemon curd as spreadable gels under the 3-1-1 rule. Only tiny hotel-style mini jars or packets of 3.4 oz (100 ml) or less are allowed inside your carry-on quart-sized plastic bag. Standard souvenir jars must be packed in checked luggage. If you already spread jelly inside a peanut butter and jelly sandwich, the prepared sandwich is treated as solid food and passes security.",
-    "packingTip": "Pack souvenir glass jam jars inside padded bubble sleeves sealed inside heavy-duty zip-top bags in the middle of your checked suitcase, surrounded by soft clothing.",
+    "shortAnswer": "Jam and jelly count as liquids at TSA: only 3.4 oz (100 ml) or smaller jars in your carry-on quart bag. Full-size or homemade jars go in checked bags.",
+    "tsaRuleDetail": "TSA groups jams, jellies, preserves and syrups with liquids - homemade or store-bought - so they follow the 3-1-1 rule at the checkpoint. In your carry-on, each jar must be 3.4 oz (100 ml) or less and fit inside your one quart-sized liquids bag, which in practice means mini hotel-size jars or single-serve packets. A regular souvenir jar (usually 8 to 16 oz) must go in your checked bag. TSA's own travel tip lists jam and preserves among the foods to check if they are over 3.4 oz. The easy test: if you can spread it and it is over 3.4 oz, check it. If you are bringing jam home from another country, declare it to CBP on arrival; all food must be declared, and declaring it avoids penalties even if an item is not allowed.",
+    "packingTip": "Wrap each glass jar in a padded bubble sleeve, put it in a sealed zip-top bag, and place it in the center of your checked suitcase with clothes around it. Tape the lid so it cannot loosen.",
     "amazonKeyword": "padded bubble bottle protector sleeves glass jar travel",
     "relatedSlugs": [
       "peanut-butter",
@@ -5042,16 +5078,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a PB&J sandwich in my carry-on bag?",
-        "answer": "Yes, a prepared sandwich with jam spread inside is treated as solid food and is completely allowed through TSA."
+        "question": "Is jam considered a liquid by TSA?",
+        "answer": "Yes. TSA groups jams, jellies and preserves with liquids, so carry-on jars must be 3.4 oz (100 ml) or less."
       },
       {
-        "question": "Are mini 1 oz souvenir jam jars allowed in carry-on?",
-        "answer": "Yes, mini jars under 3.4 oz (100 ml) are allowed as long as they fit inside your quart-sized liquids bag."
+        "question": "Can I bring a jar of jam in my checked bag?",
+        "answer": "Yes. Full-size jars of jam, jelly and preserves are allowed in checked luggage."
       },
       {
-        "question": "Can I bring homemade jam back from another country?",
-        "answer": "Commercially sealed jams are usually allowed through US Customs when declared; homemade preserves may face inspection."
+        "question": "Can I bring homemade jam on a plane?",
+        "answer": "Yes, with the same rules as store-bought: 3.4 oz or less in your carry-on, larger jars in your checked bag."
+      },
+      {
+        "question": "Does maple syrup or honey follow the same rule as jam?",
+        "answer": "Syrups are in the same liquid group as jams and jellies at TSA, so carry-on containers must be 3.4 oz (100 ml) or less."
+      },
+      {
+        "question": "Can I bring jam back to the US from abroad?",
+        "answer": "Declare it to CBP when you arrive. All food must be declared; CBP decides if it can enter, and undeclared prohibited items can lead to a fine."
       }
     ]
   },
@@ -5190,9 +5234,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, potato chips, tortilla chips, crackers, and pretzels are allowed in both carry-on and checked bags with no limits.",
-    "tsaRuleDetail": "TSA allows all dry crunchy snacks—including bags of potato chips, Pringles cans, crackers, goldfish, rice cakes, and pretzels—in both carry-on and checked luggage. Because they are solid dry foods, there are no quantity or liquid restrictions. Keep in mind that sealed foil chip bags puff up dramatically at cruising altitude due to lower cabin air pressure, though they rarely burst unless squeezed tightly inside an overstuffed bag.",
-    "packingTip": "Choose rigid Pringles-style tubes or pack crackers in a crush-proof hard snack container so your crunchy snacks survive backpack compression and cabin pressure changes intact.",
+    "shortAnswer": "Yes. Chips, crackers and pretzels are solid food, so TSA allows them in carry-on and checked bags with no size limit. Dips and salsa over 3.4 oz must be checked.",
+    "tsaRuleDetail": "TSA treats chips, crackers, pretzels, Pringles, Goldfish, rice cakes and other dry snacks as solid food. Solid food can go in your carry-on or your checked bag, and there is no ounce limit, so a family-size bag or a holiday tin of pretzels is fine. TSA has specifically said that tins of pretzels and popcorn are okay at the checkpoint. What usually trips people up is the dip: salsa, queso, hummus and other dips are liquids or spreads, so they must be 3.4 oz (100 ml) or less in your quart bag, or go in your checked bag. At the checkpoint, officers may ask you to take food out of your bag and put it in a separate bin so the X-ray image is clear - this is normal and keeps the line moving. Sealed bags of chips puff up at cruising altitude because the cabin is pressurized lower than the ground; they rarely pop unless they are squeezed in a tight bag. Flying into the US from another country? Declare all food to CBP, which inspects it and decides if it can enter.",
+    "packingTip": "Pack chips at the top of your bag so you can pull them out fast if the officer asks to screen food separately. Single-serve bags or a hard snack box survive a crowded overhead bin much better than one big bag.",
     "amazonKeyword": "crush proof hard travel snack container chips",
     "relatedSlugs": [
       "snacks-solid-food",
@@ -5202,16 +5246,24 @@
     ],
     "faqs": [
       {
-        "question": "Will sealed chip bags explode on an airplane?",
-        "answer": "They puff up like balloons at high altitude due to air pressure changes, but rarely pop unless heavily compressed."
+        "question": "Can I bring a bag of chips through TSA?",
+        "answer": "Yes. Chips are solid food and are allowed in carry-on and checked bags in any amount."
       },
       {
-        "question": "Can I bring Pringles cans in my carry-on bag?",
-        "answer": "Yes, Pringles tubes are allowed in carry-on and checked bags and protect chips from getting crushed."
+        "question": "Can I bring salsa or dip with my chips?",
+        "answer": "Only 3.4 oz (100 ml) or less in your quart-sized liquids bag. Larger jars of salsa or dip go in your checked bag."
       },
       {
-        "question": "Do I need to take bags of chips out at TSA?",
-        "answer": "Usually no, though some TSA lanes ask passengers to place food items in a separate bin."
+        "question": "Do I need to take chips out of my bag at security?",
+        "answer": "Sometimes. TSA officers may ask you to place food in a separate bin so the X-ray image is clear."
+      },
+      {
+        "question": "Why do chip bags puff up on the plane?",
+        "answer": "The cabin air pressure is lower at cruising altitude, so the air sealed inside the bag expands. They rarely burst unless squeezed."
+      },
+      {
+        "question": "Can I bring Pringles on an international flight?",
+        "answer": "Yes through TSA. When you land in the US, declare all food to CBP, which decides if it can enter."
       }
     ]
   },
@@ -5446,9 +5498,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, popped popcorn, microwave popcorn bags, and roasted sunflower or pumpkin seeds are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "TSA allows popped popcorn, unpopped popcorn kernels, microwave popcorn packets, and roasted sunflower or pumpkin seeds in both carry-on and checked bags on domestic US flights. These are solid dry snacks with no liquid limits. If traveling internationally, note that customs agencies frequently restrict raw unroasted seeds capable of sprouting, while commercially roasted snack seeds are generally easier to clear when declared.",
-    "packingTip": "Choose shelled roasted sunflower or pumpkin seeds for airplane cabins so you do not have to juggle empty shells on a tiny tray table.",
+    "shortAnswer": "Yes. Popcorn, kernels and roasted sunflower or pumpkin seeds are solid food, allowed in carry-on and checked bags. Declare seeds to CBP when entering the US.",
+    "tsaRuleDetail": "TSA treats popcorn and snack seeds as solid food, which can go in your carry-on or your checked bag with no size limit. That includes bags of popped popcorn, gourmet popcorn tins, microwave popcorn packs and roasted sunflower or pumpkin seeds. TSA has specifically said that tins of popcorn are okay at the checkpoint. Officers may ask you to take food out and put it in a separate bin for a clearer X-ray image. Caramel or cheese popcorn is still solid food; only liquid toppings, such as a jar of caramel sauce, follow the 3.4 oz liquids rule. International trips are different: CBP requires every traveler entering the US to declare seeds, along with fruits, vegetables, plants and other agricultural items. Declaring does not always mean the item will be taken, but undeclared prohibited items are confiscated and can lead to a fine.",
+    "packingTip": "Bring shelled seeds so you are not handling shells on a small tray table, and pack popcorn in a tin or hard box so it does not get crushed in the overhead bin.",
     "amazonKeyword": "single serve popcorn travel snack packs variety",
     "relatedSlugs": [
       "chips-crackers-pretzels",
@@ -5458,16 +5510,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a big bag of gourmet popcorn through TSA?",
-        "answer": "Yes, bagged or tin gourmet popcorn is allowed in carry-on luggage as long as it fits within your airline's carry-on allowance."
+        "question": "Can I bring popcorn through TSA?",
+        "answer": "Yes. Popcorn is solid food and is allowed in carry-on and checked bags, including big gift tins."
       },
       {
-        "question": "Are microwave popcorn packets allowed in carry-on bags?",
-        "answer": "Yes, unpopped microwave popcorn bags are permitted in both carry-on and checked luggage."
+        "question": "Are microwave popcorn bags allowed in a carry-on?",
+        "answer": "Yes. Unpopped microwave popcorn packs are solid food and allowed in carry-on and checked bags."
       },
       {
-        "question": "Can I bring sunflower seeds on an international flight?",
-        "answer": "You can bring them through TSA, but international customs may restrict raw seeds upon arrival."
+        "question": "Can I bring sunflower seeds on a plane?",
+        "answer": "Yes. Roasted sunflower and pumpkin seeds are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Do I have to declare seeds when flying into the US?",
+        "answer": "Yes. CBP requires travelers to declare seeds and other agricultural items. Not declaring a prohibited item can lead to a fine."
+      },
+      {
+        "question": "Can I bring popcorn kernels to plant at home?",
+        "answer": "Seeds for planting are agricultural items. If you are entering the US, declare them to CBP, which decides if they can enter."
       }
     ]
   },
@@ -5574,9 +5634,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, liquid cough syrup and cold medicine like NyQuil or DayQuil are allowed in carry-on bags even over 3.4 oz (100 ml) when declared as medical liquids.",
-    "tsaRuleDetail": "TSA classifies over-the-counter and prescription liquid cold remedies—such as NyQuil, Robitussin, children's Tylenol, and liquid antihistamines—as medically necessary liquids exempt from the 3.4 oz (100 ml) carry-on cap. You may bring full-size bottles in reasonable quantities for your trip in your carry-on bag; simply remove bottles larger than 3.4 oz and inform the TSA officer before screening. Cold medicine gelcaps and tablets have no liquid limits at all.",
-    "packingTip": "For hassle-free security lines, swap bulky liquid NyQuil bottles for blister-packed LiquiCaps or daytime/nighttime cold caplets in your carry-on bag, or declare full-size kids' liquid medicine right at the belt.",
+    "shortAnswer": "Yes. Liquid cough syrup and cold medicine can go in your carry-on, even over 3.4 oz, in reasonable amounts. Declare it to the TSA officer and screen it separately.",
+    "tsaRuleDetail": "TSA allows medically necessary liquids, including liquid medication, in amounts larger than 3.4 oz (100 ml) in your carry-on bag, as long as the quantity is reasonable for your trip. They do not need to fit in your quart-sized bag. Before screening starts, tell the TSA officer you have liquid medication, take it out of your bag and put it in a separate bin. Expect extra screening of the bottle; an item that alarms and cannot be cleared may not be allowed through. TSA recommends that medication be clearly labeled to make screening faster. Medication in pill or other solid form is allowed too and has no liquid limit, though it is still screened. You can also pack cold medicine in your checked bag in any form, but keeping it in your carry-on means you have it during the flight and if your bag is delayed. For international trips, keep medicine in its original labeled package and check the medicine rules of your destination country before you fly.",
+    "packingTip": "Keep syrup in its original labeled bottle, close the cap tightly and put it in a zip-top bag in case it leaks. Pack the dosing cup next to it and keep the bottle on top of your bag so you can take it out fast at the checkpoint.",
     "amazonKeyword": "travel cold and flu relief liquicaps pack",
     "relatedSlugs": [
       "cough-drops-lozenges",
@@ -5586,16 +5646,28 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a full 8 oz bottle of NyQuil or children's Motrin in my carry-on?",
-        "answer": "Yes, medically necessary liquid medications over 3.4 oz are allowed in carry-on bags if you declare them to the TSA officer."
+        "question": "Can I bring a full bottle of NyQuil in my carry-on?",
+        "answer": "Yes. Liquid medication over 3.4 oz is allowed in reasonable quantities. Tell the TSA officer and screen it separately."
       },
       {
-        "question": "Do DayQuil and NyQuil LiquiCaps count as liquids at TSA?",
-        "answer": "No, gelcaps and solid cold tablets do not count toward your 3-1-1 liquids limit."
+        "question": "Does liquid medicine have to go in my quart-sized bag?",
+        "answer": "No. Medically necessary liquids do not need to fit in the quart bag, but you must declare them."
       },
       {
-        "question": "Should I put liquid cold medicine in checked luggage?",
-        "answer": "You can, though keeping essential fever or cough medicine in your carry-on ensures you have it during the flight."
+        "question": "Do cold medicine pills count toward my liquids limit?",
+        "answer": "No. Medication in pill or other solid form is allowed and has no liquid limit, though it still goes through screening."
+      },
+      {
+        "question": "Does my cough syrup need a prescription label?",
+        "answer": "No, over-the-counter medicine is allowed. TSA recommends clear labels to make screening faster."
+      },
+      {
+        "question": "Can I bring children's liquid medicine?",
+        "answer": "Yes. Children's liquid medicine is a medically necessary liquid; declare it at the checkpoint."
+      },
+      {
+        "question": "Can TSA refuse my liquid medication?",
+        "answer": "If a liquid alarms during screening and cannot be cleared, it may not be allowed through the checkpoint."
       }
     ]
   },
@@ -9061,9 +9133,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Markers, colored pencils, crayons, and sketchbooks are allowed in carry-on bags; sharp craft knives, exacto blades, and paints over 3.4 oz must be checked.",
-    "tsaRuleDetail": "TSA allows markers, highlighters, colored pencils, crayons, sketchbooks, and dry pastels in both carry-on and checked luggage. However, X-Acto knives, box cutters, utility blades, and long sharp scissors (4 inches or longer) are banned in carry-on bags and must go in checked luggage, while liquid paints, mediums, or glues over 3.4 oz (100 ml) are also restricted in carry-on.",
-    "packingTip": "Keep art markers and sketchbooks in your carry-on for drawing on the flight, and pack any craft blades, long scissors, or larger paint tubes in checked luggage.",
+    "shortAnswer": "Markers, colored pencils and sketchbooks: yes in carry-on and checked bags. Box cutters and loose blades: checked only. Scissors must be under 4 inches.",
+    "tsaRuleDetail": "Dry art supplies - markers, highlighters, colored pencils, graphite pencils, crayons, erasers and sketchbooks - are fine in carry-on and checked bags. The limits come from the tools and the liquids. Box cutters, utility knives and razor-type blades that are not in a cartridge (the kind used in many craft knives) are not allowed in carry-on bags; pack them in your checked bag, sheathed or wrapped. Craft scissors are allowed in your carry-on only if the blades are less than 4 inches from the pivot point. Liquid, gel or cream paints, inks and glues in your carry-on must be 3.4 oz (100 ml) or less and fit in your quart-sized liquids bag. Flammable paints and spray paint are not allowed in carry-on or checked bags. Finished paintings are allowed in both. The TSA officer has the final say, so if a tool looks like a blade on the X-ray, expect it to be checked by hand.",
+    "packingTip": "Use a zip-up pencil case for markers and pencils and keep the sketchbook flat in your laptop sleeve. If you want to paint on the trip, pack small paint tubes in your quart bag and leave the craft knife at home or in your checked bag.",
     "amazonKeyword": "travel sketchbook markers colored pencils organizer case",
     "relatedSlugs": [
       "books-magazines",
@@ -9073,16 +9145,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring markers and colored pencils in my carry-on bag?",
-        "answer": "Yes, markers, highlighters, colored pencils, and sketchbooks are allowed in carry-on and checked bags."
+        "question": "Can I bring markers on a plane?",
+        "answer": "Yes. Markers, highlighters and colored pencils are allowed in carry-on and checked bags."
       },
       {
-        "question": "Are X-Acto knives or craft blades allowed in carry-on?",
-        "answer": "No, all utility blades and craft knives are prohibited in carry-on luggage and must go in checked bags."
+        "question": "Can I bring an X-Acto knife in my carry-on?",
+        "answer": "No. Box cutters and razor-type blades are not allowed in carry-on bags. Pack them in your checked bag, wrapped or sheathed."
       },
       {
-        "question": "Can I bring watercolor paint tubes in my carry-on?",
-        "answer": "Liquid or gel paints must be 3.4 oz (100 ml) or less inside your quart-sized liquids bag; dry watercolor pans are usually fine."
+        "question": "Can I bring scissors for crafting?",
+        "answer": "Yes in your carry-on if the blades are less than 4 inches from the pivot point. Longer scissors go in your checked bag."
+      },
+      {
+        "question": "Can I bring acrylic or watercolor paint tubes?",
+        "answer": "Yes in your carry-on if each tube is 3.4 oz (100 ml) or less and fits in your quart-sized liquids bag. Flammable paints are not allowed at all."
+      },
+      {
+        "question": "Can I bring spray paint for an art project?",
+        "answer": "No. Spray paint and flammable paints are not allowed in carry-on or checked bags."
       }
     ]
   },
