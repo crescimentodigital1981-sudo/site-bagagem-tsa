@@ -326,9 +326,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Dry powdered drink mix packets (lemonade, iced tea, coffee, or sports mixes) are permitted in carry-on and checked bags.",
-    "tsaRuleDetail": "Dry powders are generally allowed in carry-on bags, though large volumes of powder may receive extra screening. Liquid drink packets or ready-to-drink bottles follow the 3.4 oz limit.",
-    "packingTip": "Keep factory-sealed stick packs in one clear pouch for quick inspection. Fill your reusable bottle at a water fountain after passing security.",
+    "shortAnswer": "Yes. Dry drink mix packets are allowed in carry-on and checked bags. Powders over 12 oz (350 ml) in carry-on go in a separate bin for X-ray screening.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not name drink mix packets, but dry food and powders are covered by several entries. Protein or Energy Powders, dry tea bags or loose tea and Coffee (Beans or Ground) are all allowed in carry-on and checked bags. The main condition is quantity: powder-like substances greater than 12 oz (350 ml) in carry-on must be placed in a separate bin for X-ray screening, and TSA suggests packing non-essential powders over 12 oz in checked bags. A few single-serve sticks are likely well under that amount. Officers may also ask you to take foods and powders out of your carry-on so they do not clutter the X-ray image. The powder rule is stricter on flights to the United States from an international last point of departure, where carry-on powders over 12 oz that cannot be cleared at screening are not allowed in the cabin and are disposed of. Once mixed with water, the drink is a liquid and follows the 3-1-1 limit of 3.4 oz (100 ml).",
+    "packingTip": "Keep sticks in their sealed wrappers and gather them in one clear pouch you can lift out quickly if asked. Carry an empty bottle through security and mix your drink after the checkpoint.",
     "amazonKeyword": "sugar free drink mix packets variety",
     "relatedSlugs": [
       "electrolyte-packets",
@@ -338,12 +338,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Powdered Drink Mix Packets in my carry-on bag?",
-        "answer": "Yes. Dry powders are generally allowed in carry-on bags, though large volumes of powder may receive extra screening. Liquid drink packets or ready-to-drink bottles follow the 3.4 oz limit."
+        "question": "Can I bring drink mix packets in my carry-on?",
+        "answer": "Yes. Dry powders are allowed in carry-on, and only amounts over 12 oz (350 ml) must go in a separate bin for X-ray screening."
       },
       {
-        "question": "Can I pack Powdered Drink Mix Packets in checked luggage?",
-        "answer": "Yes. Dry powdered drink mix packets (lemonade, iced tea, coffee, or sports mixes) are permitted in carry-on and checked bags."
+        "question": "Can I bring a full tub of powdered drink mix on a plane?",
+        "answer": "Yes, but a tub over 12 oz (350 ml) in carry-on needs its own bin at screening, and TSA suggests putting non-essential powders that large in checked bags."
+      },
+      {
+        "question": "Can I bring electrolyte powder through TSA?",
+        "answer": "Electrolyte powder is not listed by name, but TSA allows protein and energy powders in both bags, with the 12 oz (350 ml) separate-bin rule for larger carry-on amounts."
+      },
+      {
+        "question": "Can I carry on a bottle already mixed with drink powder?",
+        "answer": "Only if it holds 3.4 oz (100 ml) or less. A mixed drink is a liquid under the 3-1-1 rule, so mix it after you pass security."
+      },
+      {
+        "question": "Are drink mix powders allowed on flights into the US from abroad?",
+        "answer": "Yes, but on flights from an international last point of departure, carry-on powders over 12 oz (350 ml) may need extra screening and are discarded if they cannot be cleared."
       }
     ]
   },

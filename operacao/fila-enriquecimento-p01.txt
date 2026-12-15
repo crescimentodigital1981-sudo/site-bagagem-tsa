@@ -1,38 +1,6 @@
 # Fila de enriquecimento do P01 (ordem: mais impressoes no Search Console 3 meses, export 15/12/2026)
-# Paginas com menos de 160 palavras. Feitas em 11/12 e 15/12: 70 paginas (ondas 0, 1 e 2); 15/12 ondas 3 e 4: mais 59.
+# Paginas com menos de 160 palavras. Feitas em 11/12 e 15/12: 70 paginas (ondas 0, 1 e 2); 15/12 ondas 3 e 4: mais 59; noite 15-16/12: blocos de 30.
 # Ao terminar cada onda, apague as linhas feitas deste arquivo no mesmo commit.
-# EM ESPERA: dumbbells-weights-travel (selo NO da bagagem de mao sem regra TSA propria; so inferencia). Decidir antes de publicar.
-dumbbells-weights-travel
-hair-wax-stick-flyaways
-coffee-mug-travel
-kids-scooter-folding
-cork-wine-stopper
-fishing-reel-line
-extension-cord
-micellar-water
-portable-blender-usb
-macbook-charger-power-brick
-powdered-drink-mix-sticks
-insect-repellent-spray
-bear-spray-deterrent
-false-eyelashes
-crowbar-pry-bar
-laptop-stand-folding
-nasal-spray-afrin-flonase
-fountain-pen-ink-cartridges
-snorkel-mask-full-face
-money-belt-neck-pouch
-portable-ssd-nvme
-lip-scrub-sugar-jar
-hair-ties-elastic-bands
-soy-sauce-teriyaki
-dentures-retainer-case
-kids-tablet-fire-case
-portable-scanner-document
-phone-mount-airplane-seat
-archery-bow-arrows
-tote-bag-foldable-shopping
-hammer-wrench
 swimsuit-goggles-fins
 pizza-takeout-food
 crochet-hooks-yarn

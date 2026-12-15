@@ -230,9 +230,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Solid hair styling wax sticks for smoothing flyaways are small and convenient for carry-on or checked bags.",
-    "tsaRuleDetail": "Small grooming sticks under 3.4 oz fit easily in carry-on bags, while larger tubs or gels follow liquid/gel limits. Keep the twist cap secure so wax does not smudge fabrics.",
-    "packingTip": "Great for taming flyaways after humid flights without carrying heavy hairspray. Store upright or in a small sleeve away from direct heat.",
+    "shortAnswer": "Yes, with limits. TSA has no wax stick entry, and hair gel is capped at 3.4 oz (100 ml) in carry-on, so a travel-size stick is safest. Checked bags: yes.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for hair wax sticks, pomade or styling wax, so the closest rulings come from nearby products. Hair Gel and Cream are allowed in carry-on only in containers of 3.4 oz (100 ml) or less, and both are allowed in checked bags with no size condition listed. The 3-1-1 rule covers liquids, gels, aerosols, creams and pastes, so soft, spreadable wax in a tub is likely to be treated as a gel or paste at the checkpoint. A firm twist-up stick is closer to solid products such as Deodorant (Solid), Chapsticks and Lipsticks, which TSA lists as allowed in both bags with no size condition. Because TSA does not name wax sticks, the screening officer decides how to treat one, and choosing a stick of 3.4 oz or less avoids the question. Hairspray is a separate case: TSA limits it to 3.4 oz in carry-on, and the FAA limits the total amount of aerosol toiletries in checked baggage.",
+    "packingTip": "Pick a stick of 3.4 oz or less and keep it in your quart-size liquids bag so it never has to be debated as a gel. Cap it tightly, since wax can soften in a hot bag.",
     "amazonKeyword": "hair wax stick flyaway tamer travel",
     "relatedSlugs": [
       "hair-wax-clay-paste",
@@ -242,12 +242,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Hair Styling Wax Stick in my carry-on bag?",
-        "answer": "Yes, with limits. Small grooming sticks under 3.4 oz fit easily in carry-on bags, while larger tubs or gels follow liquid/gel limits. Keep the twist cap secure so wax does not smudge fabrics."
+        "question": "Is a hair wax stick considered a liquid by TSA?",
+        "answer": "TSA's list does not name wax sticks. Gels, creams and pastes fall under the 3-1-1 rule while Deodorant (Solid) is allowed in carry-on with no size condition, so the officer decides how to treat a stick."
       },
       {
-        "question": "Can I pack Hair Styling Wax Stick in checked luggage?",
-        "answer": "Yes. Solid hair styling wax sticks for smoothing flyaways are small and convenient for carry-on or checked bags."
+        "question": "Can I bring a full-size jar of hair pomade in my carry-on?",
+        "answer": "Pomade has no TSA entry, but a soft styling product is likely treated like Hair Gel, which is limited to 3.4 oz (100 ml) in carry-on. Pack a larger jar in checked luggage."
+      },
+      {
+        "question": "Does a hair wax stick need to go in my quart-size bag?",
+        "answer": "If it is 3.4 oz or smaller, putting it in your liquids bag covers you if an officer treats it as a gel. TSA allows one quart-size, clear, zip-top bag per passenger."
+      },
+      {
+        "question": "Can I pack hair wax and other styling products in checked luggage?",
+        "answer": "Yes. TSA lists Hair Gel and Cream as allowed in checked bags with no size condition, and solid grooming items such as Deodorant (Solid) are allowed there too."
+      },
+      {
+        "question": "Can I bring hairspray along with my wax stick?",
+        "answer": "Yes. TSA allows hairspray up to 3.4 oz (100 ml) in carry-on, and in checked bags the FAA limits the total amount of restricted toiletries, including aerosols."
       }
     ]
   },

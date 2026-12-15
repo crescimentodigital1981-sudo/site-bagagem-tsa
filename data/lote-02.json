@@ -99,9 +99,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "False eyelashes are allowed anywhere, while liquid or gel lash glue in carry-on must follow the 3-1-1 liquids rule.",
-    "tsaRuleDetail": "Dry false eyelashes have no restrictions in carry-on or checked bags. Liquid or gel eyelash adhesive is treated as a liquid/gel under TSA's 3-1-1 rule (containers of 3.4 oz / 100 ml or less in your quart-sized bag), while larger bottles can go in checked bags.",
-    "packingTip": "Keep lash glue tightly capped inside your quart-sized liquids bag if carrying it on, and store lashes in their rigid tray so they keep their curl.",
+    "shortAnswer": "Yes, with limits. False lashes have no restriction, but liquid or gel lash glue in carry-on must be 3.4 oz (100 ml) or less and fit in your quart liquids bag.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for false eyelashes or lash adhesive, so the general rules apply. Strip and cluster lashes are dry, solid items, and nothing in TSA's guidance limits them in either bag. Lash glue is a liquid or gel, which brings in the 3-1-1 rule: each container in carry-on must be 3.4 oz (100 ml) or less, and all of your liquids, gels and aerosols must fit in one quart-size bag per passenger. Lash glue is normally sold in small tubes, so it will likely fit with room to spare. The tools in a lash kit raise more questions than the lashes do. TSA lists tweezers as allowed in carry-on and checked bags, while scissors are allowed in carry-on only if the blades are less than 4 inches from the pivot point. Mascara and liquid eyeliner follow the same 3.4 oz (100 ml) carry-on limit as the glue. Makeup remover is allowed in checked bags with special instructions, because the FAA limits the total amount of restricted medicinal and toiletry articles in checked baggage.",
+    "packingTip": "Keep lashes in their hard tray so they hold their curl, and put the glue tube and any remover in your liquids bag. Small lash scissors should have blades under 4 inches from the pivot.",
     "amazonKeyword": "false eyelashes organizer case",
     "relatedSlugs": [
       "mascara",
@@ -110,12 +110,24 @@
     ],
     "faqs": [
       {
-        "question": "Does lash glue count toward the TSA 3-1-1 liquid limit?",
-        "answer": "Yes. Liquid or gel lash adhesive in carry-on must be 3.4 oz (100 ml) or less and fit in your quart-sized liquids bag."
+        "question": "Can I bring lash glue in my carry-on?",
+        "answer": "Yes, in a container of 3.4 oz (100 ml) or less inside your quart-size liquids bag, since TSA screens gels the same way as liquids."
       },
       {
-        "question": "Can I pack false eyelashes in checked luggage?",
-        "answer": "Yes, both false eyelashes and lash glue are allowed in checked bags."
+        "question": "Are tweezers for applying lashes allowed through security?",
+        "answer": "Yes. TSA lists tweezers as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I take small scissors for trimming false lashes?",
+        "answer": "Yes, if the blades are less than 4 inches from the pivot point. Longer scissors must go in checked baggage."
+      },
+      {
+        "question": "Does mascara count toward the liquids limit?",
+        "answer": "Yes. TSA lists mascara as allowed in carry-on at 3.4 oz (100 ml) or less, so it belongs in your liquids bag."
+      },
+      {
+        "question": "Can I pack lash glue remover in checked luggage?",
+        "answer": "Yes. TSA lists makeup remover as allowed in checked bags with special instructions, since the FAA limits the total of restricted toiletry articles there."
       }
     ]
   },
@@ -270,9 +282,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, extension cords and travel power strips are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows standard extension cords and non-battery power strips in carry-on and checked luggage. Note that if a power strip contains a lithium battery (like a portable power station), battery rules apply.",
-    "packingTip": "Choose a compact non-surge travel strip or short cord that fits neatly without tangling.",
+    "shortAnswer": "Yes. TSA allows extension cords in carry-on and checked bags, and plain power strips likely count the same. Power banks are carry-on only, never checked.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rules Extension Cord as allowed in carry-on and checked bags. Its note asks travelers to pack electronics carefully with all cords wrapped and recommends keeping fragile electronics in carry-on. TSA has no separate entry for power strips, but a strip or multi-outlet adapter that only plugs into the wall likely falls under the same cord ruling. The confusion comes from look-alike products with built-in batteries. Portable chargers and power banks are allowed in carry-on but not in checked bags, because the FAA says spare lithium batteries, including power banks, must be carried on and cannot be checked. Portable power stations are large battery packs, and the FAA size limits apply: batteries up to 100 Wh are allowed, 101 to 160 Wh need approval from the airline, and anything over 160 Wh is forbidden on passenger aircraft. So a plain cord or strip can go in any bag, while a power bank or other spare battery has to stay with you in the cabin, within those limits.",
+    "packingTip": "Coil the cord with a hook-and-loop strap and keep it in a pouch with your chargers so it comes out in one piece if an officer asks. Keep any power bank in your carry-on, never in a checked suitcase.",
     "amazonKeyword": "compact travel extension cord power strip",
     "relatedSlugs": [
       "power-bank",
@@ -281,12 +293,24 @@
     ],
     "faqs": [
       {
-        "question": "Are extension cords allowed through TSA carry-on?",
-        "answer": "Yes, standard extension cords are allowed in carry-on luggage."
+        "question": "Can I bring a power strip on a plane?",
+        "answer": "TSA has no separate power strip entry. Its Extension Cord ruling allows cords in carry-on and checked bags, and a strip without a battery likely falls under it."
       },
       {
-        "question": "Can I pack an extension cord in checked baggage?",
-        "answer": "Yes, extension cords are allowed in checked bags."
+        "question": "Can I pack a power bank with my extension cord in checked luggage?",
+        "answer": "No. TSA rules Power Banks as allowed in carry-on but not checked, and the FAA says spare lithium batteries must be carried on and cannot be checked."
+      },
+      {
+        "question": "Can I bring a portable power station on a plane?",
+        "answer": "Only within FAA battery limits: up to 100 Wh is allowed, 101 to 160 Wh needs airline approval and over 160 Wh is forbidden. As a spare battery it must stay in carry-on."
+      },
+      {
+        "question": "Should I put an extension cord in my carry-on or checked bag?",
+        "answer": "Either works under TSA's ruling. TSA recommends carrying fragile electronics on board and asks that cords be wrapped neatly."
+      },
+      {
+        "question": "Can I bring a phone charger cable along with my extension cord?",
+        "answer": "Yes. TSA lists Phone Chargers as allowed in carry-on and checked bags, but chargers that contain a lithium ion battery must go in carry-on."
       }
     ]
   },

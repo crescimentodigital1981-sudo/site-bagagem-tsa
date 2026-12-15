@@ -6,9 +6,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, standard snorkel masks, snorkels, and full-face snorkel masks are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows snorkeling masks, breathing tubes, and anti-fog wipes in carry-on and checked luggage. Any liquid anti-fog spray in carry-on must be 3.4 oz (100 ml) or less in your liquids bag.",
-    "packingTip": "Wrap your snorkel mask in a beach towel or hard mask box so the tempered glass lens doesn't scratch.",
+    "shortAnswer": "Yes. TSA has no rule against snorkels or full-face snorkel masks, so they can go in carry-on or checked bags. Pressurized scuba tanks are not allowed.",
+    "tsaRuleDetail": "Snorkels, dive masks and full-face snorkel masks do not have their own entry on TSA's What Can I Bring list, and nothing in TSA's guidance restricts them, so they can go in carry-on or checked bags. The trouble usually comes from the gear packed around them. The FAA PackSafe chart says pressurized air tanks, including scuba tanks, are not allowed in carry-on or checked bags. A dive knife counts as a knife, and TSA lists knives as No in carry-on and Yes in checked bags, apart from rounded, blunt blades such as butter knives. TSA allows a life vest with up to two CO2 cartridges inside, plus two spare cartridges, in carry-on or checked bags, but CO2 cartridges cannot travel without the life vest. Some full-face masks have a mount for an action camera. TSA lists digital cameras as allowed in carry-on and checked bags, but the FAA says devices with lithium batteries can be checked only if completely powered off and protected from accidental activation, and spare lithium batteries must be carried on and cannot be checked. TSA officers make the final decision at the checkpoint.",
+    "packingTip": "Pack the mask in a hard case or roll it in a towel so the lens and silicone seal are not crushed. If a camera rides on the mask, power it off and keep spare batteries in your carry-on.",
     "amazonKeyword": "snorkel mask hard travel case",
     "relatedSlugs": [
       "snorkel-scuba-gear",
@@ -18,11 +18,23 @@
     "faqs": [
       {
         "question": "Can I bring a full-face snorkel mask in my carry-on?",
-        "answer": "Yes, snorkel masks are allowed in carry-on and checked luggage."
+        "answer": "Yes. TSA has no entry restricting snorkel masks, so they can go in carry-on or checked bags, with the officer making the final call."
       },
       {
-        "question": "Does anti-fog spray for snorkel masks count as a liquid?",
-        "answer": "Yes, liquid anti-fog spray in carry-on must be 3.4 oz (100 ml) or less in your quart-sized liquids bag."
+        "question": "Can I fly with a scuba tank?",
+        "answer": "Only if it is not pressurized. The FAA PackSafe chart lists pressurized air tanks, including scuba tanks, as not allowed in carry-on or checked bags."
+      },
+      {
+        "question": "Can I pack a dive knife in my carry-on?",
+        "answer": "No. TSA lists knives as prohibited in carry-on, so a dive knife must go in checked baggage, sheathed or securely wrapped."
+      },
+      {
+        "question": "Can I bring an inflatable snorkel vest with CO2 cartridges?",
+        "answer": "Yes. TSA allows a life vest with up to two CO2 cartridges inside, plus two spare cartridges, in carry-on or checked bags. Cartridges without the vest are not allowed."
+      },
+      {
+        "question": "Where do spare batteries for an underwater camera go?",
+        "answer": "In your carry-on. The FAA says spare lithium batteries, including power banks, must be carried on and cannot be checked."
       }
     ]
   },
@@ -165,9 +177,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, archery bows and arrows are NOT allowed in carry-on bags and must be packed in a hard-sided case in checked luggage.",
-    "tsaRuleDetail": "TSA prohibits bows, crossbows, and arrows in carry-on baggage. They are permitted in checked luggage inside a sturdy hard case that protects baggage handlers from sharp arrow tips.",
-    "packingTip": "Use a lockable hard-sided bow case with foam inserts for checked air travel.",
+    "shortAnswer": "No. Bows and arrows are not allowed in carry-on bags. TSA lists them as allowed in checked bags only, so pack them in a sturdy case in your checked luggage.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has a single entry for bows and arrows: not allowed in carry-on, allowed in checked bags. The entry does not separate bow types, so recurve, compound and longbows likely all fall under it, along with arrows. The entry gives no reason, but archery gear likely sits with other sports equipment kept out of the cabin. TSA's list says sports equipment that can be used as a bludgeon, such as bats and clubs, is prohibited in the cabin, and baseball bats, golf clubs and hockey sticks are all listed as checked only. Arrows also likely raise a sharp-object concern. The list offers no carry-on exception for archery equipment, even for arrows with the tips removed. Because a bow case is long, your airline may handle it as oversized or special sporting equipment, so check with your airline about size limits and fees before you fly. When a smaller accessory raises a question at the checkpoint, TSA officers make the final decision on whether it is permitted.",
+    "packingTip": "Use a hard-sided, lockable bow case with foam that holds each arrow in place, and fit covers on any broadhead tips. Unstring a recurve before packing to protect the limbs during handling.",
     "amazonKeyword": "hard bow case travel tsa lockable",
     "relatedSlugs": [
       "pocket-knife",
@@ -176,12 +188,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a bow and arrows in my carry-on?",
-        "answer": "No. Bows and arrows are prohibited in carry-on and must be checked."
+        "question": "Can I bring arrows in my carry-on if the tips are removed?",
+        "answer": "No. TSA's list marks bows and arrows as not allowed in carry-on and gives no exception for arrows without tips, so pack them in checked luggage."
       },
       {
-        "question": "How should I pack archery gear in checked luggage?",
-        "answer": "Pack bows and arrows in a rigid, lockable hard case with broadheads safely covered."
+        "question": "Can I check a compound bow on a plane?",
+        "answer": "Yes. TSA lists bows and arrows as allowed in checked bags, though your airline may charge sporting equipment or oversize fees."
+      },
+      {
+        "question": "Are bats and golf clubs also checked only?",
+        "answer": "Yes. TSA lists baseball bats, golf clubs and hockey sticks as not allowed in carry-on and allowed in checked bags."
+      },
+      {
+        "question": "Why does TSA keep bows and arrows out of the cabin?",
+        "answer": "The bows and arrows entry gives no reason. TSA's list does say sports equipment that can be used as a bludgeon, such as bats and clubs, is prohibited in the cabin, and archery gear likely falls under similar thinking."
+      },
+      {
+        "question": "Who makes the final call if an archery accessory is questioned?",
+        "answer": "TSA officers make the final decision on whether items are permitted into the secure area of the airport."
       }
     ]
   },
@@ -390,9 +414,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, dentures, Invisalign aligners, night guards, and dry cases are allowed in carry-on and checked bags (always keep them in carry-on).",
-    "tsaRuleDetail": "TSA allows dental appliances, retainer cases, and dry cleansing tablets in carry-on and checked luggage. Any liquid soaking solution in carry-on must be 3.4 oz or less unless declared medically necessary.",
-    "packingTip": "Pack dry effervescent cleaning tablets instead of liquid soaking solution for carry-on trips.",
+    "shortAnswer": "Yes. Dentures, retainers, night guards and their cases are allowed in carry-on and checked bags. Any soaking liquid in carry-on is limited to 3.4 oz (100 ml).",
+    "tsaRuleDetail": "Dentures, retainers, clear aligners and night guards do not have their own entry on TSA's What Can I Bring list. They are solid personal items with no blade, battery or liquid, so they travel in either bag, and TSA officers make the final decision on any unlisted item at the checkpoint. The rules that matter apply to what you carry with them. Liquid soaking solution and rinse follow the 3-1-1 rule in carry-on: containers of 3.4 ounces (100 ml) or less, all in one quart-size bag. Denture adhesive cream likely falls under the same rule, since TSA lists toothpaste at 3.4 oz or less in carry-on. Dry cleaning tablets are solid, so they are likely not limited. Medically necessary liquids are the exception: TSA says you may bring medically necessary liquids, medications and creams over 3.4 ounces in your carry-on, removed from the bag to be screened separately. Pain medication in pill form is listed as allowed in both carry-on and checked bags.",
+    "packingTip": "Keep your dentures or retainer in a vented hard case in your personal item rather than a checked bag that could be delayed. Pack dry cleaning tablets and add water to the case after security.",
     "amazonKeyword": "retainer denture travel case vented",
     "relatedSlugs": [
       "retainer-mouthguard",
@@ -401,12 +425,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring denture cleaning tablets in my carry-on?",
-        "answer": "Yes, dry effervescent cleaning tablets are not liquids and are allowed in carry-on bags."
+        "question": "Can I bring denture cleaning solution in my carry-on?",
+        "answer": "Yes, in a container of 3.4 oz (100 ml) or less inside your quart-size bag. Larger bottles belong in checked luggage unless they are medically necessary."
       },
       {
-        "question": "Should I pack my night guard or retainer in checked luggage?",
-        "answer": "Always keep dental appliances in your carry-on so they aren't lost if checked baggage is delayed."
+        "question": "Is denture adhesive cream allowed in carry-on?",
+        "answer": "A tube of 3.4 oz (100 ml) or less is the safe choice, since TSA lists comparable pastes like toothpaste that way. Larger tubes can go in checked bags."
+      },
+      {
+        "question": "Can I pack a retainer case in checked luggage?",
+        "answer": "Yes. Nothing on TSA's list restricts a dry retainer or denture case in checked bags; only liquids carried with it in the cabin face the 3.4 oz limit."
+      },
+      {
+        "question": "Can I bring more than 3.4 oz of a medically necessary liquid?",
+        "answer": "TSA says you may bring medically necessary liquids, medications and creams over 3.4 oz (100 ml) in carry-on. Take them out of your bag so they are screened separately."
+      },
+      {
+        "question": "Can I bring pain pills for a sore mouth in my carry-on?",
+        "answer": "Yes. TSA lists medications in pill form as allowed in both carry-on and checked bags."
       }
     ]
   },
@@ -654,9 +690,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, fishing reels and spools of fishing line are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows expensive fishing reels and monofilament/braided fishing line in carry-on and checked luggage. Remember to pack sharp pliers over 7 inches and large hooks in checked bags.",
-    "packingTip": "Keep high-end spinning or fly reels in a padded reel case in your carry-on.",
+    "shortAnswer": "Yes. TSA allows fishing reels and line in carry-on and checked bags and even suggests carrying expensive reels on, but large or sharp hooks must be checked.",
+    "tsaRuleDetail": "Reels and spools of line are not on TSA's list of restricted items, and in its Small Fishing Lures entry TSA says that, like other high-value objects, expensive reels and fragile tackle that pose no security threat, such as small flies, may be worth packing in your carry-on. The concern is sharp tackle. Large fish hooks and other tackle that could be considered dangerous should be sheathed, securely wrapped and packed in checked luggage. Fishing poles are allowed in both carry-on and checked bags, but TSA tells travelers to confirm with the airline that the rod fits within its carry-on size limits. Knives are not allowed in carry-on and must go in checked bags, sheathed or securely wrapped, which matters if you pack a fillet knife with your reels. Pliers are another common surprise: TSA's Wrenches/Pliers entry says tools longer than 7 inches are prohibited in carry-on, so long fishing pliers belong in the checked bag while shorter ones may be allowed. The officer at the checkpoint makes the final call on any item.",
+    "packingTip": "Keep each reel in a padded case in your carry-on along with spare spools of line. Put large hooks, lures with big hooks, long pliers and any knife in a closed tackle box in checked luggage.",
     "amazonKeyword": "padded fishing reel travel case",
     "relatedSlugs": [
       "fishing-rod",
@@ -665,12 +701,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a fishing reel with line spooled on it in my carry-on?",
-        "answer": "Yes, TSA allows fishing reels and fishing line in carry-on bags."
+        "question": "Can I bring a fishing reel with line already spooled through TSA?",
+        "answer": "Yes. Reels and line can go in carry-on, and TSA suggests carrying expensive reels on board like other high-value items."
       },
       {
-        "question": "Can fishing reels go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Can I bring fishing hooks in my carry-on?",
+        "answer": "Small lures are allowed in carry-on, but TSA says large fish hooks and other sharp tackle should be sheathed, securely wrapped and packed in checked luggage."
+      },
+      {
+        "question": "Can I bring a fishing rod as a carry-on?",
+        "answer": "Yes. TSA allows fishing poles in carry-on and checked bags, but confirm with your airline that the rod fits its carry-on size limits."
+      },
+      {
+        "question": "Are fishing pliers allowed in carry-on?",
+        "answer": "TSA's Wrenches/Pliers entry prohibits tools longer than 7 inches in carry-on, so short pliers may pass while longer ones must be checked."
+      },
+      {
+        "question": "Can I bring a fillet knife on a fishing trip flight?",
+        "answer": "Only in checked luggage. TSA does not allow knives in carry-on, and sharp objects in checked bags should be sheathed or securely wrapped."
       }
     ]
   },
@@ -774,9 +822,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, bear spray is strictly prohibited in BOTH carry-on and checked luggage on passenger flights.",
-    "tsaRuleDetail": "Under FAA and TSA regulations, bear spray canisters exceed the 4 fl oz self-defense spray limit and contain higher concentrations of capsaicin, making them strictly prohibited in both carry-on and checked baggage.",
-    "packingTip": "Never pack bear spray for a flight—rent or buy a canister locally near the national park entrance.",
+    "shortAnswer": "No. TSA bans bear spray in both carry-on and checked bags, and the FAA lists animal repellent sprays as not allowed. Plan to buy a can after you land.",
+    "tsaRuleDetail": "Bear spray is one of the few items that is off limits in every bag. TSA's What Can I Bring list rates it No for carry-on and No for checked baggage, and the FAA PackSafe chart lists animal sprays and repellents, including bear spray, as not allowed in carry-on or checked bags. The confusion usually comes from pepper spray. TSA allows one 4 fl oz (118 ml) container of mace or pepper spray in checked baggage only, as long as it has a safety mechanism to prevent accidental discharge. Self-defense sprays with more than 2 percent tear gas (CS or CN) by mass are prohibited even in checked bags, and TSA suggests checking with your airline because some do not accept them at all. Bear spray does not get the pepper spray exception, even when a small canister looks similar in size, and no size limit makes it acceptable. Because there is no way to fly with it on a passenger flight, the practical plan is to buy a can near your destination and leave it behind or pass it on before your flight home.",
+    "packingTip": "Leave bear spray out of every bag you fly with, including the bottom of a backpack. Build time into your first day to buy a can locally, and decide before the trip ends who will take it.",
     "amazonKeyword": "bear bell hiking trail safety",
     "relatedSlugs": [
       "pepper-spray",
@@ -785,12 +833,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I pack bear spray in my checked luggage?",
-        "answer": "No. Bear spray is prohibited in both checked and carry-on baggage."
+        "question": "Can I put bear spray in my checked bag?",
+        "answer": "No. TSA lists bear spray as No for checked bags, and the FAA PackSafe chart says animal repellent sprays are not allowed in carry-on or checked bags."
       },
       {
-        "question": "Where can I get bear spray when flying to Yellowstone or Glacier?",
-        "answer": "Outdoor gear shops and airport kiosks near national parks rent bear spray for a small daily fee."
+        "question": "Is bear spray treated the same as pepper spray?",
+        "answer": "No. Pepper spray is allowed in checked bags only, one 4 fl oz (118 ml) container with a safety mechanism, while bear spray is banned in both bags."
+      },
+      {
+        "question": "Can I fly with a small bear spray canister under 4 oz?",
+        "answer": "No. TSA's bear spray ruling has no size exception; the 4 fl oz (118 ml) allowance applies only to self-defense sprays like mace and pepper spray."
+      },
+      {
+        "question": "Is dog or animal repellent spray allowed on a plane?",
+        "answer": "The FAA PackSafe chart groups animal sprays and repellents with bear spray and lists them as not allowed in carry-on or checked bags."
+      },
+      {
+        "question": "Can I pack pepper spray that contains tear gas?",
+        "answer": "Not if it has more than 2 percent tear gas (CS or CN) by mass. TSA says those self-defense sprays are prohibited in checked baggage too."
       }
     ]
   },

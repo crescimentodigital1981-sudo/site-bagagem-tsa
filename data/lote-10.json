@@ -180,9 +180,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, aluminum and plastic folding laptop stands are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows portable folding laptop stands and risers in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Choose a slim folding aluminum stand that slides flat into your laptop sleeve.",
+    "shortAnswer": "Yes. TSA has no rule against folding laptop stands, so they can go in carry-on or checked bags. In standard lanes the laptop itself comes out for X-ray.",
+    "tsaRuleDetail": "A folding laptop stand does not have its own entry on TSA's What Can I Bring list, and nothing in TSA's guidance limits aluminum or plastic risers, so you can pack one in a carry-on or checked bag. The stand rarely causes trouble at the checkpoint. The laptop is what gets attention: TSA's laptop entry asks travelers in standard lanes to remove the laptop from the bag and place it in a separate bin for X-ray screening, while TSA PreCheck travelers do not need to remove laptops. TSA's food entries also note that officers may ask travelers to separate items that clutter bags and obstruct clear X-ray images, and the same likely applies, so a stand packed tightly against cables and chargers could be pulled out for a closer look. Look-alike items have different answers. Tripods are listed as allowed in carry-on and checked bags. A stand with a built-in power bank is another story, because TSA says power banks with lithium ion batteries must be packed in carry-on bags. TSA officers make the final decision on whether an item is allowed into the secure area.",
+    "packingTip": "Slide the folded stand into your bag's laptop sleeve behind the computer, so you can lift the laptop out for screening without unpacking the stand. Coil and strap any cables.",
     "amazonKeyword": "foldable aluminum laptop stand travel",
     "relatedSlugs": [
       "laptop",
@@ -191,12 +191,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a metal laptop stand in my carry-on bag?",
-        "answer": "Yes, folding metal and plastic laptop stands are allowed in carry-on luggage."
+        "question": "Do I need to take my laptop stand out at security?",
+        "answer": "TSA's removal instruction is written for laptops, not stands, so expect to take the stand out only if an officer asks you to."
       },
       {
-        "question": "Can a laptop stand go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Can I pack an aluminum laptop stand in checked luggage?",
+        "answer": "Yes. TSA has no restriction on laptop stands, so a checked bag is fine for one."
+      },
+      {
+        "question": "Are laptops allowed in checked bags?",
+        "answer": "TSA lists laptops as Yes in both bags, and the FAA says devices with lithium batteries can be checked only if completely powered off and protected from accidental activation."
+      },
+      {
+        "question": "Do TSA PreCheck travelers need to remove laptops?",
+        "answer": "No. TSA says PreCheck travelers do not need to remove shoes, laptops, 3-1-1 liquids, belts or light jackets."
+      },
+      {
+        "question": "Can I bring a tripod-style stand for my laptop or phone?",
+        "answer": "Yes. TSA lists tripods as allowed in both carry-on and checked bags."
       }
     ]
   },
@@ -508,11 +520,11 @@
     "name": "Dumbbells, Kettlebells & Ankle Weights",
     "category": "Sports, Tools & Outdoor",
     "categorySlug": "sports-tools-outdoor",
-    "carryOnStatus": "NO",
+    "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Free weights like dumbbells and kettlebells are NOT allowed in carry-on (blunt-object risk) and must go in checked bags; resistance bands are better for carry-on.",
-    "tsaRuleDetail": "TSA prohibits heavy metal dumbbells and kettlebells in carry-on baggage because they can be used as blunt-force objects. They are permitted in checked luggage, subject to airline weight limits.",
-    "packingTip": "Pack lightweight resistance bands or water-fillable travel weights instead of solid metal dumbbells.",
+    "shortAnswer": "Limited in carry-on. Heavy objects that could be used as a weapon are up to the TSA officer, so checking weights is the safest choice. Checked bags: yes.",
+    "tsaRuleDetail": "Dumbbells, kettlebells and ankle weights do not have their own entry on TSA's What Can I Bring list. Heavy objects that can be used as a weapon are left to the discretion of the TSA officer at the checkpoint, so a weight in your carry-on may be allowed or may be stopped. The closest TSA rule covers sports equipment: TSA says gear that can be used as a bludgeon, such as bats and clubs, is prohibited in the cabin and must go in checked baggage. Weight alone is likely not the test, since TSA rates Bowling Balls as Yes for carry-on. Because the outcome at the checkpoint is uncertain, packing weights in a checked bag is the safest plan. Heavy weights can quickly push a suitcase past your airline's weight allowance, so check your airline's limits and fees first. Water-fillable travel weights are another option, but any water left inside counts as a liquid, and carry-on liquids are limited to 3.4 oz (100 ml) per container.",
+    "packingTip": "Wrap each weight in clothing and set it in the middle of a sturdy checked bag so it cannot shift and crack the shell. Weigh the packed bag at home to avoid overweight fees at the counter.",
     "amazonKeyword": "travel resistance bands workout set",
     "relatedSlugs": [
       "resistance-bands-jump-rope",
@@ -521,12 +533,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring small dumbbells or ankle weights in my carry-on?",
-        "answer": "Metal dumbbells and kettlebells are prohibited in carry-on; soft sand-filled ankle weights may also face extra screening—checked luggage is safest."
+        "question": "Can I bring a small dumbbell in my carry-on?",
+        "answer": "TSA has no entry for dumbbells, and heavy objects that could be used as a weapon are up to the TSA officer. The safest choice is to pack it in checked baggage."
       },
       {
-        "question": "Can dumbbells go in checked luggage?",
-        "answer": "Yes, free weights are allowed in checked bags, though watch out for airline 50 lb weight limits."
+        "question": "Are kettlebells allowed in checked luggage?",
+        "answer": "Yes. Checked baggage is the safest place for kettlebells and other weights, but your airline's weight allowance and overweight fees still apply."
+      },
+      {
+        "question": "Can I bring ankle weights on a plane?",
+        "answer": "TSA's list does not name ankle weights, so in carry-on the officer decides at the checkpoint. Packing them in checked luggage avoids the question."
+      },
+      {
+        "question": "Can I carry on water-fillable travel weights?",
+        "answer": "Drain them completely first, because water over 3.4 oz (100 ml) in carry-on breaks TSA's liquids limit. The officer still decides whether the empty shell can go."
+      },
+      {
+        "question": "Which sports equipment does TSA keep out of the cabin?",
+        "answer": "TSA says sports equipment that can be used as a bludgeon, such as bats and clubs, is prohibited in the cabin. By contrast, TSA rates Bowling Balls as Yes for carry-on, so weight alone is likely not the test."
       }
     ]
   },
@@ -591,9 +615,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, standard nasal sprays are well under 3.4 oz (100 ml) and allowed in carry-on (medically necessary sprays over 3.4 oz are also allowed when declared).",
-    "tsaRuleDetail": "Most OTC and prescription nasal spray bottles are 0.5 oz to 1.5 oz, easily fitting inside your carry-on quart-sized liquids bag. Larger medically necessary saline sprays over 3.4 oz are permitted in carry-on when declared to a TSA officer.",
-    "packingTip": "Keep saline nasal spray handy in your personal item to combat dry airplane cabin air.",
+    "shortAnswer": "Yes, with limits. Nasal spray of 3.4 oz (100 ml) or less goes in your liquids bag. Larger medically necessary sprays are allowed if declared at the checkpoint.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not name nasal spray, but its medication entries cover it. Liquid medications are allowed in carry-on at 3.4 oz (100 ml) or less, and TSA allows larger amounts of medically necessary liquids, gels and aerosols in reasonable quantities for your trip, as long as you declare them to officers at the checkpoint for inspection. TSA's FAQ says to remove those larger items from your carry-on so they can be screened separately from the rest of your belongings. Check the label on your bottle: if it says 3.4 oz (100 ml) or less, it can simply ride in your liquids bag with your other toiletries. TSA recommends, but does not require, that medications be labeled to make screening easier, so a pharmacy label helps but is not mandatory. Checked bags are a yes for liquid medications. For pressurized saline cans, the FAA counts them as medicinal and toiletry articles, with no single container over 500 ml (17 fl oz) and no more than 2 L (68 fl oz) in total per person.",
+    "packingTip": "Keep your daily spray in the quart bag so you can reach it during the flight. If you need a larger bottle, leave the label on and tell the officer before screening starts.",
     "amazonKeyword": "travel size saline nasal spray",
     "relatedSlugs": [
       "saline-nasal-rinse",
@@ -602,12 +626,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring nasal spray in my carry-on bag?",
-        "answer": "Yes, standard nasal sprays are under 3.4 oz and allowed in carry-on luggage."
+        "question": "Can I bring Flonase on a plane?",
+        "answer": "Yes. A bottle of 3.4 oz (100 ml) or less fits TSA's liquids rule, and larger medically necessary amounts are allowed if you declare them at the checkpoint."
       },
       {
-        "question": "Can I bring a large saline nasal spray bottle over 3.4 oz in carry-on?",
-        "answer": "Yes, if it is medically necessary and declared to the TSA officer before screening."
+        "question": "Does nasal spray need to go in my quart-size bag?",
+        "answer": "Bottles of 3.4 oz (100 ml) or less go in your liquids bag. Larger medically necessary sprays are removed from the carry-on and screened separately."
+      },
+      {
+        "question": "Does my nasal spray need a prescription label for TSA?",
+        "answer": "No. TSA recommends, but does not require, that medications be labeled to help the screening process."
+      },
+      {
+        "question": "Can I pack nasal spray in checked luggage?",
+        "answer": "Yes. TSA lists liquid medications as allowed in checked bags, and aerosol cans are limited by the FAA to 500 ml (17 fl oz) each."
+      },
+      {
+        "question": "Can saline spray and eye drops share my liquids bag?",
+        "answer": "Yes. TSA lists eye drops as allowed in carry-on at 3.4 oz (100 ml) or less, so both fit in the same quart-size bag."
       }
     ]
   },

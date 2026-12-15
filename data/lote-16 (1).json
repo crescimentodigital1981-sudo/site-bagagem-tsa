@@ -146,9 +146,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Lip exfoliating scrubs are semi-solid/paste grooming items and follow TSA carry-on liquid and gel limits.",
-    "tsaRuleDetail": "Containers over 3.4 oz (100 ml) must be packed in checked luggage. Keep under 3.4 oz if placing inside a carry-on liquids bag.",
-    "packingTip": "Follow up lip exfoliation with lip balm to combat dry cabin air. Check that the jar lid is screwed down securely before packing.",
+    "shortAnswer": "Yes, with limits. A soft lip sugar scrub in carry-on should be 3.4 oz (100 ml) or less and go in your quart-size liquids bag. Larger jars belong in checked bags.",
+    "tsaRuleDetail": "Lip sugar scrubs do not have their own entry on TSA's What Can I Bring list. The closest entries are toothpaste and hair gel, both allowed in carry-on only in containers of 3.4 oz (100 ml) or less, and listed as allowed in checked bags. A scrub made of sugar mixed into oil or butter is soft and spreadable, so it likely gets screened the same way as other gels and pastes. The TSA FAQ says each passenger may carry liquids, gels and aerosols in travel-size containers of 3.4 ounces or 100 milliliters, all inside one quart-size bag. Plain dry ingredients are a different case: TSA says solid food items that are not liquids or gels can travel in carry-on or checked bags. A firm lip product such as lipstick is listed as allowed in both bags with no size condition. Since lip scrub has no dedicated entry, TSA officers make the final decision on whether a jar is permitted at the checkpoint.",
+    "packingTip": "Choose a jar of 3.4 oz or less, tape the lid shut and put it in your quart bag with your other gels. Scrubs soften in warm cabins, so a small zip bag around the jar keeps oil off your things.",
     "amazonKeyword": "lip sugar scrub travel size",
     "relatedSlugs": [
       "lip-balm",
@@ -158,12 +158,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Lip Sugar Scrub in my carry-on bag?",
-        "answer": "Yes, with limits. Containers over 3.4 oz (100 ml) must be packed in checked luggage. Keep under 3.4 oz if placing inside a carry-on liquids bag."
+        "question": "Is a sugar lip scrub considered a liquid by TSA?",
+        "answer": "TSA has no entry for lip scrubs, but soft products like toothpaste and hair gel are limited to 3.4 oz (100 ml) per container in carry-on. Treating a spreadable scrub the same way is the safe choice."
       },
       {
-        "question": "Can I pack Lip Sugar Scrub in checked luggage?",
-        "answer": "Yes. Lip exfoliating scrubs are semi-solid/paste grooming items and follow TSA carry-on liquid and gel limits."
+        "question": "Can I bring a full-size jar of lip or body scrub in checked luggage?",
+        "answer": "Yes. The 3.4 oz limit is a carry-on rule, and TSA lists comparable items such as toothpaste and hair gel simply as allowed in checked bags."
+      },
+      {
+        "question": "Does a lip scrub have to go in my quart-size bag?",
+        "answer": "If it travels in your carry-on, yes. TSA limits each passenger to one quart-size bag of liquids, gels and aerosols in containers of 3.4 ounces or less."
+      },
+      {
+        "question": "Is a solid lip scrub stick treated differently from a jar?",
+        "answer": "A firm stick is closer to lipstick, which TSA lists as allowed in carry-on and checked bags with no size condition, so it likely does not need the quart bag."
+      },
+      {
+        "question": "Can I fly with a homemade sugar scrub?",
+        "answer": "Yes. The 3-1-1 limit of 3.4 oz (100 ml) per container applies whether the scrub is store-bought or homemade, and larger amounts can go in a checked bag."
       }
     ]
   },
@@ -174,9 +186,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Fabric hair ties, elastic bands, and bobby pins are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Standard hair elastics and bobby pins are allowed in cabin and checked bags. Keep small pins inside a closed container so they do not scatter.",
-    "packingTip": "Slip a few hair ties onto your wrist or bag strap for quick access. Store bobby pins in a small pill-style tin inside your toiletry bag.",
+    "shortAnswer": "Yes. Hair ties, elastic bands and bobby pins are allowed in carry-on and checked bags. TSA lists bobby pins as Yes for both, with no special instructions.",
+    "tsaRuleDetail": "TSA's What Can I Bring list includes bobby pins and marks them as allowed in both carry-on and checked bags, with no special instructions. Fabric hair ties, scrunchies and elastic bands do not have a separate entry, but they contain no liquid, blade or battery, so they are routine items at the checkpoint. If an officer has a question about an unlisted item, TSA officers make the final decision. Most confusion comes from the other things in a hair kit. Hair gel and hair spray are limited to 3.4 oz (100 ml) per container in carry-on, and hair spray carries special instructions in checked bags. A cordless flat iron is allowed in carry-on with special instructions but is not allowed in checked bags, while a corded straightener is allowed in both with special instructions. Hair clippers and hair dryers are listed as allowed in both bags. Each tool in a styling kit has its own entry, so check them one by one rather than assuming the whole kit is fine.",
+    "packingTip": "Keep bobby pins in a small tin or pill case so they do not scatter at the bottom of your bag. Slip a hair tie or two onto your wrist for the flight; they take no space at all.",
     "amazonKeyword": "bobby pins hair ties travel case",
     "relatedSlugs": [
       "hair-scrunchie-headband-clips",
@@ -186,12 +198,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Hair Elastics & Bobby Pins in my carry-on bag?",
-        "answer": "Yes. Standard hair elastics and bobby pins are allowed in cabin and checked bags. Keep small pins inside a closed container so they do not scatter."
+        "question": "Can I bring bobby pins through TSA security?",
+        "answer": "Yes. TSA's What Can I Bring list marks bobby pins as allowed in both carry-on and checked bags."
       },
       {
-        "question": "Can I pack Hair Elastics & Bobby Pins in checked luggage?",
-        "answer": "Yes. Fabric hair ties, elastic bands, and bobby pins are allowed in both carry-on and checked luggage."
+        "question": "Are claw clips and hair clips allowed in carry-on luggage?",
+        "answer": "TSA has no separate entry for hair clips, while the closely related bobby pins entry is Yes for both bags. For unlisted items, TSA officers make the final decision."
+      },
+      {
+        "question": "Can I bring hair spray in my carry-on with my hair ties?",
+        "answer": "Only in a container of 3.4 oz (100 ml) or less inside your quart-size bag. TSA lists hair spray as allowed in checked bags with special instructions."
+      },
+      {
+        "question": "Can I pack a cordless flat iron in checked luggage?",
+        "answer": "No. TSA lists cordless flat irons as allowed in carry-on with special instructions but not allowed in checked bags."
+      },
+      {
+        "question": "Can I bring hair clippers on a plane?",
+        "answer": "Yes. TSA lists hair clippers as allowed in both carry-on and checked bags."
       }
     ]
   },
@@ -594,9 +618,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Packable nylon or canvas tote bags are allowed in carry-on and checked luggage.",
-    "tsaRuleDetail": "Foldable totes have no TSA restrictions when packed inside your luggage. If used as an extra bag at the airport, airline carry-on/personal-item limits apply.",
-    "packingTip": "Great for carrying souvenirs or beach gear on the return trip. Folds flat into a tiny pouch when not in use.",
+    "shortAnswer": "Yes. A foldable nylon or canvas tote bag is allowed in carry-on and checked luggage. Carried as a separate bag, it may count toward your airline's carry-on limit.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for tote bags, and an empty fabric bag has no liquid, blade or battery for screening rules to restrict. TSA officers still make the final decision on any item at the checkpoint. Folded inside a suitcase or backpack, a packable tote takes almost no space and goes through the X-ray with the rest of your belongings. The question most travelers really have is about bag count, not security. If you carry the tote as its own bag through the airport, your airline may count it as a personal item or carry-on, so check with your airline about its size and number limits before you fly. What you put in the tote matters more than the tote itself. Liquids, gels and aerosols in carry-on must be in containers of 3.4 ounces (100 ml) or less, in one quart-size bag per passenger, and food must be X-rayed. A look-alike case is the vacuum-sealed clothes bag, which TSA says is allowed but not encouraged, because the officer may need to open it if it alarms.",
+    "packingTip": "Fold the tote into its own pouch and clip it to a backpack strap. Pull it out after security for snacks or souvenirs, and fold it away again if your airline counts bags at the gate.",
     "amazonKeyword": "foldable packable tote bag travel",
     "relatedSlugs": [
       "backpack",
@@ -606,12 +630,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Foldable Packable Tote Bag in my carry-on bag?",
-        "answer": "Yes. Foldable totes have no TSA restrictions when packed inside your luggage. If used as an extra bag at the airport, airline carry-on/personal-item limits apply."
+        "question": "Does a foldable tote count as a carry-on?",
+        "answer": "Folded inside another bag, it is just part of that bag. Carried separately, your airline decides whether it counts as your personal item, since TSA's list has no bag-count rule."
       },
       {
-        "question": "Can I pack Foldable Packable Tote Bag in checked luggage?",
-        "answer": "Yes. Packable nylon or canvas tote bags are allowed in carry-on and checked luggage."
+        "question": "Can I pack liquids in my tote bag through security?",
+        "answer": "Yes, within the 3-1-1 rule: each container must be 3.4 ounces (100 ml) or less, and each passenger gets one quart-size bag."
+      },
+      {
+        "question": "Are vacuum-sealed packing bags allowed through TSA?",
+        "answer": "TSA says vacuum-sealed clothes bags are allowed but not encouraged, and the officer may need to open one if it alarms."
+      },
+      {
+        "question": "Can I bring snacks in a tote bag in carry-on?",
+        "answer": "Yes. TSA says food can go in carry-on bags and must be X-rayed, while liquid or gel foods must follow the 3-1-1 rule."
+      },
+      {
+        "question": "Can I pack an empty tote bag in checked luggage?",
+        "answer": "Yes. Nothing on TSA's What Can I Bring list restricts an empty fabric bag in checked luggage."
       }
     ]
   },

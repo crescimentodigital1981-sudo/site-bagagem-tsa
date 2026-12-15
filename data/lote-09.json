@@ -217,11 +217,11 @@
     "name": "Portable USB Blender (BlendJet)",
     "category": "Electronics",
     "categorySlug": "electronics",
-    "carryOnStatus": "NO",
+    "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Portable blenders with blades are NOT allowed in carry-on bags; pack the blade assembly in checked luggage (keep spare lithium batteries in carry-on).",
-    "tsaRuleDetail": "TSA prohibits blender blades in carry-on baggage. While a cordless blender with a built-in blade must go in checked luggage (powered off and protected from accidental activation), some travelers detach the blade base to check it and carry the battery base if detachable.",
-    "packingTip": "Check your portable blender powered off with the safety lock engaged, or leave it at home for carry-on-only trips.",
+    "shortAnswer": "Yes, with limits. TSA allows a blender in carry-on only if the blade has been removed. With the blade attached, check it, powered off and protected.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rules Blender as allowed in carry-on bags only if the blade has been removed, while checked bags carry no such condition. The blade is the issue, not the motor. If your model's blade cannot be separated from the base, the whole unit belongs in checked luggage, and TSA asks that sharp items in checked bags be sheathed or securely wrapped. The rechargeable battery adds a second set of rules. The FAA says lithium battery devices placed in checked baggage must be completely powered off and protected to prevent unintentional activation or damage, and it advises keeping lithium devices such as laptops in carry-on where possible. A model with a removable blade solves both problems: the blade travels in the checked bag and the battery base rides in the cabin. Spare lithium batteries or power banks for charging the blender must always stay in carry-on. Any smoothie or liquid left in the cup still follows the 3.4 oz (100 ml) carry-on limit, so rinse and dry it before screening.",
+    "packingTip": "Rinse and dry the cup, engage the safety lock and make sure the blender is fully off before packing. If the blade detaches, wrap it and put it in your checked bag, and keep the motor base in your carry-on.",
     "amazonKeyword": "portable blender travel protective sleeve",
     "relatedSlugs": [
       "protein-shaker-bottle",
@@ -230,12 +230,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a BlendJet or portable blender in my carry-on?",
-        "answer": "No. TSA prohibits blender blades in carry-on bags, so portable blenders must go in checked luggage."
+        "question": "Can I bring a BlendJet in my carry-on?",
+        "answer": "Only if the blade has been removed. TSA allows blenders in carry-on bags on that condition, so a model with a fixed blade must go in checked luggage."
       },
       {
         "question": "Can a rechargeable portable blender go in checked luggage?",
-        "answer": "Yes, provided it is completely turned off, locked against accidental activation, and has no loose spare lithium batteries."
+        "answer": "Yes. TSA allows blenders in checked bags, and the FAA requires lithium battery devices there to be completely powered off and protected from accidental activation."
+      },
+      {
+        "question": "Can I bring protein powder for my portable blender?",
+        "answer": "Yes. TSA allows protein powders in both bags, but more than 12 oz (350 ml) of powder in carry-on must go in a separate bin for X-ray screening."
+      },
+      {
+        "question": "Can I bring a smoothie I already blended through security?",
+        "answer": "Only 3.4 oz (100 ml) or less. A blended drink is a liquid, and TSA's 3-1-1 rule limits carry-on liquids to that size."
+      },
+      {
+        "question": "Can I bring a spare battery for a portable blender?",
+        "answer": "Only in carry-on. The FAA says spare lithium batteries, including power banks and portable chargers, must be carried on and cannot be checked."
       }
     ]
   },
@@ -378,9 +390,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Non-electric folding kick scooters are allowed in checked bags; carry-on depends on whether it fits airline cabin dimensions (electric scooters are prohibited).",
-    "tsaRuleDetail": "TSA allows non-electric folding kick scooters in checked luggage and in carry-on if they fit within airline overhead bin limits and pass screening. Electric scooters with large lithium batteries are prohibited on passenger aircraft.",
-    "packingTip": "Fold the scooter flat and pack it inside a checked duffel bag or suitcase to avoid gate-check surprises.",
+    "shortAnswer": "Yes, with limits. TSA has no scooter entry, but similar skateboards are allowed in carry-on if they meet your airline's size limits. Checked bags: yes.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not include kick scooters, so the closest rulings come from other ride-on gear. Skateboards are allowed in carry-on bags, and TSA tells travelers to check with the airline for any size or weight restrictions. Longboards are listed as allowed in both carry-on and checked bags. A folded kids scooter is likely treated the same way at the checkpoint, but whether it can ride in the cabin depends on your airline's carry-on dimensions, a rule the airline sets rather than TSA. TSA officers make the final decision on what goes into the secure area. Battery-powered models are a different category. TSA rules Hoverboards and Segways as check with airline for both carry-on and checked bags, and the FAA says rechargeable batteries over 160 Wh are forbidden on passenger aircraft, while those from 101 to 160 Wh need the airline's approval. Do not assume an electric scooter follows the rules for a manual kick scooter; confirm with your airline before you book.",
+    "packingTip": "Fold the scooter and slide it into a padded bag, or wrap the deck and wheels so they do not snag other luggage. Measure it folded and compare it with your airline's carry-on size before you leave.",
     "amazonKeyword": "folding kick scooter carry bag",
     "relatedSlugs": [
       "skateboard",
@@ -389,12 +401,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a folding kids scooter in my carry-on?",
-        "answer": "Only if it is non-electric, folds small enough for your airline's carry-on size limits, and clears checkpoint screening."
+        "question": "Can my child bring a kick scooter as a carry-on?",
+        "answer": "Possibly. TSA has no scooter entry, but skateboards are allowed in carry-on if they meet the airline's size and weight limits, so check your airline's carry-on dimensions."
       },
       {
-        "question": "Are electric scooters allowed on airplanes?",
-        "answer": "No. Most electric scooters have lithium batteries over FAA limits and are prohibited in both carry-on and checked bags."
+        "question": "Can I check a kids scooter as luggage?",
+        "answer": "Checked bags are the simplest option, since TSA allows similar gear such as skateboards and longboards there. Your airline's size, weight and fee rules still apply."
+      },
+      {
+        "question": "Are electric scooters allowed on planes?",
+        "answer": "TSA lists ride-on devices such as hoverboards and Segways as check with airline. Under FAA rules, lithium batteries over 160 Wh are forbidden and 101 to 160 Wh need airline approval."
+      },
+      {
+        "question": "Can I bring a kids balance bike or bicycle instead?",
+        "answer": "TSA lists Bicycles as check with airline for both carry-on and checked bags, so the airline sets the packing rules and any fees."
+      },
+      {
+        "question": "Who decides if a scooter can go through the checkpoint?",
+        "answer": "TSA officers make the final decision on whether an item is permitted into the secure area. Whether it then fits in the cabin depends on the airline's carry-on rules."
       }
     ]
   },
@@ -642,9 +666,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, silicone or metal wine stoppers and manual vacuum pumps are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows wine bottle stoppers and manual vacuum pumps in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Remember that opened bottles of wine over 3.4 oz cannot go in carry-on—only in checked luggage.",
+    "shortAnswer": "Yes. Wine stoppers and hand vacuum pumps can go in either bag, but a corkscrew with a blade must be checked and carry-on wine is limited to 3.4 oz (100 ml).",
+    "tsaRuleDetail": "Wine stoppers and manual vacuum sealers do not have their own entry on TSA's What Can I Bring list. They have no blade, liquid or battery, so the rules that matter are for the items usually packed with them. Corkscrews with no blade are allowed in carry-on and checked bags, but corkscrews with a blade must go in checked luggage, sheathed or securely wrapped. The wine itself is the bigger limit. TSA lists a wine bottle as allowed in carry-on only at 3.4 oz (100 ml) or less, so an opened bottle with a stopper cannot come through the checkpoint. In checked bags, TSA says alcohol at 24 percent or less has no quantity limit, while alcohol above 24 percent and up to 70 percent is limited to 5 liters per passenger in unopened retail packaging. TSA also suggests checking with your airline before flying with alcohol. Electric wine pumps or openers with lithium batteries follow FAA device rules: in checked bags they must be completely powered off and protected from accidental activation.",
+    "packingTip": "If your corkscrew has a blade, pack it and the stopper together in checked luggage. For an opened bottle, push the stopper in firmly, seal the bottle in a plastic bag and cushion it with clothing.",
     "amazonKeyword": "silicone wine bottle stopper travel",
     "relatedSlugs": [
       "wine",
@@ -653,12 +677,24 @@
     ],
     "faqs": [
       {
-        "question": "Are wine stoppers allowed in carry-on luggage?",
-        "answer": "Yes, wine stoppers and vacuum pumps are allowed in carry-on and checked bags."
+        "question": "Can I bring a wine stopper in my carry-on?",
+        "answer": "Yes. A stopper has no blade or liquid, and TSA lists similar bladeless items such as Corkscrews (with no blade) as allowed in carry-on and checked bags."
       },
       {
-        "question": "Can I bring an opened bottle of wine with a stopper in checked luggage?",
-        "answer": "TSA allows wine in checked bags, though opened bottles are prone to leaking—seal tightly in a leakproof sleeve."
+        "question": "Can I carry on an opened bottle of wine if it has a stopper?",
+        "answer": "Not unless it holds 3.4 oz (100 ml) or less. TSA limits wine in carry-on to that size, so a larger bottle has to go in checked luggage."
+      },
+      {
+        "question": "Can I pack an opened wine bottle in checked luggage?",
+        "answer": "TSA allows wine in checked bags, and alcohol at 24 percent or less has no quantity limit there. TSA also advises checking with your airline before flying with alcohol."
+      },
+      {
+        "question": "Is a corkscrew allowed in carry-on?",
+        "answer": "Only if it has no blade. TSA rules Corkscrews (with blade) as not allowed in carry-on and allowed in checked bags when sheathed or securely wrapped."
+      },
+      {
+        "question": "Can I bring an electric wine vacuum pump or opener?",
+        "answer": "TSA has no entry for one. If it runs on a lithium battery and goes in checked luggage, the FAA says it must be completely powered off and protected from accidental activation."
       }
     ]
   },

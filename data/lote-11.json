@@ -162,9 +162,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Soy sauce and teriyaki sauce in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles must go in checked bags.",
-    "tsaRuleDetail": "TSA treats soy sauce, tamari, and marinades as liquids under the 3-1-1 rule. Only containers of 3.4 oz (100 ml) or less are allowed in carry-on luggage, while full-size bottles are permitted in checked bags.",
-    "packingTip": "Seal glass soy sauce bottles inside a padded bottle protector and zip bag in checked luggage.",
+    "shortAnswer": "Yes, with limits. Soy and teriyaki sauce are allowed in carry-on only in containers of 3.4 oz (100 ml) or less in your quart bag. Bigger bottles go in checked bags.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has an entry for salsa and sauces: allowed in carry-on only at 3.4 oz (100 ml) or less per container, and allowed in checked bags. Soy sauce, teriyaki sauce, tamari and marinades are liquid foods, and the TSA FAQ says foods that are liquids, gels or aerosols must comply with the 3-1-1 liquids rule. In practice that means travel-size containers, all packed in one quart-size bag per passenger. Small takeout packets are liquids too, so they belong in that same bag. Gravy and honey get the same treatment on TSA's list. Dry seasonings are different: TSA says solid food items that are not liquids or gels can go in either carry-on or checked bags, and dry spices are listed as allowed in both, so a dry teriyaki rub is not held to the liquid limit. At the checkpoint, TSA officers may instruct travelers to separate foods and powders from carry-on bags so the X-ray image stays clear. A full-size bottle of soy sauce is fine in a checked suitcase.",
+    "packingTip": "In checked bags, tape the cap shut and seal each bottle in two zip bags, since soy sauce stains fabric. For the flight itself, a few small packets in your quart bag cover a meal.",
     "amazonKeyword": "leakproof travel bottle protector sleeve",
     "relatedSlugs": [
       "hot-sauce",
@@ -173,12 +173,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a bottle of soy sauce in my carry-on?",
-        "answer": "Only if the bottle is 3.4 oz (100 ml) or less and fits in your quart-sized liquids bag."
+        "question": "Can I bring soy sauce packets on a plane?",
+        "answer": "Yes. Small packets fit the 3-1-1 rule as long as they go in your one quart-size liquids bag, since TSA lists sauces as allowed in carry-on at 3.4 oz (100 ml) or less."
       },
       {
-        "question": "Can soy sauce go in checked luggage?",
-        "answer": "Yes, full-size bottles of soy sauce are allowed in checked bags."
+        "question": "Can I put a full bottle of soy sauce in my checked bag?",
+        "answer": "Yes. TSA lists salsa and sauces as allowed in checked bags; the 3.4 oz limit applies only to carry-on."
+      },
+      {
+        "question": "Does teriyaki marinade count as a liquid at TSA?",
+        "answer": "Yes. The TSA FAQ says foods that are liquids, gels or aerosols must comply with the 3-1-1 liquids rule."
+      },
+      {
+        "question": "Is dry teriyaki seasoning allowed in carry-on?",
+        "answer": "Yes. TSA says solid food items that are not liquids or gels can go in carry-on or checked bags, and dry spices are listed as allowed in both."
+      },
+      {
+        "question": "Will TSA ask me to take food out of my bag?",
+        "answer": "It can happen. TSA officers may instruct travelers to separate foods and powders from carry-on bags so the X-ray image stays clear."
       }
     ]
   },
@@ -831,9 +843,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, kids tablets are allowed in carry-on bags (always keep tablets in carry-on rather than checked bags for screen and battery safety).",
-    "tsaRuleDetail": "TSA allows kids tablets in carry-on luggage. In standard lanes, tablets larger than a cell phone may need to be placed in a separate bin for X-ray screening.",
-    "packingTip": "Download movies and offline games onto the tablet before leaving home so you don't rely on airplane Wi-Fi.",
+    "shortAnswer": "Yes. Kids tablets are allowed in carry-on. TSA allows them in checked bags too, but the FAA says devices can only be checked powered off and protected from activation.",
+    "tsaRuleDetail": "TSA's What Can I Bring list marks tablets as allowed in both carry-on and checked bags, and a kids tablet in a thick foam case is still a tablet as far as screening goes. The battery rule comes from the FAA. Its PackSafe guidance lists lithium-ion devices such as phones, laptops and tablets as allowed in carry-on, and says they can only be checked when powered off and protected from short circuit and unintentional activation. The FAA recommends carrying lithium-ion batteries in the cabin because a battery can overheat and go into thermal runaway, and flight crews are trained to respond to a fire there. If a tablet gets hot, swells or smokes during the flight, alert a flight attendant. The FAA applies the same watt-hour limits to devices as to spare batteries: 100 Wh per battery, with 101 to 160 Wh needing airline approval. Spare power banks for the tablet are carry-on only. TSA asks travelers to remove laptops for a separate bin in standard lanes; the list gives tablets no such instruction, and officers make the final decision.",
+    "packingTip": "Download shows and games before the trip, then pack the tablet, charger and power bank in your child's backpack. Bring kid-size headphones so the sound does not bother nearby passengers.",
     "amazonKeyword": "kids tablet protective travel case handle",
     "relatedSlugs": [
       "tablet-ipad",
@@ -842,12 +854,24 @@
     ],
     "faqs": [
       {
-        "question": "Do kids tablets have to come out of the backpack at TSA?",
-        "answer": "In standard screening lanes, yes—tablets generally go in a separate bin unless your lane uses newer CT scanners."
+        "question": "Does a kids tablet have to come out of the bag at TSA?",
+        "answer": "TSA's list asks travelers to remove laptops for a separate bin but gives tablets no such instruction. Follow what the officer at your lane asks, since officers make the final decision."
       },
       {
-        "question": "Can I put a kids tablet in checked luggage?",
-        "answer": "It is allowed, but carry-on is strongly recommended to protect the screen and lithium battery."
+        "question": "Can I put a kids tablet in a checked suitcase?",
+        "answer": "TSA allows it, but the FAA says devices with lithium-ion batteries can only be checked when powered off and protected from short circuit and unintentional activation."
+      },
+      {
+        "question": "Can I bring a power bank to charge my kid's tablet?",
+        "answer": "Yes, in carry-on only. The FAA says spare batteries and power banks must travel in carry-on bags, and lithium-ion batteries are limited to 100 Wh each, or 101 to 160 Wh with airline approval."
+      },
+      {
+        "question": "Why does the FAA want tablets in carry-on bags?",
+        "answer": "Lithium-ion batteries can overheat and enter thermal runaway, and in the cabin the crew is trained to respond if a device smokes or catches fire."
+      },
+      {
+        "question": "What if the tablet was recalled or the battery is swollen?",
+        "answer": "The FAA says damaged or recalled batteries and devices that could spark or overheat may not be carried on an aircraft unless the battery has been removed or made safe."
       }
     ]
   },

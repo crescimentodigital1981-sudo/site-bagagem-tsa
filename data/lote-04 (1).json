@@ -216,9 +216,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, empty travel coffee mugs and tumblers are allowed through carry-on and checked bags (any liquid inside must follow liquid rules).",
-    "tsaRuleDetail": "TSA allows empty insulated travel mugs and tumblers in carry-on and checked luggage. If there is liquid inside when going through carry-on screening, it must comply with the 3.4 oz (100 ml) limit (or medical/infant exemptions).",
-    "packingTip": "Empty the mug before screening and fill it with coffee or tea once you are past security.",
+    "shortAnswer": "Yes. TSA allows an empty travel mug or coffee thermos in carry-on and checked bags. Any coffee inside must be 3.4 oz (100 ml) or less to pass the checkpoint.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rules Coffee Thermos (empty) as allowed in both carry-on and checked bags, and it says you may take empty drink containers through the checkpoint and fill them afterward. Empty Water Bottle and Empty beverage container get the same ruling. The catch is what is inside. Liquid coffee is limited to 3.4 oz (100 ml) in carry-on, the same 3-1-1 limit that applies to bottled water and other drinks, so a mug still holding coffee from home can be stopped at screening. Dry coffee is a different matter: coffee beans and ground coffee are allowed in both bags, although officers may ask you to separate foods and powders from your carry-on so the X-ray image stays clear. TSA lists liquid coffee as allowed in checked bags with no size condition, but a lid that leaks in the hold can soak everything around it. Baby formula and medically necessary liquids can exceed 3.4 oz in carry-on under separate TSA rules, and they are screened separately.",
+    "packingTip": "Rinse and dry the mug before you leave so there is nothing to pour out at the checkpoint. Once you are past security, fill it at a coffee shop or water station near your gate.",
     "amazonKeyword": "insulated travel coffee mug leakproof",
     "relatedSlugs": [
       "backpack",
@@ -227,12 +227,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a travel mug through TSA carry-on?",
-        "answer": "Yes, as long as it is empty (or contains only liquids within TSA's 3.4 oz carry-on limit)."
+        "question": "Can I bring an empty insulated tumbler through TSA?",
+        "answer": "Yes. TSA lists empty drink containers, including Coffee Thermos (empty), as allowed in carry-on and checked bags, and you may fill them after screening."
       },
       {
-        "question": "Can I pack a travel mug in checked luggage?",
-        "answer": "Yes, travel mugs and tumblers are allowed in checked bags."
+        "question": "Can I bring coffee in my travel mug through security?",
+        "answer": "Only 3.4 oz (100 ml) or less. TSA lists liquid coffee with that carry-on limit, so finish or pour out a full mug before the checkpoint."
+      },
+      {
+        "question": "Can I bring ground coffee or coffee beans in my carry-on?",
+        "answer": "Yes. TSA allows coffee beans and ground coffee in both bags, though officers may ask you to take foods and powders out of your bag for X-ray screening."
+      },
+      {
+        "question": "Can I pack a thermos full of coffee in checked luggage?",
+        "answer": "TSA lists liquid coffee as allowed in checked bags with no size condition. Seal the lid and put the thermos in a plastic bag in case it leaks."
+      },
+      {
+        "question": "Can I bring a reusable water bottle through TSA too?",
+        "answer": "Yes, if it is empty. TSA lists Empty Water Bottle as allowed in carry-on and checked bags, while bottled water in carry-on is limited to 3.4 oz (100 ml)."
       }
     ]
   },
@@ -375,9 +387,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Hammers are NOT allowed in carry-on; wrenches and pliers 7 inches or shorter may be allowed in carry-on, while longer tools must be checked.",
-    "tsaRuleDetail": "TSA prohibits hammers in carry-on baggage. Wrenches, pliers, and similar hand tools measuring 7 inches (17.8 cm) or less may be allowed in carry-on at an officer's discretion, while tools longer than 7 inches must be packed in checked luggage.",
-    "packingTip": "Pack hammers and any hand tools over 7 inches inside your checked bag.",
+    "shortAnswer": "Limited. Hammers are not allowed in carry-on. Wrenches and pliers 7 inches or shorter may go in carry-on; longer tools must be checked. All are fine in checked bags.",
+    "tsaRuleDetail": "TSA's What Can I Bring list treats these tools separately. Hammers are not allowed in carry-on and must go in checked bags. Wrenches and pliers are allowed in carry-on with special instructions: TSA says tools longer than 7 inches, measured from end to end when assembled, are prohibited in carry-on baggage and must be packed in checked bags. Screwdrivers follow the same 7-inch line: TSA says tools 7 inches or shorter are allowed in carry-on, and longer ones must be checked. Some tools are checked only regardless of size. Saws, including cordless portable power saws, are not allowed in carry-on, and TSA says power tools, including drills and drill bits, must be packed in checked bags. Multi-tools with knives of any length are prohibited in carry-on as well, which catches many travelers who think of them as pliers. Because the length is measured with the tool assembled, include any handle extension or attachment when you measure. If a tool runs on a lithium battery, FAA battery rules apply too. TSA officers make the final decision, so checking tools avoids a surprise at the checkpoint.",
+    "packingTip": "Measure each wrench and pair of pliers before packing; anything over 7 inches goes in your checked bag. Wrap tool heads in a towel or tool roll so they do not tear the suitcase lining.",
     "amazonKeyword": "tool roll bag organizer heavy duty",
     "relatedSlugs": [
       "pocket-knife",
@@ -386,12 +398,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a hammer in my carry-on bag?",
-        "answer": "No. Hammers are prohibited in carry-on luggage and must go in checked bags."
+        "question": "Can I bring a small hammer in my carry-on?",
+        "answer": "No. TSA lists hammers as not allowed in carry-on and allowed in checked bags, with no size exception on the list."
       },
       {
-        "question": "Can I carry on a small wrench or pliers?",
-        "answer": "Tools 7 inches or shorter may be permitted in carry-on, subject to TSA screening; tools over 7 inches must be checked."
+        "question": "How long can pliers be in a carry-on bag?",
+        "answer": "Seven inches or shorter, measured from end to end when assembled. TSA says longer tools must be packed in checked bags."
+      },
+      {
+        "question": "Can I bring a screwdriver on a plane?",
+        "answer": "Yes. TSA says tools 7 inches or shorter, measured end to end when assembled, are allowed in carry-on. Longer screwdrivers must be checked."
+      },
+      {
+        "question": "Are multi-tools with pliers allowed in carry-on?",
+        "answer": "Only without a knife. TSA says multi-tools with knives of any length are prohibited and should be packed in checked bags."
+      },
+      {
+        "question": "Can I take a cordless drill in my carry-on?",
+        "answer": "No. TSA says power tools, including drills and drill bits, must be packed in checked bags, and FAA lithium battery rules also apply."
       }
     ]
   },

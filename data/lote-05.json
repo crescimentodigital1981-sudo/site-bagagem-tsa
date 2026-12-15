@@ -32,10 +32,10 @@
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Insect repellent in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger containers can go in checked bags.",
-    "tsaRuleDetail": "TSA allows liquid, lotion, and non-prohibited aerosol insect repellents in carry-on baggage up to 3.4 oz (100 ml) inside your quart-sized liquids bag. Larger bottles/cans are permitted in checked luggage, subject to hazardous material restrictions on pressurized/flammable aerosols.",
-    "packingTip": "Consider insect repellent wipes or lotion tubes under 3.4 oz if traveling with carry-on only.",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, with limits. Skin-applied bug spray or lotion must be 3.4 oz (100 ml) or less in carry-on. Larger sizes can go in checked bags within FAA toiletry limits.",
+    "tsaRuleDetail": "TSA lists bug repellent as allowed in carry-on bags in containers of 3.4 oz (100 ml) or less, packed in your one quart-size liquids bag. Checked bags are a yes with special instructions. TSA notes that only repellents meant to be applied to the skin are accepted under this entry, and that repellents or insecticides designed to be sprayed into the air or at the insect are not permitted in either carry-on or checked baggage. The FAA treats insect repellent as a medicinal and toiletry article, so it counts toward the same quantity limits as your other toiletries: no container larger than 500 ml (17 fl oz), and no more than 2 L (68 fl oz) or 2 kg (70 oz) in total per person. Aerosol cans also need a cap or other protection on the nozzle so they cannot go off by accident. A can of bug killer for a room or yard is the common mix-up. TSA's separate Aerosol Insecticide entry bans it from carry-on and allows checked only if not labeled HAZMAT.",
+    "packingTip": "Choose a pump bottle, lotion or wipes in 3.4 oz (100 ml) sizes and keep them in your liquids bag. For a bigger can in a checked bag, snap the cap on and seal it in a zip bag in case of leaks.",
     "amazonKeyword": "insect repellent wipes travel pack",
     "relatedSlugs": [
       "hand-sanitizer",
@@ -44,12 +44,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I take bug spray in my carry-on bag?",
-        "answer": "Yes, if the container is 3.4 oz (100 ml) or less and fits in your quart-sized liquids bag."
+        "question": "Can I bring bug spray in my carry-on bag?",
+        "answer": "Yes, if it is a repellent you apply to your skin and the container holds 3.4 oz (100 ml) or less. It must fit in your quart-size liquids bag."
       },
       {
-        "question": "Can I pack a full-size bug spray bottle in checked bags?",
-        "answer": "Yes, standard insect repellent bottles are allowed in checked luggage."
+        "question": "Can I pack a large can of bug spray in my checked luggage?",
+        "answer": "Yes, within FAA limits. Each container can hold no more than 500 ml (17 fl oz), all toiletries together are capped at 2 L (68 fl oz) per person, and the nozzle must be capped."
+      },
+      {
+        "question": "Can I fly with a can of insecticide or bug killer?",
+        "answer": "Not in carry-on. TSA's Aerosol Insecticide entry allows it only in checked bags if not labeled HAZMAT, but its Bug Repellent entry bars sprays aimed at insects from both bags, so leave it home."
+      },
+      {
+        "question": "Do insect repellent wipes count as a liquid at security?",
+        "answer": "TSA lists wet wipes as allowed in both carry-on and checked bags, so repellent wipes are likely the easiest way to skip the liquids limit."
+      },
+      {
+        "question": "Does bug spray take up space in my 3-1-1 bag?",
+        "answer": "Yes. Each passenger is limited to one quart-size bag of liquids, gels and aerosols, so repellent shares that bag with your other toiletries."
       }
     ]
   },

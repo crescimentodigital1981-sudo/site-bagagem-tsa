@@ -109,11 +109,11 @@
     "name": "Crowbars & Pry Bars",
     "category": "Sports, Tools & Outdoor",
     "categorySlug": "sports-tools-outdoor",
-    "carryOnStatus": "LIMITED",
+    "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "Crowbars and pry bars over 7 inches are NOT allowed in carry-on; small ones 7 inches or under may face extra screening or be checked.",
-    "tsaRuleDetail": "TSA restricts tools over 7 inches in carry-on baggage, and heavy or pry-style bars can also be restricted if an officer deems them a potential blunt hazard. Checked baggage allows crowbars and pry bars.",
-    "packingTip": "Pack pry bars and crowbars inside your checked toolbox or luggage.",
+    "shortAnswer": "No, not in carry-on. TSA lists crowbars as prohibited in carry-on bags and allowed in checked bags, with no size exception. Pack pry bars in checked luggage.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates crowbars No for carry-on and Yes for checked bags, and the entry gives no size exception. That means even a short flat bar meant for trim work should travel in your checked luggage. TSA gives no reason in the entry, but heavy metal bars could likely be swung as a weapon, and TSA lists hammers the same way, No in carry-on and Yes in checked bags. Travelers often mix this up with TSA's general tools guidance. TSA's Wrenches/Pliers entry says tools longer than 7 inches, measured end to end when assembled, are prohibited in carry-on bags, which leads some people to assume a pry bar under 7 inches is fine. Crowbars have their own entry, though, and that entry is a plain No for carry-on. Screwdrivers shorter than 7 inches are a different item and are listed as allowed in carry-on. Multi-tools are allowed with special instructions, but any multi-tool with a knife of any length is prohibited in the cabin. In checked bags, TSA asks that sharp objects be sheathed or securely wrapped to protect baggage handlers and inspectors.",
+    "packingTip": "Wrap the claw and chisel ends in cardboard or a towel and tape it in place, then lay the bar flat along the bottom of your checked bag or inside a toolbox so it cannot shift.",
     "amazonKeyword": "pry bar tool pouch roll",
     "relatedSlugs": [
       "hammer-wrench",
@@ -122,12 +122,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a crowbar in my carry-on bag?",
-        "answer": "Crowbars over 7 inches are not allowed in carry-on, and smaller ones may also face restrictions at screening."
+        "question": "Can I bring a small pry bar in my carry-on?",
+        "answer": "No. TSA's crowbar entry is No for carry-on with no length exception, so small pry bars belong in checked bags."
       },
       {
-        "question": "Can pry bars go in checked luggage?",
-        "answer": "Yes, crowbars and pry bars are allowed in checked bags."
+        "question": "Are crowbars allowed in checked luggage?",
+        "answer": "Yes. TSA lists crowbars as allowed in checked bags, and sharp edges should be sheathed or securely wrapped."
+      },
+      {
+        "question": "Does the 7-inch tool rule apply to pry bars?",
+        "answer": "TSA's 7-inch limit appears in entries such as Wrenches/Pliers, but crowbars have their own entry, which is No for carry-on regardless of length."
+      },
+      {
+        "question": "Can I carry on a hammer?",
+        "answer": "No. TSA lists hammers as No in carry-on and Yes in checked bags."
+      },
+      {
+        "question": "Can I fly with a multi-tool that has a pry tip?",
+        "answer": "TSA allows multi-tools in carry-on with special instructions, but one with a knife of any length is prohibited. TSA officers make the final call at the checkpoint."
       }
     ]
   },

@@ -6,9 +6,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, laptop chargers, MacBook power bricks, and GaN USB-C adapters are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows all standard laptop power bricks, charging cables, and multi-port GaN wall chargers in carry-on and checked luggage with no restrictions.",
-    "packingTip": "A compact 65W or 100W GaN charger can power both your laptop and phone from one plug.",
+    "shortAnswer": "Yes. TSA allows laptop chargers, USB-C power bricks and cables in carry-on and checked bags. Only chargers with a built-in battery must stay in carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rules Phone Chargers as allowed in carry-on and checked bags, and Laptops are allowed in both bags as well. TSA has no separate entry for laptop power bricks, but a USB-C wall charger with no battery inside fits the same charger ruling. The confusion comes from portable chargers. TSA says portable chargers or power banks containing a lithium ion battery must be packed in carry-on bags, and it lists Power Banks as not allowed in checked bags. The FAA rule behind this is that spare lithium batteries, including power banks, must be carried on and cannot be checked. At the checkpoint, TSA asks travelers in standard lanes to remove laptops and place them in a separate bin for X-ray screening, while TSA PreCheck travelers do not have to remove laptops. The laptop note says nothing about pulling out chargers, though TSA officers make the final decision on any item. Extension cords are also allowed in both bags, and TSA asks that cords be wrapped neatly.",
+    "packingTip": "Wrap each cable around its brick or use a small zip pouch so cords do not tangle with other items. If you also carry a power bank, keep it in your carry-on even when the brick goes in a checked bag.",
     "amazonKeyword": "100w gan usb c travel charger compact",
     "relatedSlugs": [
       "laptop",
@@ -18,11 +18,23 @@
     "faqs": [
       {
         "question": "Do I need to take my laptop charger out at TSA security?",
-        "answer": "No. Only the laptop itself may need to come out in standard lanes; chargers and cables stay in your bag."
+        "answer": "TSA's laptop note asks standard-lane travelers to put the laptop in a separate bin and gives no such instruction for chargers, though an officer may ask to see any item."
       },
       {
-        "question": "Can laptop chargers go in checked luggage?",
-        "answer": "Yes, chargers and cables are allowed in checked bags."
+        "question": "Can I pack a MacBook charger in checked luggage?",
+        "answer": "Yes. TSA lists Phone Chargers as allowed in checked bags, and a wall charger with no battery does not fall under the power bank restriction."
+      },
+      {
+        "question": "Is a GaN charger treated differently from a regular charger?",
+        "answer": "TSA has no separate GaN entry. A GaN wall charger is a plug-in charger, and TSA lists Phone Chargers as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I check a power bank along with my laptop charger?",
+        "answer": "No. TSA lists Power Banks as carry-on only, and the FAA says spare lithium batteries must be carried on and cannot be checked."
+      },
+      {
+        "question": "Does TSA PreCheck let me leave my laptop in my bag?",
+        "answer": "Yes. TSA says PreCheck travelers do not have to remove laptops, shoes, liquids, belts or light jackets at screening."
       }
     ]
   },
@@ -33,9 +45,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, portable SSDs and NVMe drive enclosures are allowed in carry-on and checked bags (always keep important data drives in carry-on).",
-    "tsaRuleDetail": "TSA allows solid-state drives, flash storage, and drive enclosures in carry-on and checked luggage. Airport X-ray machines will not erase data on SSDs or flash drives.",
-    "packingTip": "Keep backup SSDs in a shockproof tech pouch inside your carry-on.",
+    "shortAnswer": "Yes. TSA allows external hard drives, NVMe SSD enclosures and backup drives in carry-on and checked bags. Keep drives with important data in your carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has an entry for disassembled computers, computer parts and external hard drives, and it is Yes for both carry-on and checked bags. That covers portable SSDs, NVMe enclosures, bare drives and USB backup drives. In standard screening lanes TSA asks travelers to take laptops out of their bags and place them in a separate bin, but the entry for external drives gives no such instruction, so a small drive can likely stay in your bag unless an officer asks to see it. TSA PreCheck travelers do not need to remove laptops either. The bigger distinction is with batteries. A drive enclosure without a battery is ordinary computer hardware, but TSA says portable chargers or power banks with a lithium ion battery must be packed in carry-on bags, and lists power banks as No for checked luggage. A rugged backup drive with its own battery would follow the FAA rule for devices with lithium batteries, which can be checked only if completely powered off and protected from accidental activation. For drives holding work or personal data, carry-on keeps them in your hands the whole trip.",
+    "packingTip": "Store the drive in a padded case with its cable and keep it in your personal item. If the drive holds the only copy of your files, make a second backup before you leave home.",
     "amazonKeyword": "shockproof portable ssd travel case",
     "relatedSlugs": [
       "usb-flash-drive",
@@ -44,12 +56,24 @@
     ],
     "faqs": [
       {
-        "question": "Will TSA X-ray scanners erase my portable SSD?",
-        "answer": "No. Airport X-ray machines are completely safe for SSDs, hard drives, and SD cards."
+        "question": "Can I bring an external SSD in my carry-on?",
+        "answer": "Yes. TSA lists external hard drives as allowed in carry-on bags, and the same entry covers computer parts."
       },
       {
-        "question": "Should I put my external SSD in carry-on or checked baggage?",
-        "answer": "Always keep important drives in your carry-on to protect against loss or impact damage."
+        "question": "Do I need to take my external hard drive out at security?",
+        "answer": "TSA's removal instruction is written for laptops; the external hard drive entry gives no special instruction, though an officer can ask to inspect any item."
+      },
+      {
+        "question": "Can I pack a bare NVMe SSD in checked luggage?",
+        "answer": "Yes. TSA's entry for disassembled computers, computer parts and external hard drives is Yes for checked bags."
+      },
+      {
+        "question": "Is a power bank treated like an external drive?",
+        "answer": "No. TSA says power banks with a lithium ion battery must be packed in carry-on bags and lists them as No for checked bags."
+      },
+      {
+        "question": "What happens to a drive left behind at the checkpoint?",
+        "answer": "TSA's FAQ says unclaimed electronics have their memory removed and destroyed, such as a laptop hard drive, so double-check the bins before you leave."
       }
     ]
   },
@@ -246,9 +270,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, portable sheet-fed and wand document scanners are allowed in carry-on and checked bags (keep battery-powered scanners in carry-on).",
-    "tsaRuleDetail": "TSA allows portable scanners in carry-on and checked luggage. If the scanner has a built-in rechargeable lithium battery, carry-on is recommended.",
-    "packingTip": "Pack your portable scanner in a padded sleeve alongside your laptop.",
+    "shortAnswer": "Yes. Portable document scanners are allowed in carry-on. Battery-powered models can be checked only if powered off and protected from accidental activation, per FAA.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for portable document scanners, so a screening officer makes the final decision on whether one is permitted. The closest entries are laptops, tablets and cell phones, all listed as allowed in carry-on and checked bags. Many sheet-fed and wand scanners run on a built-in rechargeable battery, and if yours is lithium-ion, the FAA's rules apply. FAA PackSafe guidance lists lithium-ion devices as allowed in carry-on and says they can only be checked when powered off and protected from short circuit and unintentional activation. The FAA recommends carrying lithium-ion batteries in the cabin, because a battery can overheat and crews are trained to deal with a fire there. Devices follow the same watt-hour limits as spare batteries: 100 Wh per battery, with 101 to 160 Wh needing airline approval. A scanner that runs on AA or AAA cells is simpler, since TSA lists dry batteries as allowed in both bags as long as they are protected from damage and sparks. Spare power banks for the scanner must stay in carry-on.",
+    "packingTip": "Slide the scanner into your laptop sleeve or a padded pouch in your carry-on, and switch it fully off before the flight. Keep its USB cable with it so you can charge from your laptop.",
     "amazonKeyword": "portable document scanner travel case",
     "relatedSlugs": [
       "laptop",
@@ -257,12 +281,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a portable document scanner in my carry-on?",
-        "answer": "Yes, portable scanners are allowed in carry-on bags."
+        "question": "Is a portable scanner allowed through TSA security?",
+        "answer": "TSA has no specific entry for it, so the officer decides at the checkpoint. Similar electronics such as laptops and tablets are listed as allowed in carry-on and checked bags."
       },
       {
-        "question": "Do I need to take a portable scanner out at TSA?",
-        "answer": "In standard lanes, larger electronics similar in size to a tablet or laptop may need to go in a separate bin."
+        "question": "Can I put a battery-powered scanner in my checked bag?",
+        "answer": "The FAA says devices with lithium-ion batteries can only be checked when powered off and protected from short circuit and unintentional activation."
+      },
+      {
+        "question": "Do I have to take my scanner out of my bag at screening?",
+        "answer": "TSA's list asks travelers to remove laptops for a separate bin; scanners have no listed instruction, so follow the officer's request at your lane."
+      },
+      {
+        "question": "Can I bring spare batteries for a wand scanner?",
+        "answer": "Yes. TSA lists dry AA, AAA, C and D batteries as allowed in carry-on and checked bags, but they must be protected from damage and from creating sparks."
+      },
+      {
+        "question": "What is the battery limit for electronics on a plane?",
+        "answer": "The FAA limits lithium-ion batteries to 100 Wh each; batteries from 101 to 160 Wh need airline approval, and those over 160 Wh are forbidden."
       }
     ]
   },
@@ -540,9 +576,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, clip-on airplane tray table phone holders and magnetic mounts are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows plastic and aluminum travel phone mounts and tray-table clamps in carry-on and checked luggage.",
-    "packingTip": "Keep your tray-table phone clamp in your personal item so you can watch movies at eye level during the flight.",
+    "shortAnswer": "Yes. Airplane seat phone holders, tray-table clamps and magnetic mounts are allowed in carry-on and checked bags. Models with a built-in battery follow FAA rules.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not name airplane phone holders or tray-table clamps, so they are judged like other everyday accessories, and TSA officers make the final decision on whether an item is permitted at the checkpoint. Related entries point the same way: cell phones, phone chargers and selfie sticks are all listed as allowed in carry-on and checked bags. A clip or clamp made of plastic or aluminum has no blade, battery or liquid, so it is likely a routine item at screening. Mounts with a built-in rechargeable battery or a wireless charging pad are a different case. Those contain a battery, and the FAA says devices with lithium-ion batteries can only go in checked bags when powered off and protected from unintentional activation; it recommends carry-on for lithium-ion batteries in general. A separate power bank must always travel in carry-on. Whether you may attach a mount to the seat back or tray table during the flight is up to your airline and its crew, so check with your airline before relying on it.",
+    "packingTip": "Keep the holder in your personal item so you can clip it on after boarding. Try it at home on a thin edge first, and remove it whenever the crew asks for tray tables to be stowed.",
     "amazonKeyword": "airplane in flight phone holder mount",
     "relatedSlugs": [
       "smartphone",
@@ -551,12 +587,24 @@
     ],
     "faqs": [
       {
-        "question": "Are airplane seat phone holders allowed through TSA?",
-        "answer": "Yes, clip-on and magnetic travel phone mounts are allowed in carry-on bags."
+        "question": "Is a selfie stick allowed in carry-on?",
+        "answer": "Yes. TSA's What Can I Bring list marks selfie sticks as allowed in both carry-on and checked bags."
       },
       {
-        "question": "Can I use a tray-table phone holder on any flight?",
-        "answer": "Yes, during cruise flight (just stow it during takeoff and landing)."
+        "question": "Can I bring a phone mount with a built-in battery?",
+        "answer": "Yes in carry-on. If you check it, the FAA says devices with lithium-ion batteries must be powered off and protected from short circuit and unintentional activation."
+      },
+      {
+        "question": "Are phone chargers allowed in carry-on bags?",
+        "answer": "Yes. TSA lists phone chargers as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack a power bank to charge my phone during the flight?",
+        "answer": "Only in carry-on. The FAA says spare batteries and power banks must travel in carry-on baggage only."
+      },
+      {
+        "question": "Who decides if my phone clamp can go through security?",
+        "answer": "TSA officers make the final decision on whether items are permitted into the secure area of the airport, which matters most for items the list does not name."
       }
     ]
   },
@@ -816,9 +864,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Fountain pens and small ink cartridges are allowed in carry-on (ink bottles follow the 3.4 oz liquids rule; store pens nib-up to prevent pressure leaks).",
-    "tsaRuleDetail": "TSA allows fountain pens and ink cartridges in carry-on and checked luggage. Bottled liquid ink in carry-on must be 3.4 oz (100 ml) or less and placed in your quart-sized liquids bag.",
-    "packingTip": "Either fly with your fountain pen completely full of ink or completely empty, and store it nib-up inside a sealed zip bag so cabin pressure doesn't push ink out.",
+    "shortAnswer": "Yes, with limits. Fountain pens and ink cartridges are allowed, but bottled ink in carry-on must be 3.4 oz (100 ml) or less and fit in your quart liquids bag.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates a pen as Yes in both carry-on and checked bags, and printer ink is listed as allowed in both as well. There is no separate entry for fountain pen ink, so loose bottled ink falls under the general liquids rule: in carry-on, each container must be 3.4 oz (100 ml) or less, and all liquids, gels and aerosols must fit in one quart-size bag per passenger. TSA treats tattoo inks the same way, allowing them in carry-on at 3.4 oz (100 ml) or less. Sealed cartridges hold only a small amount of ink inside plastic, so they are likely screened along with the pen rather than as a separate liquid, though an officer can ask to inspect them. Full-size bottles of ink can travel in checked bags, where the 3.4 oz limit does not apply. One look-alike deserves a warning: a pen with a hidden blade would likely be treated as a knife, and TSA lists knives as prohibited in carry-on except rounded, blunt blades without serration, such as butter knives. TSA officers make the final decision at the checkpoint.",
+    "packingTip": "Fill or cap the pen before you leave, store it nib up in a small zip bag, and decant bottled ink into a travel vial of 3.4 oz (100 ml) or less for your liquids bag.",
     "amazonKeyword": "fountain pen travel case leather",
     "relatedSlugs": [
       "pen-pencil",
@@ -827,12 +875,24 @@
     ],
     "faqs": [
       {
-        "question": "Are fountain pens allowed through TSA carry-on?",
-        "answer": "Yes, fountain pens are allowed in carry-on bags."
+        "question": "Can I bring a fountain pen through TSA security?",
+        "answer": "Yes. TSA lists pens as allowed in both carry-on and checked bags."
       },
       {
-        "question": "How do I stop my fountain pen from leaking on a plane?",
-        "answer": "Fill the ink reservoir completely (leaving no air bubble) or empty it before flying, and keep it nib-up."
+        "question": "Can I carry on a bottle of fountain pen ink?",
+        "answer": "Only if the bottle is 3.4 oz (100 ml) or less and fits in your quart-size liquids bag. Larger bottles go in checked luggage."
+      },
+      {
+        "question": "Do fountain pen ink cartridges count as liquids?",
+        "answer": "TSA has no entry for pen cartridges. Sealed cartridges are likely screened with the pen, while loose bottled ink follows the 3-1-1 rule."
+      },
+      {
+        "question": "Are printer ink cartridges allowed on a plane?",
+        "answer": "Yes. TSA lists printer ink as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack calligraphy ink in my checked bag?",
+        "answer": "Yes. TSA's 3.4 oz (100 ml) limit applies to liquids in carry-on, so full-size ink bottles can go in checked baggage."
       }
     ]
   },

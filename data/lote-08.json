@@ -84,9 +84,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Micellar water in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles belong in checked bags.",
-    "tsaRuleDetail": "TSA treats micellar water as a liquid under the 3-1-1 rule. Carry-on bottles must be 3.4 oz (100 ml) or less and fit inside your quart-sized clear bag, while full-size bottles can go in checked luggage.",
-    "packingTip": "Use micellar cleansing wipes or a travel-size 3.3 oz bottle to save space in your carry-on.",
+    "shortAnswer": "Yes, with limits. Micellar water in carry-on must be in bottles of 3.4 oz (100 ml) or less inside your quart-size bag. Full-size bottles go in checked bags.",
+    "tsaRuleDetail": "Micellar water has no separate TSA entry, but TSA lists Makeup Remover as allowed in carry-on only in containers of 3.4 oz (100 ml) or less. That matches the 3-1-1 rule: liquids, gels, aerosols, creams and pastes of 3.4 ounces or less, all packed in one quart-size, clear, plastic, zip-top bag, with one bag per passenger placed in the screening bin. A full-size bottle therefore belongs in checked luggage, where TSA sets no 3.4 oz limit for makeup remover. TSA's makeup remover entry does point to FAA limits on toiletries in checked bags: 2 kg (70 oz) or 2 L (68 fl oz) in total per person, and no more than 0.5 kg (18 oz) or 500 ml (17 fl oz) per container. Pre-moistened wipes are a handy alternative, because TSA lists Makeup Wipes as allowed in both carry-on and checked bags with no size limit. Cleansing creams and balms follow the same 3.4 oz carry-on rule as micellar water, since TSA lists Cream with that limit.",
+    "packingTip": "Pour micellar water into a leakproof travel bottle of 3.4 oz (100 ml) or less and put it in your quart-size bag. Seal any full-size bottle in a plastic bag before packing it in checked luggage.",
     "amazonKeyword": "travel size micellar water bottle",
     "relatedSlugs": [
       "makeup-remover",
@@ -95,12 +95,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a full-size bottle of micellar water in carry-on?",
-        "answer": "No. Bottles larger than 3.4 oz (100 ml) must be packed in checked luggage."
+        "question": "Can I bring a full-size bottle of micellar water in my carry-on?",
+        "answer": "No. TSA allows makeup remover in carry-on only in containers of 3.4 oz (100 ml) or less, so a full-size bottle must go in checked luggage."
       },
       {
-        "question": "Are micellar water wipes allowed in carry-on without the 3.4 oz limit?",
-        "answer": "Yes, pre-moistened makeup wipes without pooled liquid are allowed in carry-on outside your liquids bag."
+        "question": "Do micellar water wipes count toward the liquids limit?",
+        "answer": "TSA lists Makeup Wipes as allowed in carry-on and checked bags with no 3.4 oz limit, so wipes are an easy way to skip the liquid rule."
+      },
+      {
+        "question": "Does micellar water have to go in my quart-size bag?",
+        "answer": "Yes. Under TSA's 3-1-1 rule, carry-on liquids of 3.4 oz or less go in one quart-size, clear, zip-top bag, and each passenger gets one bag."
+      },
+      {
+        "question": "How much micellar water can I pack in checked luggage?",
+        "answer": "TSA sets no 3.4 oz limit on makeup remover in checked bags, but its entry cites FAA toiletry caps of 2 L (68 fl oz) per person and 500 ml (17 fl oz) per container."
+      },
+      {
+        "question": "Is cleansing balm or cold cream limited too?",
+        "answer": "Likely yes. The 3-1-1 rule covers creams and pastes, and TSA lists Cream at 3.4 oz (100 ml) or less in carry-on."
       }
     ]
   },
@@ -927,9 +939,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, money belts and hidden neck pouches are allowed in carry-on, checked bags, or worn under clothes (remove or empty before body scanner).",
-    "tsaRuleDetail": "TSA allows money belts and travel pouches. If wearing a money belt under your shirt, you will need to remove it and place it in your carry-on or bin before stepping into the body scanner to avoid a pat-down.",
-    "packingTip": "Put your money belt inside your personal item while going through security, then put it on after the checkpoint.",
+    "shortAnswer": "Yes. Money belts and RFID neck pouches are fine in carry-on or checked bags. Wearing a full one through the scanner may lead to extra screening, so use a bin.",
+    "tsaRuleDetail": "Money belts, hidden waist wallets and RFID-blocking neck pouches are not named on TSA's What Can I Bring list, and nothing in TSA's guidance limits them. TSA's entry for belts, clothes and shoes is Yes for carry-on and checked bags, and wallet chains are listed as allowed in both. The real question is whether to wear the pouch through screening. TSA's FAQ says that at the imaging portal you will be asked to remove all items from your pockets, including non-metallic items, and that emptying pockets lowers the chance of an alarm that results in a pat-down. A stuffed pouch under your shirt likely works the same way as a full pocket, so placing it in a bin and putting it back on afterward is the smoother choice. TSA also suggests avoiding clothes, shoes and jewelry with a high metal content, which matters if your belt has a heavy buckle. For valuables, TSA's jewelry entry recommends keeping them with you at all times rather than in checked baggage, and the same thinking applies to the cash, cards and passport a money belt usually holds.",
+    "packingTip": "Take the pouch off before the scanner and tuck it inside your carry-on in the bin rather than leaving it loose. Put it back on after screening, away from the crowded belt.",
     "amazonKeyword": "rfid hidden travel money belt pouch",
     "relatedSlugs": [
       "passport-holder-document-wallet",
@@ -938,12 +950,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I wear a hidden money belt through the TSA body scanner?",
-        "answer": "No—anything worn under clothes will trigger an alarm on the body scanner. Put it inside your carry-on bag for screening."
+        "question": "Can I wear a money belt through airport security?",
+        "answer": "You can, but TSA asks travelers to empty pockets before body scanning, so a full hidden pouch may cause an alarm and a pat-down. Putting it in a bin avoids that."
       },
       {
-        "question": "Are RFID neck pouches allowed in carry-on bags?",
-        "answer": "Yes, money belts and neck pouches are allowed in carry-on luggage."
+        "question": "Are RFID neck wallets allowed on planes?",
+        "answer": "Yes. TSA has no restriction on neck pouches, and its list shows wallet chains as allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Should I put my money belt in checked luggage?",
+        "answer": "TSA recommends keeping valuables such as jewelry with you at all times rather than in checked baggage, so keep cash and documents in your carry-on."
+      },
+      {
+        "question": "Will a money belt buckle set off the scanner?",
+        "answer": "Possibly. TSA advises avoiding clothes, shoes and jewelry with a high metal content to help screening go smoothly."
+      },
+      {
+        "question": "Do I have to take my belt off at TSA?",
+        "answer": "In standard lanes you may be asked to, but TSA says PreCheck travelers do not need to remove shoes, laptops, belts or light jackets."
       }
     ]
   },
