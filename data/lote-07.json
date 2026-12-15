@@ -33,9 +33,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, axes, hatchets, and machetes are NOT allowed in carry-on bags and must go in checked luggage.",
-    "tsaRuleDetail": "TSA prohibits axes, hatchets, machetes, and large heavy blades in carry-on baggage. They must be packed in checked luggage.",
-    "packingTip": "Cover blades with a sturdy sheath and pack them securely inside checked luggage.",
+    "shortAnswer": "No in carry-on bags. TSA allows axes and hatchets only in checked bags, and machetes are banned at the checkpoint. Sheathe or wrap every blade in your checked bag.",
+    "tsaRuleDetail": "TSA's What Can I Bring list shows axes and hatchets as not allowed in carry-on bags and allowed in checked bags. TSA's civil enforcement rules list axes and hatchets, ice axes, meat cleavers, sabers, swords and machetes among the prohibited items that can lead to a penalty if they are found at the checkpoint or on board. Pack them in your checked bag instead. TSA asks that any sharp object in a checked bag be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors. If you are flying to hunt, camp or work, also check your airline's rules for tools and long items, and local laws at your destination. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Use the blade cover, then wrap the head in cardboard and tape. Pack the tool along the bottom of a hard-sided suitcase so it doesn't shift.",
     "amazonKeyword": "hatchet blade sheath cover guard",
     "relatedSlugs": [
       "pocket-knife",
@@ -44,12 +44,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a hatchet or machete in my carry-on?",
-        "answer": "No. Axes, hatchets, and machetes are prohibited in carry-on luggage."
+        "question": "Can I bring a hatchet in my carry-on?",
+        "answer": "No. Axes and hatchets are only allowed in checked bags."
       },
       {
-        "question": "Can a hatchet or machete go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Can I pack an axe in my checked bag?",
+        "answer": "Yes. Sheathe or securely wrap the blade."
+      },
+      {
+        "question": "Can I bring a machete on a plane?",
+        "answer": "Not in a carry-on: TSA lists machetes among prohibited items at the checkpoint. Pack it in your checked bag, sheathed."
+      },
+      {
+        "question": "What if TSA finds an axe in my carry-on?",
+        "answer": "You will have to remove it and you may face a civil penalty."
+      },
+      {
+        "question": "Is an ice axe allowed?",
+        "answer": "Only in checked bags. TSA lists ice axes and ice picks as not allowed in carry-on bags."
       }
     ]
   },
@@ -222,9 +234,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, adhesive sheet lint rollers and fabric lint shavers are allowed in carry-on and checked bags (keep spare loose lithium batteries in carry-on).",
-    "tsaRuleDetail": "TSA allows sticky lint rollers and fabric defuzzers/shavers in carry-on and checked luggage. If using a battery-powered fabric shaver, keep spare loose lithium batteries in carry-on.",
-    "packingTip": "Pack a compact travel lint roller or reusable lint brush for dark clothes and jackets.",
+    "shortAnswer": "Yes. Sticky lint rollers, lint brushes and battery fabric shavers can go in carry-on and checked bags. Spare lithium batteries stay in your carry-on.",
+    "tsaRuleDetail": "A lint roller is a plastic handle with sticky paper, and a lint brush is fabric, so neither is a liquid, a blade or a hazardous material. You can pack them in your carry-on or checked bag. Electric fabric shavers (de-pillers) have a small cutting head behind a guard, similar to an electric razor, which TSA allows in both bags. If yours runs on AA batteries, the FAA sets no quantity limit for dry cell alkaline batteries; rechargeable models follow the FAA lithium battery rules. The FAA says devices with lithium batteries should be carried in carry-on bags. They can go in checked bags only if they are completely powered off and protected from turning on by accident, and spare lithium batteries must always stay in your carry-on. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Bring a travel-size roller or a few refill sheets in your personal item for a quick fix after the flight or before a meeting.",
     "amazonKeyword": "travel lint roller mini folding",
     "relatedSlugs": [
       "cardigan-jacket",
@@ -233,12 +245,24 @@
     ],
     "faqs": [
       {
-        "question": "Are lint rollers allowed through TSA carry-on?",
-        "answer": "Yes, lint rollers are allowed in carry-on and checked luggage."
+        "question": "Can I bring a lint roller in my carry-on?",
+        "answer": "Yes. Lint rollers are allowed in carry-on and checked bags."
       },
       {
-        "question": "Can I pack a lint shaver in checked bags?",
-        "answer": "Yes, fabric shavers are allowed in checked bags."
+        "question": "Is an electric fabric shaver allowed?",
+        "answer": "Yes. Keep spare lithium batteries in your carry-on."
+      },
+      {
+        "question": "Do lint roller refills count as liquids?",
+        "answer": "No. Adhesive sheets are not liquids."
+      },
+      {
+        "question": "Can I bring a lint brush in my checked bag?",
+        "answer": "Yes. There are no TSA limits on lint brushes."
+      },
+      {
+        "question": "Will a fabric shaver be treated as a blade?",
+        "answer": "No. Its cutting head sits behind a guard, like an electric razor, which TSA allows."
       }
     ]
   },
@@ -249,9 +273,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Shoe horns and solid shoe wax are generally allowed; liquid/paste polish in carry-on must be 3.4 oz (100 ml) or less.",
-    "tsaRuleDetail": "TSA generally allows shoe horns and solid shoe care items in carry-on and checked luggage (very long metal shoe horns may draw extra inspection). Liquid or cream shoe polish in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag, while larger containers can go in checked bags.",
-    "packingTip": "Choose a compact plastic or short shoe horn and use travel-size polish or sponge wipes.",
+    "shortAnswer": "Shoe horns and shine brushes are fine in any bag. Cream and liquid shoe polish in a carry-on must be 3.4 oz (100 ml) or less in your quart bag.",
+    "tsaRuleDetail": "A shoe horn, a shine brush and a polishing cloth have no TSA restriction. Shoe polish is the item to watch: cream polish, liquid polish and paste wax are liquids, creams or pastes, so in a carry-on they must be 3.4 oz (100 ml) or less and fit in your one quart-sized bag. Most travel tins are smaller than that. Larger containers belong in checked bags. Spray leather protectors and spray polishes are not toiletries: under FAA rules, an aerosol labeled flammable cannot fly in carry-on or checked bags, while a non-flammable one is allowed with the nozzle capped (and, in a carry-on, still 3.4 oz or less). Check the can's label before you pack it. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Put polish tins in a small zip-top bag so wax doesn't smear your clothes, and use a travel shoe horn that fits inside a shoe.",
     "amazonKeyword": "travel shoe shine kit case",
     "relatedSlugs": [
       "cardigan-jacket",
@@ -260,12 +284,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a shoe horn in my carry-on bag?",
-        "answer": "Yes, compact shoe horns are generally allowed in carry-on bags."
+        "question": "Can I bring shoe polish in my carry-on?",
+        "answer": "Yes, if it is 3.4 oz (100 ml) or less and in your quart-sized bag."
       },
       {
-        "question": "Can I pack shoe polish in checked luggage?",
-        "answer": "Yes, shoe polish is allowed in checked bags."
+        "question": "Is a shoe horn allowed on a plane?",
+        "answer": "Yes. Shoe horns are not restricted."
+      },
+      {
+        "question": "Is paste shoe wax a liquid at TSA?",
+        "answer": "It is treated like a paste, so the 3.4 oz carry-on limit applies."
+      },
+      {
+        "question": "Can I bring a spray leather protector?",
+        "answer": "Only if it is not labeled flammable. Flammable aerosols are not allowed in either bag."
+      },
+      {
+        "question": "Can I bring a full shoe shine kit?",
+        "answer": "Yes, in your checked bag. In a carry-on, keep polishes at 3.4 oz or less."
       }
     ]
   },
@@ -303,9 +339,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Wire cutters and pliers 7 inches or shorter may be allowed in carry-on; tools over 7 inches must go in checked bags.",
-    "tsaRuleDetail": "TSA generally allows pliers and cutting/hand tools 7 inches (17.8 cm) or less in carry-on baggage, while tools longer than 7 inches are prohibited in carry-on and must be placed in checked luggage (subject to officer inspection).",
-    "packingTip": "Measure from tip to handle end—if it is over 7 inches, pack it in checked luggage.",
+    "shortAnswer": "Pliers and wire cutters 7 inches or shorter may go in carry-on bags. Longer tools and power tools must be checked. Measure end to end, assembled.",
+    "tsaRuleDetail": "TSA's rule for tools is a length limit. Tools 7 inches or shorter may be allowed in carry-on baggage; power tools and all other tools longer than 7 inches must be packed in checked baggage. TSA's wrenches and pliers listing says tools longer than 7 inches, measured from end to end when assembled, are prohibited in carry-on bags. So a small pair of needle-nose pliers or wire cutters can usually stay with you, while full-size linesman pliers and bolt cutters go in checked bags. A multi-tool that includes a knife blade of any length must be checked. TSA notes that large tools can be used as bludgeoning weapons, which is why they belong in checked bags. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Measure the tool before you pack. If it is close to 7 inches, put it in your checked bag to avoid losing it at the checkpoint.",
     "amazonKeyword": "wire cutters pliers tool pouch",
     "relatedSlugs": [
       "hammer-wrench",
@@ -314,12 +350,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring small pliers or wire cutters in my carry-on?",
-        "answer": "Tools 7 inches or shorter may be allowed in carry-on, subject to TSA screening; tools over 7 inches must be checked."
+        "question": "Can I bring pliers in my carry-on?",
+        "answer": "Yes, if they are 7 inches or shorter, measured end to end."
       },
       {
-        "question": "Can heavy pliers go in checked luggage?",
-        "answer": "Yes, tools of any length are allowed in checked bags."
+        "question": "Are wire cutters allowed on a plane?",
+        "answer": "Small wire cutters 7 inches or shorter may be allowed in a carry-on. Longer ones go in checked bags."
+      },
+      {
+        "question": "Can I bring a Leatherman with pliers?",
+        "answer": "Only in checked bags if it has a knife blade. Multi-tools with knives of any length must be checked."
+      },
+      {
+        "question": "Can I bring power tools in my carry-on?",
+        "answer": "No. TSA says power tools must be packed in checked bags."
+      },
+      {
+        "question": "How do I measure a tool for TSA?",
+        "answer": "From end to end when the tool is assembled."
       }
     ]
   },

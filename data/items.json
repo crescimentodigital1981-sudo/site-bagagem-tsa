@@ -2690,9 +2690,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, cloth, silk, and contoured sleep masks are allowed in both carry-on and checked bags with no restrictions.",
-    "tsaRuleDetail": "TSA allows all types of sleep masks—including silk eye masks, foam contoured masks, and weighted masks—in both carry-on and checked luggage. Because sleep masks are fabric and foam accessories without liquids or sharp components, they pass through security checkpoints without issue. A contoured eye cup design is especially handy on flights so the fabric does not press directly against your eyelids.",
-    "packingTip": "Tuck your sleep mask inside your personal item pouch alongside earplugs so you can rest easily on red-eye flights or bright hotel rooms.",
+    "shortAnswer": "Yes. Cloth, silk and contoured sleep masks can go in carry-on and checked bags. Bluetooth, heated or steam masks with batteries follow FAA battery rules.",
+    "tsaRuleDetail": "A sleep mask is a soft personal item with no TSA restriction, so you can wear it, keep it in your carry-on or pack it in your checked bag. Masks with gel inserts are a small exception: TSA treats gel ice packs like frozen liquids, so a cooling gel mask can go in your carry-on if it is frozen solid at screening; otherwise it follows the 3-1-1 rule, and any size can go in a checked bag. Masks with electronics, such as Bluetooth headphone masks or heated eye masks, have small rechargeable batteries. The FAA says devices with lithium batteries should be carried in carry-on bags. They can go in checked bags only if they are completely powered off and protected from turning on by accident, and spare lithium batteries must always stay in your carry-on. Single-use self-heating steam eye masks work like air-activated warmers, and TSA allows hand warmers in both bags.",
+    "packingTip": "Keep the mask in your seat-back pocket or personal item with earplugs, so you can put it on as soon as the cabin lights go down.",
     "amazonKeyword": "3d contoured blackout sleep mask travel",
     "relatedSlugs": [
       "earplugs-noise",
@@ -2702,16 +2702,24 @@
     ],
     "faqs": [
       {
-        "question": "Are sleep masks allowed in carry-on bags?",
-        "answer": "Yes, sleep masks are allowed in both carry-on and checked luggage."
+        "question": "Can I bring a sleep mask on a plane?",
+        "answer": "Yes. Sleep masks are allowed in carry-on and checked bags."
       },
       {
-        "question": "Do I need to remove a sleep mask at TSA?",
-        "answer": "No, it can stay inside your bag or pouch during X-ray screening."
+        "question": "Is a Bluetooth sleep mask allowed?",
+        "answer": "Yes. Follow the FAA lithium battery rules and keep spare batteries in your carry-on."
       },
       {
-        "question": "Is there any limit on travel sleep masks?",
-        "answer": "No, TSA places no limit on personal sleep masks."
+        "question": "Can I bring a cooling gel eye mask in my carry-on?",
+        "answer": "Yes if it is frozen solid at screening, or if it is 3.4 oz or less and fits in your quart bag."
+      },
+      {
+        "question": "Are self-heating steam eye masks allowed?",
+        "answer": "They work like air-activated warmers, which TSA allows in carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack a sleep mask in my checked bag?",
+        "answer": "Yes. Non-electronic sleep masks have no TSA limits."
       }
     ]
   },
@@ -2946,9 +2954,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, standard grooming tweezers are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "TSA allows standard metal and slant-tip tweezers in carry-on and checked bags without blade-length restrictions. Sharp, pointed, or oversized specialty tools may be subject to officer discretion, so standard cosmetic tweezers are the safest choice for cabin baggage.",
-    "packingTip": "Slip the small plastic tip cover back onto your tweezers and store them inside your toiletry pouch so they do not poke through fabric linings.",
+    "shortAnswer": "Yes. TSA lists tweezers as allowed in carry-on and checked bags. Sharp points in a checked bag should be covered.",
+    "tsaRuleDetail": "TSA's What Can I Bring list shows tweezers as allowed in both carry-on and checked bags, including slanted and pointed grooming tweezers. TSA asks that any sharp object in a checked bag be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors. Other grooming tools follow their own rules: nail clippers are commonly packed with tweezers, scissors in a carry-on must have blades less than 4 inches from the pivot point, and loose razor blades that are not in a cartridge must go in checked bags. Cuticle oil and nail polish are liquids, so in a carry-on they must be 3.4 oz (100 ml) or less in your quart-sized bag. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Keep tweezers in a small grooming case with a tip cap so they don't poke through your toiletry bag or lose their alignment.",
     "amazonKeyword": "stainless steel travel tweezers set case",
     "relatedSlugs": [
       "nail-clippers",
@@ -2958,16 +2966,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring sharp pointed tweezers in my carry-on?",
-        "answer": "Standard cosmetic pointed tweezers are generally permitted, though slant-tip tweezers are less likely to be questioned at security."
+        "question": "Can I bring tweezers through TSA?",
+        "answer": "Yes. Tweezers are allowed in carry-on and checked bags."
       },
       {
-        "question": "Do tweezers need to be removed at TSA?",
-        "answer": "No, tweezers can stay inside your toiletry bag during X-ray screening."
+        "question": "Are pointed tweezers allowed in my carry-on?",
+        "answer": "Yes. TSA lists tweezers without a size limit."
       },
       {
-        "question": "Are eyelash curlers also allowed with tweezers?",
-        "answer": "Yes, eyelash curlers are permitted in both carry-on and checked luggage."
+        "question": "Can I bring small scissors with my tweezers?",
+        "answer": "Yes, if the blades are less than 4 inches from the pivot point."
+      },
+      {
+        "question": "Can I bring a razor blade for eyebrows?",
+        "answer": "Loose razor blades not in a cartridge must go in checked bags."
+      },
+      {
+        "question": "Is nail polish allowed in my carry-on?",
+        "answer": "Yes, in bottles of 3.4 oz (100 ml) or less in your quart-sized bag."
       }
     ]
   },
@@ -3170,9 +3186,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, solid chocolate bars and candy are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "TSA permits solid food items including chocolate bars, truffles, and bagged candy in both carry-on and checked bags. However, spreadable chocolate products like Nutella, chocolate syrup, or liquid-filled chocolates over 3.4 oz must follow the 3-1-1 liquids rule in carry-on luggage.",
-    "packingTip": "Keep chocolate in your climate-controlled carry-on bag rather than checked luggage so it does not melt on hot airport tarmacs.",
+    "shortAnswer": "Yes. Chocolate bars, truffles and boxed candy are solid food, allowed in carry-on and checked bags. Spreads like Nutella and chocolate syrup over 3.4 oz must be checked.",
+    "tsaRuleDetail": "TSA lists chocolates among the solid holiday foods that may be carried through the checkpoint. TSA allows solid food in both carry-on and checked bags. Officers may ask you to take food out of your bag and place it in a separate bin so the X-ray image is clear. That covers bars, truffles, boxes of bonbons, chocolate chips and chocolate-covered nuts, with no size limit. Spreadable or pourable chocolate is different: TSA's rule is that if you can spill, spread, spray, pump or pour it and it is larger than 3.4 ounces, it belongs in a checked bag. So a jar of Nutella, hot fudge sauce or chocolate syrup must be 3.4 oz (100 ml) or less in a carry-on. Chocolate liqueur and boozy chocolates are also subject to alcohol and liquids rules. Flying into the US from another country is different: CBP requires travelers to declare all food and agricultural items, and fresh fruits, vegetables, meats and seeds are among the items that may be prohibited or restricted.",
+    "packingTip": "Chocolate melts in a hot car or a sunny window seat. Keep it in the middle of your bag, away from your laptop, and pack gift boxes flat so they don't crush.",
     "amazonKeyword": "insulated snack pouch travel carry on",
     "relatedSlugs": [
       "snacks-solid-food",
@@ -3182,16 +3198,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Nutella in my carry-on bag?",
-        "answer": "Only if the jar is 3.4 oz (100 ml) or smaller and fits in your quart-sized liquids bag, since TSA treats spreads as liquids."
+        "question": "Can I bring chocolate through TSA?",
+        "answer": "Yes. Chocolate is solid food and is allowed in carry-on and checked bags."
       },
       {
-        "question": "Can I bring boxed chocolates as gifts through TSA?",
-        "answer": "Yes, boxed chocolates are allowed, though TSA recommends leaving gifts unwrapped in case they need visual inspection."
+        "question": "Is Nutella allowed in a carry-on?",
+        "answer": "Only 3.4 oz (100 ml) or less, because spreads follow the liquids rule. Larger jars go in checked bags."
       },
       {
-        "question": "Are liquid-filled chocolate liqueurs allowed in carry-on?",
-        "answer": "Small quantities of alcohol-filled chocolates are generally allowed in carry-on, provided they do not contain large liquid volumes."
+        "question": "Is there a limit on how much chocolate I can bring?",
+        "answer": "TSA sets no limit on solid food. Customs rules can apply when you enter another country."
+      },
+      {
+        "question": "Can I bring a box of chocolates as a gift?",
+        "answer": "Yes. Gift boxes are fine in carry-on and checked bags. Officers may ask to see them."
+      },
+      {
+        "question": "Do I have to declare chocolate when flying into the US?",
+        "answer": "CBP requires travelers to declare all food items."
       }
     ]
   },
@@ -7213,9 +7237,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, battery-powered and plug-in travel alarm clocks are allowed in both carry-on and checked luggage with no restrictions.",
-    "tsaRuleDetail": "TSA permits compact travel alarm clocks—whether powered by AA/AAA batteries, a coin cell, a small rechargeable battery, or wall power—in both carry-on and checked bags. Small batteries in travel clocks easily comply with FAA safety rules. Turning off alarms or using a travel lock prevents unwanted buzzing inside your bag during transit.",
-    "packingTip": "Turn off the alarm toggle before packing your travel clock and tuck it inside a soft pouch so buttons do not get pressed inside your luggage.",
+    "shortAnswer": "Yes. Battery and plug-in travel alarm clocks can go in carry-on and checked bags. Rechargeable lithium models in checked bags must be fully powered off.",
+    "tsaRuleDetail": "Travel alarm clocks are ordinary personal electronics, and TSA does not restrict them. Plug-in clocks and clocks that use AA or AAA batteries can go in either bag; the FAA sets no quantity limit for dry cell alkaline batteries, as long as they are protected from damage. Many newer clocks charge over USB and contain a small lithium battery. The FAA says devices with lithium batteries should be carried in carry-on bags. They can go in checked bags only if they are completely powered off and protected from turning on by accident, and spare lithium batteries must always stay in your carry-on. An alarm that goes off in a checked bag can cause an inspection, so switch the alarm off before you pack it.",
+    "packingTip": "Turn the alarm off and use the travel lock if your clock has one. Pack the charging cable with it so you don't need hotel outlets you can't find.",
     "amazonKeyword": "compact digital travel alarm clock folding",
     "relatedSlugs": [
       "blackout-sleep-mask",
@@ -7225,16 +7249,24 @@
     ],
     "faqs": [
       {
-        "question": "Are travel alarm clocks allowed through TSA?",
-        "answer": "Yes, travel alarm clocks are allowed in both carry-on and checked luggage."
+        "question": "Can I bring an alarm clock in my carry-on?",
+        "answer": "Yes. Travel alarm clocks are allowed in carry-on and checked bags."
       },
       {
-        "question": "Do I need to remove a travel clock at TSA?",
-        "answer": "No, compact travel clocks can remain inside your bag during X-ray screening."
+        "question": "Can I pack a rechargeable alarm clock in my checked bag?",
+        "answer": "Yes, if it is completely powered off and protected from turning on, as the FAA requires for lithium battery devices."
       },
       {
-        "question": "Can I pack a battery-operated clock in checked bags?",
-        "answer": "Yes, standard battery-powered travel clocks are permitted in checked luggage."
+        "question": "Can I bring spare batteries for my clock?",
+        "answer": "Yes. AA and AAA alkaline batteries have no FAA quantity limit. Spare lithium batteries must stay in your carry-on."
+      },
+      {
+        "question": "Will my alarm clock set off security?",
+        "answer": "Electronics may be inspected, but a clock is not a prohibited item."
+      },
+      {
+        "question": "What if my alarm goes off in my checked bag?",
+        "answer": "It could lead to the bag being opened for inspection. Turn the alarm off before packing."
       }
     ]
   },
@@ -7661,9 +7693,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, stainless steel, copper, and plastic tongue scrapers are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "TSA allows metal and plastic tongue scrapers, oral mirrors, and interdental picks in both carry-on and checked bags. Because tongue scrapers have rounded, non-bladed edges rather than sharp knife blades, they routinely pass through airport security checkpoints without issue.",
-    "packingTip": "Slip your stainless steel or copper tongue scraper into its slim travel sleeve inside your toiletry bag so it stays clean and easy to grab.",
+    "shortAnswer": "Yes. Metal, copper and plastic tongue scrapers can go in carry-on and checked bags. Toothpaste and mouthwash with them must follow the 3.4 oz liquids rule in a carry-on.",
+    "tsaRuleDetail": "A tongue scraper is a solid oral-care tool with a rounded edge, not a blade, so no TSA rule limits it: you can pack it in your carry-on or your checked bag, whether it is stainless steel, copper or plastic. The same goes for a toothbrush, floss and interdental picks. What usually causes trouble is the rest of the oral-care kit. TSA lists toothpaste and mouthwash among the common items that must follow the 3-1-1 rule: in a carry-on, each container must be 3.4 oz (100 ml) or less and fit in your single quart-sized liquids bag. Full-size toothpaste tubes and mouthwash bottles go in checked bags. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Keep the scraper in a small case or zip pouch with your toothbrush so it stays clean, and put travel-size toothpaste and mouthwash in your quart bag.",
     "amazonKeyword": "stainless steel tongue scraper with travel case",
     "relatedSlugs": [
       "electric-toothbrush",
@@ -7673,16 +7705,24 @@
     ],
     "faqs": [
       {
-        "question": "Are metal tongue scrapers allowed in carry-on bags?",
-        "answer": "Yes, rounded metal and plastic tongue scrapers are allowed in carry-on and checked luggage."
+        "question": "Can I bring a metal tongue scraper in my carry-on?",
+        "answer": "Yes. A tongue scraper has no blade and is not a liquid, so it can go in your carry-on or checked bag."
       },
       {
-        "question": "Do tongue scrapers need to be removed at TSA?",
-        "answer": "No, they can remain inside your toiletry bag during X-ray screening."
+        "question": "Is a copper tongue scraper treated differently?",
+        "answer": "No. Copper, stainless steel and plastic scrapers are all solid oral-care tools with no TSA limit."
       },
       {
-        "question": "Can I bring a dental mirror in my carry-on?",
-        "answer": "Small oral mirrors are generally permitted, though final discretion always rests with the TSA officer."
+        "question": "Does toothpaste have to go in my liquids bag?",
+        "answer": "Yes. In a carry-on, toothpaste must be 3.4 oz (100 ml) or less and fit in your quart-sized bag."
+      },
+      {
+        "question": "Can I bring full-size mouthwash?",
+        "answer": "Only in your checked bag. In a carry-on, mouthwash must be 3.4 oz (100 ml) or less."
+      },
+      {
+        "question": "Can I bring dental floss on a plane?",
+        "answer": "Yes. Floss is not a liquid or a blade, so it can go in carry-on and checked bags."
       }
     ]
   },
@@ -8333,9 +8373,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, anti-diarrheal caplets, tablets, and chewables are allowed in both carry-on and checked luggage with no liquid limits.",
-    "tsaRuleDetail": "TSA permits over-the-counter anti-diarrheal medications—including loperamide (Imodium) caplets and bismuth subsalicylate (Pepto-Bismol) tablets or chewables—in both carry-on and checked bags in reasonable personal quantities. Solid pills and chewables do not count toward the 3-1-1 liquids limit. Keep a travel pack in your carry-on so digestive issues on trips are handled quickly.",
-    "packingTip": "Pack blister-sealed anti-diarrheal caplets and chewable tablets in your carry-on daypack or personal item rather than heavy liquid bottles.",
+    "shortAnswer": "Yes. Imodium caplets, Pepto chewables and other anti-diarrheal pills can go in carry-on and checked bags. Liquid Pepto is allowed over 3.4 oz if you declare it.",
+    "tsaRuleDetail": "TSA allows medication in pill or other solid form in carry-on and checked bags, so loperamide caplets, chewable tablets and softgels have no liquid limit. Liquid versions, such as liquid bismuth subsalicylate, are medically necessary liquids: TSA allows them in amounts over 3.4 oz (100 ml) in reasonable quantities if you tell the officer and remove them from your bag for separate screening. TSA recommends that medication be clearly labeled to make screening faster, so keep the original package. Packing a few doses in your carry-on means you have them even if your checked bag is delayed. For international trips, check the medicine rules of your destination country.",
+    "packingTip": "Keep a travel pack of tablets in your personal item and the rest in your toiletry bag, in the original labeled box.",
     "amazonKeyword": "travel anti diarrheal relief caplets blister pack",
     "relatedSlugs": [
       "antacids-tums",
@@ -8345,16 +8385,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Imodium or Pepto-Bismol pills in my carry-on?",
-        "answer": "Yes, solid anti-diarrheal tablets and caplets are allowed in carry-on and checked luggage."
+        "question": "Can I bring Imodium on a plane?",
+        "answer": "Yes. Pills and caplets are allowed in carry-on and checked bags."
       },
       {
-        "question": "Do anti-diarrheal pills need to go in my liquids bag?",
-        "answer": "No, solid pills and chewables are exempt from the 3.4 oz liquid rule."
+        "question": "Is liquid Pepto-Bismol allowed in my carry-on?",
+        "answer": "Yes. Liquid medication is allowed over 3.4 oz in reasonable amounts if declared."
       },
       {
-        "question": "Should I keep travel stomach meds in original packaging?",
-        "answer": "Original blister packs or labeled travel boxes are helpful, especially on international trips."
+        "question": "Do pills need to be in the original bottle?",
+        "answer": "TSA does not require it, but recommends clear labeling to speed up screening."
+      },
+      {
+        "question": "Do chewable tablets count as liquids?",
+        "answer": "No. Chewables are solid medication."
+      },
+      {
+        "question": "Should medicine go in my checked bag?",
+        "answer": "You can, but keeping some in your carry-on means you have it if your bag is delayed."
       }
     ]
   },

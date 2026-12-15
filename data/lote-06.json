@@ -6,9 +6,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, solid cookies, muffins, and baked goods are allowed in carry-on and checked bags (soft/custard fillings may face liquid rules).",
-    "tsaRuleDetail": "TSA allows solid baked goods—such as cookies, muffins, brownies, and bread—in carry-on and checked luggage. Foods with runny, liquid, or custard fillings could be treated as liquids/gels if large, and international customs rules may restrict dairy/egg/fruit ingredients.",
-    "packingTip": "Pack delicate pastries or cookies in a rigid container so they do not crumble.",
+    "shortAnswer": "Yes. TSA says cookies, muffins, brownies and other baked goods are solid food allowed through the checkpoint. Only spreads and fillings sold separately follow the 3.4 oz rule.",
+    "tsaRuleDetail": "TSA's holiday guidance lists homemade or store-bought cookies, cakes, pies and brownies among the foods you can carry through the checkpoint, and says cakes, cookies, pies, fruitcake and brownies are permitted. TSA allows solid food in both carry-on and checked bags. Officers may ask you to take food out of your bag and place it in a separate bin so the X-ray image is clear. Fillings and toppings that are part of the pastry travel with it. Separate containers of jam, custard, cream or frosting are spreads and must be 3.4 oz (100 ml) or less in a carry-on. TSA also suggests placing food where you can reach it easily, because it often needs extra screening. Flying into the US from another country is different: CBP requires travelers to declare all food and agricultural items, and fresh fruits, vegetables, meats and seeds are among the items that may be prohibited or restricted.",
+    "packingTip": "Pack cookies in a tin or a hard box with parchment between layers so they arrive whole, and keep the tin at the top of your bag for screening.",
     "amazonKeyword": "bakery container travel food box",
     "relatedSlugs": [
       "sandwiches-wraps",
@@ -17,12 +17,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring homemade cookies or muffins through TSA carry-on?",
-        "answer": "Yes, solid baked goods like cookies and muffins are allowed in carry-on bags."
+        "question": "Can I bring homemade cookies on a plane?",
+        "answer": "Yes. Homemade and store-bought cookies are allowed in carry-on and checked bags."
       },
       {
-        "question": "Can baked goods go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Is there a limit on baked goods?",
+        "answer": "TSA sets no limit on solid food."
+      },
+      {
+        "question": "Can I bring cream-filled pastries?",
+        "answer": "Yes. The filling inside the pastry travels with it."
+      },
+      {
+        "question": "Can I bring a container of custard?",
+        "answer": "Only 3.4 oz (100 ml) or less in your carry-on."
+      },
+      {
+        "question": "Can I bring baked goods into the US from abroad?",
+        "answer": "Declare all food to CBP, which decides whether it can enter."
       }
     ]
   },
@@ -168,9 +180,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Stun guns and tasers are NOT allowed in carry-on; they may be allowed in checked bags with batteries/propellants removed per rules (check local/airline laws).",
-    "tsaRuleDetail": "TSA prohibits stun guns and conducted electrical weapons in carry-on baggage. In checked luggage, they may be permitted only if any gas/propellant/pyrotechnic components or batteries are removed or comply with strict FAA/TSA rules, and many airlines or destinations restrict them.",
-    "packingTip": "Check airline and destination laws carefully before attempting to check a stun device.",
+    "shortAnswer": "No in carry-on bags. Stun guns and Tasers can go in checked bags only if packed so they cannot discharge by accident. Lithium battery rules and local laws also apply.",
+    "tsaRuleDetail": "TSA lists stun guns and shocking devices as not allowed in carry-on bags and allowed in checked bags with special instructions. Tasers, stun guns and other electro-shock weapons (conducted electrical weapons) must be transported in a manner that renders the device inoperable from accidental discharge. TSA also notes that some of these devices are made with lithium batteries, so FAA battery rules apply: spare lithium batteries must be carried in your carry-on, not checked. Bringing a stun gun to the checkpoint can lead to a civil penalty; TSA's enforcement guidance lists stun guns and other shocking devices among the prohibited items it fines. Laws on owning or carrying stun guns differ by state, city and country, so check the rules at your destination too.",
+    "packingTip": "Remove the cartridge or battery if the device allows it, put the stun gun in its holster or a hard case with the trigger covered, and pack it in your checked bag only.",
     "amazonKeyword": "personal safety alarm siren keychain",
     "relatedSlugs": [
       "pocket-knife",
@@ -179,12 +191,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I carry on a stun gun on a plane?",
-        "answer": "No. Stun guns and tasers are prohibited in carry-on luggage."
+        "question": "Can I bring a Taser in my carry-on?",
+        "answer": "No. Stun guns and Tasers are not allowed in carry-on bags."
       },
       {
-        "question": "Are stun guns allowed in checked bags?",
-        "answer": "They may be allowed in checked bags only under strict rules regarding batteries and propellants, subject to airline and legal restrictions."
+        "question": "Can I pack a stun gun in my checked bag?",
+        "answer": "Yes, if it is packed so it cannot discharge by accident."
+      },
+      {
+        "question": "What happens if TSA finds a stun gun in my carry-on?",
+        "answer": "You may be fined. TSA lists shocking devices among the items covered by its civil penalties."
+      },
+      {
+        "question": "Is a flashlight stun gun treated differently?",
+        "answer": "No. A flashlight or cane with a built-in stun gun is still a shocking device and cannot go in a carry-on."
+      },
+      {
+        "question": "Can I bring a stun gun on an international flight?",
+        "answer": "TSA allows it in checked bags with the right packing, but many countries restrict stun guns. Check your destination's laws."
       }
     ]
   },
@@ -330,9 +354,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, jade rollers, metal facial rollers, and gua sha tools are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows stone, resin, and metal facial rollers and gua sha tools in carry-on and checked luggage. Heavy or dense stone/metal pieces can occasionally prompt a closer look at screening.",
-    "packingTip": "Wrap stone or glass rollers in a soft pouch or cloth so they do not chip or crack in transit.",
+    "shortAnswer": "Yes. Jade, rose quartz and metal facial rollers and gua sha stones can go in carry-on and checked bags. Face oils and serums follow the 3.4 oz liquids rule.",
+    "tsaRuleDetail": "Facial rollers and gua sha tools are smooth stone or metal skincare tools with no blade, liquid or battery, so they are not restricted by the TSA and can go in either bag. Stone tools can chip, so a carry-on is gentler on them. The products you use with them are a different story: In a carry-on, liquids, gels, creams and pastes must be in containers of 3.4 oz (100 ml) or less that fit in one quart-sized bag per passenger. Larger containers go in checked bags. That covers face oil, serum, moisturizer and cleansing balm. Electric or vibrating rollers and microcurrent devices contain batteries. The FAA says devices with lithium batteries should be carried in carry-on bags. They can go in checked bags only if they are completely powered off and protected from turning on by accident, and spare lithium batteries must always stay in your carry-on. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Wrap the roller or stone in a soft pouch or microfiber cloth and pack it in the middle of your bag so it can't crack.",
     "amazonKeyword": "gua sha facial roller travel pouch",
     "relatedSlugs": [
       "cotton-pads",
@@ -341,12 +365,24 @@
     ],
     "faqs": [
       {
-        "question": "Are gua sha tools and facial rollers allowed in carry-on?",
-        "answer": "Yes, facial rollers and gua sha tools are permitted in carry-on bags."
+        "question": "Can I bring a jade roller on a plane?",
+        "answer": "Yes. Facial rollers are allowed in carry-on and checked bags."
       },
       {
-        "question": "Can I pack a facial roller in checked luggage?",
-        "answer": "Yes, just pad it well to prevent breakage."
+        "question": "Is a gua sha stone allowed in my carry-on?",
+        "answer": "Yes. It has no blade or liquid."
+      },
+      {
+        "question": "Can I bring face oil with my roller?",
+        "answer": "Yes, in your carry-on if the bottle is 3.4 oz (100 ml) or less and in your quart bag."
+      },
+      {
+        "question": "Is an electric facial roller allowed?",
+        "answer": "Yes. Keep spare lithium batteries in your carry-on."
+      },
+      {
+        "question": "Will a metal roller set off security?",
+        "answer": "It may be checked at the X-ray, but it is not a prohibited item."
       }
     ]
   }

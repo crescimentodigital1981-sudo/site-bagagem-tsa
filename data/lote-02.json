@@ -5,10 +5,10 @@
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Epilators are allowed in carry-on and checked bags, though any loose spare lithium batteries must go in carry-on.",
-    "tsaRuleDetail": "TSA allows personal grooming devices like epilators in both carry-on and checked luggage. If the device uses a removable lithium battery that is kept spare outside the unit, spare lithium batteries must travel in carry-on baggage.",
-    "packingTip": "Attach the protective head cap so the rotating tweezers do not snag clothing or cords in your bag.",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes. Epilators can go in carry-on and checked bags, like electric razors and hair clippers. Rechargeable models must be fully off in a checked bag; spare batteries stay in carry-on.",
+    "tsaRuleDetail": "TSA lists electric razors and hair clippers as allowed in both carry-on and checked bags, and an epilator is the same kind of personal grooming device: it plucks hair with rotating tweezers rather than cutting with an open blade. Corded epilators have no battery rules. Many models are rechargeable and contain a lithium-ion battery. The FAA says devices with lithium batteries should be carried in carry-on bags. They can go in checked bags only if they are completely powered off and protected from turning on by accident, and spare lithium batteries must always stay in your carry-on. Detachable shaver or trimmer heads are fine too, but loose razor blades that are not in a cartridge are not allowed in carry-on bags.",
+    "packingTip": "Clip on the protective cap, turn on the travel lock if your model has one, and pack the charger in the same pouch so you have both when you land.",
     "amazonKeyword": "electric epilator travel pouch",
     "relatedSlugs": [
       "electric-razor",
@@ -17,12 +17,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I take an epilator in my carry-on bag?",
-        "answer": "Yes. Epilators are permitted in carry-on luggage."
+        "question": "Can I bring an epilator in my carry-on?",
+        "answer": "Yes. Epilators are personal grooming devices, like electric razors, which TSA allows in carry-on bags."
       },
       {
-        "question": "Can I put an epilator in checked luggage?",
-        "answer": "Yes, provided it is packed safely and any spare loose lithium batteries are kept in your carry-on."
+        "question": "Can I pack a rechargeable epilator in my checked bag?",
+        "answer": "Yes, if it is completely powered off and protected from turning on, as the FAA requires."
+      },
+      {
+        "question": "Do I need to take my epilator out at security?",
+        "answer": "Usually not, but the officer can ask to inspect it."
+      },
+      {
+        "question": "Can I bring spare epilator batteries?",
+        "answer": "Spare lithium batteries must stay in your carry-on, not in checked bags."
+      },
+      {
+        "question": "Is an epilator considered a sharp object?",
+        "answer": "No. It has no open blade, unlike loose razor blades, which are not allowed in carry-on bags."
       }
     ]
   },
@@ -249,9 +261,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, standard pens, pencils, and markers are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows standard writing pens, pencils, highlighters, and markers in carry-on and checked baggage. Cabin pressure changes can sometimes cause fountain pens or low-quality pens to leak if not stored upright or capped tightly.",
-    "packingTip": "Cap pens securely and store them in a small zip pouch rather than loose in your bag.",
+    "shortAnswer": "Yes. Pens, pencils, highlighters and markers can go in carry-on and checked bags. Ink refill bottles are liquids, so carry-on bottles must be 3.4 oz (100 ml) or less.",
+    "tsaRuleDetail": "Everyday writing tools are not restricted by the TSA, so ballpoint pens, gel pens, pencils, highlighters, permanent markers and mechanical pencils can go in your carry-on or your checked bag. They are not counted as liquids and do not go in your quart-sized bag. Bottled ink for fountain pens is different: it is a liquid, so in a carry-on each bottle must be 3.4 oz (100 ml) or less and fit in your quart bag. Items that only look like pens are not covered by this answer. A pen-shaped knife or a pen with a hidden blade is a sharp object, and TSA does not allow knives in carry-on bags. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Cap every pen and keep them upright in a pencil case. Fountain pens are best carried filled to the top or fully empty, and in your carry-on rather than a cold cargo hold.",
     "amazonKeyword": "zippered pencil pouch travel",
     "relatedSlugs": [
       "passport-documents",
@@ -260,12 +272,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring pens and pencils in my carry-on?",
-        "answer": "Yes, pens and pencils are permitted in carry-on bags."
+        "question": "Can I bring pens through TSA?",
+        "answer": "Yes. Pens and pencils are allowed in carry-on and checked bags."
       },
       {
-        "question": "Can pens and markers go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Do markers go in my liquids bag?",
+        "answer": "No. Markers and highlighters are not treated as liquids."
+      },
+      {
+        "question": "Can I bring a bottle of fountain pen ink?",
+        "answer": "Yes, in a carry-on only if it is 3.4 oz (100 ml) or less and fits in your quart bag. Larger bottles go in checked bags."
+      },
+      {
+        "question": "Can I bring a tactical pen?",
+        "answer": "A pen with a blade or hidden knife is not allowed in carry-on bags, because TSA does not allow knives in the cabin."
+      },
+      {
+        "question": "Can I bring a box of pencils for school?",
+        "answer": "Yes. Pencils are allowed in any quantity in carry-on and checked bags."
       }
     ]
   },

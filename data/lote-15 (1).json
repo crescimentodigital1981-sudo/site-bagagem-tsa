@@ -398,9 +398,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Topical pain-relief patches (such as lidocaine or menthol patches) are permitted in carry-on and checked bags.",
-    "tsaRuleDetail": "Medicated patches are solid topical items and are allowed in cabin and checked luggage. Keep patches in their original pouch to protect the adhesive.",
-    "packingTip": "Apply a patch before a long travel day if you have back or shoulder stiffness. Wash hands after handling menthol or cooling patches.",
+    "shortAnswer": "Yes. Lidocaine and menthol pain patches are a solid form of medication, allowed in carry-on and checked bags. Lidocaine creams and gels follow the 3.4 oz rule unless declared.",
+    "tsaRuleDetail": "TSA allows medication in pill or other solid form in carry-on and checked bags, and adhesive patches (lidocaine, menthol, capsaicin and similar) are solid. You do not need a prescription label for over-the-counter patches, but TSA recommends that medication be clearly labeled to make screening faster, so keep them in the original box or pouch. Lidocaine creams, gels and sprays are a different form: in a carry-on they must be 3.4 oz (100 ml) or less in your quart bag, unless they are medically necessary, in which case TSA allows larger amounts in reasonable quantities if you tell the officer and screen them separately. Prescription patches abroad may need extra paperwork; check your destination's rules.",
+    "packingTip": "Keep patches flat in their sealed pouches so the adhesive stays fresh, and pack a few in your personal item for long flights.",
     "amazonKeyword": "lidocaine pain relief patches box",
     "relatedSlugs": [
       "heating-patch-thermacare",
@@ -410,12 +410,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Lidocaine Pain Relief Patches in my carry-on bag?",
-        "answer": "Yes. Medicated patches are solid topical items and are allowed in cabin and checked luggage. Keep patches in their original pouch to protect the adhesive."
+        "question": "Can I bring lidocaine patches through TSA?",
+        "answer": "Yes. Patches are a solid form of medication and are allowed in carry-on and checked bags."
       },
       {
-        "question": "Can I pack Lidocaine Pain Relief Patches in checked luggage?",
-        "answer": "Yes. Topical pain-relief patches (such as lidocaine or menthol patches) are permitted in carry-on and checked bags."
+        "question": "Do I need a prescription for lidocaine patches?",
+        "answer": "Not for over-the-counter patches. TSA recommends clear labeling to speed up screening."
+      },
+      {
+        "question": "Is lidocaine cream allowed in my carry-on?",
+        "answer": "Yes, in 3.4 oz (100 ml) or smaller tubes, or in larger amounts if medically necessary and declared."
+      },
+      {
+        "question": "Can I wear a pain patch through the body scanner?",
+        "answer": "Yes. Tell the officer if you are wearing one in case extra screening is needed."
+      },
+      {
+        "question": "Should I keep patches in the original box?",
+        "answer": "It helps. TSA recommends that medication be clearly labeled."
       }
     ]
   },

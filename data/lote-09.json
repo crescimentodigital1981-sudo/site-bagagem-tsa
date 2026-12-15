@@ -141,9 +141,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, dry coffee pods, Keurig K-Cups, and Nespresso capsules are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows dry coffee pods and espresso capsules in carry-on and checked luggage with no liquid restrictions.",
-    "packingTip": "Pack coffee pods in a sturdy zip bag or travel case so the foil lids do not puncture.",
+    "shortAnswer": "Yes. Sealed K-Cups, Nespresso capsules and other dry coffee pods can go in carry-on and checked bags. Brewed coffee over 3.4 oz must be finished before security.",
+    "tsaRuleDetail": "Coffee pods contain dry ground coffee in a sealed capsule, so they are packed like other dry food: they can go in your carry-on or your checked bag. Officers may ask you to take food and other items that clutter the bag out for a clearer X-ray image. TSA's rule for powders also applies to dry goods in a carry-on: powder-like substances in containers over 12 oz (350 ml) may need to be screened separately, and on flights to the US from abroad, powders over 12 oz that cannot be cleared are not allowed in the cabin. Brewed coffee is a liquid: TSA asks travelers to finish coffee before the checkpoint, and you can bring an empty mug or bottle through and fill it afterward. Flying into the US from another country is different: CBP requires travelers to declare all food and agricultural items, and fresh fruits, vegetables, meats and seeds are among the items that may be prohibited or restricted.",
+    "packingTip": "Keep pods in their box or a hard container so they don't crack, and pack big boxes in your checked bag to save carry-on space.",
     "amazonKeyword": "travel coffee pod holder case",
     "relatedSlugs": [
       "coffee-beans",
@@ -152,12 +152,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring K-Cups or Nespresso pods in my carry-on?",
-        "answer": "Yes, dry coffee pods and capsules are allowed in carry-on luggage."
+        "question": "Can I bring K-Cups through TSA?",
+        "answer": "Yes. Sealed coffee pods are allowed in carry-on and checked bags."
       },
       {
-        "question": "Can coffee pods go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Can I bring ground coffee in my carry-on?",
+        "answer": "Yes. Containers over 12 oz (350 ml) of powder-like substances may need separate screening."
+      },
+      {
+        "question": "Can I bring my coffee through security?",
+        "answer": "Not over 3.4 oz. Finish it before the checkpoint or bring an empty cup and fill it after."
+      },
+      {
+        "question": "Can I bring Nespresso capsules abroad?",
+        "answer": "TSA allows them. The destination country's customs rules also apply."
+      },
+      {
+        "question": "Are coffee beans allowed?",
+        "answer": "Roasted coffee beans are dry food and can go in carry-on and checked bags."
       }
     ]
   },
@@ -222,9 +234,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Plastic or metal forks, spoons, and round-bladed butter knives are allowed in carry-on; sharp or serrated knives must go in checked bags.",
-    "tsaRuleDetail": "TSA allows forks, spoons, chopsticks, and round-bladed butter knives (non-serrated) in carry-on and checked luggage. Any sharp, pointed, or serrated dining/steak knives are prohibited in carry-on and must be checked.",
-    "packingTip": "Pack a compact bamboo or plastic travel utensil set without a serrated knife for carry-on meals.",
+    "shortAnswer": "Forks, spoons, chopsticks and plastic or round-bladed butter knives are allowed in carry-on bags. All other knives must go in checked bags, sheathed or wrapped.",
+    "tsaRuleDetail": "TSA lists utensils as allowed in carry-on and checked bags, with one exception: knives, except for plastic or round-bladed butter knives, are not allowed in carry-on bags. So a camping spork, a metal fork and spoon, chopsticks and a blunt, rounded butter knife can stay with you. Steak knives, paring knives, serrated knives and the knife in a travel cutlery set must go in your checked bag. TSA asks that any sharp object in a checked bag be sheathed or securely wrapped to protect baggage handlers and inspectors. Multi-tools with a knife blade of any length are also checked-bag only. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Choose a travel set without a knife, or with a blunt round-tip knife, for your carry-on. If your set has a sharp knife, move just that knife to your checked bag.",
     "amazonKeyword": "tsa approved travel utensil set case",
     "relatedSlugs": [
       "sandwiches-wraps",
@@ -233,12 +245,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a metal fork and spoon in my carry-on bag?",
-        "answer": "Yes, metal forks and spoons are allowed in carry-on luggage."
+        "question": "Can I bring a metal fork through TSA?",
+        "answer": "Yes. Forks and spoons are allowed in carry-on bags."
       },
       {
-        "question": "Are travel knives allowed in carry-on utensil sets?",
-        "answer": "Only non-serrated, round-bladed butter knives or plastic knives are allowed; serrated or sharp knives must go in checked bags."
+        "question": "Can I bring a butter knife in my carry-on?",
+        "answer": "Yes, if it is plastic or a round-bladed butter knife."
+      },
+      {
+        "question": "Is a steak knife allowed in a carry-on?",
+        "answer": "No. Sharp and serrated knives must go in checked bags, sheathed or wrapped."
+      },
+      {
+        "question": "Can I bring chopsticks on a plane?",
+        "answer": "Yes. Chopsticks are utensils and are allowed."
+      },
+      {
+        "question": "Can I bring a camping cutlery set with a knife?",
+        "answer": "Only if the knife is plastic or a round-bladed butter knife. Otherwise pack the set in your checked bag."
       }
     ]
   },
@@ -249,9 +273,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, stainless steel, silicone, and collapsible reusable straws are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows reusable drinking straws (silicone, plastic, and metal) in carry-on and checked luggage without restriction.",
-    "packingTip": "Keep a collapsible straw and tiny cleaning brush inside a zippered pouch in your personal item.",
+    "shortAnswer": "Yes. Stainless steel, glass, bamboo and silicone reusable straws can go in carry-on and checked bags. They are not sharp and not liquids.",
+    "tsaRuleDetail": "Reusable straws are ordinary kitchen items with no blade, battery or liquid, so they are not restricted by the TSA. A metal straw may show clearly on the X-ray, but it is not a prohibited item. Straw cleaning brushes are fine too. The drink is what has limits: liquids over 3.4 oz (100 ml) must be finished before the checkpoint, and TSA notes that travelers can bring empty containers such as a water bottle or insulated container through the checkpoint and fill them afterward. Glass straws break easily, so a case helps. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Carry the straw in its case with the cleaning brush and clip it to your water bottle, so you can use both after security.",
     "amazonKeyword": "collapsible reusable travel straw case",
     "relatedSlugs": [
       "water-bottle",
@@ -260,12 +284,24 @@
     ],
     "faqs": [
       {
-        "question": "Are metal reusable straws allowed through TSA carry-on?",
-        "answer": "Yes, stainless steel and silicone straws are allowed in carry-on bags."
+        "question": "Can I bring a metal straw through TSA?",
+        "answer": "Yes. Metal straws are allowed in carry-on and checked bags."
       },
       {
-        "question": "Can reusable straws go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Is a glass straw allowed on a plane?",
+        "answer": "Yes. Keep it in a case so it doesn't break."
+      },
+      {
+        "question": "Can I bring a straw cleaning brush?",
+        "answer": "Yes. Cleaning brushes have no TSA restriction."
+      },
+      {
+        "question": "Can I bring a tumbler with a straw?",
+        "answer": "Yes, if it is empty at screening. Fill it after the checkpoint."
+      },
+      {
+        "question": "Do reusable straws count as utensils?",
+        "answer": "They are kitchen items with no blade, so no utensil limits apply."
       }
     ]
   },
@@ -411,9 +447,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, cakes, cupcakes, and pies are allowed in carry-on and checked bags (check airline size rules for large boxes).",
-    "tsaRuleDetail": "TSA permits solid baked desserts such as cakes, cupcakes, and pies in carry-on and checked luggage. Extra-dense or creamy pies may undergo brief additional X-ray inspection at the checkpoint.",
-    "packingTip": "Carry delicate cakes or cupcakes flat in a sturdy box that fits under the seat in front of you.",
+    "shortAnswer": "Yes. TSA says cakes, cupcakes, pies and other baked goods can go through the checkpoint. Separate tubs of frosting or icing over 3.4 oz must go in checked bags.",
+    "tsaRuleDetail": "TSA's holiday guidance says passengers may bring solid foods such as cakes and other baked goods through the checkpoint, and lists homemade or store-bought pies, cakes, cookies and brownies. TSA allows solid food in both carry-on and checked bags. Officers may ask you to take food out of your bag and place it in a separate bin so the X-ray image is clear. Frosting already on a cake or cupcake travels with it. A separate tub of frosting, icing, whipped topping or glaze is a spread, so in a carry-on it must be 3.4 oz (100 ml) or less. TSA also notes that food items often need additional screening, so pack them where you can reach them. A big cake box has to fit your airline's carry-on rules. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Use a sturdy cake carrier with a handle, carry it level, and keep it on top in the security bin so it isn't squashed.",
     "amazonKeyword": "cupcake carrier travel container box",
     "relatedSlugs": [
       "baked-goods-pie-cake",
@@ -422,12 +458,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a birthday cake or cupcakes through TSA carry-on?",
-        "answer": "Yes, cakes, cupcakes, and pies are allowed through TSA carry-on screening."
+        "question": "Can I bring a birthday cake through TSA?",
+        "answer": "Yes. Cakes are solid baked goods and are allowed in your carry-on."
       },
       {
-        "question": "Does frosting on cupcakes count as a liquid?",
-        "answer": "No, normal frosting on cakes or cupcakes is allowed; only separate jars/tubs of frosting over 3.4 oz are restricted."
+        "question": "Can I bring cupcakes with frosting?",
+        "answer": "Yes. Frosting on the cupcakes is fine."
+      },
+      {
+        "question": "Can I bring a jar of frosting?",
+        "answer": "Only 3.4 oz (100 ml) or less in your carry-on. Larger tubs go in checked bags."
+      },
+      {
+        "question": "Can I bring a pie on a plane?",
+        "answer": "Yes. TSA lists pies among baked goods allowed through the checkpoint."
+      },
+      {
+        "question": "Will TSA open my cake box?",
+        "answer": "Food often needs additional screening, so an officer may look inside."
       }
     ]
   },
@@ -465,9 +513,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, bread, bagels, croissants, and rolls are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits all solid baked breads, bagels, and pastries in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Keep cream cheese or jam spreads separate in 3.4 oz or smaller containers if carrying them on.",
+    "shortAnswer": "Yes. Bread, bagels, muffins and croissants are solid food, allowed in carry-on and checked bags. Cream cheese or butter tubs over 3.4 oz must be checked.",
+    "tsaRuleDetail": "TSA's What Can I Bring list shows bread as allowed in both carry-on and checked bags, because solid food items can travel either way. That includes loaves, bagels, muffins, croissants, rolls and pastries, homemade or store-bought. TSA allows solid food in both carry-on and checked bags. Officers may ask you to take food out of your bag and place it in a separate bin so the X-ray image is clear. What goes with the bread can be different: TSA treats creamy dips and spreads as liquids, so cream cheese, butter and jam must be 3.4 oz (100 ml) or less in your carry-on. Flying into the US from another country is different: CBP requires travelers to declare all food and agricultural items, and fresh fruits, vegetables, meats and seeds are among the items that may be prohibited or restricted.",
+    "packingTip": "Bagels and bread travel best in a paper bag inside a hard container so they don't get crushed. Pack individual cream cheese cups (under 3.4 oz) in your quart bag.",
     "amazonKeyword": "reusable bread bag travel snack",
     "relatedSlugs": [
       "cookies-pastries-baked",
@@ -476,12 +524,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a dozen bagels in my carry-on bag?",
-        "answer": "Yes, bagels and bread are allowed in carry-on luggage with no quantity limit."
+        "question": "Can I bring bagels through TSA?",
+        "answer": "Yes. Bagels and bread are solid food and are allowed in carry-on and checked bags."
       },
       {
-        "question": "Can bread go in checked luggage?",
-        "answer": "Yes, bread and bagels are allowed in checked bags."
+        "question": "Can I bring a whole loaf of bread?",
+        "answer": "Yes. TSA sets no size limit on solid food."
+      },
+      {
+        "question": "Is cream cheese allowed in my carry-on?",
+        "answer": "Only containers of 3.4 oz (100 ml) or less, because creamy spreads follow the liquids rule."
+      },
+      {
+        "question": "Can I bring homemade muffins on a plane?",
+        "answer": "Yes. Homemade baked goods are solid food."
+      },
+      {
+        "question": "Can I bring bread into the US from abroad?",
+        "answer": "Declare all food to CBP, which decides whether it can enter."
       }
     ]
   },

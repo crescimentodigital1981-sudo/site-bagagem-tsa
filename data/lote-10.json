@@ -6,9 +6,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, AirPods and wireless earbuds are allowed in carry-on and on your person (keep the charging case in carry-on rather than checked bags).",
-    "tsaRuleDetail": "TSA allows AirPods and wireless earbuds through carry-on screening and in your pocket. Because the charging case contains a lithium-ion battery, keep it in your carry-on bag rather than checked luggage.",
-    "packingTip": "Clip a protective case with a carabiner to your backpack's inside pocket so your AirPods never slip out on the plane.",
+    "shortAnswer": "Yes. AirPods and wireless earbuds are allowed in carry-on bags and pockets. The charging case has a lithium battery, so the FAA prefers it in your carry-on.",
+    "tsaRuleDetail": "Earbuds and headphones are not restricted by the TSA. Each earbud and the charging case contain small lithium-ion batteries, so the FAA rules for devices apply. The FAA says devices with lithium batteries should be carried in carry-on bags. They can go in checked bags only if they are completely powered off and protected from turning on by accident, and spare lithium batteries must always stay in your carry-on. That is why we mark checked bags as LIMITED: a charging case in checked luggage must be closed, off and protected, and a separate battery case or power bank must never be checked. The FAA also says to tell the crew right away if a device is overheating, smoking or swelling.",
+    "packingTip": "Keep AirPods in your pocket or personal item so you have them on board, and put a cover on the case so the lid can't open in your bag.",
     "amazonKeyword": "airpods protective case travel carabiner",
     "relatedSlugs": [
       "earbuds-headphones",
@@ -17,12 +17,24 @@
     ],
     "faqs": [
       {
-        "question": "Do I need to take AirPods out of my bag at TSA?",
-        "answer": "No. Small electronics like AirPods can stay inside your carry-on bag during screening."
+        "question": "Can I bring AirPods through TSA?",
+        "answer": "Yes. Wireless earbuds are allowed in carry-on bags and in your pocket."
       },
       {
-        "question": "Can I put AirPods in checked luggage?",
-        "answer": "It is safest to keep AirPods and their lithium-battery charging case in your carry-on bag."
+        "question": "Can I pack AirPods in a checked bag?",
+        "answer": "Possible but not recommended. The FAA says lithium battery devices should be carried on; if checked, they must be fully off and protected."
+      },
+      {
+        "question": "Can I use AirPods on the plane?",
+        "answer": "Bluetooth use on board depends on your airline's rules."
+      },
+      {
+        "question": "Is a power bank for my earbuds allowed in a checked bag?",
+        "answer": "No. Power banks and spare lithium batteries must stay in your carry-on."
+      },
+      {
+        "question": "What if my AirPods case gets hot on the plane?",
+        "answer": "The FAA says to notify the flight crew immediately if a lithium battery device overheats, swells or smokes."
       }
     ]
   },
@@ -276,9 +288,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Small tubes of non-flammable super glue or craft glue (3.4 oz or less) follow the 3-1-1 liquids rule in carry-on; flammable solvent glues are prohibited.",
-    "tsaRuleDetail": "TSA treats liquid glues and adhesives as liquids/gels in carry-on (3.4 oz / 100 ml or less in your quart liquids bag). Flammable solvent-based adhesives (such as rubber cement or flammable contact cement) are prohibited in both carry-on and checked luggage under FAA hazmat rules.",
-    "packingTip": "Pack a tiny 0.1 oz single-use super glue tube inside your liquids bag for emergency shoe or glasses repairs.",
+    "shortAnswer": "Super glue and liquid craft glue follow the 3-1-1 rule in carry-on bags: 3.4 oz (100 ml) or less in your quart bag. Glue sticks are solid. Flammable glue is hazmat.",
+    "tsaRuleDetail": "Liquid and gel glues count as liquids or gels at the checkpoint. In a carry-on, liquids, gels, creams and pastes must be in containers of 3.4 oz (100 ml) or less that fit in one quart-sized bag per passenger. Larger containers go in checked bags. A small tube of super glue (cyanoacrylate), wood glue or school glue fits easily. Solid glue sticks are not liquids and are not limited by the 3-1-1 rule. Glues and adhesives that are labeled flammable, such as many model glues, rubber cements and contact cements, are a different matter: the FAA treats them as hazardous materials that are not allowed in carry-on or checked bags. Hot glue sticks are solid, and a corded hot glue gun is not a liquid. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Put the tube in a small zip-top bag inside your quart bag, because cabin pressure changes can push glue out of a tube that is not sealed tightly.",
     "amazonKeyword": "mini super glue single use tubes",
     "relatedSlugs": [
       "duct-tape-packing-tape",
@@ -287,12 +299,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring super glue in my carry-on bag?",
-        "answer": "Yes, small non-flammable super glue tubes under 3.4 oz are allowed in carry-on inside your quart-sized liquids bag."
+        "question": "Can I bring super glue on a plane?",
+        "answer": "Yes. In a carry-on it must be 3.4 oz (100 ml) or less and fit in your quart-sized liquids bag."
       },
       {
-        "question": "Is rubber cement allowed on a plane?",
-        "answer": "No. Flammable solvent glues like rubber cement are prohibited in both carry-on and checked luggage."
+        "question": "Is a glue stick a liquid?",
+        "answer": "No. Solid glue sticks are not limited by the 3-1-1 rule."
+      },
+      {
+        "question": "Can I pack a big bottle of wood glue?",
+        "answer": "Yes, in your checked bag. Carry-on containers must be 3.4 oz or less."
+      },
+      {
+        "question": "Is rubber cement allowed?",
+        "answer": "No, if it is labeled flammable. Flammable adhesives are not allowed in carry-on or checked bags."
+      },
+      {
+        "question": "Why did my glue tube leak in my bag?",
+        "answer": "Air pressure changes during the flight can push liquids out of tubes. Seal them in a zip-top bag."
       }
     ]
   },
@@ -627,9 +651,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "TSA allows fresh flowers and plants in carry-on and checked bags on domestic flights (drain water from stems; international and Hawaii flights have strict agricultural bans).",
-    "tsaRuleDetail": "TSA permits cut flowers and small plants in carry-on and checked luggage, provided they fit in the overhead bin or under the seat and have no excess liquid water over 3.4 oz. International arrivals and certain US states (like Hawaii and California) have strict agricultural quarantines on plants and soil.",
-    "packingTip": "Wrap cut flower stems in a damp paper towel inside a zip bag instead of carrying a vase with water.",
+    "shortAnswer": "Yes. TSA allows fresh flowers through the checkpoint without water and plants in carry-on and checked bags. Hawaii and international flights have plant limits.",
+    "tsaRuleDetail": "TSA's What Can I Bring list says fresh flowers are allowed through the checkpoint without water, in carry-on and checked bags. A vase with water counts as a liquid, so pour the water out before screening. Plants are also allowed in both bags; TSA advises checking with your airline that the plant will fit in the overhead bin or under the seat. Agriculture rules are the bigger issue: passengers flying from Hawaii, Puerto Rico or the U.S. Virgin Islands to the U.S. mainland cannot take most fresh fruits and vegetables, and CBP requires everyone entering the US from abroad to declare plants and plant products, which may be prohibited or restricted. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Wrap stems in wet paper towel inside a plastic bag after security, or carry the bouquet in a tall paper bag so it doesn't get crushed in the bin.",
     "amazonKeyword": "floral hydration wrap travel bouquet",
     "relatedSlugs": [
       "fresh-fruit-vegetables",
@@ -638,12 +662,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a bouquet of flowers through TSA carry-on?",
-        "answer": "Yes, cut flowers are allowed through TSA on domestic flights as long as there is no excess water over 3.4 oz."
+        "question": "Can I bring a bouquet of flowers on a plane?",
+        "answer": "Yes. TSA allows fresh flowers through the checkpoint without water."
       },
       {
-        "question": "Can I bring plants or flowers on an international flight?",
-        "answer": "Most countries prohibit or require permits for live plants, soil, and cut flowers at customs."
+        "question": "Can the flowers be in a vase with water?",
+        "answer": "No water over 3.4 oz. Empty the vase before screening."
+      },
+      {
+        "question": "Can I bring a potted plant in my carry-on?",
+        "answer": "Yes, if it fits your airline's size rules."
+      },
+      {
+        "question": "Can I bring flowers into the US from abroad?",
+        "answer": "Declare them. CBP says plants and plant products may be prohibited or restricted."
+      },
+      {
+        "question": "Can I take flowers from Hawaii to the mainland?",
+        "answer": "Most fresh fruits and vegetables cannot be taken from Hawaii to the mainland. For flowers and plants, check the agricultural inspection rules before you fly."
       }
     ]
   },

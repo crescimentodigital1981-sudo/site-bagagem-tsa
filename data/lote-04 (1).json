@@ -5,10 +5,10 @@
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Hair trimmers and clippers are allowed in carry-on and checked bags (keep spare loose lithium batteries in carry-on).",
-    "tsaRuleDetail": "TSA allows grooming trimmers and hair clippers in carry-on and checked luggage. Spare lithium batteries must be carried in the cabin with terminals protected.",
-    "packingTip": "Attach the blade guard and pack small oil bottles inside your quart-sized liquids bag if carrying on.",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes. TSA lists hair clippers and electric razors as allowed in carry-on and checked bags. Rechargeable trimmers must be fully off in a checked bag; spare batteries stay in carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list shows hair clippers and electric razors as allowed in both carry-on and checked bags, and refers travelers to the FAA for battery questions. Beard trimmers, body groomers, nose trimmers and clippers all count. Most cordless models use a lithium-ion battery. The FAA says devices with lithium batteries should be carried in carry-on bags. They can go in checked bags only if they are completely powered off and protected from turning on by accident, and spare lithium batteries must always stay in your carry-on. Clipper guards, combs and oil are fine, but clipper oil is a liquid, so in a carry-on the bottle must be 3.4 oz (100 ml) or less. Loose razor blades that are not in a cartridge are not allowed in carry-on bags.",
+    "packingTip": "Snap on the blade guard, turn on the travel lock or hold the power button off, and pack the charger in the same pouch.",
     "amazonKeyword": "hair trimmer travel pouch case",
     "relatedSlugs": [
       "electric-razor",
@@ -17,12 +17,24 @@
     ],
     "faqs": [
       {
-        "question": "Are hair clippers and trimmers allowed in carry-on?",
-        "answer": "Yes, hair trimmers are allowed in carry-on bags."
+        "question": "Can I bring hair clippers in my carry-on?",
+        "answer": "Yes. TSA allows hair clippers in carry-on and checked bags."
       },
       {
-        "question": "Can I pack a hair trimmer in checked bags?",
-        "answer": "Yes, trimmers are allowed in checked luggage; keep spare loose lithium batteries in carry-on."
+        "question": "Can I pack a cordless trimmer in my checked bag?",
+        "answer": "Yes, if it is fully powered off and protected from turning on, as the FAA requires for lithium battery devices."
+      },
+      {
+        "question": "Can I bring clipper oil?",
+        "answer": "Yes. In a carry-on the bottle must be 3.4 oz (100 ml) or less, in your quart bag."
+      },
+      {
+        "question": "Can I bring a beard trimmer on an international flight?",
+        "answer": "TSA allows it. Check the voltage of the charger at your destination."
+      },
+      {
+        "question": "Are spare trimmer blades allowed?",
+        "answer": "Blades attached to the trimmer head are fine. Loose razor blades not in a cartridge must go in checked bags."
       }
     ]
   },
@@ -87,9 +99,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, jackets, sweaters, and hoodies are allowed in both carry-on and checked bags—or worn on the plane.",
-    "tsaRuleDetail": "TSA allows clothing items including jackets, hoodies, and sweaters in carry-on and checked luggage or worn through security. You may be asked to remove bulky outer jackets for X-ray screening depending on the checkpoint lane.",
-    "packingTip": "Wear your heaviest jacket or sweater on the plane to save valuable space inside your luggage.",
+    "shortAnswer": "Yes. Jackets, sweaters, cardigans and hoodies can be worn or packed in carry-on and checked bags. You may need to remove outerwear for screening; heated jackets have battery rules.",
+    "tsaRuleDetail": "Clothing is not restricted by the TSA, so you can wear a jacket or sweater on the plane, carry it, or pack it in either bag. At the checkpoint you may be asked to take off a coat or bulky outerwear and send it through the X-ray. Heated jackets and sweaters are different: TSA lists them as allowed in carry-on and checked bags with special instructions, because they use rechargeable batteries. The FAA says devices with lithium batteries should be carried in carry-on bags. They can go in checked bags only if they are completely powered off and protected from turning on by accident, and spare lithium batteries must always stay in your carry-on. A puffer jacket or rain jacket with no electronics has no special rules.",
+    "packingTip": "Wear your heaviest jacket on the plane to save bag space and to have a blanket on a cold flight. Unplug the battery pack of a heated jacket and keep it in your carry-on.",
     "amazonKeyword": "packable travel jacket lightweight",
     "relatedSlugs": [
       "travel-blanket",
@@ -98,12 +110,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I wear or carry on a jacket through TSA?",
-        "answer": "Yes, jackets and sweaters are allowed on your person and in carry-on bags."
+        "question": "Do I have to take off my jacket at TSA?",
+        "answer": "You may be asked to remove a coat or bulky outerwear so it can go through the X-ray."
       },
       {
-        "question": "Can I pack jackets and hoodies in checked bags?",
-        "answer": "Yes, clothing is allowed in checked luggage."
+        "question": "Can I pack a heated jacket in my checked bag?",
+        "answer": "TSA allows heated jackets with special instructions. Remove the battery pack and keep spare lithium batteries in your carry-on."
+      },
+      {
+        "question": "Can I wear a hoodie through the body scanner?",
+        "answer": "Yes, but an officer may ask you to remove bulky layers."
+      },
+      {
+        "question": "Is a winter coat allowed as a carry-on?",
+        "answer": "Yes. Many travelers wear it on board. Your airline decides whether it counts as a bag."
+      },
+      {
+        "question": "Can I pack sweaters in my carry-on?",
+        "answer": "Yes. Clothing has no TSA limit."
       }
     ]
   },
@@ -114,9 +138,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, backpacks are allowed as carry-on or checked bags, subject to your airline's cabin size and weight limits.",
-    "tsaRuleDetail": "TSA allows backpacks through security checkpoints and in checked luggage. Whether a backpack qualifies as a personal item or standard carry-on depends on its dimensions and your airline's baggage rules.",
-    "packingTip": "Keep your valuables, medications, and electronics in a backpack you keep with you in the cabin.",
+    "shortAnswer": "Yes. A backpack can be your carry-on, personal item or checked bag, within your airline's size limits. Smart backpacks with a built-in battery must remove it to be checked.",
+    "tsaRuleDetail": "TSA does not regulate the bag itself, so a backpack can be your carry-on, your personal item or a checked bag. Your airline decides the size and weight limits. What matters for TSA is what is inside: liquids in a carry-on backpack must follow the 3-1-1 rule, laptops may need to come out in standard lanes, and prohibited items cannot be inside. Backpacks with a built-in USB charging battery count as smart bags. The FAA says baggage equipped with lithium batteries must be carried as carry-on baggage unless the batteries are removed, and removed batteries must be carried as spare batteries, in your carry-on. A USB port with no battery inside is just a cable and does not count. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Pack your backpack in layers: liquids bag and laptop at the top for screening, heavy items close to your back, and nothing sharp in the outer pockets.",
     "amazonKeyword": "carry on travel backpack",
     "relatedSlugs": [
       "laptop",
@@ -125,12 +149,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I use a backpack as my carry-on bag?",
-        "answer": "Yes, TSA allows backpacks in carry-on, provided the size fits your airline's carry-on or personal item rules."
+        "question": "Can a backpack be my personal item?",
+        "answer": "Yes, if it fits your airline's personal item size limit."
       },
       {
-        "question": "Can a backpack be checked as luggage?",
-        "answer": "Yes, backpacks can be checked, though loose straps are best secured or covered."
+        "question": "Can I check a backpack?",
+        "answer": "Yes. Strap loose belts and remove any battery pack first."
+      },
+      {
+        "question": "Is a USB charging backpack allowed?",
+        "answer": "Yes. If it has a built-in battery, the battery must stay with you in the cabin."
+      },
+      {
+        "question": "Do I need to take my laptop out of my backpack?",
+        "answer": "In standard lanes you may be asked to. TSA PreCheck travelers usually do not."
+      },
+      {
+        "question": "What can't I keep in my backpack?",
+        "answer": "Liquids over 3.4 oz, knives and other prohibited items cannot go in a carry-on backpack."
       }
     ]
   },
@@ -222,9 +258,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, coloring books, crayons, and most kids' toys are allowed in both carry-on and checked bags (replica weapons and sharp items are prohibited).",
-    "tsaRuleDetail": "TSA allows coloring books, crayons, puzzles, and standard children's toys in carry-on and checked luggage. Toy guns/weapons or sharp-edged items are restricted or prohibited in carry-on.",
-    "packingTip": "Pack a fresh activity book and crayons in your child's backpack as a surprise for the flight.",
+    "shortAnswer": "Yes. Coloring books, crayons, colored pencils and most toys can go in carry-on and checked bags. Toy guns that look real and slime over 3.4 oz are the exceptions.",
+    "tsaRuleDetail": "Coloring books, crayons, colored pencils, sticker books and most small toys are not restricted, so you can pack them in a carry-on or checked bag to keep kids busy on the flight. A few kid items have rules. Slime, putty in liquid form, bubbles and liquid paints are liquids or gels, so in a carry-on they must be 3.4 oz (100 ml) or less in your quart-sized bag. Toys that look like real weapons can be a problem: TSA's enforcement guidance covers realistic replicas of firearms. Electronic toys and tablets have batteries; spare lithium batteries stay in your carry-on. TSA uses modified screening procedures for children 12 and under. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Pack a small activity bag with triangular crayons (they don't roll off tray tables), a coloring book and one new surprise toy for the middle of the flight.",
     "amazonKeyword": "kids travel activity busy book",
     "relatedSlugs": [
       "pen-pencil",
@@ -233,12 +269,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring crayons and coloring books in my carry-on?",
-        "answer": "Yes, crayons, markers, and coloring books are allowed in carry-on bags."
+        "question": "Can I bring crayons on a plane?",
+        "answer": "Yes. Crayons and colored pencils are allowed in carry-on and checked bags."
       },
       {
-        "question": "Can kids' toys go in checked luggage?",
-        "answer": "Yes, standard toys are allowed in checked bags, except prohibited hazardous items."
+        "question": "Is slime allowed in a carry-on?",
+        "answer": "Only 3.4 oz (100 ml) or less in your quart-sized bag."
+      },
+      {
+        "question": "Can my child bring a toy gun?",
+        "answer": "Toys that look like real firearms can be stopped. Leave realistic replicas at home or ask TSA first."
+      },
+      {
+        "question": "Can kids bring a tablet on the plane?",
+        "answer": "Yes. Keep spare lithium batteries and power banks in your carry-on."
+      },
+      {
+        "question": "Is Play-Doh allowed on a plane?",
+        "answer": "Yes. TSA lists Play-Doh as allowed in carry-on and checked bags."
       }
     ]
   },
@@ -249,9 +297,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, inflated or deflated sports balls are allowed in carry-on and checked bags (ball inflation needles with sharp metal tips can face restrictions).",
-    "tsaRuleDetail": "TSA allows basketballs, soccer balls, footballs, and volleyballs in carry-on and checked luggage, subject to airline cabin size limits if carried on. Sharp metal ball-pump needles can sometimes trigger extra screening or restrictions in carry-on.",
-    "packingTip": "Deflating a ball slightly saves space in your bag, and you can re-inflate it at your destination.",
+    "shortAnswer": "Yes. TSA allows basketballs, baseballs, footballs and soccer balls in carry-on and checked bags. Airline size limits still apply to your carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list shows basketballs, baseballs, footballs and soccer balls as allowed in both carry-on and checked bags. Deflating a ball is not a TSA requirement, but it saves a lot of space. Some sports equipment is treated very differently: TSA says equipment that can be used as a bludgeon, such as bats and clubs, must go in checked bags. If you carry a ball on board, it must fit within your airline's carry-on or personal item rules. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Let some air out to save space, pack the ball in a mesh bag, and bring a small hand pump so you can re-inflate it at your destination.",
     "amazonKeyword": "ball pump with needle travel",
     "relatedSlugs": [
       "baseball-bat",
@@ -260,12 +308,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a basketball or soccer ball in my carry-on?",
-        "answer": "TSA allows sports balls in carry-on, provided they fit within your airline's carry-on size allowance."
+        "question": "Can I bring a basketball on a plane?",
+        "answer": "Yes. TSA allows basketballs in carry-on and checked bags."
       },
       {
-        "question": "Can I pack a sports ball in checked luggage?",
-        "answer": "Yes, sports balls are allowed in checked bags."
+        "question": "Do I have to deflate a soccer ball to fly?",
+        "answer": "TSA does not require it, but deflating saves space in your bag."
+      },
+      {
+        "question": "Can I bring a baseball bat in my carry-on?",
+        "answer": "No. TSA says bats and other items that can be used as a bludgeon must go in checked bags."
+      },
+      {
+        "question": "Can I bring golf clubs in my carry-on?",
+        "answer": "No. Clubs can be used as a bludgeon, so TSA says they go in checked bags."
+      },
+      {
+        "question": "Can I carry a football on board without a bag?",
+        "answer": "That depends on your airline's carry-on and personal item policy, not the TSA."
       }
     ]
   },

@@ -519,9 +519,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, travel voltage converters and plug adapters are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows electrical plug adapters and voltage converters in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Check your device labels—most modern laptops and phone chargers are dual-voltage (100–240V) and only need a simple plug adapter, not a heavy converter.",
+    "shortAnswer": "Yes. Travel voltage converters, step-down transformers and plug adapters can go in carry-on and checked bags. Converters with built-in lithium batteries follow FAA rules.",
+    "tsaRuleDetail": "Voltage converters, transformers and plug adapters are ordinary electrical accessories with no battery and no TSA restriction, so they can go in your carry-on or your checked bag. Heavy step-down transformers are dense and may get a closer look at the X-ray, so pack them where they are easy to take out. Some travel adapters include a built-in power bank. A power bank is a spare lithium battery, and the FAA says spare lithium batteries, power banks and portable chargers must be carried on and cannot be checked. A converter does not change the battery rules for the devices you plug into it.",
+    "packingTip": "Wrap the cord, pack the converter with the device it powers, and check the wattage rating before you plug in a hair dryer or straightener abroad.",
     "amazonKeyword": "travel voltage converter plug adapter",
     "relatedSlugs": [
       "travel-adapter",
@@ -530,12 +530,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a voltage converter in my carry-on bag?",
-        "answer": "Yes, voltage converters and plug adapters are allowed in carry-on luggage."
+        "question": "Can I bring a voltage converter on a plane?",
+        "answer": "Yes. Converters and transformers are allowed in carry-on and checked bags."
       },
       {
-        "question": "Do I need a voltage converter for my phone or laptop?",
-        "answer": "Usually no—check for '100-240V' on the charger brick; if it says that, you only need a plug adapter."
+        "question": "Are plug adapters allowed in my carry-on?",
+        "answer": "Yes. Plug adapters have no TSA restriction."
+      },
+      {
+        "question": "Can I pack an adapter with a built-in power bank in my checked bag?",
+        "answer": "No. Power banks must be carried on, so keep it in your carry-on."
+      },
+      {
+        "question": "Will a transformer set off security?",
+        "answer": "It may be inspected because it is heavy, but it is allowed."
+      },
+      {
+        "question": "Do I need a converter or just an adapter?",
+        "answer": "An adapter changes the plug shape; a converter changes the voltage. Check your device's label."
       }
     ]
   },
@@ -546,9 +558,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, SIM cards, eSIM paperwork, and tiny SIM ejector pins are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows SIM cards and standard SIM tray ejector pins in carry-on and checked luggage without restriction.",
-    "packingTip": "Store your home SIM card and ejector pin in a tiny labeled SIM holder inside your wallet so you don't lose it abroad.",
+    "shortAnswer": "Yes. SIM cards and small SIM ejector pins can go in carry-on and checked bags. They are tiny metal tools, not blades, and TSA does not restrict them.",
+    "tsaRuleDetail": "A SIM card is a small plastic chip and a SIM ejector tool is a short metal pin used to open the SIM tray on a phone. Neither is a liquid, a blade or a battery, and neither appears on TSA's list of prohibited items, so you can carry them in your carry-on or your checked bag. Officers can still look closer at any object that is unclear on the X-ray. The phone you put the SIM into is a lithium battery device: The FAA says devices with lithium batteries should be carried in carry-on bags. They can go in checked bags only if they are completely powered off and protected from turning on by accident, and spare lithium batteries must always stay in your carry-on. If you are buying a local SIM abroad, keep your home SIM in a labeled holder so you don't lose it.",
+    "packingTip": "Tape the ejector pin to a card or keep it in a SIM holder wallet with your spare SIM cards so it doesn't get lost in your bag.",
     "amazonKeyword": "sim card storage holder ejector pin",
     "relatedSlugs": [
       "smartphone",
@@ -557,12 +569,24 @@
     ],
     "faqs": [
       {
-        "question": "Is a tiny SIM card ejector pin allowed in carry-on?",
-        "answer": "Yes, SIM ejector pins are tiny, blunt tools and are allowed in carry-on bags."
+        "question": "Can I bring a SIM ejector tool through TSA?",
+        "answer": "Yes. A small SIM pin is not a prohibited item."
       },
       {
-        "question": "Where should I keep my home SIM card when traveling?",
-        "answer": "Keep it in a dedicated SIM case or taped inside your phone case in your carry-on."
+        "question": "Can I pack SIM cards in my checked bag?",
+        "answer": "Yes, but it is safer to keep them in your carry-on."
+      },
+      {
+        "question": "Is a paperclip allowed instead of a SIM pin?",
+        "answer": "Yes. Paperclips are ordinary office items."
+      },
+      {
+        "question": "Do I need to take SIM cards out at security?",
+        "answer": "No. They can stay in your bag or wallet."
+      },
+      {
+        "question": "Can I pack my phone in a checked bag?",
+        "answer": "The FAA says lithium battery devices should be carried on; if checked, they must be fully off."
       }
     ]
   },
@@ -600,9 +624,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, Bluetooth and USB wireless mice and trackpads are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows computer mice, trackpads, and USB receivers in carry-on and checked luggage without restriction.",
-    "packingTip": "Switch your wireless mouse off at the bottom toggle before packing so it doesn't drain the battery.",
+    "shortAnswer": "Yes. Wireless mice, trackpads and presentation clickers can go in carry-on and checked bags. Keep spare lithium batteries in your carry-on.",
+    "tsaRuleDetail": "Small computer accessories are personal electronics, and TSA does not restrict them: a Bluetooth mouse, a USB dongle mouse, a trackpad or a presentation clicker can go in your carry-on or your checked bag. Most run on AA or AAA batteries or a small built-in rechargeable battery. The FAA says devices with lithium batteries should be carried in carry-on bags. They can go in checked bags only if they are completely powered off and protected from turning on by accident, and spare lithium batteries must always stay in your carry-on. For AA and AAA alkaline batteries the FAA sets no quantity limit, but they must be protected from damage. Unlike a laptop, a mouse usually does not need to come out of your bag at the checkpoint, though an officer can always ask to inspect it.",
+    "packingTip": "Switch the mouse off (or pull the battery) so it doesn't wake your laptop or drain in the bag, and store the USB receiver inside the mouse if it has a slot.",
     "amazonKeyword": "slim travel bluetooth mouse case",
     "relatedSlugs": [
       "wireless-mouse-keyboard",
@@ -611,12 +635,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a wireless mouse in my carry-on bag?",
-        "answer": "Yes, wireless and wired mice are allowed in carry-on luggage."
+        "question": "Can I bring a wireless mouse in my carry-on?",
+        "answer": "Yes. Computer mice and trackpads are allowed in carry-on and checked bags."
       },
       {
-        "question": "Can a rechargeable mouse go in checked luggage?",
-        "answer": "Yes, just turn the power switch off so it doesn't activate."
+        "question": "Do I have to take my mouse out at security?",
+        "answer": "Usually not. The officer may still ask to inspect any item."
+      },
+      {
+        "question": "Can I pack a rechargeable mouse in a checked bag?",
+        "answer": "Yes, but the FAA says lithium battery devices in checked bags must be fully powered off and protected from turning on."
+      },
+      {
+        "question": "Can I bring spare AA batteries for my mouse?",
+        "answer": "Yes. The FAA sets no quantity limit for dry cell alkaline batteries; protect them from damage."
+      },
+      {
+        "question": "Is a presentation clicker allowed?",
+        "answer": "Yes. Presentation remotes are small electronics and are allowed in both bags."
       }
     ]
   },
@@ -735,9 +771,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, dry-erase markers, Sharpies, and highlighters are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows standard felt-tip markers, permanent markers, and highlighters in carry-on and checked luggage without counting them as liquids.",
-    "packingTip": "Snap caps on tightly and keep markers in a zippered pencil pouch.",
+    "shortAnswer": "Yes. Dry-erase markers, Sharpies and highlighters can go in carry-on and checked bags and do not go in your liquids bag. Bottled ink refills follow the 3.4 oz rule.",
+    "tsaRuleDetail": "Felt-tip markers hold their ink inside the pen, and TSA does not treat them as liquids, so dry-erase markers, permanent markers, highlighters and paint pens can go in your carry-on or your checked bag in any number. Bottled refill ink and marker solvent are liquids: in a carry-on each bottle must be 3.4 oz (100 ml) or less and fit in your quart-sized bag. Whiteboard cleaner sprays are aerosols or liquids and follow the same limit. A small portable whiteboard is fine in either bag if it fits your airline's size rules. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Store markers cap-down in a zip pouch; pressure changes can push ink into the cap. Keep them away from light-colored clothes.",
     "amazonKeyword": "zippered marker pencil case travel",
     "relatedSlugs": [
       "pen-pencil",
@@ -746,12 +782,24 @@
     ],
     "faqs": [
       {
-        "question": "Do Sharpies or highlighters count as liquids for TSA?",
-        "answer": "No, standard markers and highlighters do not need to go in your liquids bag."
+        "question": "Can I bring Sharpies on a plane?",
+        "answer": "Yes. Permanent markers are allowed in carry-on and checked bags."
       },
       {
-        "question": "Can I pack dry-erase markers in checked luggage?",
-        "answer": "Yes, markers are allowed in checked bags."
+        "question": "Do dry-erase markers count as liquids?",
+        "answer": "No. Markers do not go in your quart-sized liquids bag."
+      },
+      {
+        "question": "Can I bring whiteboard cleaner spray?",
+        "answer": "In a carry-on only if it is 3.4 oz (100 ml) or less, in your quart bag."
+      },
+      {
+        "question": "Can I bring a pack of highlighters for school?",
+        "answer": "Yes. There is no TSA limit on highlighters."
+      },
+      {
+        "question": "Can I bring marker refill ink?",
+        "answer": "Yes, in a carry-on if each bottle is 3.4 oz (100 ml) or less. Larger bottles go in checked bags."
       }
     ]
   },

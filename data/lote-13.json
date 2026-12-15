@@ -114,9 +114,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, TSA allows both ice skates (with blade guards) and rollerblades in carry-on and checked bags, though international airports may require checking ice skates.",
-    "tsaRuleDetail": "TSA permits ice skates and inline skates/rollerblades in carry-on and checked luggage on US departures. Always put hard blade guards on ice skates, and check foreign airport rules if flying internationally (some countries ban ice skates in carry-on).",
-    "packingTip": "Snap hard skate guards onto ice skate blades and pack them in a ventilated skate bag.",
+    "shortAnswer": "Yes. TSA allows ice skates and rollerblades in carry-on and checked bags. Use blade guards, and check your airline's carry-on size rules.",
+    "tsaRuleDetail": "TSA's What Can I Bring list shows skates, including ice skates and rollerblades, as allowed in both carry-on and checked bags. TSA has also said that ice skates can be carried through a checkpoint, and that travelers should check with the airline about overhead bin space. Skating gear has a few related items with different rules: skateboards are allowed in carry-on bags but airlines may set size or weight limits, while sports equipment that can be used as a bludgeon, such as bats and clubs, goes in checked bags. Skate sharpening tools and spare blades are sharp objects, so pack them in checked bags. TSA asks that any sharp object in a checked bag be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Put hard guards on the blades, then a soft soaker on top, and stuff socks inside the boots so they keep their shape.",
     "amazonKeyword": "ice skate hard blade guards travel bag",
     "relatedSlugs": [
       "ski-snowboard-gear",
@@ -125,12 +125,24 @@
     ],
     "faqs": [
       {
-        "question": "Are ice skates allowed in carry-on bags by TSA?",
-        "answer": "Yes, TSA allows ice skates in carry-on bags, though some international airports require them in checked luggage."
+        "question": "Can I bring ice skates in my carry-on?",
+        "answer": "Yes. TSA allows ice skates in carry-on and checked bags."
       },
       {
-        "question": "Can rollerblades or roller skates go in carry-on?",
-        "answer": "Yes, rollerblades and roller skates are allowed in carry-on and checked bags."
+        "question": "Are rollerblades allowed on a plane?",
+        "answer": "Yes. TSA lists rollerblades as allowed in both bags."
+      },
+      {
+        "question": "Do ice skates need blade guards?",
+        "answer": "Guards are not a TSA rule, but they protect the blades and your other belongings."
+      },
+      {
+        "question": "Can I bring a skateboard too?",
+        "answer": "Yes. TSA allows skateboards in carry-on bags; check your airline for size limits."
+      },
+      {
+        "question": "Do skates count as my carry-on?",
+        "answer": "That depends on your airline's carry-on and personal item limits."
       }
     ]
   },
@@ -168,9 +180,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, steel-tip and metal-pointed darts are NOT allowed in carry-on bags and must go in checked luggage.",
-    "tsaRuleDetail": "TSA prohibits darts in carry-on baggage due to their sharp pointed tips. Darts and dartboards are permitted in checked luggage.",
-    "packingTip": "Store steel-tip darts in a hard protective dart wallet inside your checked suitcase.",
+    "shortAnswer": "No in carry-on bags. TSA lists darts as checked-bag only, and sharp tips must be sheathed or wrapped. Dartboards themselves are fine in either bag.",
+    "tsaRuleDetail": "TSA's What Can I Bring list shows darts as not allowed in carry-on bags and allowed in checked bags. TSA asks that any sharp object in a checked bag be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors. That applies to steel-tip darts in particular; TSA does not list a separate rule for soft-tip darts, so the safest choice is to pack all darts, flights and shafts together in your checked bag. A dartboard is not a sharp object and can go in your carry-on if it fits your airline's size rules. Spare steel points and a sharpener are sharp tools and belong in checked bags too. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Use a hard dart case with point protectors and pack it in the middle of your checked suitcase, surrounded by clothes.",
     "amazonKeyword": "hard dart case travel holder",
     "relatedSlugs": [
       "playing-cards-board-games",
@@ -179,12 +191,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring darts in my carry-on bag?",
-        "answer": "No. TSA prohibits darts in carry-on luggage; pack them in checked bags."
+        "question": "Can I bring darts in my carry-on?",
+        "answer": "No. TSA lists darts as checked-bag only."
       },
       {
-        "question": "Can darts go in checked luggage?",
-        "answer": "Yes, darts are allowed in checked bags."
+        "question": "Can I pack darts in my checked bag?",
+        "answer": "Yes. Sheathe or securely wrap the tips."
+      },
+      {
+        "question": "Are soft-tip darts allowed in a carry-on?",
+        "answer": "TSA has no separate rule for soft-tip darts, so the safest option is your checked bag."
+      },
+      {
+        "question": "Can I bring a dartboard on a plane?",
+        "answer": "Yes. A dartboard is not a sharp object; check your airline's size limits."
+      },
+      {
+        "question": "Can I bring dart flights and shafts in my carry-on?",
+        "answer": "They are not sharp, but most players pack them with the darts in a checked bag."
       }
     ]
   },
@@ -249,9 +273,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, adhesive pain relief patches, Lidocaine patches, and air-activated heat wraps are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows dry adhesive medicated patches (Salonpas, Lidocaine, IcyHot) and disposable air-activated heat wraps in carry-on and checked luggage without counting them as liquids.",
-    "packingTip": "Keep a few adhesive back or neck patches in your personal item for long flights.",
+    "shortAnswer": "Yes. Air-activated heat wraps and medicated patches can go in carry-on and checked bags. Gel heating pads are checked-bag only, and pain creams follow the 3.4 oz rule.",
+    "tsaRuleDetail": "TSA lists hand warmers and instant hot/cold packs as allowed in both carry-on and checked bags, and air-activated heat wraps (such as ThermaCare) work the same way. Adhesive medicated patches (Salonpas, Lidocaine, IcyHot patches) are a solid form of medication, which TSA allows in both bags. Electric heating pads are also allowed in both bags. One related item is not: TSA lists gel heating pads as not allowed in carry-on bags, only in checked bags. Pain relief creams, gels and roll-ons are liquids or gels, so in a carry-on they must be 3.4 oz (100 ml) or less, unless they are medically necessary and declared. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Keep heat wraps in their sealed pouches until you need them: once opened they start heating. Pack a couple in your personal item for a long flight.",
     "amazonKeyword": "pain relief patches travel pack",
     "relatedSlugs": [
       "heating-pad",
@@ -260,12 +284,24 @@
     ],
     "faqs": [
       {
-        "question": "Do Lidocaine or Salonpas patches count as liquids for TSA?",
-        "answer": "No. Adhesive pain relief patches do not count toward the 3.4 oz liquid limit."
+        "question": "Can I bring ThermaCare wraps on a plane?",
+        "answer": "Yes. Air-activated heat wraps work like hand warmers, which TSA allows in carry-on and checked bags."
       },
       {
-        "question": "Can I bring ThermaCare heat wraps on a plane?",
-        "answer": "Yes, disposable heat wraps are allowed in carry-on and checked bags."
+        "question": "Can I wear a heat wrap through the body scanner?",
+        "answer": "You may be asked to show it or receive extra screening; tell the officer before you go through."
+      },
+      {
+        "question": "Are Salonpas patches allowed?",
+        "answer": "Yes. Medicated patches are a solid form of medication."
+      },
+      {
+        "question": "Can I bring a gel heating pad in my carry-on?",
+        "answer": "No. TSA lists gel heating pads as checked-bag only."
+      },
+      {
+        "question": "Can I bring IcyHot cream?",
+        "answer": "Yes, in a carry-on only in a 3.4 oz (100 ml) or smaller tube, unless it is medically necessary and declared."
       }
     ]
   },
@@ -411,9 +447,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, stethoscopes, penlights, and reflex hammers are allowed in carry-on and checked bags (trauma shears must have blades under 4 inches in carry-on).",
-    "tsaRuleDetail": "TSA allows stethoscopes, otoscopes, and standard diagnostic tools in carry-on and checked luggage. Any medical scissors or trauma shears in carry-on must have blades less than 4 inches measured from the pivot point.",
-    "packingTip": "Pack your stethoscope in a semi-hard travel case inside your carry-on so the tubing doesn't kink.",
+    "shortAnswer": "Yes. Stethoscopes, otoscopes, penlights and reflex hammers can go in carry-on and checked bags. Scissors in a carry-on need blades under 4 inches; scalpels go checked.",
+    "tsaRuleDetail": "Basic medical instruments are not prohibited items, so a stethoscope, blood pressure cuff, otoscope, penlight or reflex hammer can go in your carry-on or your checked bag. Sharp tools follow the normal TSA rules. Scissors are allowed in a carry-on only if the blades are less than 4 inches from the pivot point, which covers most bandage and trauma shears. Scalpels and loose blades are razor-type blades, which are not allowed in carry-on bags. Medically necessary liquids, such as saline, are allowed over 3.4 oz in reasonable quantities if you tell the officer and screen them separately. Instruments with lithium batteries, such as a digital otoscope, follow the FAA battery rules: spare lithium batteries stay in your carry-on. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Keep your medical kit in its own clear pouch at the top of your bag so you can show it quickly, and wrap any checked sharps so they cannot injure inspectors.",
     "amazonKeyword": "stethoscope hard travel case nurse",
     "relatedSlugs": [
       "blood-pressure-monitor",
@@ -422,12 +458,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a stethoscope in my carry-on bag?",
-        "answer": "Yes, stethoscopes are allowed in carry-on and checked luggage."
+        "question": "Can I bring a stethoscope in my carry-on?",
+        "answer": "Yes. Stethoscopes are allowed in carry-on and checked bags."
       },
       {
-        "question": "Are trauma shears allowed in carry-on bags?",
-        "answer": "Only if the blades are under 4 inches from the pivot point; larger trauma shears must go in checked bags."
+        "question": "Can I bring trauma shears on a plane?",
+        "answer": "Yes in your carry-on if the blades are less than 4 inches from the pivot point. Longer shears go in checked bags."
+      },
+      {
+        "question": "Are scalpels allowed in a carry-on?",
+        "answer": "No. Razor-type blades must go in checked bags, sheathed or wrapped."
+      },
+      {
+        "question": "Can I bring a blood pressure monitor?",
+        "answer": "Yes. Keep spare lithium batteries in your carry-on."
+      },
+      {
+        "question": "Can I carry medical saline over 3.4 oz?",
+        "answer": "Yes, if it is medically necessary and in a reasonable amount. Declare it for separate screening."
       }
     ]
   },
@@ -492,9 +540,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, standard souvenir fridge magnets and keychains are allowed in both carry-on and checked bags (extremely strong industrial neodymium magnets can face FAA limits).",
-    "tsaRuleDetail": "TSA allows normal souvenir magnets and keychains in carry-on and checked luggage without restriction. Only powerful industrial magnetized materials that could interfere with aircraft compasses are restricted under FAA hazmat rules.",
-    "packingTip": "Keep magnets away from hotel keycards or credit card magnetic stripes in your wallet.",
+    "shortAnswer": "Yes. TSA lists magnets as allowed in carry-on and checked bags, so fridge magnets and souvenir keychains are fine. Keychain knives and replica weapons are not.",
+    "tsaRuleDetail": "TSA's What Can I Bring list shows magnets as allowed in both carry-on and checked bags, which covers ordinary fridge magnets and magnetic souvenirs. Souvenir keychains are personal items and are also fine, with a few exceptions based on what they are attached to: a keychain knife or multi-tool with a blade must go in a checked bag, and TSA's enforcement rules cover realistic replicas of firearms and novelty items shaped like grenades, which can lead to a penalty at the checkpoint. Snow globes and other souvenirs that contain liquid follow the liquids rule. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Wrap ceramic or glass magnets in a sock and keep them in your carry-on so they don't break in a checked bag.",
     "amazonKeyword": "padded souvenir travel pouch organizer",
     "relatedSlugs": [
       "snow-globe",
@@ -503,12 +551,24 @@
     ],
     "faqs": [
       {
-        "question": "Are fridge magnets allowed in carry-on bags?",
-        "answer": "Yes, souvenir magnets are completely allowed in carry-on and checked luggage."
+        "question": "Can I bring fridge magnets on a plane?",
+        "answer": "Yes. TSA allows magnets in carry-on and checked bags."
       },
       {
-        "question": "Can souvenir keychains go through TSA?",
-        "answer": "Yes, as long as they don't include a pocket knife blade or pointed self-defense spike."
+        "question": "Can I bring a souvenir keychain with a bottle opener?",
+        "answer": "Usually yes if it has no blade. A keychain with a knife must go in a checked bag."
+      },
+      {
+        "question": "Are grenade-shaped keychains allowed?",
+        "answer": "No. TSA's penalty guidance covers novelty grenades and realistic replicas."
+      },
+      {
+        "question": "Can I bring a snow globe as a souvenir?",
+        "answer": "Snow globes contain liquid, so the liquids rule applies in your carry-on."
+      },
+      {
+        "question": "Will magnets damage my phone or cards?",
+        "answer": "Small fridge magnets are unlikely to; keep strong magnets away from cards just in case."
       }
     ]
   },
@@ -519,9 +579,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, ceramic mugs, dishes, and glassware are allowed in both carry-on and checked bags (carry-on is safer for fragile souvenirs).",
-    "tsaRuleDetail": "TSA permits empty ceramic mugs, pottery, and glassware in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Wrap fragile mugs or glasses in bubble wrap or thick socks and carry them in your personal item.",
+    "shortAnswer": "Yes. Empty ceramic mugs, plates, pottery and glassware can go in carry-on and checked bags. Only liquids inside them are limited. Carry-on is safer for fragile pieces.",
+    "tsaRuleDetail": "Dishes, mugs, pottery and glassware are not on TSA's list of prohibited items, so an empty ceramic mug or a set of plates can go in your carry-on or your checked bag. The limit is on what is inside: coffee, tea, soup or any other drink must be finished before the checkpoint, because liquids in a carry-on must be 3.4 oz (100 ml) or less. TSA notes that travelers may bring empty containers, such as a water bottle or insulated container, through the checkpoint and fill them afterward. Heavy or oddly shaped pieces may need a closer look at the X-ray, so leave a little room to unpack them. The TSA officer at the checkpoint always makes the final decision.",
+    "packingTip": "Wrap each piece in clothing or bubble wrap, stuff mugs with socks, and keep breakable souvenirs in your carry-on so they are not thrown around with checked bags.",
     "amazonKeyword": "bubble wrap pouches fragile travel",
     "relatedSlugs": [
       "coffee-mug-travel",
@@ -530,12 +590,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring ceramic mugs or glassware in my carry-on?",
-        "answer": "Yes, glassware and ceramics are allowed in carry-on bags and are less likely to break there."
+        "question": "Can I bring a coffee mug on a plane?",
+        "answer": "Yes, as long as it is empty when you go through security. Fill it after the checkpoint."
       },
       {
-        "question": "Can I pack pottery in checked luggage?",
-        "answer": "Yes, just pad it heavily in the center of a hard-shell suitcase."
+        "question": "Is glassware allowed in a carry-on?",
+        "answer": "Yes. Glass and ceramic items are not prohibited. Pack them carefully so they don't break."
+      },
+      {
+        "question": "Can I bring a souvenir plate in my carry-on?",
+        "answer": "Yes. Plates and pottery can go in carry-on or checked bags."
+      },
+      {
+        "question": "Can I bring my travel mug full of coffee through security?",
+        "answer": "No. Drinks over 3.4 oz must be finished before the checkpoint. Empty mugs and bottles are fine."
+      },
+      {
+        "question": "Should I check fragile ceramics?",
+        "answer": "You can, but a carry-on is safer for fragile souvenirs because checked bags are handled roughly."
       }
     ]
   },

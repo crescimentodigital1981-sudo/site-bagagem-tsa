@@ -195,9 +195,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Smartphones are allowed on your person or in carry-on; keep your phone in carry-on rather than checked luggage.",
-    "tsaRuleDetail": "TSA allows smartphones through carry-on screening and in your pocket. For battery safety and easy access to boarding passes and messages, keep your phone in your carry-on or on you rather than in checked bags.",
-    "packingTip": "Keep your phone charged and accessible with boarding passes ready before reaching security.",
+    "shortAnswer": "Yes. Smartphones are allowed in carry-on bags and your pocket. The FAA says lithium battery devices should be carried on; in checked bags they must be fully off.",
+    "tsaRuleDetail": "Phones are allowed through the checkpoint, and most travelers keep them in a pocket or personal item. Your phone has a lithium-ion battery. The FAA says devices with lithium batteries should be carried in carry-on bags. They can go in checked bags only if they are completely powered off and protected from turning on by accident, and spare lithium batteries must always stay in your carry-on. That is why we mark checked bags as LIMITED. Keep your phone charged and easy to reach: you may need it for your mobile boarding pass. Phone battery cases and power banks are spare lithium batteries, which must be carried on and cannot be checked. If a phone overheats, swells or smokes on board, the FAA says to notify the flight crew immediately.",
+    "packingTip": "Charge your phone before you leave, keep the charging cable in your personal item, and don't pack a phone in a checked bag where you can't monitor it.",
     "amazonKeyword": "phone charging cable travel pouch",
     "relatedSlugs": [
       "smartwatch",
@@ -206,12 +206,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I keep my smartphone in my pocket or carry-on through TSA?",
-        "answer": "Yes, smartphones are allowed on your person and in carry-on baggage."
+        "question": "Can I bring my phone through TSA?",
+        "answer": "Yes. Phones are allowed in carry-on bags and in your pocket."
       },
       {
-        "question": "Should I pack my phone in checked luggage?",
-        "answer": "No—keep your smartphone with you in the cabin for safety and convenience."
+        "question": "Can I pack a phone in my checked bag?",
+        "answer": "The FAA says lithium battery devices should be carried on. If checked, they must be completely off and protected."
+      },
+      {
+        "question": "Can I bring more than one phone?",
+        "answer": "Yes. Each phone is a lithium battery device; keep them all in your carry-on."
+      },
+      {
+        "question": "Can I bring a phone battery case?",
+        "answer": "Yes, in your carry-on. Battery cases are spare lithium batteries and cannot be checked."
+      },
+      {
+        "question": "What if my phone overheats on the plane?",
+        "answer": "Tell the flight crew right away, as the FAA advises."
       }
     ]
   }
