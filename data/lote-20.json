@@ -276,9 +276,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, cooked bacon and shelf-stable precooked bacon packs are completely allowed in both carry-on and checked luggage on U.S. domestic flights.",
-    "tsaRuleDetail": "Allowed in carry-on bags because it is a solid food item with no liquid. Allowed in checked bags. Raw refrigerated bacon is also allowed domestically if kept cold with frozen gel packs.",
-    "packingTip": "Blot homemade cooked bacon dry with paper towels and double-bag it in a heavy-duty zip-top bag to prevent grease leaks. For international flights, never bring pork products across borders without checking customs rules, as pork is strictly banned in many countries.",
+    "shortAnswer": "Yes. Cooked bacon with no liquid is allowed in carry-on and checked bags under TSA's cooked meat rule. Meat brought into the US from abroad must be declared.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Cooked Meat, Seafood and Vegetable (No Liquid) as Yes for both carry-on and checked bags, and its Solid Foods entry says solid items that are not liquids or gels can go in either bag. Bacon grease would likely be treated as a liquid or gel, so in a carry-on it follows the 3-1-1 rule of 3.4 oz (100 ml) or less in one quart-size bag. TSA's FAQ adds that all food must undergo X-ray screening. Raw bacon falls under Fresh Meat and Seafood, rated Yes (Special Instructions) for carry-on, and ice packs must be frozen solid when presented for screening. For trips into the US, CBP requires travelers to declare meats and animal products, and many fresh, dried and some canned meats are prohibited entry.",
+    "packingTip": "Wrap cooled bacon in paper towels, then seal it in a zip bag or hard container so grease stays off your other things. Leave bacon fat and dipping sauces at home unless they fit in your liquids bag.",
     "amazonKeyword": "reusable leak proof food storage pouches travel",
     "relatedSlugs": [
       "sausages-cured-meats",
@@ -287,12 +287,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring raw frozen bacon in my carry-on?",
-        "answer": "Yes, on U.S. domestic flights, raw bacon is allowed in carry-on if it is kept cold with completely frozen ice packs."
+        "question": "Can I bring bacon on an international flight back to the US?",
+        "answer": "TSA screening allows cooked bacon, but CBP requires you to declare meats when entering the US, and many fresh, dried and some canned meats are prohibited entry."
       },
       {
-        "question": "Are bacon bits allowed through TSA?",
-        "answer": "Yes, dry packaged bacon bits are solid food and pass through carry-on security easily."
+        "question": "What happens if I do not declare meat at US customs?",
+        "answer": "CBP says civil penalties may be assessed, ranging up to $1,000 for a first-time offense with non-commercial quantities, and undeclared prohibited items are confiscated."
+      },
+      {
+        "question": "Can I bring raw bacon in my carry-on?",
+        "answer": "Yes. TSA rates Fresh Meat and Seafood as Yes (Special Instructions) for carry-on, and any ice packs must be frozen solid when presented for screening."
+      },
+      {
+        "question": "Can I bring a bacon sandwich through airport security?",
+        "answer": "Yes. TSA rates Sandwiches as Yes in both bags, though officers may ask you to separate foods from your bag for a clear X-ray image."
+      },
+      {
+        "question": "Is bacon grease allowed in carry-on luggage?",
+        "answer": "Likely only in a container of 3.4 oz (100 ml) or less in your quart-size bag, since TSA says liquid or gel foods follow the 3-1-1 rule."
       }
     ]
   },

@@ -254,9 +254,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, MREs are allowed, but some airlines ban them in carry-on because of the self-heating element.",
-    "tsaRuleDetail": "TSA allows MREs in carry-on and checked bags. Solid food is fine, but liquid or gel items over 3.4 oz are not allowed in carry-on. TSA notes some airlines do not allow MREs in carry-on bags because of the flameless ration heater.",
-    "packingTip": "Pull out the flameless heater and pack it per your airline's rules, or leave it at home and eat the entrée cold.",
+    "shortAnswer": "Yes, with limits. MREs are allowed in carry-on and checked bags, but liquid or gel parts over 3.4 oz must be checked, and some airlines ban MREs in the cabin.",
+    "tsaRuleDetail": "TSA lists MREs as Yes (Special Instructions) for carry-on and Yes for checked bags. The solid parts of a ration, such as crackers and candy, follow the normal food rule: solid food items can travel in either bag. TSA says liquid or gel food items larger than 3.4 oz are not allowed in carry-on bags and should be placed in checked bags if possible. The bigger catch is the flameless ration heater. TSA notes that some airlines do not allow MREs in carry-on bags because of the self-heating element, and it recommends contacting your airline to learn its policy. All food has to go through X-ray screening, and TSA food entries note that officers may ask you to separate foods from your bag so the X-ray image is clear. The final decision at the checkpoint rests with the TSA officer.",
+    "packingTip": "Pack whole MREs in your checked bag when you can, and keep only sealed solid snacks from them in your carry-on. If you want a full ration in the cabin, read your airline's policy on self-heating meals before the trip.",
     "amazonKeyword": "mre meals ready to eat case",
     "relatedSlugs": [
       "freeze-dried-camping-meals",
@@ -265,16 +265,24 @@
     ],
     "faqs": [
       {
-        "question": "Why would an airline refuse an MRE in carry-on?",
-        "answer": "TSA notes some airlines do not allow MREs in carry-on because of the self-heating element. Ask your airline first."
+        "question": "Why do some airlines refuse MREs in carry-on bags?",
+        "answer": "TSA says some airlines do not allow MREs in carry-on because of the self-heating element. It recommends asking your airline about its policy before you fly."
       },
       {
-        "question": "Do MRE sauces count as liquids?",
-        "answer": "Yes. Liquid or gel items over 3.4 oz are not allowed in carry-on."
+        "question": "Do the sauces and spreads in an MRE count as liquids?",
+        "answer": "Yes. TSA's food guidance says foods that are liquids, gels or aerosols must follow the 3-1-1 rule, so a sauce or spread over 3.4 oz belongs in checked luggage."
       },
       {
-        "question": "Can I pack MREs in checked luggage?",
-        "answer": "Yes. TSA lists MREs as allowed in checked bags."
+        "question": "Can I pack a case of MREs in checked luggage?",
+        "answer": "Yes. TSA lists MREs as Yes for checked bags with no special instructions, though your airline sets the weight and bag limits."
+      },
+      {
+        "question": "Do I have to declare MREs when flying into the United States?",
+        "answer": "Yes. CBP requires travelers entering the US to declare meats, fruits, vegetables, plants and animal products, and many MREs contain meat."
+      },
+      {
+        "question": "Will my MRE be X-rayed at the airport?",
+        "answer": "Yes. TSA's food FAQ says you may pack food in a carry-on or checked bag, but all food must undergo X-ray screening."
       }
     ]
   },

@@ -9181,9 +9181,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, swimsuits, bikinis, swim trunks, and zippered waterproof wet bags are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "TSA permits swimwear and waterproof wet/dry bags in both carry-on and checked bags on all flights. Even if a waterproof wet bag holds a damp swimsuit, TSA does not treat a damp garment inside a sealed bag as a pourable liquid.",
-    "packingTip": "Pack a dual-pocket waterproof wet/dry bag so wet swimsuits stay sealed away from dry clothes on your departure day.",
+    "shortAnswer": "Yes. Swimsuits and waterproof wet bags are allowed in carry-on and checked bags. Sunscreen and other liquids in a carry-on still follow the 3.4 oz (100 ml) rule.",
+    "tsaRuleDetail": "TSA has no separate entry for swimsuits or for waterproof wet bags. Its Belts, Clothes and Shoes entry lists clothing as Yes for both carry-on and checked bags, and a fabric or plastic pouch likely screens like any other packing pouch. Sunscreen is allowed in carry-on only in containers of 3.4 oz (100 ml) or less, inside the one quart-sized bag of liquids, gels, creams, aerosols and pastes each passenger may bring. In checked bags the FAA caps toiletry and medicinal items, aerosols included, at 0.5 kg (18 oz) or 500 ml (17 fl oz) per container and 2 kg (70 oz) or 2 L (68 fl oz) in total per person. A dive knife falls under TSA's Knives entry, No for carry-on and Yes for checked, and Spear Guns are also No for carry-on and Yes for checked. TSA has no entry for goggles, masks or fins.",
+    "packingTip": "Keep a dry swimsuit in the wet bag on the way out and use the bag for the damp suit on the way home. Put sunscreen in your quart-size liquids bag, not the wet bag, so you can pull it out at screening.",
     "amazonKeyword": "waterproof wet dry bag swimsuit travel zippered pouch",
     "relatedSlugs": [
       "snorkel-scuba-gear",
@@ -9193,16 +9193,24 @@
     ],
     "faqs": [
       {
-        "question": "Are swimsuits and wet bags allowed in carry-on luggage?",
-        "answer": "Yes, swimwear and waterproof wet bags are allowed in carry-on and checked bags."
+        "question": "Can I pack a damp swimsuit in my carry-on?",
+        "answer": "TSA has no specific entry for damp clothing, and its Belts, Clothes and Shoes entry is Yes for carry-on and checked bags."
       },
       {
-        "question": "Does a damp swimsuit in a wet bag count as a liquid at TSA?",
-        "answer": "No, a wrung-out damp swimsuit is not a pourable liquid under the 3.4 oz rule."
+        "question": "Does sunscreen count toward my carry-on liquids limit?",
+        "answer": "Yes. TSA allows sunscreen in carry-on only in containers of 3.4 oz (100 ml) or less, packed in your quart-sized liquids bag."
       },
       {
-        "question": "Can I pack a rash guard and swim goggles in carry-on?",
-        "answer": "Yes, swim goggles, rash guards, and caps are permitted in both bags."
+        "question": "Can I bring a dive knife with my swim gear?",
+        "answer": "Only in checked bags. TSA's Knives entry is No for carry-on and Yes for checked, and sharp objects should be sheathed or securely wrapped."
+      },
+      {
+        "question": "Are swim goggles and fins allowed on a plane?",
+        "answer": "TSA has no entry for goggles, masks or fins. For long fins in the cabin, check with your airline about carry-on size."
+      },
+      {
+        "question": "Can I bring a spear gun for a snorkeling trip?",
+        "answer": "Only in checked luggage. TSA lists Spear Guns as No for carry-on and Yes for checked bags."
       }
     ]
   },

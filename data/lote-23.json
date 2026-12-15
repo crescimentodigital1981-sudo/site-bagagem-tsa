@@ -347,9 +347,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, toy lightsabers are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits toy lightsabers in carry-on and checked baggage. Long toys still need to fit your airline's carry-on size limits.",
-    "packingTip": "Choose a collapsible lightsaber for travel, and remove the batteries or switch it off so it does not light up in the overhead bin.",
+    "shortAnswer": "Yes. TSA allows toy lightsabers in both carry-on and checked bags. Its toy weapons entry is stricter: toy swords that resemble realistic weapons are prohibited.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has a Light Saber entry rated Yes for carry-on and Yes for checked bags. The confusion usually comes from the separate Toy Guns and Weapons entry. TSA says those toys are generally permitted but recommends packing them in checked baggage, and it prohibits squirt guns, Nerf guns, toy swords or other items that resemble realistic firearms or weapons. A realistic metal replica sword could likely be judged under that entry instead, and TSA recommends packing such toys in checked baggage. Batteries matter too. Ordinary AA and AAA cells are allowed in both bags under TSA's dry battery entry, but spare lithium batteries must be carried in carry-on baggage only.",
+    "packingTip": "Pick a collapsible saber, or one whose blade unscrews from the hilt, so it fits in a backpack. Switch it off or take out the batteries so the sound effects do not go off in the overhead bin.",
     "amazonKeyword": "collapsible toy lightsaber",
     "relatedSlugs": [
       "toy-robots",
@@ -358,16 +358,24 @@
     ],
     "faqs": [
       {
-        "question": "Does a light-up lightsaber need extra screening?",
-        "answer": "It is allowed, but the batteries and wiring may lead to a quick bag check."
+        "question": "Can my kid carry a light-up lightsaber through airport security?",
+        "answer": "Yes. TSA lists Light Saber as Yes for carry-on and checked bags, and TSA asks that children's toys be placed on the X-ray belt for screening."
       },
       {
-        "question": "Can a costume sword come too?",
-        "answer": "Toy swords that look realistic are treated like weapons. Keep anything realistic in checked luggage."
+        "question": "Are toy swords allowed in carry-on?",
+        "answer": "Not if they look real. TSA's Toy Guns and Weapons entry says toy swords and other items that resemble realistic weapons are prohibited, and it recommends packing such toys in checked bags."
       },
       {
-        "question": "Do lightsaber batteries have special rules?",
-        "answer": "Standard AA or AAA batteries are fine. Spare lithium batteries must stay in your carry-on."
+        "question": "Can I pack spare AA batteries for the lightsaber?",
+        "answer": "Yes. TSA allows typical non-lithium dry batteries such as AA and AAA in carry-on and checked bags, as long as they are protected from damage and from creating sparks or heat."
+      },
+      {
+        "question": "What about a lightsaber with a rechargeable lithium battery?",
+        "answer": "The FAA says rechargeable lithium battery devices can be checked only if completely powered off and protected from accidental activation, and spare lithium batteries must stay in carry-on."
+      },
+      {
+        "question": "Can I bring a toy blaster to go with the lightsaber?",
+        "answer": "TSA generally permits toy guns but recommends checking them, and toys that resemble realistic firearms are prohibited. Water guns must follow the 3-1-1 liquids rule, so empty them."
       }
     ]
   },
@@ -378,9 +386,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, toy robots are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists toy robots as permitted in both carry-on and checked baggage. Robots with lithium batteries follow the battery rules, and spare lithium batteries must stay in carry-on.",
-    "packingTip": "Switch the robot off and tape over the power button so it cannot start moving or beeping inside your bag.",
+    "shortAnswer": "Yes. TSA lists toy robots as allowed in carry-on and checked bags. Check that a large robot fits your airline's overhead bin, and keep spare lithium batteries on board.",
+    "tsaRuleDetail": "Toy Robots have their own entry on TSA's What Can I Bring list, rated Yes for carry-on and Yes for checked baggage. The only note is practical: if you carry one on, check with your airline that it will fit in the overhead bin or under the seat. Robots that run on AA or AAA cells are simple, since TSA allows typical dry batteries in both bags. Coding robots and app-controlled bots may have a built-in rechargeable lithium battery, and the FAA says such devices can be checked only when completely powered off and protected from accidental activation. Spare lithium batteries and power banks must ride in carry-on only and cannot be checked. Similar gadgets have their own entries. Vacuum Robots and Remote Controlled Cars are both allowed in carry-on and checked bags, while drones are rated Check with Airline for both.",
+    "packingTip": "Turn the robot off and remove AA batteries, or tape over the power switch, so the motors cannot start moving inside the bag. Keep small parts and the charging cable together in a zip pouch so nothing goes missing at screening.",
     "amazonKeyword": "kids robot toy storage case",
     "relatedSlugs": [
       "toy-lightsaber",
@@ -389,16 +397,24 @@
     ],
     "faqs": [
       {
-        "question": "Can a coding robot with a rechargeable battery fly in carry-on?",
-        "answer": "Yes. Installed batteries are fine. Keep spare lithium batteries in carry-on."
+        "question": "Can a rechargeable coding robot go in checked luggage?",
+        "answer": "Yes, if it is completely powered off and protected from accidental activation, per FAA lithium battery rules. The FAA recommends keeping lithium battery devices in carry-on."
       },
       {
-        "question": "Should I check an expensive robot kit?",
-        "answer": "TSA allows either, but fragile electronics are safer in your carry-on."
+        "question": "Can I pack spare batteries for a toy robot in my checked bag?",
+        "answer": "Only non-lithium ones. TSA allows AA, AAA, C and D dry batteries in either bag, but spare lithium batteries must be carried in carry-on baggage only."
       },
       {
-        "question": "Will TSA ask me to turn it on?",
-        "answer": "Officers may ask you to power up electronic devices, so charge it before you fly."
+        "question": "Is a robot vacuum allowed on a plane?",
+        "answer": "Yes. TSA lists Vacuum Robots as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring a toy drone along with the robot?",
+        "answer": "TSA rates drones as Check with Airline for carry-on and checked bags, so confirm your airline's policy before you pack one."
+      },
+      {
+        "question": "Is there a size limit for carrying on a large robot toy?",
+        "answer": "TSA sets none, but its Toy Robots note tells travelers to check with the airline that the item will fit in the overhead bin or under the seat."
       }
     ]
   },
@@ -595,9 +611,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Live crabs and crawfish can fly, but carry-on depends on your airline. They must be in a clear, spill-proof container for inspection.",
-    "tsaRuleDetail": "TSA's official rule covers live lobster: check with your airline for carry-on, and it is allowed in checked bags, in a clear, plastic, spill-proof container for visual inspection. Live crabs and crawfish are generally handled the same way, so confirm with your airline before you fly.",
-    "packingTip": "Pack live crabs in a ventilated, clear, leak-proof container with damp newspaper or seaweed, not loose ice water.",
+    "shortAnswer": "Yes, with limits. TSA's closest rule is for live lobster: check with your airline for carry-on, in a clear, spill-proof container, and allowed in checked bags.",
+    "tsaRuleDetail": "TSA does not have a separate entry for crabs or crawfish. The closest official entry is Live Lobster, rated Check with Airline for carry-on and Yes for checked bags. TSA says a live lobster is allowed through security in a clear, plastic, spill proof container, that an officer will visually inspect it at the checkpoint, and that you should contact your airline about its policy before arriving at the airport. Live crabs and crawfish are likely screened the same way, so plan around the airline's rules first. A container holding water counts as a liquid in carry-on, where the 3-1-1 rule limits liquids to 3.4 ounces (100 ml) per container. Live Fish is a different entry: allowed in water in carry-on after inspection, but No for checked bags.",
+    "packingTip": "Pack the crabs or crawfish in a clear plastic container with air holes and damp newspaper or seaweed instead of standing water. Use frozen gel packs rather than loose ice, and call the airline before you buy the catch.",
     "amazonKeyword": "insulated seafood shipping box",
     "relatedSlugs": [
       "seafood-lobster-frozen",
@@ -606,16 +622,24 @@
     ],
     "faqs": [
       {
-        "question": "Do I have to call my airline first?",
-        "answer": "Yes. TSA leaves cabin acceptance of live seafood to each airline."
+        "question": "Do I need to call my airline before flying with live crawfish?",
+        "answer": "It is the safest move. TSA rates live lobster Check with Airline for carry-on and recommends contacting your airline about its policy before arriving at the airport."
       },
       {
-        "question": "Can I use water in the container?",
-        "answer": "Liquids still face the 3.4 oz limit in carry-on, so use damp packing material instead."
+        "question": "How will TSA inspect live crabs at the checkpoint?",
+        "answer": "For live lobster, TSA requires a clear, plastic, spill proof container, and an officer visually inspects the animal at the checkpoint."
       },
       {
-        "question": "Is frozen crab easier to fly with?",
-        "answer": "Yes. Frozen seafood is a solid if it stays frozen solid at screening."
+        "question": "Can I pack live crabs on ice in a cooler?",
+        "answer": "In carry-on, likely only if the ice is completely frozen at screening. TSA says ice or ice packs that are partially melted with liquid at the bottom of the container will not be permitted."
+      },
+      {
+        "question": "Can I use dry ice for frozen or cooked crab?",
+        "answer": "Check with your airline. TSA rates Dry Ice as Check with Airline, and the FAA allows 5.5 lbs (2.5 kg) per passenger, vented, marked and airline approved."
+      },
+      {
+        "question": "Can I bring crab or crawfish back from another country?",
+        "answer": "Declare it. CBP requires all travelers entering the United States to declare meats, animals and animal products, and civil penalties for a first-time offense can reach $1,000."
       }
     ]
   },
@@ -688,9 +712,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, trophies are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits trophies in carry-on and checked baggage. Large or heavy trophies may get a closer look, and TSA officers have discretion over items that could be used as a weapon.",
-    "packingTip": "Wrap the trophy in bubble wrap, padding the figure and base separately, and carry fragile awards on board where you can protect them.",
+    "shortAnswer": "Yes. TSA lists trophies as allowed in both carry-on and checked bags with no special instructions. Fragile glass or crystal awards are likely safer in carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list includes a Trophy entry rated Yes for carry-on and Yes for checked bags, with no extra instructions. The material does not change the rating, since TSA also lists Glass as allowed in both bags. Size is the practical limit: your airline, not TSA, sets how big a carry-on item can be. TSA officers still make the final decision on whether an item is permitted through the checkpoint. Look-alike items are where travelers get caught. A snow globe trophy or souvenir follows the Snow Globes entry instead: it can go in carry-on only if the liquid is 3.4 ounces (100 ml) or less and the whole globe fits in one quart-sized bag, and larger snow globes must be packed in checked baggage. A novelty trophy shaped like a grenade could fall under TSA's toy weapons rules, which prohibit replicas of explosives in both carry-on and checked bags.",
+    "packingTip": "Wrap the figure and any detachable parts separately in bubble wrap, then pad the base with clothing. Keep a glass or crystal award in your carry-on so it is not tossed around with checked luggage.",
     "amazonKeyword": "trophy storage box",
     "relatedSlugs": [
       "license-plate",
@@ -699,16 +723,24 @@
     ],
     "faqs": [
       {
-        "question": "Can a heavy metal trophy be refused?",
-        "answer": "Officers have discretion if an item could be used as a bludgeon. Check unusually heavy pieces."
+        "question": "Can I bring a large metal trophy in my carry-on?",
+        "answer": "TSA's Trophy entry is Yes for carry-on with no size listed, but your airline sets carry-on size limits and TSA officers make the final decision at the checkpoint."
       },
       {
-        "question": "Should I carry a glass award?",
-        "answer": "Yes. Fragile items are safer in carry-on."
+        "question": "Is a glass or crystal award allowed on a plane?",
+        "answer": "Yes. TSA rates both Trophy and Glass as Yes for carry-on and checked bags."
       },
       {
-        "question": "Can I bring a medal?",
-        "answer": "Yes. Medals are allowed in both bags."
+        "question": "Can I carry a snow globe trophy on board?",
+        "answer": "Only a small one. TSA allows a snow globe in carry-on if it holds 3.4 oz (100 ml) or less and fits in a quart-sized bag; larger ones must be checked."
+      },
+      {
+        "question": "Can I bring a framed certificate with my trophy?",
+        "answer": "Yes. TSA lists Glass Picture Frame as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Should I pack a valuable trophy in checked luggage?",
+        "answer": "In its jewelry guidance, TSA advises travelers with valuable items to keep them with them at all times, so a one-of-a-kind award is likely better in your carry-on."
       }
     ]
   },

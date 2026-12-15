@@ -201,9 +201,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "Lithium batteries over 160 Wh are prohibited on passenger flights; 100–160 Wh require airline approval in carry-on (never in checked bags).",
-    "tsaRuleDetail": "Under FAA rules, spare lithium batteries are never allowed in checked luggage. Batteries between 100 Wh and 160 Wh require airline approval and are limited to two spare batteries in carry-on baggage, while lithium batteries exceeding 160 Wh are prohibited on passenger aircraft.",
-    "packingTip": "Always check the watt-hour (Wh) label on large battery packs before going to the airport.",
+    "shortAnswer": "No. Lithium batteries over 160 Wh are banned in carry-on and checked bags. Spares of 101 to 160 Wh may fly only in carry-on, with airline approval, two per person.",
+    "tsaRuleDetail": "The FAA sets three tiers for rechargeable lithium batteries. Batteries of 0 to 100 Wh are allowed on passenger aircraft, those of 101 to 160 Wh require approval from the air carrier, and batteries exceeding 160 Wh are forbidden. That top tier is why this page is No for both bags. The FAA gives stand-alone, backup and solar generators as examples that exceed the 160 Wh limit and are forbidden on passenger aircraft, and its chart says a recreational device with a lithium ion battery over 160 Wh is prohibited as carry-on or checked baggage. TSA lists Lithium batteries with more than 100 watt hours as Yes (Special Instructions) for carry-on and No for checked. With airline approval you may carry up to two spare lithium ion batteries of 101 to 160 Wh, such as larger extended-life laptop batteries. Spare batteries, power banks included, must be carried in carry-on baggage only.",
+    "packingTip": "Read the Wh rating printed on each battery before you pack. If it lists only mAh, divide by 1,000 and multiply by the voltage. Ask your airline for approval before the trip for any 101 to 160 Wh spare.",
     "amazonKeyword": "battery watt hour calculator label sticker",
     "relatedSlugs": [
       "power-bank",
@@ -212,12 +212,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a lithium battery over 160 Wh on a passenger plane?",
-        "answer": "No. Lithium batteries over 160 Wh are prohibited on passenger flights."
+        "question": "How do I calculate the watt hours of a battery?",
+        "answer": "The FAA says to multiply volts by amp hours, dividing mAh by 1,000 first. A 12-volt battery rated at 8 Ah is 96 Wh."
       },
       {
-        "question": "Can I put a 120 Wh battery in checked luggage?",
-        "answer": "No. Spare lithium batteries are prohibited in checked luggage and require airline approval in carry-on above 100 Wh."
+        "question": "Can I fly with a battery generator or solar generator?",
+        "answer": "No. The FAA says stand-alone, backup and solar generators exceed the 160 Wh lithium battery limit and are forbidden on passenger aircraft."
+      },
+      {
+        "question": "How many 101 to 160 Wh spare batteries can I carry?",
+        "answer": "Up to two per person, in carry-on only and with airline approval, according to TSA and the FAA."
+      },
+      {
+        "question": "Can I check a spare 120 Wh laptop battery?",
+        "answer": "No. TSA lists lithium batteries over 100 Wh as No for checked bags, and the FAA says spare lithium batteries must be carried on."
+      },
+      {
+        "question": "Can airlines set lower battery limits than the FAA?",
+        "answer": "Yes. The FAA notes that airlines may impose stricter limits, so check with your carrier before you travel."
       }
     ]
   },

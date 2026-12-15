@@ -285,9 +285,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No in carry-on; a Swiss Army knife must go in checked baggage.",
-    "tsaRuleDetail": "TSA lists Swiss Army knives as prohibited in carry-on bags and permitted in checked baggage. Any blade length counts, even a tiny keychain model. Sharp objects in checked bags should be sheathed or securely wrapped.",
-    "packingTip": "Swap to a blade-free multi-tool for carry-on, or mail the knife to yourself if you only travel with a carry-on.",
+    "shortAnswer": "No. A Swiss Army knife with a blade is banned in carry-on bags but allowed in checked bags, where it should be sheathed or wrapped. Blade length does not matter.",
+    "tsaRuleDetail": "TSA lists Swiss Army Knife as No for carry-on and Yes for checked bags. The only exception on that entry is for plastic or round bladed butter knives, which a folding pocket knife is not. TSA's Multi-tools entry says multipurpose tools with knives of any length are prohibited in carry-on and should be packed in checked bags, so a tiny keychain model is treated the same as a large one. TSA allows multi-tools with scissors less than 4 inches in carry-on, and it lists Multi-tool without Blades as Yes for both bags. A model that truly has no blade, with only scissors, a screwdriver and tweezers, likely falls under those entries instead, but any model with even one blade does not. In checked luggage, TSA asks that sharp objects be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors.",
+    "packingTip": "Close every tool, slip the knife into a small pouch or wrap it in a sock, and pack it in your checked suitcase. Check your pockets and keyring before you leave, since small knives are easy to forget.",
     "amazonKeyword": "blade free keychain multitool",
     "relatedSlugs": [
       "pocket-knife",
@@ -296,16 +296,24 @@
     ],
     "faqs": [
       {
-        "question": "What about the tiny Swiss Army Classic?",
-        "answer": "It has a blade, so it must be checked."
+        "question": "Is a small keychain Swiss Army knife allowed in carry-on?",
+        "answer": "No. TSA says multi-tools with knives of any length are prohibited in carry-on bags."
       },
       {
-        "question": "Is there a TSA-friendly Swiss Army model?",
-        "answer": "Some models have no blade; tools without blades are generally allowed."
+        "question": "Can I bring a Swiss Army model that has scissors but no blade?",
+        "answer": "TSA allows multi-tools with scissors less than 4 inches in carry-on and lists Multi-tool without Blades as Yes for both bags. A bladeless model likely qualifies, though the officer decides."
       },
       {
-        "question": "What if security finds mine?",
-        "answer": "You can usually check it, mail it, leave it with someone, or give it up."
+        "question": "How should I pack a Swiss Army knife in checked luggage?",
+        "answer": "TSA says sharp objects in checked bags should be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors."
+      },
+      {
+        "question": "Are butter knives treated the same as pocket knives?",
+        "answer": "No. TSA's Knives entry exempts knives with rounded blades and blunt edges without serration, such as butter knives, and plastic cutlery."
+      },
+      {
+        "question": "Does the screwdriver on my Swiss Army knife change the rule?",
+        "answer": "No. A standalone screwdriver 7 inches or shorter is allowed in carry-on, but the knife blade on the same tool still makes it a No for carry-on."
       }
     ]
   },
@@ -502,9 +510,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "NO",
-    "shortAnswer": "Only in carry-on, only for government weather bureau representatives, with special packaging; never in checked bags.",
-    "tsaRuleDetail": "TSA says mercury weather barometers and thermometers may only be carried in carry-on by a representative of a government weather bureau or similar agency. The airline must be told, and the device must be in strong outer packaging with a sealed, leak-proof, puncture-resistant liner. They are not allowed in checked bags.",
-    "packingTip": "Hobbyists should switch to a digital or aneroid barometer, which has no mercury and no special rules.",
+    "shortAnswer": "Yes, with strict limits. A mercury weather barometer or thermometer may go only in carry-on with a government weather agency representative, never in checked bags.",
+    "tsaRuleDetail": "TSA lists Weather Barometer or Thermometer (Mercury) as Yes (Special Instructions) for carry-on and No for checked bags. These devices contain more mercury than consumer devices, so the permission is narrow: they may only be carried in carry-on baggage by a representative of a government weather bureau or similar agency. That person must advise the airline that the mercury barometer or thermometer is in the carry-on bag. The device must travel in strong outer packaging with a sealed inner liner or bag made of strong, leak-proof and puncture-resistant material that is impervious to mercury and prevents its escape in any position. The FAA PackSafe chart says the same thing: carry-on only, not allowed in checked bags. A decorative or antique mercury barometer owned by a private traveler does not fit this permission, which likely means it cannot fly as baggage at all. A small medical mercury thermometer follows a separate rule, and thermometers with a red line instead of silver are not mercury and not restricted.",
+    "packingTip": "If you travel for a weather agency, prepare the mercury-proof inner liner and strong outer packaging before the trip and tell the airline it is in your carry-on. Private travelers should pack a digital or red-line thermometer instead.",
     "amazonKeyword": "digital weather station barometer",
     "relatedSlugs": [
       "mercury-thermometer",
@@ -513,16 +521,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I fly with an antique mercury barometer?",
-        "answer": "TSA limits these to government weather bureau representatives in carry-on."
+        "question": "Can I bring an antique mercury barometer on a plane?",
+        "answer": "TSA limits mercury weather barometers to the carry-on bags of a government weather bureau or similar agency representative, and lists them as No for checked bags. A private collector's piece likely cannot travel as baggage."
       },
       {
-        "question": "What about a household mercury fever thermometer?",
-        "answer": "That's a different listing; see the mercury thermometer page."
+        "question": "Can I pack a mercury fever thermometer?",
+        "answer": "Yes, in checked bags only. The FAA allows one small medical-clinical mercury thermometer per passenger for personal use, and it must be in a protective case."
       },
       {
-        "question": "Are aneroid barometers restricted?",
-        "answer": "They contain no mercury, so these rules don't apply."
+        "question": "How can I tell if a thermometer contains mercury?",
+        "answer": "TSA says thermometers with a red line instead of silver are not mercury and are not restricted."
+      },
+      {
+        "question": "Are digital thermometers allowed in carry-on?",
+        "answer": "Yes. TSA says digital thermometers are not restricted unless powered by lithium batteries, which then follow the battery rules."
+      },
+      {
+        "question": "Must the airline be told about a mercury barometer in carry-on?",
+        "answer": "Yes. TSA says the individual must advise the airline of the mercury barometer or thermometer in the carry-on baggage."
       }
     ]
   },

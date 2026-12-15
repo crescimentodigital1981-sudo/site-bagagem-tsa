@@ -378,9 +378,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Microwaves can go in checked bags. For carry-on, TSA says to check with your airline.",
-    "tsaRuleDetail": "TSA lists microwaves as Check with Airline for carry-on and allowed in checked baggage. Size and weight usually make checking it the practical option.",
-    "packingTip": "Tape the door shut, remove the glass turntable and wrap it separately before boxing the microwave.",
+    "shortAnswer": "Yes, with limits. TSA allows a microwave through the checkpoint, but for carry-on it says to check your airline's policy. It is allowed in checked bags.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Microwave as Check with Airline for carry-on and Yes for checked bags. The note explains that a microwave is allowed through the checkpoint, so security screening is not the obstacle. Whether it can ride in the cabin is up to the airline, which is why TSA tells you to check the airline's own policy. Inside the oven, the glass turntable is no problem for security, since TSA lists Glass as allowed in both bags. Smaller kitchen appliances often confuse travelers because the rules differ from item to item. A Waffle Iron and a Coffee/Espresso Maker are rated Yes for both bags, and TSA asks that electronics be packed carefully with cords wrapped. A Blender is allowed in carry-on only if the blade has been removed. Food you plan to heat follows its own rules, and TSA does not allow liquid or gel food items over 3.4 ounces in carry-on bags.",
+    "packingTip": "Take out the glass turntable and roller ring and wrap them separately, then tape the door shut. Pack the microwave in its original box or a sturdy carton with padding on every side before you check it.",
     "amazonKeyword": "small microwave moving box",
     "relatedSlugs": [
       "bread-machine",
@@ -389,16 +389,24 @@
     ],
     "faqs": [
       {
-        "question": "Why does TSA say check with the airline?",
-        "answer": "Your airline decides whether such a large appliance fits in the cabin."
+        "question": "Why does TSA say to check with the airline for a microwave?",
+        "answer": "TSA allows microwaves through the checkpoint, but whether one can ride in the cabin is up to the airline, so TSA rates carry-on as Check with Airline."
       },
       {
-        "question": "Can I bring the turntable plate in carry-on?",
-        "answer": "Yes. It is a plate, but it is fragile."
+        "question": "Can I check a microwave as luggage?",
+        "answer": "Yes. TSA lists Microwave as Yes for checked bags; your airline's own baggage size and weight limits still apply."
       },
       {
-        "question": "Are microwave popcorn bags allowed?",
-        "answer": "Yes. They are a solid food."
+        "question": "Is the glass microwave plate allowed in carry-on?",
+        "answer": "Yes. TSA lists Glass as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring a coffee maker or waffle iron in carry-on?",
+        "answer": "Yes. TSA rates both Coffee/Espresso Maker and Waffle Iron as Yes for carry-on and checked bags."
+      },
+      {
+        "question": "Can I take a blender on a plane?",
+        "answer": "TSA allows blenders in carry-on bags only if the blade has been removed, and they are allowed in checked bags."
       }
     ]
   },
@@ -533,9 +541,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, paintings are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits paintings in carry-on and checked baggage. Framed glass and large canvases are fragile, so pack them carefully.",
-    "packingTip": "Tape an X on framed glass, wrap the piece in bubble wrap and sandwich it between two pieces of cardboard.",
+    "shortAnswer": "Yes. TSA allows paintings in both carry-on and checked bags with no special instructions. Flammable paints and paint thinner are banned from both bags.",
+    "tsaRuleDetail": "Paintings have a simple entry on TSA's What Can I Bring list: Yes for carry-on and Yes for checked bags, with no notes. That likely covers canvases, framed prints, drawings and rolled artwork. Framing is not an issue either, since TSA lists Glass Picture Frame as allowed in both bags. The real limits come from size and from the supplies packed with the art. Your airline decides whether a large canvas fits as a carry-on item or has to be checked, so look up its carry-on dimensions before you buy a big piece abroad. Supplies are where artists get stopped. TSA rates Flammable Paints, Flammable Liquid, Gel, or Aerosol Paint, and Turpentine and Paint Thinner as No for both carry-on and checked bags, so the solvents used with oil painting cannot fly at all. Pencil Sharpeners are allowed in both bags. Any liquid or gel in carry-on falls under the 3-1-1 rule of 3.4 ounces (100 ml) per container in one quart-sized bag.",
+    "packingTip": "Tape an X across framed glass, wrap the piece in bubble wrap and sandwich it between two sheets of stiff cardboard. Unframed canvases can be rolled paint side out inside a sturdy tube that fits under the seat.",
     "amazonKeyword": "art transport bag canvas",
     "relatedSlugs": [
       "art-supplies-markers-sketchbook",
@@ -544,16 +552,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I carry a large canvas on board?",
-        "answer": "TSA allows it, but airline size limits apply."
+        "question": "Can I carry a framed painting with glass on a plane?",
+        "answer": "Yes. TSA lists both Paintings and Glass Picture Frame as allowed in carry-on and checked bags."
       },
       {
-        "question": "Are oil paints allowed?",
-        "answer": "Non-flammable paints follow the liquids rule. Flammable paints are prohibited."
+        "question": "Can I bring oil paints in my carry-on?",
+        "answer": "Flammable paints are not allowed in either bag, per TSA. Non-flammable liquid or gel paints in carry-on must follow the 3-1-1 limit of 3.4 ounces (100 ml) per container."
       },
       {
-        "question": "Can I roll a painting into a tube?",
-        "answer": "Yes. A tube is often the easiest way to carry it."
+        "question": "Can I fly with turpentine or paint thinner for my art supplies?",
+        "answer": "No. TSA lists Turpentine and Paint Thinner as No for both carry-on and checked bags."
+      },
+      {
+        "question": "Is spray paint or aerosol fixative allowed in checked luggage?",
+        "answer": "No for spray paint. TSA lists Spray Paint and Flammable Liquid, Gel, or Aerosol Paint as No for both carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring a large canvas as a carry-on?",
+        "answer": "TSA allows paintings in carry-on, but the piece still has to meet your airline's carry-on size limits, so check those first."
       }
     ]
   },
@@ -657,9 +673,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, cutting boards are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists cutting boards as permitted in carry-on and checked baggage. Kitchen knives are a separate item and must be checked.",
-    "packingTip": "Slide a thin board along the back panel of your suitcase where it adds stiffness without taking space.",
+    "shortAnswer": "Yes. TSA says plastic and small wood cutting boards are generally allowed in carry-on and checked bags, though the checkpoint officer has the final decision.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has a Cutting Boards entry rated Yes for carry-on and Yes for checked bags. The note adds a qualifier: generally, plastic and small wood cutting boards are allowed, but the final decision rests with checkpoint officers. That wording suggests a thick hardwood slab or an oversized butcher block is more likely to get a second look, so pack large boards in checked luggage if you want no surprises. The bigger issue is what travels with the board. TSA rates Knives as No for carry-on and Yes for checked bags, and its Utensils entry allows only plastic or round-bladed butter knives in carry-on. Meat Cleavers are checked-bag only as well, and any sharp objects in checked bags should be sheathed or securely wrapped. Food for a charcuterie spread is fine when solid, but TSA does not allow liquid or gel food items over 3.4 ounces in carry-on bags.",
+    "packingTip": "Slide a thin board flat against the back panel of your suitcase, where it adds stiffness without using much space. Make sure it is completely dry before packing so it does not warp or turn musty in a closed bag.",
     "amazonKeyword": "flexible cutting board mats",
     "relatedSlugs": [
       "travel-utensils-cutlery",
@@ -668,16 +684,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a heavy butcher block?",
-        "answer": "TSA says plastic and small wood cutting boards are generally allowed, at the officer's discretion. A large butcher block is safer in checked bags."
+        "question": "Can I bring a wooden cutting board in my carry-on?",
+        "answer": "Generally yes. TSA says plastic and small wood cutting boards are allowed, but the final decision rests with checkpoint officers."
       },
       {
-        "question": "Can I bring kitchen knives with it?",
-        "answer": "No. Knives must be in checked bags."
+        "question": "Can I bring a kitchen knife with my cutting board?",
+        "answer": "Only in checked bags. TSA rates Knives as No for carry-on and Yes for checked, and asks that sharp objects in checked bags be sheathed or securely wrapped."
       },
       {
-        "question": "Is a charcuterie board allowed?",
-        "answer": "Yes. Solid cheeses and meats are allowed too."
+        "question": "Is a butter knife allowed in carry-on?",
+        "answer": "Yes. TSA's Utensils entry allows plastic or round-bladed butter knives in carry-on bags."
+      },
+      {
+        "question": "Can I bring a charcuterie board with cheese and dips on a plane?",
+        "answer": "Solid foods are allowed in carry-on, but TSA does not allow liquid or gel food items over 3.4 oz in carry-on bags, so pack larger dips in checked luggage."
+      },
+      {
+        "question": "Is a meat cleaver allowed in carry-on?",
+        "answer": "No. TSA lists Meat Cleavers as No for carry-on and Yes for checked bags."
       }
     ]
   },

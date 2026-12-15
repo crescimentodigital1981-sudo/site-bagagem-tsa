@@ -34,9 +34,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Lightning-to-USB and Lightning-to-USB-C charging cables are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Charging cords and cables are permitted in cabin and checked luggage. No special TSA limit applies to cables.",
-    "packingTip": "Pack an extra cable in your personal item so you can charge at airport gates. Avoid tightly kinking cables near the connector strain relief.",
+    "shortAnswer": "Yes. TSA rates phone chargers as allowed in carry-on and checked bags. A Lightning cable has no battery, but any power bank you pack with it must stay in your carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Phone Chargers as Yes for both carry-on and checked bags. Its only note is that portable chargers or power banks containing a lithium ion battery must be packed in carry-on bags. A Lightning to USB cable is just wire and connectors, so it is not covered by that note and can go in any bag. The FAA says spare lithium batteries, including power banks and portable chargers, must be carried on and cannot be checked, and TSA rates Power Banks as No for checked bags. The FAA also lists cell phone battery charging cases among lithium devices that should be carried in carry-on baggage. TSA's Extension Cord entry asks travelers to pack electronics carefully and make sure all cords are wrapped.",
+    "packingTip": "Coil the cable loosely, secure it with a reusable tie, and keep it in a small pouch with your wall adapter. If you also carry a power bank, keep it in your personal item rather than a bag that might be gate-checked.",
     "amazonKeyword": "braided lightning charging cable",
     "relatedSlugs": [
       "usb-c-cable-power-cord",
@@ -46,12 +46,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Lightning Charging Cable in my carry-on bag?",
-        "answer": "Yes. Charging cords and cables are permitted in cabin and checked luggage. No special TSA limit applies to cables."
+        "question": "Can I put a phone charging cable in checked luggage?",
+        "answer": "Yes. TSA rates Phone Chargers as Yes for checked bags, and a cable with no battery is not covered by the lithium battery limits."
       },
       {
-        "question": "Can I pack Lightning Charging Cable in checked luggage?",
-        "answer": "Yes. Lightning-to-USB and Lightning-to-USB-C charging cables are allowed in carry-on and checked bags."
+        "question": "Can a power bank go in checked luggage with my cables?",
+        "answer": "No. TSA rates Power Banks as No for checked bags, and the FAA says spare lithium batteries, including power banks, must be carried on."
+      },
+      {
+        "question": "Is there a limit on how many charging cables I can bring?",
+        "answer": "TSA's Phone Chargers entry lists no quantity limit for cables."
+      },
+      {
+        "question": "Can I pack an iPhone battery charging case in checked baggage?",
+        "answer": "The FAA lists cell phone battery charging cases among lithium devices that should be carried in carry-on baggage. If one is checked, the FAA says it must be completely powered off and protected."
+      },
+      {
+        "question": "Do I need to take charging cables out at airport security?",
+        "answer": "TSA's Phone Chargers entry has no removal instruction, while its Laptops entry asks for laptops to go in a separate bin."
       }
     ]
   },
@@ -118,9 +130,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Padded tablet sleeves, folio cases, and bumpers are permitted in carry-on and checked bags.",
-    "tsaRuleDetail": "Tablet cases and sleeves have no TSA restrictions. Follow checkpoint instructions for tablets in carry-on bags.",
-    "packingTip": "Choose a case with a folio stand for hands-free viewing during flights. Keep your tablet in a padded compartment to protect the screen.",
+    "shortAnswer": "Yes. A tablet sleeve or case can go in carry-on or checked bags, and TSA rates tablets as Yes in both, though the FAA wants lithium devices kept in your carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Tablets as Yes for carry-on and checked bags, with no description attached. A sleeve or case has no rating of its own, so it travels under the same answer as the tablet inside it. Laptops are treated differently: TSA's Laptops entry asks travelers to remove the laptop from the bag and place it in a separate bin for X-ray screening, and TSA says PreCheck travelers may be able to keep laptops in the bag. The battery is what adds conditions. The FAA lists tablets among devices with lithium batteries that should be carried in carry-on baggage, and if one is in a checked bag it must be completely powered off and protected against unintentional activation or damage. A case with a built-in power bank is the trickiest look-alike, since TSA rates Power Banks as No for checked bags.",
+    "packingTip": "Slide the tablet into its sleeve and pack it near the top of your carry-on so you can lift it out quickly if an officer asks.",
     "amazonKeyword": "tablet protective sleeve case stand",
     "relatedSlugs": [
       "tablet-ipad",
@@ -130,12 +142,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Tablet Protective Sleeve & Case in my carry-on bag?",
-        "answer": "Yes. Tablet cases and sleeves have no TSA restrictions. Follow checkpoint instructions for tablets in carry-on bags."
+        "question": "Do I need to take my iPad out of its case at TSA?",
+        "answer": "TSA's Tablets entry says nothing about the case. Follow the officer's directions at the checkpoint."
       },
       {
-        "question": "Can I pack Tablet Protective Sleeve & Case in checked luggage?",
-        "answer": "Yes. Padded tablet sleeves, folio cases, and bumpers are permitted in carry-on and checked bags."
+        "question": "Can I put my tablet in checked luggage?",
+        "answer": "TSA rates Tablets as Yes for checked bags, but the FAA says lithium devices should be carried in the cabin and, if checked, must be completely powered off and protected from damage."
+      },
+      {
+        "question": "Is a tablet keyboard case with a battery allowed on a plane?",
+        "answer": "Likely yes in carry-on, since the FAA says devices with installed lithium batteries should be carried in carry-on baggage."
+      },
+      {
+        "question": "Can I bring a tablet case with a built-in power bank?",
+        "answer": "Keep it in the cabin. TSA rates Power Banks as No for checked bags, and the FAA says portable chargers must be carried on."
+      },
+      {
+        "question": "What should I do if my tablet overheats on the plane?",
+        "answer": "Tell the flight crew right away. The FAA asks passengers to notify the crew immediately if a lithium battery or device is overheating, expanding, smoking or burning."
       }
     ]
   },
@@ -226,9 +250,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Plastic or silicone toothbrush covers and travel holders are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Toothbrush cases have no TSA restrictions. Toothpaste tubes in carry-on bags must be 3.4 oz (100 ml) or less.",
-    "packingTip": "Choose a ventilated case so moisture can escape after brushing. Pack your toothbrush in your carry-on if your checked bag is delayed.",
+    "shortAnswer": "Yes. TSA rates toothbrushes as allowed in carry-on and checked bags, so a vented case is fine in either. Toothpaste in your carry-on is limited to 3.4 oz (100 ml).",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Toothbrush as Yes for both carry-on and checked bags, and a vented case has no entry of its own, so it simply travels with the brush. TSA rates Toothpaste as allowed in carry-on only in containers of 3.4 oz (100 ml) or less, and under the 3-1-1 rule each passenger is limited to one quart-size bag of liquids, gels and aerosols. Electric toothbrushes are the common look-alike. TSA rates Electronic Toothbrush as Yes (Special Instructions) in both bags and says devices containing lithium metal or lithium ion batteries should be carried in carry-on baggage. A brush that runs on AA or AAA cells likely falls under TSA's Dry Batteries entry, rated Yes in both bags, which says batteries must be protected from damage and from creating sparks or dangerous heat.",
+    "packingTip": "Let the brush air-dry for a few minutes before closing the vented case, then keep it in your toiletry pouch. Put any travel toothpaste tube in your quart-size liquids bag so it is ready for screening.",
     "amazonKeyword": "vented travel toothbrush holder case",
     "relatedSlugs": [
       "toothbrush",
@@ -238,12 +262,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Vented Toothbrush Holder Case in my carry-on bag?",
-        "answer": "Yes. Toothbrush cases have no TSA restrictions. Toothpaste tubes in carry-on bags must be 3.4 oz (100 ml) or less."
+        "question": "Can I bring toothpaste in my carry-on bag?",
+        "answer": "Yes, in a tube of 3.4 oz (100 ml) or less inside your quart-size bag."
       },
       {
-        "question": "Can I pack Vented Toothbrush Holder Case in checked luggage?",
-        "answer": "Yes. Plastic or silicone toothbrush covers and travel holders are allowed in carry-on and checked bags."
+        "question": "Does a toothbrush case need to go in the liquids bag?",
+        "answer": "No. Only liquids, gels and aerosols go in the quart-size bag under TSA's 3-1-1 rule, and a dry plastic case is none of those."
+      },
+      {
+        "question": "Can I pack an electric toothbrush in checked luggage?",
+        "answer": "TSA rates Electronic Toothbrush as Yes (Special Instructions) for checked bags, but says devices with lithium batteries should be carried in carry-on baggage."
+      },
+      {
+        "question": "Can I bring a UV toothbrush sanitizer case on a plane?",
+        "answer": "Likely yes. If it has a lithium battery, the FAA says it should ride in carry-on baggage and, if checked, must be completely powered off and protected from activation."
+      },
+      {
+        "question": "How many travel toothpaste tubes can I bring in my carry-on?",
+        "answer": "As many as fit in one quart-size bag, since TSA limits each passenger to one such bag of liquids, gels and aerosols in containers of 3.4 oz (100 ml) or less."
       }
     ]
   },
@@ -806,9 +842,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Lightweight silk or satin pillowcases for hotels and long trips are allowed in carry-on and checked luggage.",
-    "tsaRuleDetail": "Pillowcases and bedding items have no TSA restrictions. Take up very little space or weight.",
-    "packingTip": "Hand-wash or use a delicates bag when laundering silk. Helps reduce friction on hair and skin during dry trips.",
+    "shortAnswer": "Yes. A silk pillowcase can go in carry-on or checked bags. TSA rates pillows and blankets as allowed in both with no special instructions, and the case is just fabric.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for pillowcases, but it rates Pillows and Blankets as Yes for both carry-on and checked bags, with no special instructions. A silk pillowcase is a folded piece of fabric, so it likely travels under the same answer, much like a shirt in your suitcase. A pillow spray or linen mist is a liquid, so in a carry-on it must follow the 3-1-1 rule: containers of 3.4 oz (100 ml) or less, all inside one quart-size bag per passenger. Liquid laundry detergent for hand-washing the case is held to the same 3.4 oz limit in carry-on bags, while TSA rates powder or pellet detergent as Yes in both bags and asks that powders over 12 oz (350 mL) go in a separate bin.",
+    "packingTip": "Fold the pillowcase flat into a small mesh or cotton pouch to keep it clean and smooth, and pack it on top of your clothes. Leave large pillow sprays in your checked bag.",
     "amazonKeyword": "mulberry silk travel pillowcase",
     "relatedSlugs": [
       "travel-blanket",
@@ -818,12 +854,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Travel Silk Pillowcase in my carry-on bag?",
-        "answer": "Yes. Pillowcases and bedding items have no TSA restrictions. Take up very little space or weight."
+        "question": "Can I bring my own pillow on a plane?",
+        "answer": "Yes. TSA rates Pillows as Yes for both carry-on and checked bags, with no special instructions."
       },
       {
-        "question": "Can I pack Travel Silk Pillowcase in checked luggage?",
-        "answer": "Yes. Lightweight silk or satin pillowcases for hotels and long trips are allowed in carry-on and checked luggage."
+        "question": "Can I bring pillow spray in my carry-on?",
+        "answer": "Yes, if the bottle is 3.4 oz (100 ml) or less and fits in your single quart-size liquids bag under TSA's 3-1-1 rule."
+      },
+      {
+        "question": "Can I pack detergent to wash a silk pillowcase while traveling?",
+        "answer": "Liquid detergent is limited to 3.4 oz (100 ml) in carry-on bags. TSA rates powder or pellet detergent as Yes in both bags, with powders over 12 oz screened in a separate bin."
+      },
+      {
+        "question": "Can I bring a blanket on the plane along with my pillowcase?",
+        "answer": "Yes. TSA rates Blankets as Yes for carry-on and checked bags, with no special instructions."
+      },
+      {
+        "question": "Can I pack a pillow and pillowcase in checked luggage?",
+        "answer": "Yes. TSA rates Pillows as Yes for checked bags, and fabric items pack like clothing, which TSA's Belts, Clothes and Shoes entry rates Yes in both bags."
       }
     ]
   },
@@ -968,11 +1016,11 @@
     "name": "Tent Stakes",
     "category": "Sports, Tools & Outdoor",
     "categorySlug": "sports-tools-outdoor",
-    "carryOnStatus": "LIMITED",
+    "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "Metal or heavy pointed tent stakes are best packed in checked luggage rather than carry-on bags.",
-    "tsaRuleDetail": "Pointed stakes and camping hardware can be restricted at TSA carry-on checkpoints. Pack tent poles, stakes, and shelters together in checked baggage.",
-    "packingTip": "Count your stakes before and after camping trips so none are left behind. Wrap pointed ends in a protective sleeve inside your checked bag.",
+    "shortAnswer": "No for carry-on. TSA says tent stakes must be packed in checked bags, where they are allowed, and its entry makes no exception for plastic or aluminum stakes.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Tent Spikes as No for carry-on bags and Yes for checked bags. The Tent entry repeats the point directly: tent stakes must be packed in checked bags. Neither entry carves out plastic or aluminum stakes. The likely reason is shape, since a stake is a pointed spike made to be driven into the ground. In checked luggage, TSA asks that sharp objects be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors. Other camping gear is rated differently, which is where campers get mixed up. Tent Poles are rated Yes (Special Instructions) for carry-on; TSA says they are generally allowed in carry-on or checked bags, but officers make the final decision at the checkpoint. The Tent itself is rated Check with Airline for both bags. Hiking Poles are rated No for carry-on and Yes for checked, and camp stoves are allowed only if they are empty of all fuel.",
+    "packingTip": "Bundle stakes in their stuff sack, cover the points with a towel or cardboard sleeve, and pack them in your checked bag between soft clothing so nothing pokes through the fabric.",
     "amazonKeyword": "aluminum tent stakes set camping",
     "relatedSlugs": [
       "tent-sleeping-bag",
@@ -982,12 +1030,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Tent Stakes in my carry-on bag?",
-        "answer": "Yes, with limits. Pointed stakes and camping hardware can be restricted at TSA carry-on checkpoints. Pack tent poles, stakes, and shelters together in checked baggage."
+        "question": "Can I bring plastic tent stakes in my carry-on?",
+        "answer": "No. TSA's Tent entry says tent stakes must be packed in checked bags, and it lists no exception for plastic ones."
       },
       {
-        "question": "Can I pack Tent Stakes in checked luggage?",
-        "answer": "Yes. Metal or heavy pointed tent stakes are best packed in checked luggage rather than carry-on bags."
+        "question": "Can I bring tent poles in my carry-on bag?",
+        "answer": "Generally yes. TSA rates Tent Poles as Yes (Special Instructions) for carry-on, with officers making the final decision at the checkpoint."
+      },
+      {
+        "question": "How should I pack tent stakes in checked luggage?",
+        "answer": "TSA asks that sharp objects in checked bags be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors."
+      },
+      {
+        "question": "Can I take a whole tent on a plane as a carry-on?",
+        "answer": "TSA rates Tent as Check with Airline for both bags and says the tent stakes must go in checked bags."
+      },
+      {
+        "question": "Can I bring trekking poles through airport security?",
+        "answer": "Not in the cabin. TSA rates Hiking Poles as No for carry-on and Yes for checked bags."
       }
     ]
   },

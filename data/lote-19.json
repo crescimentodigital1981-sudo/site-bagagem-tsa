@@ -477,17 +477,29 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Solid over-the-counter allergy tablets and capsules are allowed in both carry-on and checked luggage.",
-    "packingTip": "Keep allergy tablets in your personal bag if you are traveling to an area with heavy pollen or pet dander.",
+    "shortAnswer": "Yes. TSA rates medications in pill form as allowed in carry-on and checked bags. Antihistamine tablets must still be screened, and clear labels help the process.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Medications (Pills) as Yes for both carry-on and checked bags. Antihistamine tablets such as cetirizine or loratadine are pills, so they fall under that entry. TSA's disabilities and medical conditions page adds that medications in pill or other solid forms must undergo security screening, and that medication can undergo a visual or X-ray screening and may be tested for traces of explosives. Clear labels make that screening easier. The look-alikes are liquid versions. Children's allergy syrup and other liquid antihistamines fall under Medications (Liquid), rated Yes (Special Instructions) for carry-on. TSA allows larger amounts of medically necessary liquids, gels and aerosols in reasonable quantities for your trip, and its FAQ asks travelers to remove them from the carry-on to be screened separately. Allergy eye drops are a separate entry, allowed in carry-on in containers of 3.4 oz (100 ml) or less and rated Yes for checked bags.",
+    "packingTip": "Keep a few days of tablets in your personal item, in the original blister pack or a labeled pill case, so they are easy to reach during the flight and easy to identify at screening.",
     "faqs": [
       {
-        "question": "Are allergy pills allowed in carry-on bags?",
-        "answer": "Yes, solid allergy tablets and capsules are permitted in carry-on and checked bags."
+        "question": "Do allergy pills need to be in their original bottle to fly?",
+        "answer": "TSA does not list original packaging as a requirement, but its medical guidance says clearly labeling medication makes screening easier."
       },
       {
-        "question": "What about liquid allergy medicine or nasal sprays?",
-        "answer": "Liquid medications and sprays may be subject to TSA liquid rules unless declared as medically necessary."
+        "question": "Is there a limit on how many antihistamine tablets I can bring?",
+        "answer": "TSA's Medications (Pills) entry is rated Yes for both bags with no quantity note. Its reasonable quantity guidance is written for liquids, gels and aerosols."
+      },
+      {
+        "question": "Can I bring liquid children's allergy medicine on a plane?",
+        "answer": "Yes. TSA allows medically necessary liquids over 3.4 oz (100 ml) in reasonable quantities in carry-on, and asks travelers to remove them for separate screening."
+      },
+      {
+        "question": "Can I bring allergy eye drops in my carry-on?",
+        "answer": "Yes. TSA rates Eye Drops as allowed in carry-on in containers of 3.4 oz (100 ml) or less, and Yes for checked bags."
+      },
+      {
+        "question": "Will TSA test my medication at the checkpoint?",
+        "answer": "It can. TSA says medication can undergo a visual or X-ray screening and may be tested for traces of explosives."
       }
     ],
     "relatedSlugs": [
@@ -933,17 +945,29 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Wipe-clean silicone bibs with food-catcher pockets are permitted in both carry-on and checked baggage.",
-    "packingTip": "Rinse or wipe silicone bibs clean after meals and roll them up for compact storage in your diaper bag.",
+    "shortAnswer": "Yes. A silicone baby bib can go in carry-on or checked bags. It is not a liquid, so 3-1-1 limits do not apply, though baby food and formula follow TSA's own rules.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for bibs. A silicone bib is a flexible solid, not a liquid, gel or aerosol, so it likely passes like any other baby gear. TSA rates Utensils, Fork and Baby Food as Yes in both bags, and the Utensils entry only bars knives other than plastic or round-bladed butter knives from carry-on bags. TSA allows formula, breast milk, toddler drinks and baby or toddler food, including puree pouches, in quantities greater than 3.4 ounces or 100 milliliters in carry-on bags. Tell the officer at the start of screening and remove these items so they can be screened separately. Your child does not need to be traveling with you to bring them. Ice packs and other accessories needed to keep these foods cold are allowed in carry-ons, along with liquid-filled teethers.",
+    "packingTip": "Rinse and dry the bib, roll it with the pocket facing in, and keep it in the diaper bag with spoons and snacks. Pack pouches and formula where you can lift them out quickly for separate screening.",
     "faqs": [
       {
-        "question": "Are silicone baby bibs allowed in carry-on bags?",
-        "answer": "Yes, silicone bibs and kids' feeding utensils are allowed in carry-on and checked bags."
+        "question": "Can I bring baby food pouches through TSA?",
+        "answer": "Yes. TSA allows baby and toddler food, including puree pouches, in quantities greater than 3.4 oz (100 ml) in carry-on bags, screened separately."
       },
       {
-        "question": "What about baby food pouches packed with the bib?",
-        "answer": "Baby food and milk/formula have specific TSA allowances for traveling with infants and toddlers."
+        "question": "Do baby bibs and spoons need to come out at security?",
+        "answer": "TSA's remove-and-screen-separately instruction is written for formula, breast milk, toddler drinks and baby food. A dry bib is not on that list, so just follow any officer instructions."
+      },
+      {
+        "question": "Can I bring a plastic baby fork and spoon on the plane?",
+        "answer": "Yes. TSA rates Utensils and Fork as Yes for both carry-on and checked bags."
+      },
+      {
+        "question": "Do I need my baby with me to bring breast milk or formula?",
+        "answer": "No. TSA says your child or infant does not need to be present or traveling with you to bring breast milk, formula and related supplies."
+      },
+      {
+        "question": "Can I bring ice packs to keep baby food cold?",
+        "answer": "Yes. TSA allows ice packs, freezer packs and frozen gel packs needed to cool formula, breast milk, toddler drinks and baby food in carry-ons."
       }
     ],
     "relatedSlugs": [

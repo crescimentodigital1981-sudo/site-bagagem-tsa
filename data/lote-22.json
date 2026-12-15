@@ -735,9 +735,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, badminton rackets and shuttlecocks are allowed in both carry-on and checked bags, though long rackets must fit within your airline's overhead bin limits.",
-    "tsaRuleDetail": "Allowed through TSA security in carry-on luggage. Verify your airline's maximum length for carry-on items, as standard rackets are about 26 inches long. Allowed in checked luggage—use a hard-sided suitcase or rigid racket case so the thin frame does not snap.",
-    "packingTip": "Keep feather or nylon shuttlecocks inside their rigid cylindrical tube so the skirts do not get crushed. Place rackets inside a padded racket cover and pack soft clothes around the shaft if checking them.",
+    "shortAnswer": "Likely yes. TSA has no badminton entry, but it rates tennis rackets and pickleball paddles as Yes in carry-on and checked bags, and shuttlecocks fit the same pattern.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not name badminton rackets or shuttlecocks. The closest entries are Tennis Rackets and Pickleball Paddle, both rated Yes for carry-on and checked bags with no special instructions. A badminton racket is the same kind of string racket, so it most likely gets the same answer, and shuttlecocks have no blade, battery or liquid. The line TSA draws is about weapons. Its Baseball Bats entry says sports equipment that can be used as a bludgeon, such as bats and clubs, is prohibited in the cabin, and Golf Clubs, Hockey Sticks, Lacrosse Sticks and Cricket Bats are all rated No for carry-on and Yes for checked. Because badminton gear has no entry of its own, it helps to know that TSA officers make the final decision on whether certain items are permitted into secured areas.",
+    "packingTip": "Keep shuttlecocks in their tube so the feathers do not crush, and slide the racket into a head cover. If you carry several rackets in a long bag, check your airline's carry-on size limits first.",
     "amazonKeyword": "padded badminton racket travel bag shuttlecock tube",
     "relatedSlugs": [
       "tennis-racket",
@@ -746,12 +746,24 @@
     ],
     "faqs": [
       {
-        "question": "Are feather shuttlecocks allowed on international flights?",
-        "answer": "Usually yes for commercially manufactured shuttlecocks, though some countries with strict agricultural customs may inspect bird feathers."
+        "question": "Can I bring a badminton racket on a plane?",
+        "answer": "Most likely yes. TSA has no badminton entry, but it rates Tennis Rackets and Pickleball Paddle as Yes in both carry-on and checked bags."
       },
       {
-        "question": "Can I carry a badminton racket bag as my personal item?",
-        "answer": "Most airlines count a racket bag as your full-size carry-on rather than a personal item due to its length."
+        "question": "Are shuttlecocks allowed in carry-on luggage?",
+        "answer": "TSA does not list shuttlecocks, but they are not sharp, liquid or battery powered, and similar game items like Golf Balls are rated Yes in both bags."
+      },
+      {
+        "question": "Why are baseball bats banned in carry-on but rackets are not?",
+        "answer": "TSA says sports equipment that can be used as a bludgeon, such as bats and clubs, is prohibited in the cabin, while Tennis Rackets are rated Yes for carry-on."
+      },
+      {
+        "question": "Can I bring a squash racket in my carry-on?",
+        "answer": "TSA has no squash entry, but Tennis Rackets are rated Yes for carry-on and checked bags, so a squash racket likely passes the same way."
+      },
+      {
+        "question": "Who decides if my sports gear can go through security?",
+        "answer": "The TSA FAQ says officers make the final decision on whether certain items are permitted into the secured areas of the airport."
       }
     ]
   },
@@ -789,9 +801,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "It depends. TSA says snow spikes such as microspikes must be checked, while crampons are generally permitted in carry-on at the officer's discretion.",
-    "tsaRuleDetail": "TSA lists shoe and snow spikes as not allowed in carry-on and allowed in checked bags. Crampons are listed separately: they are generally permitted in carry-on bags, but TSA officers can prohibit an item if they feel it may pose a security threat. Both are allowed in checked luggage.",
-    "packingTip": "Store microspikes inside a heavy-duty zippered nylon tote or hard plastic box inside your checked bag. Dry them thoroughly before packing so the steel chains and spikes do not rust during transit.",
+    "shortAnswer": "It depends. Microspikes and other snow spikes must go in checked bags, while crampons are generally allowed in carry-on, subject to the TSA officer's call.",
+    "tsaRuleDetail": "TSA lists these two traction devices separately, and the ratings differ. Its Shoe/Snow Spikes entry, the closest match for slip-on microspikes and similar chain traction, is rated No for carry-on and Yes for checked bags. Crampons get a softer rating: Yes with special instructions for carry-on. TSA says they are generally permitted in carry-on bags, but officers have the discretion to prohibit an item if they feel it may pose a security threat, so a sharp set of mountaineering crampons can still be turned away at the checkpoint. Both are allowed in checked bags. Ice axes, ice picks and hiking poles are all No for carry-on, while sports cleats and ice skates are allowed in both bags. For sharp items in checked luggage, TSA asks that they be sheathed or securely wrapped to protect baggage handlers and inspectors.",
+    "packingTip": "Fit rubber point protectors or a crampon bag over the teeth, then pack the set inside a hard case or between layers of clothing in your checked suitcase. Dry everything first so the chains and spikes do not rust in transit.",
     "amazonKeyword": "heavy duty zippered storage pouch hiking microspikes",
     "relatedSlugs": [
       "hiking-poles",
@@ -800,16 +812,24 @@
     ],
     "faqs": [
       {
-        "question": "Are microspikes allowed in carry-on?",
-        "answer": "No. TSA lists shoe and snow spikes as checked-bag only."
+        "question": "Are microspikes allowed in carry-on bags?",
+        "answer": "No. TSA's Shoe/Snow Spikes entry is No for carry-on and Yes for checked, and its note says sports equipment that can be used as a bludgeon must go in checked baggage."
       },
       {
-        "question": "Can I carry crampons on the plane?",
-        "answer": "Generally yes, but the officer can refuse them. Checking them avoids the risk."
+        "question": "Can I bring crampons in my carry-on for a climbing trip?",
+        "answer": "TSA says crampons are generally permitted in carry-on bags, but an officer can still prohibit them if they appear to pose a security threat. Checking them removes that risk."
       },
       {
-        "question": "Can I bring an ice axe in my carry-on?",
-        "answer": "No. Ice axes and ice picks must be checked."
+        "question": "Can I bring an ice axe on the plane?",
+        "answer": "Not in the cabin. TSA lists Ice Axes/Ice Picks as No for carry-on and Yes for checked bags, and sharp objects in checked bags should be sheathed or securely wrapped."
+      },
+      {
+        "question": "Can trekking poles go in carry-on with my microspikes?",
+        "answer": "No. TSA rates hiking poles No for carry-on and Yes for checked, so they belong in the same checked bag as your spikes."
+      },
+      {
+        "question": "Are ice skates allowed in carry-on?",
+        "answer": "Yes. TSA's Skates entry, which includes ice skates and rollerblades, is Yes for both carry-on and checked bags."
       }
     ]
   }

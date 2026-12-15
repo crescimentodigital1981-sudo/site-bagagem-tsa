@@ -870,9 +870,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Neck pillows with an attached hood for privacy and light blocking are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Hooded neck pillows have no TSA restrictions. Some airlines count an extra neck pillow or item toward your personal item limit.",
-    "packingTip": "Choose a removable, washable cover for longer trips. Compress memory-foam pillows in a bag if needed to save space.",
+    "shortAnswer": "Yes. TSA rates pillows as allowed in carry-on and checked bags with no special instructions, so a hooded neck pillow can go in either bag or around your neck.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Pillows as Yes for both carry-on and checked bags, with no special instructions attached. A hooded neck pillow is still a pillow, so the hood, snaps and fabric do not change the answer. Foam, microbead or air filling is not a liquid, gel or battery, so neither the 3-1-1 rule nor the lithium battery rules apply. Look-alike products are where travelers get confused. A heated neck wrap with a rechargeable battery likely falls under FAA rules for lithium devices, which should be carried in carry-on baggage and must be completely powered off and protected if checked. A gel-filled warming or cooling collar is likely a different case: TSA rates Heating Pad (Gel) as No for carry-on, and gel ice packs must be frozen solid at screening.",
+    "packingTip": "Wear the pillow around your neck or clip it to a backpack strap so it does not use up bag space. Tuck in any hood drawstrings before the X-ray belt so they do not snag on the rollers.",
     "amazonKeyword": "hooded travel neck pillow",
     "relatedSlugs": [
       "inflatable-neck-pillow",
@@ -882,12 +882,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Hooded Neck Pillow in my carry-on bag?",
-        "answer": "Yes. Hooded neck pillows have no TSA restrictions. Some airlines count an extra neck pillow or item toward your personal item limit."
+        "question": "Do I have to take my neck pillow out of my bag at TSA?",
+        "answer": "TSA's Pillows entry has no removal instruction, unlike the Laptops entry, which asks travelers to place laptops in a separate bin. Follow any officer instructions at the checkpoint."
       },
       {
-        "question": "Can I pack Hooded Neck Pillow in checked luggage?",
-        "answer": "Yes. Neck pillows with an attached hood for privacy and light blocking are allowed in carry-on and checked bags."
+        "question": "Can I bring a memory foam neck pillow on a plane?",
+        "answer": "Yes. Memory foam is a solid, and TSA rates Pillows as Yes for both carry-on and checked bags."
+      },
+      {
+        "question": "Is an inflatable neck pillow allowed through TSA?",
+        "answer": "Yes. An inflatable pillow is still a pillow under the TSA list, which rates Pillows as Yes in both bags."
+      },
+      {
+        "question": "Can I bring a heated neck pillow with a battery?",
+        "answer": "Likely yes, but the FAA says devices with lithium batteries should be carried in carry-on baggage and must be completely powered off and protected if checked. Spare lithium batteries and power banks cannot go in checked bags."
+      },
+      {
+        "question": "Can I bring a gel cooling neck pillow through security?",
+        "answer": "TSA rates Heating Pad (Gel) as No for carry-on and Yes for checked bags, so a gel-filled wrap is likely safest in checked luggage."
       }
     ]
   },

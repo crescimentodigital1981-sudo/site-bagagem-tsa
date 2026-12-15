@@ -201,9 +201,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, spray paint and flammable or hazardous aerosols are NOT allowed in carry-on or checked bags.",
-    "tsaRuleDetail": "Under FAA and TSA hazardous materials rules, spray paint and flammable, toxic, or corrosive aerosols are strictly prohibited in both carry-on and checked luggage.",
-    "packingTip": "Do not pack spray paint or hazardous aerosols in any bag—buy what you need locally at your destination.",
+    "shortAnswer": "No. Spray paint and other flammable non-toiletry aerosols are banned in both carry-on and checked bags. Only toiletry and medicinal aerosols get size limits instead.",
+    "tsaRuleDetail": "TSA lists Spray Paint as No for carry-on and No for checked bags, and its entry for Flammable Liquid, Gel, or Aerosol Paint is No in both as well. The reason sits in FAA hazardous materials rules. The FAA says flammable aerosols that don't qualify as a medicinal or toiletry article are forbidden in carry-on and checked baggage, and it names WD-40, spray paint, spray starch and cooking spray as examples. It adds that some of these products may only be flammable because of the propellant gases. Hair spray and aerosol deodorant are allowed in carry-on in containers of 3.4 oz (100 ml) or less, and the FAA allows toiletry articles in checked bags up to 18 oz (500 ml) per container and 70 oz (2 L) in total per person. The FAA allows nonflammable aerosols in hazard class 2.2 with no other hazard, such as some electronics cleaners, in both bags if the nozzle is capped; carry-on cans still follow the 3.4 oz rule. TSA also lists Turpentine and Paint Thinner as No in both bags.",
+    "packingTip": "Plan to buy spray paint at your destination rather than packing it. Before you pack any aerosol can, read the label: if it is flammable and not a toiletry or medicine, leave it at home.",
     "amazonKeyword": "paint brush set travel art kit",
     "relatedSlugs": [
       "camping-stove-fuel",
@@ -212,12 +212,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I pack spray paint in my checked luggage?",
-        "answer": "No. Spray paint is prohibited in both checked and carry-on bags."
+        "question": "Can I put spray paint in checked luggage?",
+        "answer": "No. TSA lists spray paint as No for checked bags, and the FAA forbids flammable non-toiletry aerosols in both carry-on and checked baggage."
       },
       {
-        "question": "Are spray paints allowed in carry-on bags?",
-        "answer": "No, spray paint is not allowed anywhere on an aircraft."
+        "question": "Is WD-40 allowed on a plane?",
+        "answer": "No. The FAA names WD-40 as an example of a flammable non-toiletry aerosol, which is forbidden in carry-on and checked baggage."
+      },
+      {
+        "question": "Why is hair spray allowed when spray paint is not?",
+        "answer": "Hair spray is a toiletry article, which the FAA lets passengers carry within limits. TSA allows it in carry-on in containers of 3.4 oz (100 ml) or less."
+      },
+      {
+        "question": "Can I bring cooking spray or spray starch?",
+        "answer": "No. TSA lists Cooking Spray and Spray Starch as No for both carry-on and checked bags."
+      },
+      {
+        "question": "Are paint thinner and turpentine allowed in luggage?",
+        "answer": "No. TSA lists Turpentine and Paint Thinner as No for carry-on and checked bags."
       }
     ]
   },
@@ -306,9 +318,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, prescription glasses, backup frames, and dry contact lens cases are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows eyeglasses and contact lens cases in carry-on and checked luggage with no restrictions. Any liquid contact solution in carry-on follows the 3.4 oz rule unless declared as medically necessary.",
-    "packingTip": "Always carry a backup pair of glasses in your carry-on in case a contact lens irritates your eyes on a flight.",
+    "shortAnswer": "Yes. Prescription glasses, contact lenses and lens cases are allowed in carry-on and checked bags. Solution over 3.4 oz (100 ml) must be declared or checked.",
+    "tsaRuleDetail": "TSA has no separate entry for eyeglasses, sunglasses or empty contact lens cases. Contact Lenses and Contact Lens Solution are both listed as Yes for carry-on and checked bags, and the solution is where the details matter. TSA allows larger amounts of medically necessary liquids in reasonable quantities for your trip, but you must declare them to security officers at the checkpoint for inspection. It also warns that some contact lens solutions contain chemicals that typically alarm, and an oversized bottle that tests positive for certain chemicals may not be allowed through. For that reason TSA recommends placing contact lens solutions over 3.4 ounces in checked baggage. A travel bottle of 3.4 oz or less can simply go in your quart-sized liquids bag. Eye drops have their own entry: Yes in carry-on at 3.4 oz (100 ml) or less, and Yes in checked bags. If your eyeglass repair kit includes a small screwdriver, TSA allows screwdrivers 7 inches or shorter, measured end to end when assembled, in carry-on bags.",
+    "packingTip": "Keep your glasses, a spare pair of lenses and a travel bottle of solution in your carry-on so you can switch to glasses on a long flight. Put the full-size bottle of solution in your checked bag.",
     "amazonKeyword": "eyeglass case hard shell travel",
     "relatedSlugs": [
       "sunglasses-case",
@@ -317,12 +329,24 @@
     ],
     "faqs": [
       {
-        "question": "Are prescription glasses allowed through TSA carry-on?",
-        "answer": "Yes, prescription glasses and cases are allowed in carry-on bags."
+        "question": "Can I bring a full-size bottle of contact solution in my carry-on?",
+        "answer": "TSA allows larger medically necessary liquids in reasonable quantities if you declare them at the checkpoint. It still recommends packing solutions over 3.4 ounces in checked baggage."
       },
       {
-        "question": "Can I pack backup glasses in checked luggage?",
-        "answer": "Yes, though keeping a backup pair in carry-on is smart in case of delays."
+        "question": "Why might my contact solution be stopped at security?",
+        "answer": "TSA says some contact lens solutions contain chemicals that typically alarm and may not be permitted through the checkpoint."
+      },
+      {
+        "question": "Are eye drops limited in carry-on bags?",
+        "answer": "Yes. TSA lists eye drops as allowed in carry-on in containers of 3.4 oz (100 ml) or less, and as Yes for checked bags."
+      },
+      {
+        "question": "Can I pack an eyeglass repair kit with a tiny screwdriver?",
+        "answer": "Yes. TSA allows screwdrivers 7 inches or shorter, measured from end to end when assembled, in carry-on bags."
+      },
+      {
+        "question": "Can I pack spare contact lenses in checked luggage?",
+        "answer": "Yes. TSA lists Contact Lenses as Yes for both carry-on and checked bags."
       }
     ]
   },
@@ -409,11 +433,11 @@
     "name": "Travel Curling Wand (Corded)",
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, standard corded curling wands are allowed in both carry-on and checked bags (cordless battery models follow battery/safety rules).",
-    "tsaRuleDetail": "TSA allows standard corded curling wands in carry-on and checked luggage. Cordless battery-powered curling wands are prohibited in checked bags and allowed in carry-on with safety protection against accidental activation.",
-    "packingTip": "Allow the barrel to cool completely before packing it inside a heat-resistant pouch.",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, with special instructions. Corded curling wands are allowed in carry-on and checked bags. Battery or butane cordless wands go in carry-on only, with a heat cover.",
+    "tsaRuleDetail": "TSA lists Curling Iron (with cord) as Yes (Special Instructions) for both carry-on and checked bags, and the instruction is short: electric curling irons and hair straighteners with cords are not restricted. TSA's corded Hair Straightener entry adds an exception for irons that also include batteries or gas/fuel cartridges. A standard plug-in travel wand can therefore go in either bag. TSA says cordless curling irons that contain lithium metal or lithium ion batteries, or that are gas or butane fueled, are only allowed in carry-on bags. A safety cover must be securely fitted over the heating element, and the device must be protected from accidental activation. Gas refills, meaning spare cartridges, are not allowed in either checked or carry-on bags. A wand with a cord and a built-in rechargeable battery likely falls under that exception, so treat it as cordless. Heat protectant sprays and styling creams in your carry-on follow the 3.4 oz (100 ml) liquids limit.",
+    "packingTip": "Let the wand cool completely, wrap the cord loosely around the handle, and slide it into a heat-resistant pouch so it does not scuff other items. Pack styling sprays in your quart-size liquids bag.",
     "amazonKeyword": "travel curling wand heat pouch",
     "relatedSlugs": [
       "hair-dryer",
@@ -422,12 +446,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a corded curling wand in my carry-on bag?",
-        "answer": "Yes, standard corded curling wands are allowed in carry-on luggage."
+        "question": "Can I put my curling wand in checked luggage?",
+        "answer": "Yes, if it has a cord and no battery or gas cartridge. TSA lists cordless battery or butane curling irons as No for checked bags."
       },
       {
-        "question": "Can I pack a corded curling wand in checked luggage?",
-        "answer": "Yes, corded curling wands are allowed in checked bags."
+        "question": "What about a cordless rechargeable curling iron?",
+        "answer": "TSA allows cordless curling irons with lithium batteries in carry-on only, with a safety cover over the heating element and protection from accidental activation."
+      },
+      {
+        "question": "Can I bring butane refills for a cordless curler?",
+        "answer": "No. TSA says gas refills (spare cartridges) are not allowed in either checked or carry-on bags."
+      },
+      {
+        "question": "Is a corded flat iron treated the same as a curling wand?",
+        "answer": "Yes. Both corded entries are Yes (Special Instructions) in both bags and say corded irons and straighteners are not restricted. The straightener entry adds an exception for batteries or gas/fuel cartridges."
+      },
+      {
+        "question": "Can I bring heat protectant spray in my carry-on?",
+        "answer": "Yes, in a container of 3.4 oz (100 ml) or less, packed in your one quart-sized bag of liquids, gels and aerosols."
       }
     ]
   },

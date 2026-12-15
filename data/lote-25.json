@@ -5,10 +5,10 @@
     "category": "Electronics",
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, DVD players are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists DVD players as permitted in carry-on and checked baggage. Portable players with lithium batteries follow battery rules; fragile electronics are safer in carry-on.",
-    "packingTip": "Pack the player with headphones and a few discs in a padded sleeve so the kids can watch during the flight.",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes. Portable DVD players are allowed in carry-on and checked bags. A lithium-powered player in checked luggage must be off and protected.",
+    "tsaRuleDetail": "TSA lists DVD Players as Yes for carry-on and Yes for checked bags. Its only note is a reminder to check with your airline that a carried-on item will fit in the overhead bin or under the seat. For portable players, the battery is the part that carries real conditions. If yours runs on a built-in rechargeable lithium-ion battery, the FAA says the device can be checked only if it is completely powered off and protected from accidental activation. Spare lithium batteries and power banks must be carried on and cannot be checked. Players that run on AA batteries fall under TSA's dry battery entry, allowed in both bags. Tablets and Headphones are also allowed in both bags, while laptops must be placed in a separate bin for X-ray screening unless you are a TSA PreCheck traveler.",
+    "packingTip": "Power the player fully off before it goes into any bag, and pack it in a padded sleeve with its charger and headphones. Take the disc out of the tray first so it cannot scratch or jam in transit.",
     "amazonKeyword": "portable dvd player car headrest",
     "relatedSlugs": [
       "kids-tablet-fire-case",
@@ -17,16 +17,24 @@
     ],
     "faqs": [
       {
-        "question": "Do I need to take the DVD player out at security?",
-        "answer": "Officers may ask you to remove larger electronics for screening."
+        "question": "Can I put a portable DVD player in checked luggage?",
+        "answer": "Yes, but if it has a rechargeable lithium battery, the FAA requires it to be completely powered off and protected from accidental activation."
       },
       {
-        "question": "Can I bring DVDs and Blu-rays?",
-        "answer": "Yes. Discs have no restrictions."
+        "question": "Do I need to take a DVD player out of my bag at security?",
+        "answer": "TSA's DVD Players entry gives no removal instruction. Laptops are the item TSA specifically asks you to place in a separate bin for X-ray screening."
       },
       {
-        "question": "Can I use it during the flight?",
-        "answer": "Airlines set the rules for using devices on board."
+        "question": "Can I pack a spare battery pack for the DVD player?",
+        "answer": "Only in carry-on. The FAA says spare lithium batteries, including power banks and portable chargers, must be carried on and cannot be checked."
+      },
+      {
+        "question": "Is there a battery size limit for a portable DVD player?",
+        "answer": "The FAA allows rechargeable batteries up to 100 Wh. Batteries from 101 to 160 Wh need airline approval, and those over 160 Wh are forbidden."
+      },
+      {
+        "question": "Should I remove the DVD before packing the player?",
+        "answer": "Yes. TSA's Extension Cord entry asks travelers to pack electronics carefully, with cords wrapped and any DVDs, CDs or cassettes removed."
       }
     ]
   },
@@ -843,9 +851,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, juice for babies and toddlers is allowed in carry-on above 3.4 oz. Tell the TSA officer and remove it for separate screening.",
-    "tsaRuleDetail": "TSA lists juice for babies with special instructions in carry-on. Formula, breast milk, toddler drinks and baby food in excess of 3.4 ounces are allowed in reasonable quantities; tell the officer and remove them to be screened separately. They are allowed in checked bags.",
-    "packingTip": "Pack juice boxes together in a clear bag at the top of the diaper bag so you can hand them over quickly.",
+    "shortAnswer": "Yes, with special instructions. Juice for babies and toddlers can exceed 3.4 oz (100 ml) in carry-on. Tell the TSA officer and remove it for separate screening.",
+    "tsaRuleDetail": "TSA lists Juice for Babies as Yes with special instructions for carry-on and Yes for checked bags. Formula, breast milk, toddler drinks and baby or toddler food, including puree pouches, are treated as medically necessary liquids. They are allowed in carry-on in quantities greater than 3.4 ounces (100 ml) and do not need to fit in a quart-sized bag. At the start of screening, tell the officer you have them, then take them out so they can be screened separately from your other belongings. Officers may need to test the liquids, but TSA says screening never includes placing anything into them. If you do not want the juice X-rayed or opened, say so, and expect additional screening steps. The exemption covers drinks for your baby or toddler, so a grown-up's juice still follows the regular 3.4 ounce liquids limit.",
+    "packingTip": "TSA recommends clear, translucent bottles for formula and breast milk because pouches may need to be opened, so clear bottles are a sensible choice for juice too. Keep them together at the top of the diaper bag for quick removal.",
     "amazonKeyword": "toddler spill proof juice cup",
     "relatedSlugs": [
       "baby-formula",
@@ -854,16 +862,24 @@
     ],
     "faqs": [
       {
-        "question": "Does my child need to be with me?",
-        "answer": "No. TSA says your child does not need to be present to bring formula, breast milk and related supplies."
+        "question": "How much juice can I bring for my toddler in carry-on?",
+        "answer": "More than 3.4 ounces (100 ml) is allowed under TSA's Juice for Babies entry, and toddler drinks do not need to fit in a quart-sized bag."
       },
       {
-        "question": "Will TSA open the juice?",
-        "answer": "Officers may need to test liquids. Tell them if you do not want it X-rayed or opened."
+        "question": "Will TSA open my child's juice pouch?",
+        "answer": "Possibly. TSA says liquids in plastic bags or pouches may not be screenable by Bottle Liquid Scanners, so you may be asked to open them for alternate screening."
       },
       {
-        "question": "Is adult juice allowed?",
-        "answer": "Regular juice follows the 3.4 oz liquids rule."
+        "question": "Can I ask TSA not to X-ray the juice?",
+        "answer": "Yes. Tell the officer; TSA will take additional steps to clear the liquid, and you will undergo extra screening, including Advanced Imaging Technology."
+      },
+      {
+        "question": "Can I bring ice packs to keep the juice cold?",
+        "answer": "Yes. TSA allows ice packs, freezer packs and frozen gel packs needed to cool toddler drinks in carry-on, and slushy ones get the same screening as the liquids."
+      },
+      {
+        "question": "Is water for my baby allowed over 3.4 oz too?",
+        "answer": "Yes. TSA's Water for Babies entry says water for babies is allowed in reasonable quantities in carry-on bags."
       }
     ]
   },

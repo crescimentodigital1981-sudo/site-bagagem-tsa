@@ -254,9 +254,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, cymbals can fly in carry-on or checked bags, but they need screening and must fit airline size limits.",
-    "tsaRuleDetail": "TSA lists cymbals with special instructions for both carry-on and checked baggage. Musical instruments in carry-on need a physical inspection at the checkpoint, and you should tell the officer if your instrument needs special care.",
-    "packingTip": "Use a padded cymbal bag with dividers and ask the airline if it can ride as your personal item or in the overhead bin.",
+    "shortAnswer": "Yes, with special instructions. Cymbals can fly in carry-on or checked bags, but they get a physical inspection at the checkpoint and must fit airline size limits.",
+    "tsaRuleDetail": "TSA lists Cymbals as Yes (Special Instructions) for both carry-on and checked bags. Musical instruments must be screened whichever way they travel, and TSA says instruments carried on require a physical inspection at the security checkpoint. TSA also asks you to inform the officer if your instrument requires special care and handling. Size is the other limit. TSA advises checking with your airline before the flight to make sure your instrument meets the aircraft size requirements, since a wide cymbal bag may not fit in the overhead bin or under the seat. Cymbals are not treated as brass. TSA's Brass Instruments entry is Check with Airline for carry-on, and its instrument guidance says to pack brass instruments in checked bags. Cymbals have their own entry instead. The final decision rests with the TSA officer.",
+    "packingTip": "Carry cymbals in a padded bag with dividers so an officer can lift each one out and put it back easily. Measure the bag and compare it with your airline's carry-on size before you leave for the airport.",
     "amazonKeyword": "padded cymbal bag 22 inch",
     "relatedSlugs": [
       "drumsticks",
@@ -265,16 +265,24 @@
     ],
     "faqs": [
       {
-        "question": "Will TSA open my cymbal bag?",
-        "answer": "Instruments in carry-on need a physical inspection, so expect the officer to look inside."
+        "question": "Do cymbals count as brass instruments for TSA?",
+        "answer": "No. Cymbals have their own entry, Yes (Special Instructions) in both bags, while Brass Instruments are listed as Check with Airline for carry-on."
       },
       {
-        "question": "Should I check my cymbals?",
-        "answer": "Many drummers carry them on to avoid damage; check your airline's size rules."
+        "question": "Will TSA open my cymbal bag at the checkpoint?",
+        "answer": "Likely, yes. TSA says musical instruments transported as carry-on require a physical inspection at the security checkpoint."
       },
       {
-        "question": "Can I bring drumsticks too?",
-        "answer": "Yes. TSA lists drumsticks as allowed in carry-on and checked bags."
+        "question": "Are cymbals screened in checked luggage too?",
+        "answer": "Yes. TSA says musical instruments must undergo screening when transported as carry-on or in checked bags."
+      },
+      {
+        "question": "Does my airline have to let a cymbal bag in the cabin?",
+        "answer": "TSA tells travelers to check with the airline before the flight to make sure an instrument meets the aircraft size requirements. Cabin space is the airline's decision."
+      },
+      {
+        "question": "Can I bring cymbal cleaner in my carry-on?",
+        "answer": "Liquid cleaner in carry-on must be in a container of 3.4 oz (100 ml) or less, inside your one quart-sized liquids bag. Larger bottles go in checked luggage."
       }
     ]
   },
@@ -502,9 +510,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, an empty holster is allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists holsters as permitted in both carry-on and checked baggage. The holster must be empty; firearms themselves can only travel unloaded in a locked hard-sided case in checked bags.",
-    "packingTip": "Check every pocket of the holster for loose rounds before packing it in your carry-on.",
+    "shortAnswer": "Yes. An empty holster is allowed in carry-on and checked bags. A firearm, magazine or ammunition cannot go in carry-on and must follow TSA's checked bag rules.",
+    "tsaRuleDetail": "TSA lists Holsters as Yes for both carry-on and checked bags, with a pointer to its guidelines for traveling with firearms. Trouble comes from what might be inside it or packed with it. Firearms are No for carry-on. In checked bags they must be unloaded, packed in a locked hard-sided container and declared to the airline at check-in. Firearm parts, including frames, receivers, magazines, clips, bolts and firing pins, are prohibited in carry-on but may be transported in checked bags, so a spare magazine cannot stay in a holster pouch in your carry-on. Ammunition is also No for carry-on; if your airline allows it in checked bags, it must be packed in fiber, wood or metal boxes or other packaging made for small amounts of ammunition. Laws on possessing firearms vary by local, state and international government.",
+    "packingTip": "Before you leave home, check every pocket and pouch of the holster for loose rounds or a spare magazine, since both are banned from carry-on. An empty holster can then go in either bag.",
     "amazonKeyword": "leather iwb holster",
     "relatedSlugs": [
       "belt-leather-metal-buckle",
@@ -513,16 +521,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I wear an empty holster through security?",
-        "answer": "TSA allows holsters in carry-on, but expect it to be screened; packing it is easier."
+        "question": "Can I bring an empty holster in my carry-on bag?",
+        "answer": "Yes. TSA lists Holsters as Yes for carry-on with no special instructions, as long as nothing in it is a prohibited item."
       },
       {
-        "question": "What about a holster with a magazine pouch?",
-        "answer": "Magazines are firearm parts and are not allowed in carry-on."
+        "question": "Can a magazine travel with my holster in checked luggage?",
+        "answer": "TSA allows magazines and clips in checked bags under its firearm parts entry. The FAA says ammunition clips and magazines must also be securely boxed so no ammunition is loose or exposed."
       },
       {
-        "question": "Can I pack my gun in its holster in checked bags?",
-        "answer": "The firearm must be unloaded in a locked hard-sided case and declared to the airline."
+        "question": "How must a firearm be packed if I fly with it and a holster?",
+        "answer": "TSA says firearms in checked bags must be unloaded, packed in a locked hard-sided container and declared to the airline at check-in."
+      },
+      {
+        "question": "Are realistic replica guns allowed with a holster?",
+        "answer": "Not in the cabin. TSA lists Realistic Replicas of Firearms as No for carry-on and Yes for checked bags."
+      },
+      {
+        "question": "Do local gun laws matter when I fly with a firearm and holster?",
+        "answer": "Yes. TSA tells travelers to comply with the laws on firearm possession, which vary by local, state and international government."
       }
     ]
   },
