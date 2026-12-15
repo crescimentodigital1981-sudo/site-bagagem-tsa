@@ -540,9 +540,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Applesauce pouches and fruit cups in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag (except reasonable quantities for a traveling infant/toddler).",
-    "tsaRuleDetail": "TSA treats applesauce and fruit puree pouches as gels/liquids under the 3-1-1 rule—standard 3.2 oz pouches fit inside your quart-sized bag. If traveling with an infant or toddler, reasonable quantities of baby/toddler puree pouches are exempt when declared.",
-    "packingTip": "Check the label: 3.2 oz (90 g) pouches are under 3.4 oz and fit right into your carry-on liquids bag.",
+    "shortAnswer": "Yes, with limits. Applesauce pouches and fruit cups count as gels in carry-on, so each must be 3.4 oz (100 ml) or less unless it is baby or toddler food.",
+    "tsaRuleDetail": "TSA has no separate applesauce entry, but its food guidance says foods that are liquids, gels, or aerosols must comply with the 3-1-1 liquids rule. Smooth applesauce and the syrup in a fruit cup fall into that group, so in a carry-on each container must be 3.4 oz (100 ml) or less and fit in your one quart-size bag. Jam and Jelly and Peanut Butter carry the same 3.4 oz carry-on limit, while checked bags have no such cap. The big exception is food for a young child. TSA's Juice for Babies entry allows baby and toddler food, including puree pouches, above 3.4 oz in carry-on, outside the quart bag. Tell the officer at the start of screening and take those items out to be screened separately. Pouches may need to be opened if a bottle liquid scanner cannot screen them.",
+    "packingTip": "Put adult snack pouches in your quart bag. Keep toddler pouches together in one separate pouch so you can lift them out quickly at screening.",
     "amazonKeyword": "applesauce pouches 3.2 oz travel",
     "relatedSlugs": [
       "baby-food-pouches",
@@ -551,12 +551,24 @@
     ],
     "faqs": [
       {
-        "question": "Are GoGo squeeZ applesauce pouches allowed in carry-on?",
-        "answer": "Yes, 3.2 oz pouches are under 3.4 oz and allowed in your quart-sized liquids bag (or exempt in reasonable amounts for toddlers)."
+        "question": "Can I bring a 4 oz applesauce pouch in my carry-on?",
+        "answer": "Not as an adult snack, because the 3-1-1 rule caps liquid and gel foods at 3.4 oz (100 ml) per container. Baby and toddler puree pouches are the exception."
       },
       {
-        "question": "Can I pack applesauce cups in checked luggage?",
-        "answer": "Yes, applesauce cups and pouches are allowed in checked bags."
+        "question": "Do toddler food pouches have to go in the quart-size bag?",
+        "answer": "No. TSA says formula, toddler drinks and baby or toddler food, including puree pouches, over 3.4 ounces do not need to fit within a quart-sized bag."
+      },
+      {
+        "question": "Will TSA open or X-ray my baby's puree pouches?",
+        "answer": "TSA says its X-ray machines do not adversely affect food. If you do not want pouches X-rayed or opened, tell the officer and expect additional screening instead."
+      },
+      {
+        "question": "Can I pack fruit cups in checked luggage?",
+        "answer": "Yes. TSA lists gel-type foods such as Jam and Jelly as allowed in checked bags with no size condition listed, and fruit cups likely follow the same ruling."
+      },
+      {
+        "question": "Can I bring ice packs to keep toddler pouches cold?",
+        "answer": "Yes. TSA allows ice packs, freezer packs and gel packs used to cool baby and toddler food, including puree pouches, in carry-on bags."
       }
     ]
   },
@@ -762,9 +774,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Solid hot food (pasta, rice, chicken) in a thermos is allowed in carry-on; liquid soup, chili, or broth over 3.4 oz is NOT allowed in carry-on.",
-    "tsaRuleDetail": "TSA allows solid cooked foods inside insulated food jars in carry-on baggage. However, liquid soups, stews, gravies, and broths over 3.4 oz (100 ml) are prohibited in carry-on.",
-    "packingTip": "Pack solid pasta or dry rice dishes in a thermos for flights, and save liquid soups for after security.",
+    "shortAnswer": "Yes, with limits. Soup in a thermos is allowed in carry-on only up to 3.4 oz (100 ml). Solid hot food is fine, and an empty thermos can be filled after security.",
+    "tsaRuleDetail": "TSA rates Soups as Yes for carry-on bags only in quantities of 3.4 ounces (100 ml) or less, and Yes for checked bags. A full thermos of soup, broth or chili is far above that, so it will not pass the checkpoint in a carry-on. Solid food works differently. Cooked Meat, Seafood and Vegetable (No Liquid) is rated Yes for both bags, and TSA's Solid Foods entry says solid items that are not liquids or gels can go in either bag. That means plain rice, pasta without sauce or a sandwich kept warm in a food jar is likely fine, while anything you can pour or spread follows the 3-1-1 rule. The container itself is not the problem. Coffee Thermos (empty) is rated Yes, and TSA says you may take empty drink containers through the checkpoint and fill them afterward.",
+    "packingTip": "Bring the thermos empty and fill it with hot water or soup from an airport restaurant after the checkpoint. For a checked bag, choose a leak-proof jar and seal it in a plastic bag in case the lid shifts.",
     "amazonKeyword": "wide mouth insulated food jar thermos",
     "relatedSlugs": [
       "thermal-flask-food-jar",
@@ -773,12 +785,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring hot soup in a thermos through TSA?",
-        "answer": "No. Liquid soup over 3.4 oz (100 ml) is not allowed through carry-on security."
+        "question": "Can I bring homemade soup through airport security?",
+        "answer": "Only 3.4 ounces (100 ml) or less in carry-on, according to TSA's Soups entry. In checked bags the entry is rated Yes with no size condition."
       },
       {
-        "question": "Can I bring hot pasta or rice in a thermos?",
-        "answer": "Yes, solid cooked food without excess liquid sauce is allowed in carry-on."
+        "question": "Can I take an empty thermos through TSA?",
+        "answer": "Yes. TSA rates Coffee Thermos (empty) Yes for carry-on and says you can fill empty drink containers after the checkpoint."
+      },
+      {
+        "question": "Is frozen soup allowed in my carry-on?",
+        "answer": "TSA says frozen liquid items are allowed if they are frozen solid at screening. Slushy or partly melted soup must meet the 3-1-1 limit."
+      },
+      {
+        "question": "Can I bring hot cooked rice or chicken in a food jar?",
+        "answer": "Yes. TSA rates Cooked Meat, Seafood and Vegetable (No Liquid) Yes for both carry-on and checked bags, as long as there is no liquid."
+      },
+      {
+        "question": "Can I bring soup back from another country?",
+        "answer": "Declare it to CBP. CBP lists soup and soup products among items to declare, and products with meat from restricted countries, such as beef broth, are usually prohibited."
       }
     ]
   },

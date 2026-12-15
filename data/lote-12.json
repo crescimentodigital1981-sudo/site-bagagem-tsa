@@ -150,9 +150,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, camera flashes and speedlights are allowed in carry-on and checked bags (keep spare lithium flash batteries in carry-on).",
-    "tsaRuleDetail": "TSA allows external camera flashes and strobes in carry-on and checked luggage. Any spare lithium-ion battery packs for flashes must travel in carry-on baggage with terminals protected.",
-    "packingTip": "Remove AA or lithium batteries from your speedlight during transit so it cannot accidentally fire inside your bag.",
+    "shortAnswer": "Yes. Camera flashes are allowed in carry-on and checked bags. A lithium-powered flash must be switched off if checked, and spare lithium batteries stay in carry-on.",
+    "tsaRuleDetail": "TSA does not list speedlights by name, but Digital Cameras, Flashlights and Light Bulbs are all Yes for carry-on and checked bags. The rules that matter come from the batteries. TSA's dry battery entry covers alkaline and nickel metal hydride AA cells in either bag, as long as they are protected from damage and from creating sparks or heat. A flash with a built-in lithium-ion pack is a portable electronic device under FAA rules: it can be checked only when completely powered off and protected from accidental activation, and the FAA says such devices should be carried in carry-on baggage. Spare batteries are where photographers slip up. Spare lithium ion and lithium metal batteries must travel in carry-on only. Lithium metal batteries are limited to 2 grams of lithium each, and rechargeable lithium-ion batteries to 100 Wh each. TSA also recommends keeping undeveloped film in your carry-on.",
+    "packingTip": "Pack the flash in your camera bag with the switch off and the battery door closed. Keep spare AA cells or lithium packs in a battery case inside your carry-on so the terminals stay protected from short circuits.",
     "amazonKeyword": "padded camera flash pouch case",
     "relatedSlugs": [
       "digital-camera",
@@ -161,12 +161,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a camera speedlight flash in my carry-on?",
-        "answer": "Yes, external camera flashes are allowed in carry-on luggage."
+        "question": "Can I put my speedlight in checked luggage?",
+        "answer": "Yes. TSA allows digital cameras in checked bags, and the FAA says a lithium-powered device can be checked only when completely powered off and protected from accidental activation."
       },
       {
-        "question": "Can spare camera flash batteries go in checked bags?",
-        "answer": "No. Spare lithium flash batteries must go in carry-on luggage."
+        "question": "Can I check spare lithium batteries for my flash?",
+        "answer": "No. TSA says spare lithium ion and lithium metal batteries, including power banks, must be carried in carry-on baggage only."
+      },
+      {
+        "question": "Are rechargeable AA batteries for a flash allowed on a plane?",
+        "answer": "Yes. TSA's dry battery entry covers nickel metal hydride AA batteries in carry-on and checked bags."
+      },
+      {
+        "question": "What size flash battery pack needs airline approval?",
+        "answer": "Lithium-ion batteries up to 100 Wh are allowed. With airline approval you may carry up to two spare batteries rated 101 to 160 Wh, and anything over 160 Wh is forbidden."
+      },
+      {
+        "question": "Should undeveloped film go in my carry-on with my flash gear?",
+        "answer": "Yes. TSA recommends carrying undeveloped film on, and you can ask for a hand inspection of it at the checkpoint."
       }
     ]
   },
@@ -439,11 +451,11 @@
     "name": "Folding Solar Panel Charger",
     "category": "Electronics",
     "categorySlug": "electronics",
-    "carryOnStatus": "YES",
+    "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Folding solar panels without a battery are allowed anywhere; solar chargers with a built-in lithium power bank must go in carry-on bags only.",
-    "tsaRuleDetail": "TSA allows folding solar panels in carry-on and checked luggage. If the solar panel includes a built-in lithium-ion battery bank, FAA rules prohibit it in checked bags and require it to travel in carry-on (within 100 Wh / 160 Wh limits).",
-    "packingTip": "Check whether your solar panel has an integrated battery—if it does, always pack it in your carry-on.",
+    "shortAnswer": "Yes, with limits. TSA lists solar panels as Check with Airline for both bags, and a panel with a built-in battery bank must go in carry-on, not in checked bags.",
+    "tsaRuleDetail": "TSA's What Can I Bring list gives Solar Panels an unusual ruling: Check with Airline for both carry-on and checked bags, rather than a plain Yes. The note asks travelers to confirm with the airline that a carry-on item will fit in the overhead bin or underneath the seat. The battery matters even more than the panel. Many folding chargers have a built-in battery or come with a power bank, and TSA says portable chargers containing a lithium ion battery must be packed in carry-on bags. The FAA allows rechargeable lithium-ion batteries of up to 100 Wh; 101 to 160 Wh requires airline approval, and anything above 160 Wh is forbidden. For bigger kits, the FAA says lithium battery generators, including those that are part of a solar power system, exceed the 160 Wh limit and are forbidden on passenger aircraft.",
+    "packingTip": "Fold the panel flat and slide it into a laptop sleeve. If it came with a battery pack, keep that pack in your carry-on and read its Wh rating before you fly.",
     "amazonKeyword": "foldable portable solar panel charger travel",
     "relatedSlugs": [
       "power-bank",
@@ -452,12 +464,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a folding solar charger in my carry-on?",
-        "answer": "Yes, folding solar panels and solar power banks (up to 100 Wh) are allowed in carry-on bags."
+        "question": "Does TSA allow solar chargers on planes?",
+        "answer": "TSA's ruling for solar panels is Check with Airline for both carry-on and checked bags, so confirm with your airline that the panel fits in the overhead bin or under the seat."
       },
       {
-        "question": "Can a solar power bank go in checked luggage?",
-        "answer": "No. Any solar charger with a built-in lithium battery must go in carry-on luggage."
+        "question": "Can I pack a solar power bank in checked luggage?",
+        "answer": "No. TSA says portable chargers or power banks containing a lithium ion battery must be packed in carry-on bags."
+      },
+      {
+        "question": "Can I bring a solar generator or portable power station on a plane?",
+        "answer": "No. The FAA says lithium battery generators, including those used as part of a solar power system, exceed the 160 Wh limit and are forbidden on passenger aircraft."
+      },
+      {
+        "question": "What watt-hour limit applies to the battery in a solar charger?",
+        "answer": "The FAA allows lithium-ion batteries of up to 100 Wh. Batteries from 101 to 160 Wh need airline approval, and batteries over 160 Wh are forbidden."
+      },
+      {
+        "question": "How do I work out the Wh rating of my solar battery pack?",
+        "answer": "The FAA says to multiply the volts (V) by the amp hours (Ah) printed on the battery."
       }
     ]
   },
@@ -495,9 +519,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Smart luggage is ONLY allowed if the lithium battery is removable (and taken into the cabin); non-removable lithium battery suitcases are banned on flights.",
-    "tsaRuleDetail": "Under FAA and airline rules, smart bags with built-in USB chargers or motorized wheels must have a removable lithium battery. If you check the bag (or gate-check it), you MUST remove the battery and carry it in the cabin. Bags with non-removable lithium batteries are prohibited.",
-    "packingTip": "Test removing your smart suitcase's battery at home so you can pop it out in seconds at check-in.",
+    "shortAnswer": "Yes, with limits. A smart bag can be checked only after its lithium battery is removed. With the battery installed, the FAA says it must travel as a carry-on.",
+    "tsaRuleDetail": "TSA lists smart luggage as allowed in carry-on bags with special instructions and allowed in checked bags. The FAA sets the real limits. FAA PackSafe guidance says baggage equipped with lithium batteries must be carried as carry-on bags unless the batteries can be removed, and a smart bag can be checked once the battery is taken out. A removed battery then follows the spare battery rules: it stays in the cabin and must be protected from damage and short circuit. Battery size matters too. Rechargeable batteries up to 100 Wh are allowed, 101 to 160 Wh need airline approval, and anything over 160 Wh is forbidden. A bag taken at the gate because the bins are full is likely handled as checked baggage, so be ready to pull the battery there too.",
+    "packingTip": "Practice removing the battery at home and note its Wh rating. Keep a small pouch or tape for the terminals in your carry-on.",
     "amazonKeyword": "carry on luggage removable battery",
     "relatedSlugs": [
       "smart-luggage-battery",
@@ -506,12 +530,24 @@
     ],
     "faqs": [
       {
-        "question": "Are motorized ride-on suitcases allowed on planes?",
-        "answer": "Only if the lithium battery is removable, under 100 Wh (or approved up to 160 Wh), and carried in the cabin."
+        "question": "Can I check a suitcase that has a built-in USB charger?",
+        "answer": "Only after the battery is removed. The FAA says a smart bag can be checked once the battery is out, and the battery itself must ride in the cabin."
       },
       {
-        "question": "What if my smart suitcase battery cannot be removed?",
-        "answer": "Airlines prohibit smart luggage with non-removable lithium batteries in both carry-on and checked baggage."
+        "question": "What if the battery in my smart suitcase cannot be removed?",
+        "answer": "FAA guidance says baggage with lithium batteries must be carried as carry-on unless the batteries can be removed. If the airline will not take it in the cabin, it cannot go in the hold with the battery inside."
+      },
+      {
+        "question": "Are motorized ride-on suitcases allowed on planes?",
+        "answer": "There is no separate ride-on entry, so they likely follow the same smart bag rules, with batteries up to 100 Wh allowed and 101 to 160 Wh needing airline approval."
+      },
+      {
+        "question": "Can I pack the removed battery in my checked bag?",
+        "answer": "No. The FAA treats a removed battery like a spare, and spare lithium batteries, including power banks, must stay in carry-on bags."
+      },
+      {
+        "question": "Can airline rules for smart bags be stricter than the FAA rules?",
+        "answer": "Yes. The FAA notes that many airlines may have stricter quantity and Wh limits, so check your carrier's policy before you fly."
       }
     ]
   },
@@ -783,9 +819,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, blue light glasses and reading glasses are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows reading glasses, blue light glasses, and cases in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Keep blue light glasses in a slim hard case inside your personal item for working on flights.",
+    "shortAnswer": "Yes. Blue light glasses can go in carry-on or checked bags like any eyeglasses. Lens cleaning spray in a carry-on is a liquid and must be 3.4 oz (100 ml) or less.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no separate entry for eyeglasses or blue light lenses, and ordinary frames are not a liquid, a sharp object or a battery. The confusion usually comes from the extras packed with them. Lens cleaning spray is a liquid, so in a carry-on it has to follow the 3-1-1 rule: containers of 3.4 ounces (100 ml) or less, all fitting in one quart-size bag. A mini eyeglass repair kit is usually fine, since TSA allows screwdrivers 7 inches or shorter in carry-on bags. Contact lens solution works differently from lens spray. TSA treats it as a medically necessary liquid allowed in reasonable quantities, but it must be declared, and TSA recommends packing solutions over 3.4 ounces in checked bags. Pre-moistened lens wipes likely count like other wet wipes, which TSA allows in both bags.",
+    "packingTip": "Keep the glasses in a hard case near the top of your carry-on so they do not get crushed in the bin. A dry microfiber cloth instead of spray lets you skip the liquids bag for lens care.",
     "amazonKeyword": "slim hard glasses case travel",
     "relatedSlugs": [
       "eyeglasses-contact-case",
@@ -794,12 +830,24 @@
     ],
     "faqs": [
       {
-        "question": "Are reading and blue light glasses allowed in carry-on?",
-        "answer": "Yes, all eyeglasses are allowed in carry-on and checked luggage."
+        "question": "Can I bring lens cleaner spray in my carry-on?",
+        "answer": "Yes, if the bottle holds 3.4 ounces (100 ml) or less and fits in your quart-size liquids bag. Larger bottles go in checked luggage."
       },
       {
-        "question": "Do I have to take my glasses off at TSA?",
-        "answer": "Usually no—you can keep eyeglasses on during standard screening unless an officer asks."
+        "question": "Is a small eyeglass repair screwdriver allowed through TSA?",
+        "answer": "Yes. TSA allows screwdrivers 7 inches or shorter, measured end to end when assembled, in carry-on bags; longer ones must be checked."
+      },
+      {
+        "question": "Should I pack my glasses in checked luggage?",
+        "answer": "TSA allows it, but its guidance for valuables such as jewelry is to keep them with you at all times, and fragile frames are safer in the cabin."
+      },
+      {
+        "question": "Is contact lens solution treated the same as lens spray?",
+        "answer": "No. TSA allows contact lens solution in reasonable quantities as a medically necessary liquid if you declare it, and recommends checking solutions over 3.4 ounces."
+      },
+      {
+        "question": "Are lens cleaning wipes allowed in a carry-on?",
+        "answer": "TSA lists wet wipes as allowed in carry-on and checked bags, and individually wrapped lens wipes likely fall under the same entry."
       }
     ]
   },

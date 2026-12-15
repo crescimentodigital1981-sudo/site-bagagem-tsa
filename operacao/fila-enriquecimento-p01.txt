@@ -1,36 +1,6 @@
 # Fila de enriquecimento do P01 (ordem: mais impressoes no Search Console 3 meses, export 15/12/2026)
 # Paginas com menos de 160 palavras. Feitas em 11/12 e 15/12: 70 paginas (ondas 0, 1 e 2); 15/12 ondas 3 e 4: mais 59; noite 15-16/12: blocos de 30.
 # Ao terminar cada onda, apague as linhas feitas deste arquivo no mesmo commit.
-compression-calf-sleeves
-over-the-counter-medicine
-towel-microfiber-beach
-shoelaces-insoles
-essential-oils-aromatherapy
-thermos-soup-hot-food
-dried-chickpeas-roasted-fava
-nail-file
-bluetooth-airplane-adapter
-climbing-gear-carabiners
-applesauce-pouches
-camera-flash-speedlight
-solar-panel-charger-folding
-safety-pins-assortment-pack
-espresso-ground-coffee-pouch
-baby-wipes
-travel-blanket
-baby-carrier
-passport-documents
-travel-slippers-socks
-smart-luggage-airwheel
-blue-light-glasses
-rfid-blocking-card-sleeve
-shoe-tree-cedar-plastic
-baby-bibs-utensils
-kids-headphones-volume-limited
-glucose-monitor-cgm-dexcom
-cuticle-pusher
-baby-pacifier-teether
-surge-protector-cruise-flight
 syringes-needles-medical
 antibacterial-hand-wipes-travel
 zinc-lozenges-throat-drops

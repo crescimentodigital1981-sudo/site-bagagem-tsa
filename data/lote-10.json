@@ -111,9 +111,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, Bluetooth audio transmitters for airplane seatback screens are allowed in carry-on bags (keep battery-powered adapters in carry-on).",
-    "tsaRuleDetail": "TSA allows Bluetooth audio transmitters in carry-on and checked luggage. Because they contain small rechargeable lithium batteries, keeping them in your carry-on is recommended.",
-    "packingTip": "Pair your AirPods or headphones with the transmitter at home before your flight so it connects instantly on board.",
+    "shortAnswer": "Yes. A Bluetooth airplane transmitter like AirFly is allowed in carry-on. In checked bags, the battery-powered device must be fully powered off and protected.",
+    "tsaRuleDetail": "TSA does not list Bluetooth transmitters by name, so the battery rules decide. Most of these adapters charge by USB, which likely means a small built-in lithium ion battery, and TSA's entry for lithium batteries with 100 watt hours or less in a device is rated Yes for carry-on and Yes (Special Instructions) for checked bags. The FAA says portable electronic devices with lithium batteries should be carried in carry-on baggage, and that a device in a checked bag must be completely powered off and protected to prevent unintentional activation or damage. That condition is why the checked rating here is limited. Charging gear is where travelers slip up. A spare power bank to top up the transmitter must stay in carry-on, because TSA rates Power Banks Yes in carry-on and No in checked bags. Using the transmitter during the flight is a separate matter from screening, so check with your airline about Bluetooth use on board.",
+    "packingTip": "Charge the transmitter before your trip and keep it with your headphones in your personal item. Store the short cable and any jack adapter in the same pouch so nothing gets left in the seat pocket.",
     "amazonKeyword": "airplane bluetooth transmitter airfly",
     "relatedSlugs": [
       "airpods-charging-case",
@@ -122,12 +122,24 @@
     ],
     "faqs": [
       {
-        "question": "Are Bluetooth airplane adapters allowed on flights?",
-        "answer": "Yes, Bluetooth audio transmitters are allowed through TSA and on board aircraft."
+        "question": "Can I pack an AirFly in my checked luggage?",
+        "answer": "You can, but the FAA says lithium battery devices in checked bags must be completely powered off and protected from unintentional activation. The FAA recommends carry-on for these devices."
       },
       {
-        "question": "Can I pack a Bluetooth transmitter in checked luggage?",
-        "answer": "Carry-on is recommended since it contains a small rechargeable lithium battery."
+        "question": "Is there a battery size limit for Bluetooth adapters on planes?",
+        "answer": "The FAA allows lithium ion batteries up to 100 watt hours, and 101 to 160 Wh needs airline approval. A small transmitter battery is likely far below 100 Wh."
+      },
+      {
+        "question": "Can I bring a power bank to charge my AirFly?",
+        "answer": "Yes, in carry-on only. TSA rates Power Banks Yes for carry-on and No for checked bags."
+      },
+      {
+        "question": "Are wireless headphones allowed on planes?",
+        "answer": "TSA rates Headphones Yes for carry-on and checked bags. For Bluetooth use during the flight, check with your airline."
+      },
+      {
+        "question": "What should I do if my transmitter gets hot during the flight?",
+        "answer": "The FAA says to notify the flight crew immediately if a lithium battery or device is overheating, expanding, smoking or burning."
       }
     ]
   },
@@ -138,9 +150,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, standard surge protectors and power strips are allowed by TSA in carry-on and checked bags (note: cruise lines often ban surge protectors).",
-    "tsaRuleDetail": "TSA allows standard non-battery power strips and surge protectors in carry-on and checked luggage. If you are flying to board a cruise ship, note that most cruise lines prohibit surge-protected strips and only allow non-surge USB hubs.",
-    "packingTip": "If your trip includes a cruise, pack a compact non-surge USB charging hub instead of a surge protector.",
+    "shortAnswer": "Yes. TSA lists surge protectors as allowed in carry-on and checked bags with no special instructions. Models with a built-in battery follow the lithium battery rules.",
+    "tsaRuleDetail": "Surge protectors have their own entry on TSA's What Can I Bring list: allowed in carry-on bags and in checked bags, with no note attached. Extension cords carry the same ruling, and TSA's note on them asks travelers to pack electronics carefully with all cords wrapped, adding that carry-on is recommended for expensive, fragile electronics. That covers a basic strip with outlets and USB ports. The picture changes if the unit stores power. A strip or travel hub with an internal rechargeable battery likely counts as a power bank, and TSA says portable chargers or power banks containing a lithium ion battery must be packed in carry-on bags. The FAA allows rechargeable batteries up to 100 Wh without airline approval, requires approval for 101 to 160 Wh, and forbids anything larger. Cruise ships make their own rules about what passengers may use in cabins, so check with your cruise line before you pack one for a sailing.",
+    "packingTip": "Coil the cord with a hook-and-loop tie and pack the strip near the top of your carry-on so it is easy to pull out if an officer wants a look. A compact strip with USB ports cuts down on separate chargers.",
     "amazonKeyword": "non surge travel power strip usb c",
     "relatedSlugs": [
       "power-strip",
@@ -149,12 +161,24 @@
     ],
     "faqs": [
       {
-        "question": "Does TSA allow surge protectors in carry-on bags?",
-        "answer": "Yes, TSA allows power strips and surge protectors in both carry-on and checked luggage."
+        "question": "Can I bring a power strip in my carry-on?",
+        "answer": "Yes. TSA lists surge protectors and extension cords as allowed in carry-on and checked bags."
       },
       {
-        "question": "Can I bring a surge protector on a cruise after my flight?",
-        "answer": "Most cruise lines ban surge protectors for fire safety—use a non-surge USB charger if cruising."
+        "question": "Can I pack a surge protector in checked luggage?",
+        "answer": "Yes, TSA allows it in checked bags, though its electronics note recommends carry-on for expensive, fragile items."
+      },
+      {
+        "question": "What if my travel power strip has a built-in battery?",
+        "answer": "A strip with a lithium ion battery likely counts as a power bank, which TSA says must be packed in carry-on bags."
+      },
+      {
+        "question": "Is there a battery size limit for power stations or battery strips?",
+        "answer": "The FAA allows rechargeable batteries up to 100 Wh, requires airline approval for 101 to 160 Wh, and forbids batteries over 160 Wh."
+      },
+      {
+        "question": "Can I bring a surge protector on a cruise?",
+        "answer": "TSA's ruling covers only the airport checkpoint. Cruise lines set their own onboard rules, so check with your cruise line before packing one."
       }
     ]
   },
@@ -414,9 +438,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Climbing harnesses, shoes, ropes, and carabiners are generally allowed in carry-on; ice axes, crampons, and heavy pitons must go in checked bags.",
-    "tsaRuleDetail": "TSA generally allows climbing harnesses, ropes, chalk bags (powders over 12 oz may get extra screening), and carabiners in carry-on luggage. Sharp or heavy mountaineering tools like ice axes, crampons, and hammers are prohibited in carry-on and must be checked.",
-    "packingTip": "Keep climbing chalk in a sealed zip bag to avoid mess and extra powder screening delays.",
+    "shortAnswer": "Yes, with limits. Rope is allowed in carry-on and harnesses and carabiners likely are, chalk over 12 oz needs its own bin, and ice axes or hammers must be checked.",
+    "tsaRuleDetail": "TSA does not list climbing harnesses or carabiners by name, but nearby entries show how a rack is handled. Rope is rated Yes for carry-on and checked bags, and Helmets are rated Yes for both. Harnesses and carabiners are not among TSA's listed prohibited items, so they are likely allowed in carry-on, though TSA notes that officers make the final decision on whether an item is allowed through the checkpoint. Chalk is a powder. TSA says powder-like substances greater than 12 oz (350 mL) must go in a separate bin for X-ray screening, may need additional screening, and that non-essential powders over 12 oz are best placed in checked bags. The real carry-on limits are sharp or striking tools. Ice Axes/Ice Picks and Hammers are rated No in carry-on and Yes in checked bags. Hiking Poles are also No in carry-on. Crampons are generally permitted in carry-on bags, but officers have the discretion to prohibit them if they feel they may pose a security threat.",
+    "packingTip": "Pack chalk in a sealed bag inside your chalk bucket so it can be lifted out easily. Check ice axes, hammers and poles with their points covered, since TSA asks that sharp objects in checked bags be sheathed or wrapped.",
     "amazonKeyword": "climbing gear travel rope bag",
     "relatedSlugs": [
       "carabiner-hero-clip",
@@ -425,12 +449,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring climbing carabiners and a harness in my carry-on?",
-        "answer": "Yes, harnesses, ropes, and standard carabiners are generally allowed in carry-on bags."
+        "question": "Can I bring carabiners in my carry-on?",
+        "answer": "TSA has no carabiner entry, so they are likely allowed in carry-on like other unlisted climbing hardware; officers make the final decision at the checkpoint."
       },
       {
-        "question": "Are crampons or ice axes allowed in carry-on?",
-        "answer": "No. Ice axes and crampons are prohibited in carry-on and must go in checked luggage."
+        "question": "Is climbing chalk allowed on a plane?",
+        "answer": "Yes. Under TSA's powder rule, containers over 12 oz (350 mL) must go in a separate bin for X-ray screening and may need to be opened."
+      },
+      {
+        "question": "Can I take an ice axe on a plane?",
+        "answer": "Only in checked luggage. TSA rates Ice Axes/Ice Picks No for carry-on and Yes for checked bags, sheathed or securely wrapped."
+      },
+      {
+        "question": "Can I bring climbing rope in my carry-on?",
+        "answer": "Yes. TSA rates Rope Yes for both carry-on and checked bags."
+      },
+      {
+        "question": "Are crampons allowed in carry-on bags?",
+        "answer": "TSA says crampons are generally permitted in carry-on, but officers have the discretion to prohibit an item they feel may pose a security threat."
       }
     ]
   },
@@ -600,9 +636,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, CGM sensors, transmitters, and readers are allowed on your body and in carry-on—you can request a pat-down instead of X-ray/body scanner if recommended by the manufacturer.",
-    "tsaRuleDetail": "TSA allows continuous glucose monitors (Dexcom, FreeStyle Libre, etc.) and spare sensors in carry-on luggage and worn on your body. Because some manufacturers advise against exposing sensors to body scanners or X-ray belts, you can inform the TSA officer and request a hand inspection and pat-down.",
-    "packingTip": "Keep all spare CGM sensors and receivers in your carry-on bag and let the TSA officer know before stepping into the scanner.",
+    "shortAnswer": "Yes. CGMs like Dexcom and Libre are allowed in carry-on bags. You do not have to remove one attached to your body; just tell the TSA officer first.",
+    "tsaRuleDetail": "TSA groups continuous glucose monitors with insulin pumps: allowed in carry-on bags with special instructions and allowed in checked bags. Before screening, tell the officer you have diabetes and where the device is. You will not be required to remove medical devices attached to your body. In a standard lane, an attached sensor or pump is subject to additional screening, which can include a self pat-down of the device and a test of your hands for explosive residue. In TSA PreCheck lanes, that step is only required if the monitor alarms in the walk-through metal detector or the body scanner. A reader or other device that is disconnected may go through the X-ray; if you would rather it did not, tell the officer and alternative screening will be conducted. TSA's note also says insulin pumps and supplies must be accompanied by insulin, and insulin in any form must be clearly identified.",
+    "packingTip": "Pack spare sensors, the reader and its charger in your carry-on. A TSA notification card or other medical documentation can help you explain the device quickly.",
     "amazonKeyword": "cgm diabetes travel organizer case",
     "relatedSlugs": [
       "insulin",
@@ -611,12 +647,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I wear my Dexcom or FreeStyle Libre through TSA?",
-        "answer": "Yes. Inform the TSA officer before screening; you can request a pat-down instead of the body scanner if your manufacturer advises avoiding it."
+        "question": "Do I have to take off my Dexcom or Libre sensor at airport security?",
+        "answer": "No. TSA says you will not be required to remove medical devices attached to your body, though the device may get additional screening."
       },
       {
-        "question": "Should spare CGM sensors go in carry-on or checked luggage?",
-        "answer": "Always pack spare CGM sensors in your carry-on bag and request a hand check if you want to avoid X-ray exposure."
+        "question": "Can I ask TSA not to X-ray my CGM reader?",
+        "answer": "Yes. Tell the officer before screening, and alternative screening will be conducted for the disconnected device."
+      },
+      {
+        "question": "What happens with a CGM in the TSA PreCheck lane?",
+        "answer": "Extra screening is only required if the device alarms in the metal detector or body scanner; then the officer may direct you to pat down the device and test your hands."
+      },
+      {
+        "question": "Can I pack spare CGM sensors in checked luggage?",
+        "answer": "TSA lists insulin supplies as allowed in checked bags, but keeping them in your carry-on protects you if a bag is delayed."
+      },
+      {
+        "question": "Can I ask for a private screening because of my CGM?",
+        "answer": "Yes. TSA says pat-downs are done by an officer of the same gender and you may request private screening at any time."
       }
     ]
   },
@@ -693,9 +741,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, essential oil bottles and roll-ons of 3.4 oz (100 ml) or less are allowed in carry-on inside your quart liquids bag, and in checked bags.",
-    "tsaRuleDetail": "TSA classifies essential oils as liquids under the 3-1-1 rule. Standard 10 ml to 30 ml dropper bottles and roll-ons are well under 3.4 oz and fit in your quart-sized liquids bag; larger bottles must go in checked luggage.",
-    "packingTip": "Tighten dropper caps firmly and store essential oil bottles upright in a padded pouch so they don't leak.",
+    "shortAnswer": "Yes, with limits. Essential oils and roll-ons go in carry-on only in bottles of 3.4 oz (100 ml) or less inside your quart bag. Larger bottles can be checked.",
+    "tsaRuleDetail": "TSA has no item entry named essential oils, so the general 3-1-1 rule applies: each passenger may carry liquids in travel-size containers of 3.4 ounces (100 ml) or less, and is limited to one quart-size bag of liquids, gels and aerosols. Perfume and Cologne, the closest listed items, are rated Yes for carry-on only within that size and Yes for checked bags. Roll-on oils confuse people because the bottle is tiny, but the contents are still a liquid and belong in the quart bag. In checked bags, the Perfume entry cites the FAA limit on medicinal and toiletry articles: no container over 500 ml (17 fluid ounces) and no more than 2 L (68 fluid ounces) per person. Essential oils are likely counted the same way, although TSA does not list them by name.",
+    "packingTip": "Put roll-ons in a small zip pouch inside your quart bag in case a cap loosens in transit. In checked luggage, tape lids shut and bag each bottle, since oils can stain clothes.",
     "amazonKeyword": "essential oil travel carrying case",
     "relatedSlugs": [
       "vicks-vaporub",
@@ -704,12 +752,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring essential oils in my carry-on bag?",
-        "answer": "Yes, bottles of 3.4 oz (100 ml) or less are allowed in carry-on inside your quart-sized liquids bag."
+        "question": "Can I bring a 10 ml essential oil roller on a plane?",
+        "answer": "Yes. At 10 ml it is well under the 3.4 oz (100 ml) carry-on limit, but it still goes in your quart-size liquids bag."
       },
       {
-        "question": "Can essential oils go in checked luggage?",
-        "answer": "Yes, essential oils are allowed in checked bags."
+        "question": "How many essential oil bottles can I take in my carry-on?",
+        "answer": "As many as fit in one quart-size bag, since TSA limits each passenger to one quart-size bag of liquids, gels and aerosols."
+      },
+      {
+        "question": "Can I pack a large bottle of essential oil in checked luggage?",
+        "answer": "Likely yes, within FAA limits for toiletry articles: no more than 500 ml (17 fluid ounces) per container and 2 L (68 fluid ounces) in total per person."
+      },
+      {
+        "question": "Is perfume treated the same as essential oil at security?",
+        "answer": "TSA rates Perfume Yes in carry-on only up to 3.4 oz (100 ml), the same limit that applies to oils as liquids."
+      },
+      {
+        "question": "Do essential oils in checked bags need a quart bag?",
+        "answer": "No. The quart bag is a carry-on rule; TSA rates Perfume and Cologne Yes for checked bags without the 3.4 oz condition."
       }
     ]
   },

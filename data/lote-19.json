@@ -325,17 +325,29 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags; large powders may get secondary inspection.",
-    "tsaRuleDetail": "Ground coffee and espresso grounds in sealed bags or tins are permitted in carry-on and checked bags, though fine powders may receive extra screening.",
-    "packingTip": "Keep coffee bags tightly sealed or inside a zip-top bag so grounds cannot spill inside your luggage.",
+    "shortAnswer": "Yes. Ground coffee and whole beans are allowed in carry-on and checked bags with no TSA size condition, but brewed coffee in carry-on must be 3.4 oz (100 ml) or less.",
+    "tsaRuleDetail": "TSA lists Coffee (Beans or Ground) as Yes for both carry-on and checked bags, so a sealed pouch of espresso grounds is fine in either. As a solid food, it is not covered by the 3-1-1 rule, though officers may ask you to take foods and powders out of your carry-on so they do not obstruct the X-ray image. The usual mix-up is with brewed coffee. Coffee (Liquid) is limited to 3.4 oz (100 ml) in carry-on, but an empty thermos can go through and be filled afterward. Very fine grounds could also be treated as a powder on some routes. On flights to the U.S. from an international last point of departure, powder-based substances over 12 oz (350 mL) in carry-on may need extra screening, and TSA suggests packing powders in checked bags. Arriving from abroad, CBP tells travelers to always declare agricultural items.",
+    "packingTip": "Keep the pouch sealed and near the top of your carry-on so you can lift it out if an officer asks. On an international trip home with more than 12 oz of grounds, a checked bag avoids extra powder screening.",
     "faqs": [
       {
-        "question": "Can I bring ground coffee in my carry-on bag?",
-        "answer": "Yes, ground coffee is allowed in carry-on and checked bags, though TSA may inspect powder-like items more closely."
+        "question": "Can I bring a bag of coffee beans on a plane?",
+        "answer": "Yes. TSA lists Coffee (Beans or Ground) as allowed in both carry-on and checked bags."
       },
       {
-        "question": "Does ground coffee count toward the 3.4 oz liquid limit?",
-        "answer": "No, dry ground coffee is not a liquid."
+        "question": "Can I take a cup of coffee through TSA security?",
+        "answer": "Only a small one. TSA's Coffee (Liquid) ruling allows 3.4 oz (100 ml) or less in carry-on, while checked bags have no such limit."
+      },
+      {
+        "question": "Is there a limit on ground coffee on international flights to the US?",
+        "answer": "TSA says powder-based substances over 12 oz or 350 mL in carry-on may require additional screening on flights to the U.S. from an international last point of departure."
+      },
+      {
+        "question": "Do I need to declare coffee at US customs?",
+        "answer": "CBP tells travelers to always declare agricultural items, and civil penalties for failing to declare prohibited agricultural products may range up to $1,000 per first-time offense for non-commercial quantities."
+      },
+      {
+        "question": "Can I bring an empty travel mug for coffee after security?",
+        "answer": "Yes. TSA says you may take empty drink containers through the checkpoint and fill them afterward."
       }
     ],
     "relatedSlugs": [

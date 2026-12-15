@@ -282,9 +282,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Crunchy roasted chickpeas and fava bean snacks are solid foods allowed in carry-on and checked baggage.",
-    "tsaRuleDetail": "Dry roasted bean snacks are not subject to the 3.4 oz liquid limit. Check customs declarations when entering another country with food items.",
-    "packingTip": "Great crunchy alternative to chips for road trips and flights. Seal opened bags with a clip or transfer to a zip pouch.",
+    "shortAnswer": "Yes. Roasted chickpeas and fava beans are solid snacks, so TSA allows them in carry-on and checked bags. Only dips like hummus face the 3.4 oz carry-on limit.",
+    "tsaRuleDetail": "Roasted chickpeas and fava beans do not have their own TSA entry, but they fit two that do. Snacks and Solid Foods are both rated Yes for carry-on bags and Yes for checked bags, and TSA describes solid food items as those that are not liquids or gels. Nuts and Spices (dry) carry the same Yes rating, so seasoned or salted versions are likely covered as well. What trips people up is what comes with them. Hummus is rated Yes in carry-on only up to 3.4 ounces (100 ml), and the same limit applies to other creamy dips and spreads. For international arrivals, CBP requires travelers to declare plant products, which likely includes dried or roasted legumes.",
+    "packingTip": "Pack a single-serve portion in your personal item and keep it near the top so you can lift it out quickly if an officer asks. Resealable bags keep crumbs out of the rest of your carry-on.",
     "amazonKeyword": "crunchy roasted chickpeas snack pack",
     "relatedSlugs": [
       "nuts-trail-mix",
@@ -294,12 +294,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Roasted Chickpeas & Fava Beans in my carry-on bag?",
-        "answer": "Yes. Dry roasted bean snacks are not subject to the 3.4 oz liquid limit. Check customs declarations when entering another country with food items."
+        "question": "Can I bring a big bag of roasted chickpeas on a plane?",
+        "answer": "Yes. TSA's Snacks and Solid Foods entries are rated Yes for carry-on and checked bags, with no quantity condition listed."
       },
       {
-        "question": "Can I pack Roasted Chickpeas & Fava Beans in checked luggage?",
-        "answer": "Yes. Crunchy roasted chickpeas and fava bean snacks are solid foods allowed in carry-on and checked baggage."
+        "question": "Can I bring hummus with my chickpea snacks?",
+        "answer": "In carry-on, TSA limits Hummus to 3.4 ounces (100 ml). Larger tubs can go in a checked bag, where the entry is rated Yes."
+      },
+      {
+        "question": "Why did TSA ask me to take my snacks out of my bag?",
+        "answer": "TSA says officers may separate foods, powders and other items that clutter bags and obstruct clear images on the X-ray machine."
+      },
+      {
+        "question": "Can I bring roasted chickpeas into the US from abroad?",
+        "answer": "Declare them. CBP requires travelers to declare plant products, and civil penalties for failing to declare prohibited items may range up to $1,000 for a first non-commercial offense."
+      },
+      {
+        "question": "Are dry uncooked chickpeas treated differently by TSA?",
+        "answer": "TSA's Solid Foods entry covers foods that are not liquids or gels, so dry chickpeas are likely allowed in both bags, though declaring them still applies when entering the US."
       }
     ]
   },
@@ -546,9 +558,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Lightweight plastic or cedar shoe trees for keeping dress shoes shaped are permitted in carry-on and checked luggage.",
-    "tsaRuleDetail": "Shoe trees are allowed in both carry-on and checked bags. Consider bag weight limits if packing heavy wooden shoe trees.",
-    "packingTip": "Hollow plastic or spring shoe trees weigh much less for air travel than solid wood. Insert them after your shoes air out from the day.",
+    "shortAnswer": "Yes. TSA lists shoe trees as allowed in both carry-on and checked bags, with no special instructions. Cedar and plastic trees can stay inside your shoes in the suitcase.",
+    "tsaRuleDetail": "Shoe trees have their own line on TSA's What Can I Bring list: allowed in carry-on bags and allowed in checked bags, with no note attached. Shoe horns and shoe inserts carry the same ruling, and so do belts, clothes and shoes. The entry sets no material limit, so cedar, plastic and adjustable spring designs likely all fall under it. Travelers get mixed up mainly by the extras that travel with them. Cream or liquid shoe polish counts toward the 3-1-1 rule in a carry-on, which means 3.4 ounces (100 ml) or less per container, all in one quart-size bag. Shoe deodorizer sprays are not toiletries, and the FAA forbids flammable aerosols that are not medicinal or toiletry articles in both carry-on and checked bags. Solid cedar blocks and dry sachets hold no liquid. Because trees fill out the shoes and add bulk, TSA's general packing advice is useful here: it suggests packing your bag in neat layers to help officers get a clear look and reduce the need for additional screening.",
+    "packingTip": "Slide the trees into your shoes and put each pair in a shoe bag along one side of the suitcase. If you fly carry-on only, keep polish in your quart bag or leave it at home.",
     "amazonKeyword": "lightweight travel shoe trees",
     "relatedSlugs": [
       "shoes-boots-sneakers",
@@ -558,12 +570,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Travel Shoe Trees in my carry-on bag?",
-        "answer": "Yes. Shoe trees are allowed in both carry-on and checked bags. Consider bag weight limits if packing heavy wooden shoe trees."
+        "question": "Can I bring cedar shoe trees in my carry-on?",
+        "answer": "Yes. TSA lists shoe trees as allowed in carry-on and checked bags, and the entry places no limit on the material."
       },
       {
-        "question": "Can I pack Travel Shoe Trees in checked luggage?",
-        "answer": "Yes. Lightweight plastic or cedar shoe trees for keeping dress shoes shaped are permitted in carry-on and checked luggage."
+        "question": "Are shoe horns allowed through TSA security?",
+        "answer": "Yes. Shoe horns are listed as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack shoe polish in a carry-on?",
+        "answer": "Cream or liquid polish must meet the 3-1-1 rule: 3.4 ounces (100 ml) or less per container, inside one quart-size bag. Larger tins or bottles go in checked luggage."
+      },
+      {
+        "question": "How should I pack shoes so my bag is screened faster?",
+        "answer": "TSA suggests packing your bag in neat layers so officers get a clear look and need less additional screening."
+      },
+      {
+        "question": "Are shoe inserts allowed on a plane?",
+        "answer": "Yes. TSA lists shoe inserts as allowed in carry-on and checked bags with no special instructions."
       }
     ]
   },

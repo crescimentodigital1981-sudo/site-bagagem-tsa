@@ -309,9 +309,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Bibs, spoons, and empty sippy cups are allowed anywhere; any milk, juice, or liquid inside a sippy cup in carry-on follows infant liquid rules.",
-    "tsaRuleDetail": "TSA allows bibs, children's spoons/forks, and empty sippy cups in carry-on and checked luggage. If a sippy cup contains milk, formula, or juice for a traveling child, reasonable quantities are permitted in carry-on when declared at screening.",
-    "packingTip": "Pack a couple of silicone bibs and a clean snack cup in your carry-on for easy mealtime cleanup.",
+    "shortAnswer": "Yes, with limits. Bibs, spoons and empty sippy cups pass freely. A filled cup counts as a liquid, and baby drinks over 3.4 oz (100 ml) must be declared at screening.",
+    "tsaRuleDetail": "TSA's list has no entry for bibs, and it shows utensils and forks as allowed in carry-on and checked bags. Knives are not allowed in carry-on bags, except plastic or round-bladed butter knives, so a toddler cutlery set is fine. What matters is what goes in the sippy cup. Formula, breast milk, toddler drinks and baby or toddler food, including puree pouches, are allowed in carry-on bags in quantities greater than 3.4 ounces. Tell the officer at the start of screening and take these items out so they can be screened separately; officers may test the liquids. A drink meant for an adult does not get this allowance and must follow the 3.4 ounce limit. The diaper bag goes through too, since carry-on property of all passengers, regardless of age, must be screened.",
+    "packingTip": "Pack cups empty and fill them after screening, or keep any filled cup and baby drinks together in one spot so you can pull them out fast. Silicone bibs roll up small and wipe clean on board.",
     "amazonKeyword": "silicone baby bib travel pouch",
     "relatedSlugs": [
       "baby-food-pouches",
@@ -320,12 +320,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a sippy cup with milk or juice through TSA?",
-        "answer": "Yes, reasonable amounts of milk or juice for a traveling child are allowed in carry-on when declared to the officer."
+        "question": "Can I bring a filled sippy cup through TSA?",
+        "answer": "Yes, if it holds formula, breast milk, juice or another toddler drink for your child; tell the officer at the start of screening so it can be screened separately."
       },
       {
-        "question": "Are baby spoons and bibs allowed in carry-on bags?",
-        "answer": "Yes, baby bibs and utensils are allowed in carry-on and checked luggage."
+        "question": "Are baby spoons and forks allowed in a carry-on?",
+        "answer": "Yes. TSA lists utensils and forks as allowed in carry-on and checked bags, and plastic or round-bladed butter knives are also allowed."
+      },
+      {
+        "question": "Do baby food pouches have to fit in my quart bag?",
+        "answer": "No. TSA allows baby and toddler food, including puree pouches, over 3.4 ounces in carry-on bags outside the quart-size bag."
+      },
+      {
+        "question": "Can I bring ice packs to keep baby drinks cold?",
+        "answer": "Yes. TSA allows ice packs, freezer packs and frozen gel packs needed to cool baby drinks and food in carry-ons; slushy packs are screened like liquids."
+      },
+      {
+        "question": "Does my baby need to be traveling with me to bring formula and supplies?",
+        "answer": "No. TSA says your child does not need to be present or traveling with you to bring breast milk, formula or related supplies."
       }
     ]
   },

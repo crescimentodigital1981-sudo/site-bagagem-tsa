@@ -45,9 +45,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Emery boards and standard nail files are allowed in both carry-on and checked baggage.",
-    "tsaRuleDetail": "TSA allows emery boards and standard nail files in carry-on and checked bags. Heavy-duty metal files over 7 inches or pointed metal tools can sometimes trigger extra inspection.",
-    "packingTip": "Pack emery boards in a flat pocket or toiletry bag so they do not bend or fray.",
+    "shortAnswer": "Yes. Emery boards and other nail files are allowed in carry-on and checked bags. TSA rates even metal nail files Yes, but wrap sharp tools in checked luggage.",
+    "tsaRuleDetail": "TSA's list includes Nail File (metal) and rates it Yes for carry-on bags and Yes for checked bags. If a metal file is allowed, a cardboard emery board or foam buffer is very likely allowed too, since TSA has no separate entry for them. The metal file entry adds that sharp objects in checked bags should be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors. Confusion usually comes from the rest of a manicure kit. Nail Clippers and Tweezers are rated Yes for both bags. Scissors are allowed in carry-on only if they are less than 4 inches from the pivot point. Nail Polish and Nail Polish Remover are rated Yes in carry-on only in containers of 3.4 ounces (100 ml) or less, and both entries note that the FAA limits the total amount of medicinal and toiletry articles in checked baggage. Cuticle pushers and other kit tools are not listed by name, and TSA's FAQ says officers make the final decision on what enters the secured area.",
+    "packingTip": "Keep an emery board in your personal item for snags during the flight. In checked luggage, slip metal files and clippers into a case or wrap them so the tips do not poke through.",
     "amazonKeyword": "emery boards nail file travel pack",
     "relatedSlugs": [
       "nail-clippers",
@@ -56,12 +56,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring emery boards in my carry-on?",
-        "answer": "Yes, emery boards and standard nail files are allowed in carry-on luggage."
+        "question": "Can I bring a metal nail file in my carry-on?",
+        "answer": "Yes. TSA's Nail File (metal) entry is rated Yes for carry-on bags and Yes for checked bags."
       },
       {
-        "question": "Can I pack a nail file in checked baggage?",
-        "answer": "Yes, nail files are permitted in checked bags."
+        "question": "Are nail clippers allowed through TSA security?",
+        "answer": "Yes. Nail Clippers are rated Yes for both carry-on and checked bags."
+      },
+      {
+        "question": "Can I take small nail scissors on a plane?",
+        "answer": "Yes in carry-on if they are less than 4 inches from the pivot point; longer scissors belong in a checked bag."
+      },
+      {
+        "question": "Can I bring nail polish remover in my carry-on?",
+        "answer": "Yes, in a container of 3.4 ounces (100 ml) or less inside your quart-size liquids bag."
+      },
+      {
+        "question": "Do I need to wrap a nail file in checked luggage?",
+        "answer": "TSA says sharp objects in checked bags should be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors."
       }
     ]
   },
@@ -72,9 +84,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Cuticle pushers are generally allowed in both carry-on and checked bags, though sharp metal picks may face extra screening.",
-    "tsaRuleDetail": "TSA permits standard manicure tools such as cuticle pushers in carry-on and checked luggage. However, tools with sharp or pointed metal tips can draw additional scrutiny at the checkpoint.",
-    "packingTip": "Place small metal manicure tools inside a zippered pouch rather than loose pockets.",
+    "shortAnswer": "Yes. Cuticle pushers can go in carry-on or checked bags. TSA allows metal nail files and clippers. Cuticle scissors in a carry-on must be under 4 inches from the pivot.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no line for cuticle pushers, so the closest entries set the pattern. Metal nail files, nail clippers and tweezers are all allowed in carry-on and checked bags. A pusher is a blunt or slightly angled stick of metal, wood or plastic, so it likely gets the same treatment as a nail file. The look-alike tools are where people run into trouble. Cuticle scissors fall under TSA's scissors rule: in a carry-on, they must be less than 4 inches from the pivot point. A manicure tool with a real cutting blade likely falls under the knives rule instead, and knives are not allowed in carry-on bags except plastic or round-bladed butter knives. Cuticle oil or remover is a liquid, so carry-on bottles must be 3.4 ounces (100 ml) or less and fit in your quart-size bag. In checked luggage, TSA asks that any sharp objects be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors.",
+    "packingTip": "Keep the pusher in a zip pouch with your clippers and file so the whole kit is easy to find and wrapped if it ends up checked. Put cuticle oil in your quart bag rather than loose in the kit.",
     "amazonKeyword": "manicure cuticle pusher travel case",
     "relatedSlugs": [
       "nail-clippers",
@@ -83,12 +95,24 @@
     ],
     "faqs": [
       {
-        "question": "Are cuticle pushers allowed in carry-on bags?",
-        "answer": "Yes, standard cuticle pushers are allowed in carry-on bags, subject to TSA officer inspection."
+        "question": "Can I bring a metal cuticle pusher in my carry-on?",
+        "answer": "TSA has no specific entry, but it allows metal nail files and nail clippers in carry-on bags, and a blunt pusher likely falls under the same treatment."
       },
       {
-        "question": "Can cuticle pushers go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Are cuticle scissors allowed on a plane?",
+        "answer": "In a carry-on, scissors must be less than 4 inches from the pivot point; longer pairs must go in checked bags."
+      },
+      {
+        "question": "Is cuticle oil allowed in carry-on bags?",
+        "answer": "Yes, in containers of 3.4 ounces (100 ml) or less that fit in one quart-size bag; bigger bottles belong in checked luggage."
+      },
+      {
+        "question": "How should I pack manicure tools in checked luggage?",
+        "answer": "TSA asks that sharp objects in checked bags be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors."
+      },
+      {
+        "question": "Are tweezers allowed in a carry-on bag?",
+        "answer": "Yes. TSA lists tweezers as allowed in both carry-on and checked bags."
       }
     ]
   },
@@ -216,9 +240,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, compact travel blankets are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows travel blankets in carry-on and checked luggage with no security restrictions. Check airline size rules if carrying it separately rather than packed inside your bag.",
-    "packingTip": "Use a compression or stuff sack so a fleece or packable blanket takes up minimal room.",
+    "shortAnswer": "Yes. TSA allows blankets in carry-on and checked bags, and electric blankets are allowed in both as well. Gel heating pads are the exception and must be checked.",
+    "tsaRuleDetail": "TSA's What Can I Bring list gives Blankets a plain Yes for carry-on and checked bags, and Pillows, Electric Blankets and Heating Pads (Electric) get the same ruling. The look-alike that catches travelers is the gel heating pad: Heating Pad (Gel) is No for carry-on and Yes for checked bags, so a gel warmer rolled inside a blanket should move to checked luggage. Heated blankets that run from a USB power bank bring battery rules into play. Power banks containing a lithium ion battery must be packed in carry-on bags, and the FAA allows rechargeable lithium-ion batteries of up to 100 Wh, with 101 to 160 Wh needing airline approval. A bulky blanket also changes how your bag looks on the X-ray, and TSA suggests packing in neat layers to help officers get a clear look. Whether a blanket counts toward your carry-on allowance is an airline question.",
+    "packingTip": "Roll the blanket tightly into a compression sack or a strap carrier so it does not crowd your liquids and laptop. If it has a USB heater, keep the battery pack in your carry-on.",
     "amazonKeyword": "packable travel blanket compact",
     "relatedSlugs": [
       "cardigan-jacket",
@@ -227,12 +251,24 @@
     ],
     "faqs": [
       {
-        "question": "Are travel blankets allowed through TSA carry-on?",
-        "answer": "Yes, travel blankets are permitted in carry-on bags."
+        "question": "Can I bring a heated blanket on a plane?",
+        "answer": "Yes. TSA lists electric blankets as allowed in both carry-on and checked bags, but a lithium power bank that runs it must stay in your carry-on."
       },
       {
-        "question": "Can I put a travel blanket in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Is a weighted blanket allowed through TSA?",
+        "answer": "TSA has no separate weighted blanket entry. Its general Blankets ruling is Yes for carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring my own pillow and blanket in carry-on?",
+        "answer": "Yes. TSA lists both Pillows and Blankets as allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring a gel heating pad in my carry-on?",
+        "answer": "No. TSA's Heating Pad (Gel) ruling is No for carry-on and Yes for checked bags, while electric heating pads are allowed in both."
+      },
+      {
+        "question": "How should I pack a blanket for security screening?",
+        "answer": "TSA suggests packing your bag in neat layers so officers can get a clear look at it, which reduces the need for additional screening."
       }
     ]
   },

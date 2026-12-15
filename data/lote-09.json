@@ -783,9 +783,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, wired and wireless kids headphones are allowed in carry-on bags (keep battery-powered wireless models in carry-on).",
-    "tsaRuleDetail": "TSA allows children's headphones in carry-on and checked luggage. If the headphones use a rechargeable lithium battery, carry-on is recommended.",
-    "packingTip": "Bring a 3.5 mm audio cable or Bluetooth transmitter if your child wants to use the seatback entertainment screen.",
+    "shortAnswer": "Yes. Kids headphones are allowed in carry-on bags. Wireless pairs with lithium batteries belong in the cabin and, if checked, must be completely powered off.",
+    "tsaRuleDetail": "TSA lists headphones as allowed in carry-on and checked bags with no special instructions, and that covers wired over-ear, on-ear and earbud styles made for children. The volume limiter only caps loudness and plays no part in screening. The difference comes with wireless models, which run on small rechargeable lithium batteries. FAA PackSafe guidance says devices containing lithium batteries should be carried in carry-on baggage, because flight crews are trained to respond to a battery fire in the cabin. If a wireless pair does go in a checked bag, it must be completely powered off and protected to prevent unintentional activation or damage. Spare batteries and power banks, including one packed to recharge the headphones, are carry-on only. Parents should also know that carry-on property of all passengers, regardless of age, must be screened, so a child's backpack with headphones and a tablet goes on the X-ray belt too. If any device gets hot during the flight, the FAA says to notify the flight crew immediately.",
+    "packingTip": "Charge wireless headphones before the trip and keep them in your child's carry-on with the charging cable. A cheap wired backup pair is handy if the battery runs out mid-flight.",
     "amazonKeyword": "kids travel headphones volume limited foldable",
     "relatedSlugs": [
       "tablet-ipad",
@@ -794,12 +794,24 @@
     ],
     "faqs": [
       {
-        "question": "Can my child bring wireless headphones on a plane?",
-        "answer": "Yes, wireless and wired kids headphones are allowed in carry-on bags and on board flights."
+        "question": "Can kids bring wireless headphones on a plane?",
+        "answer": "Yes. TSA allows headphones in carry-on bags, and the FAA says devices with lithium batteries should travel in the cabin."
       },
       {
-        "question": "Do airplane screens work with Bluetooth headphones?",
-        "answer": "Some newer planes support Bluetooth, but packing a wired backup cable or Bluetooth adapter ensures they work on any seat."
+        "question": "Can I pack Bluetooth headphones in checked luggage?",
+        "answer": "The FAA allows it only if the device is completely powered off and protected from unintentional activation or damage, though carry-on is the recommended place."
+      },
+      {
+        "question": "Can I pack a power bank to charge my child's headphones?",
+        "answer": "Yes, but only in a carry-on. TSA says portable chargers or power banks containing a lithium ion battery must be packed in carry-on bags."
+      },
+      {
+        "question": "Is there a battery size limit for kids headphones?",
+        "answer": "The FAA allows rechargeable lithium ion batteries up to 100 Wh without airline approval, and headphone batteries are likely far below that."
+      },
+      {
+        "question": "Does my child's backpack with headphones get screened?",
+        "answer": "Yes. TSA says carry-on property of all passengers, regardless of age, must be screened, so place children's bags on the X-ray belt."
       }
     ]
   },

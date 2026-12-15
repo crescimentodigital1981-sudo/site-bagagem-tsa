@@ -72,9 +72,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, soft-structured baby carriers, wraps, and slings are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows baby carriers, slings, and wraps in carry-on and checked luggage. You may be asked to remove your child and walk through screening while carrying the carrier or placing it in a bin.",
-    "packingTip": "Keep your carrier in the outer pocket of your carry-on for easy access in the terminal.",
+    "shortAnswer": "Yes. TSA allows baby carriers and slings in carry-on and checked bags. If you carry one on, check that it fits the overhead bin or under the seat.",
+    "tsaRuleDetail": "TSA lists Baby Carrier as Yes for both carry-on and checked bags, and Child Car Seat has the same ruling. The note on both entries says that if you want to carry the item on, you should check with the airline that it will fit in the overhead bin or underneath the seat. Soft wraps and ring slings fold small, while a framed hiking carrier is more likely to run into size limits. At the checkpoint, TSA uses modified screening procedures for children 12 and under that reduce the likelihood of a pat-down, and officers will consult parents about the best way to relieve any concerns. Feeding supplies packed with the carrier follow their own rules. Formula, breast milk, toddler drinks and baby food, including puree pouches, are allowed above 3.4 oz in carry-on and do not need to fit in a quart-sized bag. Tell the officer at the start of screening.",
+    "packingTip": "Fold a soft wrap or ring sling into the diaper bag so it is easy to reach in the terminal. For a framed carrier, compare its size with your airline's carry-on limits before deciding whether to check it.",
     "amazonKeyword": "ergonomic baby carrier travel",
     "relatedSlugs": [
       "stroller",
@@ -83,12 +83,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a baby carrier through TSA security?",
-        "answer": "Yes, baby carriers and slings are allowed through carry-on screening."
+        "question": "Can I bring a baby carrier on a plane as a carry-on?",
+        "answer": "Yes. TSA allows baby carriers in carry-on bags, but check with your airline that the carrier will fit in the overhead bin or under the seat."
       },
       {
-        "question": "Can a baby carrier go in checked luggage?",
-        "answer": "Yes, it is allowed in checked bags."
+        "question": "Can I check a baby carrier with my luggage?",
+        "answer": "Yes. TSA's Baby Carrier entry is Yes for checked bags as well as carry-on."
+      },
+      {
+        "question": "Is a car seat allowed through TSA?",
+        "answer": "Yes. TSA lists Child Car Seat as allowed in carry-on and checked bags, with the same airline size check for carry-on."
+      },
+      {
+        "question": "Will my baby get a pat-down at security?",
+        "answer": "TSA has modified screening procedures for children 12 and under that reduce the likelihood of pat-down screening."
+      },
+      {
+        "question": "Can I bring baby food pouches over 3.4 oz in my diaper bag?",
+        "answer": "Yes. TSA allows baby and toddler food, including puree pouches, above 3.4 oz in carry-on if you tell the officer at the start of screening."
       }
     ]
   },
@@ -216,9 +228,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Always keep your passport and ID in your carry-on or on your person—never pack travel IDs inside checked luggage.",
-    "tsaRuleDetail": "TSA requires valid identification (such as a REAL ID-compliant driver's license or passport for domestic flights, and a valid passport for international travel) at security checkpoints. While physical documents are not prohibited as items, checking your passport makes it unavailable when you need it.",
-    "packingTip": "Keep your passport and ID in an easily accessible wallet or zippered pocket on your person or personal item.",
+    "shortAnswer": "Yes. Passports, IDs and boarding passes go in your carry-on. Travelers 18 and older need a REAL ID or other acceptable ID, such as a valid passport, to fly.",
+    "tsaRuleDetail": "The What Can I Bring list has no entry for passports or boarding passes; what matters is TSA's ID rules. Every air traveler 18 years of age and older needs a REAL ID-compliant driver's license or another acceptable form of ID, such as a valid passport, a state-issued enhanced driver's license or a U.S. military ID. REAL ID-compliant cards are marked with a star at the top. A common trap is the paper license from the DMV: interim driver's licenses are not currently an acceptable form of ID. TSA does not require children under 18 to show identification when traveling with a companion within the United States. If your ID was lost or stolen, you may still be allowed to fly, since TSA has other ways to confirm your identity. If your identity cannot be verified, you will not be allowed to enter the screening checkpoint. TSA has also announced a $45 fee option, TSA ConfirmID, for travelers without a REAL ID, starting February 1, 2026.",
+    "packingTip": "Keep your ID and boarding pass together in one outside pocket, then zip them away before you reach the bins. Never pack your only ID in a checked bag.",
     "amazonKeyword": "rfid passport holder travel wallet",
     "relatedSlugs": [
       "pen-pencil",
@@ -227,12 +239,24 @@
     ],
     "faqs": [
       {
-        "question": "Should I ever put my passport in checked luggage?",
-        "answer": "No. Always keep your passport and ID with you in your carry-on or pocket so you can clear security and customs."
+        "question": "Can I use my passport instead of a REAL ID for domestic flights?",
+        "answer": "Yes. TSA accepts a valid passport as an alternative to a REAL ID-compliant driver's license."
       },
       {
-        "question": "Do I need a passport for domestic US flights?",
-        "answer": "A valid REAL ID-compliant state ID or driver's license works for domestic US flights, while a passport is required for international flights."
+        "question": "Do kids need ID to fly within the US?",
+        "answer": "No. TSA does not require children under 18 to provide identification when traveling with a companion within the United States."
+      },
+      {
+        "question": "What happens if I lose my ID before a flight?",
+        "answer": "You may still be allowed to fly if TSA can confirm your identity with additional information; if not, you cannot enter the checkpoint."
+      },
+      {
+        "question": "Can I fly with a temporary paper driver's license?",
+        "answer": "No. TSA says interim driver's licenses are temporary paper documents and are not currently an acceptable form of ID."
+      },
+      {
+        "question": "How do I know if my license is REAL ID compliant?",
+        "answer": "REAL ID-compliant cards are marked with a star at the top of the card. If you are not sure, TSA suggests contacting your state driver's license agency."
       }
     ]
   },

@@ -540,9 +540,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, microfiber travel towels and beach towels are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows bath towels, beach towels, and quick-dry microfiber towels in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Choose a quick-dry microfiber towel that folds into a compact mesh pouch for hostels, gyms, or beaches.",
+    "shortAnswer": "Yes. A microfiber or beach towel can go in carry-on or checked bags with no TSA limit listed. Sunscreen packed with it still follows the 3.4 oz carry-on rule.",
+    "tsaRuleDetail": "TSA does not have a What Can I Bring entry for towels. Similar fabric items, including Belts, Clothes and Shoes, Pillows and Sleeping Bag, are all rated Yes for carry-on and checked bags, so a towel is very likely treated the same way. The things people pack with a beach towel are what get attention at screening. Sunscreen is rated Yes in carry-on only in containers of 3.4 ounces (100 ml) or less. Sand and Sea Shells are both rated Yes for carry-on and checked bags. If you roll toiletries inside a towel to save space, take the liquids out first, because TSA asks for your quart bag to be placed in the screening bin.",
+    "packingTip": "Roll a microfiber towel tightly and pack it last so you can pull it out without unpacking. Let a beach towel dry fully before the trip home so damp fabric does not soak your clothes.",
     "amazonKeyword": "quick dry microfiber travel towel",
     "relatedSlugs": [
       "beach-blanket-sand-free",
@@ -551,12 +551,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I pack a beach towel in my carry-on bag?",
-        "answer": "Yes, towels of any type are allowed in carry-on and checked luggage."
+        "question": "Can I bring a beach towel in my personal item?",
+        "answer": "Yes. Towels have no TSA entry, and similar fabric items such as Pillows and Sleeping Bag are rated Yes in carry-on, so the main question is whether it fits your airline's size rules."
       },
       {
-        "question": "Are damp towels allowed through TSA?",
-        "answer": "Yes, though packing a damp towel in a waterproof wet bag keeps the rest of your clothes dry."
+        "question": "Can I bring sand from the beach home on a plane?",
+        "answer": "TSA rates Sand Yes for both carry-on and checked bags, and Sea Shells carry the same rating."
+      },
+      {
+        "question": "Is sunscreen allowed in my carry-on beach bag?",
+        "answer": "Yes, in containers of 3.4 ounces (100 ml) or less that fit in your quart-size liquids bag. Larger bottles belong in a checked bag."
+      },
+      {
+        "question": "How much sunscreen can I put in checked luggage?",
+        "answer": "The FAA limits each toiletry container in checked baggage to 500 ml (17 fluid ounces), with a total of 2 L (68 fluid ounces) per person."
+      },
+      {
+        "question": "Can I bring a yoga mat and a towel on the same flight?",
+        "answer": "Yes. TSA rates Yoga Mat Yes for carry-on and checked bags, and a towel is plain fabric with no listed limit."
       }
     ]
   },
@@ -790,11 +802,11 @@
     "name": "Shoe Insoles & Gel Inserts",
     "category": "Travel Comfort & Sleep",
     "categorySlug": "travel-comfort-sleep",
-    "carryOnStatus": "LIMITED",
+    "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Foam and orthotic shoe insoles are allowed anywhere; liquid or gel-filled shoe inserts are NOT allowed in carry-on and must go in checked bags.",
-    "tsaRuleDetail": "TSA allows solid foam, leather, and rigid orthopedic insoles in carry-on and checked luggage. However, gel-filled shoe inserts are prohibited in carry-on baggage under TSA gel rules and must be packed in checked bags.",
-    "packingTip": "If you use gel insoles, swap them for foam insoles on flight days or pack the shoes with gel inserts in checked luggage.",
+    "shortAnswer": "Yes. TSA rates Shoe Inserts Yes for carry-on and checked bags with no size or gel condition, so insoles can stay in your shoes or be packed loose.",
+    "tsaRuleDetail": "TSA's alphabetical What Can I Bring list includes Shoe Inserts and rates them Yes for carry-on bags and Yes for checked bags, with no special instructions attached. Belts, Clothes and Shoes carry the same rating, which covers spare laces. The usual worry is gel. A gel insole is a sealed insert worn inside a shoe, not a product you can pour or spread, so it is likely screened as an ordinary shoe insert rather than under the 3-1-1 liquids rule. That is an inference, since TSA does not name gel insoles separately. Real gels and creams are different. Foot cream and blister gel in a tube fall under Cream, which TSA rates Yes in carry-on only up to 3.4 ounces (100 ml). Ankle and knee supports are fine as well, because Support Braces is rated Yes for both bags. TSA's FAQ notes that officers make the final decision on whether items are permitted into the secured area.",
+    "packingTip": "Leave insoles in the shoes you wear through security so nothing loose ends up in the bin. Pack spare gel inserts flat inside a shoe or a zip pouch so they keep their shape.",
     "amazonKeyword": "memory foam travel shoe insoles",
     "relatedSlugs": [
       "shoes-boots-sneakers",
@@ -803,12 +815,24 @@
     ],
     "faqs": [
       {
-        "question": "Are gel shoe insoles allowed through TSA carry-on?",
-        "answer": "No. TSA prohibits gel-filled shoe inserts in carry-on bags; pack them in checked luggage instead."
+        "question": "Do gel shoe inserts count as a liquid at TSA?",
+        "answer": "TSA's Shoe Inserts entry has no gel condition and is rated Yes for carry-on, so sealed gel insoles are likely treated as inserts, not as liquids."
       },
       {
-        "question": "Are foam or custom orthotic insoles allowed in carry-on?",
-        "answer": "Yes, solid foam and rigid orthotic insoles are allowed in carry-on bags and inside your shoes."
+        "question": "Can I bring foot cream for blisters in my carry-on?",
+        "answer": "Yes, in a container of 3.4 ounces (100 ml) or less, since TSA rates Cream Yes in carry-on only up to that size."
+      },
+      {
+        "question": "Can I pack shoelaces and spare insoles in checked luggage?",
+        "answer": "Yes. TSA rates Shoe Inserts and Belts, Clothes and Shoes Yes for checked bags and suggests packing in neat layers to reduce additional screening."
+      },
+      {
+        "question": "Are shoe spikes or cleats allowed in carry-on?",
+        "answer": "Sports Cleats are rated Yes for carry-on, but Shoe/Snow Spikes are rated No in carry-on and must go in a checked bag."
+      },
+      {
+        "question": "Can I bring a knee or ankle brace along with my insoles?",
+        "answer": "Yes. Support Braces (Knee, Ankle, Wrist, Back) are rated Yes for both carry-on and checked bags."
       }
     ]
   },
@@ -924,9 +948,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, folding travel slippers and cabin slippers are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows slippers and soft footwear in carry-on and checked luggage without restriction.",
-    "packingTip": "Pack washable folding slippers in your personal item for long-haul flights and hotel rooms.",
+    "shortAnswer": "Yes. Folding slippers and travel socks are allowed in carry-on and checked bags under TSA's Belts, Clothes and Shoes entry, with no special instructions.",
+    "tsaRuleDetail": "TSA has no entry for slippers or socks by name, but its Belts, Clothes and Shoes entry is Yes for carry-on and checked bags. The only note suggests packing your bag in neat layers to help officers get a clear look and reduce the need for additional screening, and flat folding slippers suit that advice. Shoe Inserts are also allowed in both bags. What you wear through the checkpoint is a separate question. TSA advises avoiding clothes, shoes and jewelry with a high metal content, so slippers with metal buckles or studs are better left in the bag. TSA PreCheck travelers do not need to remove shoes, laptops, 3-1-1 liquids, belts or light jackets. Heated slippers and socks add battery rules. Power banks containing a lithium ion battery must be packed in carry-on bags, and the FAA allows rechargeable lithium-ion batteries of up to 100 Wh without airline approval.",
+    "packingTip": "Pack folding slippers in a small pouch on top of your carry-on so you can change into them once you are seated. Compression socks roll small and tuck neatly into shoe space in a checked bag.",
     "amazonKeyword": "foldable travel slippers pouch flight",
     "relatedSlugs": [
       "compression-socks",
@@ -935,12 +959,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring slippers in my carry-on for a long flight?",
-        "answer": "Yes, travel slippers are allowed in carry-on bags and are great for long-haul flights."
+        "question": "Are slippers allowed in my carry-on?",
+        "answer": "Yes. TSA's Belts, Clothes and Shoes entry is Yes for both carry-on and checked bags."
       },
       {
-        "question": "Can slippers go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Do TSA PreCheck travelers need to take off their shoes?",
+        "answer": "No. TSA says PreCheck travelers do not need to remove shoes, laptops, 3-1-1 liquids, belts or light jackets."
+      },
+      {
+        "question": "Can I bring heated socks on a plane?",
+        "answer": "TSA has no heated sock entry, but a lithium power bank that runs them must be packed in carry-on bags, and the FAA requires airline approval for lithium-ion batteries of 101 to 160 Wh and forbids anything over 160 Wh."
+      },
+      {
+        "question": "Are shoe inserts or insoles allowed through TSA?",
+        "answer": "Yes. TSA lists Shoe Inserts as allowed in carry-on and checked bags."
+      },
+      {
+        "question": "What shoes should I avoid wearing to airport security?",
+        "answer": "TSA advises avoiding clothes, shoes and jewelry with a high metal content, and emptying your pockets to lower the chance of an alarm and a pat-down."
       }
     ]
   },

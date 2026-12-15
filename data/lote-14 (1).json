@@ -418,9 +418,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Elastic compression calf sleeves are allowed in both carry-on and checked bags and can be worn during the flight.",
-    "tsaRuleDetail": "No TSA restrictions apply to fabric or elastic compression sleeves. Wearable medical support items can stay on unless a checkpoint alarm triggers.",
-    "packingTip": "Put calf sleeves on before boarding if you tend to get lower-leg swelling on long flights. Avoid rolling the top edge tightly so it does not dig into your leg.",
+    "shortAnswer": "Yes. Compression calf sleeves are allowed in carry-on and checked bags and can be worn through screening. Tell the TSA officer about them before screening starts.",
+    "tsaRuleDetail": "TSA has no What Can I Bring entry for compression calf sleeves. The closest listed item, Support Braces (Knee, Ankle, Wrist, Back), is rated Yes for both carry-on and checked bags, and packed sleeves are likely screened like any other clothing. Wearing them is where travelers get confused. TSA's medical page on bandages, compression sleeves and dressings asks you to inform the officer before screening begins. In standard lanes, the sleeve is subject to additional screening, which can include inspection, a hand-held metal detector, a test of your hands and a test of the sleeve for any trace of explosives. In TSA PreCheck lanes, extra screening is required only if the sleeve alarms the walk-through metal detector or the body scanner.",
+    "packingTip": "Pull the sleeves on at home if you plan to wear them on the flight, so you are not changing at the gate. Keep a spare pair in your personal item in case one gets damp or stretched out on a long trip.",
     "amazonKeyword": "compression calf sleeves running travel",
     "relatedSlugs": [
       "compression-socks",
@@ -430,12 +430,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Compression Calf Sleeves in my carry-on bag?",
-        "answer": "Yes. No TSA restrictions apply to fabric or elastic compression sleeves. Wearable medical support items can stay on unless a checkpoint alarm triggers."
+        "question": "Do I have to take off compression calf sleeves at TSA security?",
+        "answer": "TSA guidance does not ask you to remove them. Tell the officer you are wearing them before screening starts, and expect possible additional screening in a standard lane."
       },
       {
-        "question": "Can I pack Compression Calf Sleeves in checked luggage?",
-        "answer": "Yes. Elastic compression calf sleeves are allowed in both carry-on and checked bags and can be worn during the flight."
+        "question": "Will compression sleeves set off the metal detector at the airport?",
+        "answer": "TSA's guidance covers this case: in PreCheck lanes, additional screening is required only when the sleeve alarms the walk-through metal detector or the AIT body scanner."
+      },
+      {
+        "question": "Why did TSA swab my hands when I wore a compression sleeve?",
+        "answer": "TSA says screening of a compression sleeve in standard lanes can include a test of your hands and a test of the sleeve for any trace of explosives."
+      },
+      {
+        "question": "Can I pack compression sleeves in my checked bag?",
+        "answer": "Yes. TSA rates Support Braces Yes for checked bags, and plain fabric sleeves have no listed limit."
+      },
+      {
+        "question": "What happens in PreCheck if my compression sleeve alarms?",
+        "answer": "TSA says the officer will direct you to do a self pat-down of the sleeve, then test your hands and screen the sleeve with a hand-held metal detector."
       }
     ]
   },
@@ -502,9 +514,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Slim cardholders and RFID-blocking sleeves are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "No TSA restrictions apply to wallets, card sleeves, or RFID-shielded accessories. Keep IDs and boarding documents easy to access at the checkpoint.",
-    "packingTip": "Store backup cards and cash in a separate bag in case your main wallet is misplaced. Use a slim front-pocket sleeve to reduce bulk while traveling.",
+    "shortAnswer": "Yes. RFID blocking card sleeves are allowed in carry-on and checked bags. TSA has no specific listing for them, and they hold no liquid, blade or battery.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for RFID sleeves, card protectors or blocking wallets, and nothing in them falls into a restricted group such as liquids, sharp objects or lithium batteries. The real checkpoint issue is your ID, not the sleeve. All travelers, including TSA PreCheck members, need a REAL ID or another acceptable form of identification, so a license or passport card tucked deep in a blocking wallet slows you down at the podium. Things change if the card holder includes electronics. A slim tracker card has a small lithium battery. The FAA allows baggage location tracking devices powered by lithium batteries in checked bags if they do not exceed 0.3 grams of lithium metal or 2.7 watt hours, and a tracker card likely falls under that rule.",
+    "packingTip": "Keep your ID in its own easy-to-reach sleeve. Put the full wallet in your carry-on or a bin during screening.",
     "amazonKeyword": "slim rfid blocking card wallet",
     "relatedSlugs": [
       "passport-holder-document-wallet",
@@ -514,12 +526,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring RFID Blocking Card Sleeve in my carry-on bag?",
-        "answer": "Yes. No TSA restrictions apply to wallets, card sleeves, or RFID-shielded accessories. Keep IDs and boarding documents easy to access at the checkpoint."
+        "question": "Can I keep my driver's license in an RFID sleeve at airport security?",
+        "answer": "Yes, the sleeve itself is not restricted, but you must show a REAL ID or other acceptable ID at the checkpoint, so be ready to take it out."
       },
       {
-        "question": "Can I pack RFID Blocking Card Sleeve in checked luggage?",
-        "answer": "Yes. Slim cardholders and RFID-blocking sleeves are allowed in both carry-on and checked luggage."
+        "question": "Is an RFID blocking wallet allowed in a carry-on bag?",
+        "answer": "Yes. TSA's list has no restriction on wallets or blocking sleeves, so one can go in either your carry-on or your checked bag."
+      },
+      {
+        "question": "Are magnetic card holders allowed on planes?",
+        "answer": "Yes. TSA lists magnets as allowed in both carry-on and checked bags with no special instructions."
+      },
+      {
+        "question": "Can I put a wallet tracker card in checked luggage?",
+        "answer": "Likely yes. The FAA allows baggage location tracking devices powered by lithium batteries in checked bags if they do not exceed 0.3 grams of lithium metal or 2.7 watt hours."
+      },
+      {
+        "question": "What happens if I forget my ID at home?",
+        "answer": "TSA may try to verify your identity with additional information, but if your identity cannot be verified, you will not be allowed to enter the screening checkpoint."
       }
     ]
   },
@@ -586,9 +610,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Standard clothing safety pins are permitted in both carry-on and checked baggage.",
-    "tsaRuleDetail": "Small safety pins are allowed in carry-on and checked bags. Keep sharp points secured inside a closed case or organizer.",
-    "packingTip": "Keep a few safety pins in a small tin for quick hem or strap fixes on the road. Avoid oversized heavy-duty pins if you want to minimize checkpoint questions.",
+    "shortAnswer": "Yes. TSA lists safety pins as allowed in carry-on and checked bags with no special instructions, so an assorted pack can stay in your purse or sewing kit.",
+    "tsaRuleDetail": "Safety pins have their own line on TSA's What Can I Bring list: Yes for carry-on and Yes for checked bags, with no special instructions. Stick pins and bobby pins carry the same plain ruling. Trouble usually starts with the rest of a sewing kit packed around the pins. TSA's Sewing Needles entry says needles and needlepoint tools are generally fine in either bag, and scissors smaller than 4 inches can stay in your carry-on. Circular thread cutters, or any cutter or needlepoint tool that contains a blade, must go in checked baggage, and box cutters and razor blades not in a cartridge are prohibited in carry-on. A mini kit with a blade cutter needs that piece moved before you reach the checkpoint. In checked bags, TSA asks that sharp objects be sheathed or securely wrapped to protect baggage handlers and inspectors.",
+    "packingTip": "Keep pins closed and clipped together in a small tin so they do not scatter if your bag is searched. Take any blade thread cutter out of your sewing kit before you leave home.",
     "amazonKeyword": "assorted safety pins travel case",
     "relatedSlugs": [
       "sewing-kit",
@@ -598,12 +622,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Safety Pins Assortment in my carry-on bag?",
-        "answer": "Yes. Small safety pins are allowed in carry-on and checked bags. Keep sharp points secured inside a closed case or organizer."
+        "question": "Can I bring a sewing kit with safety pins in my carry-on?",
+        "answer": "Yes, if it has no blade cutters. TSA allows sewing needles and safety pins in carry-on, but circular thread cutters or tools that contain blades must go in checked baggage."
       },
       {
-        "question": "Can I pack Safety Pins Assortment in checked luggage?",
-        "answer": "Yes. Standard clothing safety pins are permitted in both carry-on and checked baggage."
+        "question": "Are the small scissors in a sewing kit allowed in carry-on?",
+        "answer": "Yes, if they are short enough. TSA allows scissors in carry-on when the blades are less than 4 inches from the pivot point."
+      },
+      {
+        "question": "Are bobby pins and stick pins allowed through TSA?",
+        "answer": "Yes. TSA lists both Bobby Pins and Stick Pins as allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack a razor blade or box cutter with my repair kit?",
+        "answer": "Not in carry-on. TSA prohibits box cutters and razor blades not in a cartridge in carry-on, though they may go in checked bags."
+      },
+      {
+        "question": "Are knitting needles and crochet hooks allowed on a plane?",
+        "answer": "Yes. TSA lists both as allowed in carry-on and checked bags, and asks that sharp objects in checked bags be sheathed or securely wrapped."
       }
     ]
   },

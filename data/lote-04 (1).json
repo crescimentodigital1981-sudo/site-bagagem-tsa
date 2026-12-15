@@ -267,9 +267,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, pacifiers and teethers are allowed in both carry-on and checked bags (liquid-filled teethers may get extra screening).",
-    "tsaRuleDetail": "TSA allows pacifiers and solid teethers in carry-on and checked luggage. Teethers containing liquid or gel may receive additional screening at the checkpoint.",
-    "packingTip": "Keep a pacifier clipped to your bag or carrier and pack a spare in a clean container.",
+    "shortAnswer": "Yes. Pacifiers and teethers can go in carry-on or checked bags, and TSA names liquid-filled teethers among the baby items allowed in carry-ons at the checkpoint.",
+    "tsaRuleDetail": "TSA's list has no separate line for pacifiers, and a dry silicone or rubber pacifier is not a liquid, sharp object or battery, so it goes through like any other child's item. Teethers are covered directly. In its notes on breast milk, formula and juice for babies, TSA says ice packs, freezer packs, frozen gel packs and other accessories needed to cool formula, breast milk, toddler drinks and baby food are allowed in carry-ons, along with liquid-filled teethers. If a cooling item is partially frozen or slushy, it gets the same screening as liquids, and officers may test it. Tell the officer at the start of screening and remove these baby items so they can be screened separately. Because carry-on property of all passengers, regardless of age, must be screened, the diaper bag and toys go on the X-ray belt.",
+    "packingTip": "Pack two or three spare pacifiers in a clean zip bag so one dropped on the airport floor is not a crisis. Keep chilled teethers with the formula and ice packs so they come out together at screening.",
     "amazonKeyword": "baby pacifier clip travel case",
     "relatedSlugs": [
       "diapers-wipes",
@@ -278,12 +278,24 @@
     ],
     "faqs": [
       {
-        "question": "Are pacifiers allowed through TSA carry-on?",
-        "answer": "Yes, pacifiers are allowed in carry-on bags."
+        "question": "Can I bring a liquid-filled teether through TSA?",
+        "answer": "Yes. TSA lists liquid-filled teethers among the baby items allowed in carry-on bags; tell the officer at the start of screening."
       },
       {
-        "question": "Can I pack teethers in checked luggage?",
-        "answer": "Yes, solid teethers are allowed in checked bags."
+        "question": "Do frozen teethers have to be fully frozen at security?",
+        "answer": "TSA allows frozen liquid items when they are frozen solid at screening; partially frozen or slushy cooling items get the same screening as liquids."
+      },
+      {
+        "question": "Can I bring ice packs for baby food without breast milk?",
+        "answer": "Yes. TSA allows ice packs and frozen gel packs needed to cool formula, toddler drinks and baby food in carry-ons regardless of the presence of breast milk."
+      },
+      {
+        "question": "Does the diaper bag with pacifiers need to be screened?",
+        "answer": "Yes. TSA says carry-on property of all passengers, regardless of age, must be screened, so the diaper bag goes on the X-ray belt."
+      },
+      {
+        "question": "Who can help if screening with a baby is stressful?",
+        "answer": "TSA Cares takes requests from travelers who need special accommodations or are concerned about screening, at (855) 787-2227 or federal relay 711."
       }
     ]
   },
@@ -438,9 +450,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, over-the-counter pills, pain relievers, and allergy tablets are allowed in both carry-on and checked bags (liquid OTC meds follow liquid/medical rules).",
-    "tsaRuleDetail": "TSA allows solid over-the-counter medications—such as pain relievers, antacids, motion-sickness tablets, and allergy pills—in carry-on and checked luggage. Liquid over-the-counter medicines in carry-on are subject to the 3.4 oz limit unless declared as medically necessary.",
-    "packingTip": "Keep travel-ready pain relievers and motion-sickness tablets in your carry-on so they are easy to reach.",
+    "shortAnswer": "Yes. TSA allows pills and other solid medicine in carry-on and checked bags. Liquid medicine is limited to 3.4 oz (100 ml) unless declared as medically necessary.",
+    "tsaRuleDetail": "On TSA's alphabetical list, Medications (Pills) is rated Yes for carry-on bags and Yes for checked bags. TSA's medical guidance says medication in pill or other solid form must still undergo security screening. It can be screened visually or by X-ray and may be tested for traces of explosives. Labels help but are framed as advice: TSA's medication FAQ says it is recommended that medication be clearly labeled to make screening easier. The mix-ups usually involve liquids. Cough syrup and liquid pain relievers fall under Medications (Liquid), which TSA rates Yes (Special Instructions) for carry-on. Bottles of 3.4 ounces (100 ml) or less go in your quart bag. TSA also allows larger amounts of medically necessary liquids, gels and aerosols in reasonable quantities for your trip, as long as you declare them to officers at the checkpoint and remove them from your carry-on for separate screening.",
+    "packingTip": "Keep a few days of medicine in your personal item in case a checked bag is delayed. Leaving tablets in their labeled retail packaging makes any question at screening quicker to answer.",
     "amazonKeyword": "travel first aid kit pouch",
     "relatedSlugs": [
       "prescription-medication",
@@ -449,12 +461,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring over-the-counter pain pills in my carry-on?",
-        "answer": "Yes, solid over-the-counter pills and tablets are allowed in carry-on bags."
+        "question": "Can I bring a pill organizer through TSA security?",
+        "answer": "TSA's medication FAQ recommends clear labels to make screening easier, and its Medications (Pills) entry is rated Yes for carry-on. Any medication still has to go through screening."
       },
       {
-        "question": "Can I pack over-the-counter medicine in checked luggage?",
-        "answer": "Yes, they are permitted in checked bags."
+        "question": "Is there a limit on how many Advil or Tylenol tablets I can fly with?",
+        "answer": "TSA lists no quantity condition on its Medications (Pills) entry, which is rated Yes for both carry-on and checked bags."
+      },
+      {
+        "question": "Does liquid cough syrup have to fit in the 3-1-1 bag?",
+        "answer": "Bottles of 3.4 ounces (100 ml) or less go in the quart bag. Larger medically necessary amounts are allowed in reasonable quantities if you declare them and remove them for separate screening."
+      },
+      {
+        "question": "Can I carry vitamins and supplements in my carry-on?",
+        "answer": "Yes. TSA rates Vitamins and Supplements Yes for carry-on and checked bags, while Liquid Vitamins are limited to 3.4 oz (100 ml) in carry-on."
+      },
+      {
+        "question": "Will TSA test my pills at the checkpoint?",
+        "answer": "It can. TSA says medication can undergo visual or X-ray screening and may be tested for traces of explosives."
       }
     ]
   }

@@ -3170,9 +3170,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, baby wipes and sanitizing wet wipes are allowed in both carry-on and checked luggage with no liquid limit.",
-    "tsaRuleDetail": "TSA classifies baby wipes, facial cleansing wipes, and disinfectant wipes as solid items rather than liquids. You can bring full-size packs in your carry-on bag without placing them inside your quart-sized 3-1-1 liquids bag.",
-    "packingTip": "Use a refillable travel wipe pouch with a snap lid to save space in your personal item and keep wipes from drying out mid-trip.",
+    "shortAnswer": "Yes. Baby wipes and wet wipes are allowed in carry-on and checked bags with no 3.4 oz limit. Liquid hand sanitizer in carry-on must be 3.4 oz (100 ml) or less.",
+    "tsaRuleDetail": "Baby Wipes, Wet Wipes, Disinfecting Wipes and Makeup Wipes each appear on TSA's What Can I Bring list as Yes for carry-on and checked bags, with no special instructions. None of those entries carries the 3.4 oz limit that TSA attaches to lotion, shampoo and cream, so a full-size pack can travel outside your quart bag. Confusion comes from the liquids that sit next to wipes in a diaper bag. Hand sanitizer is allowed in carry-on only in containers of 3.4 ounces (100 milliliters) or less, and liquid makeup remover has the same cap. In checked bags, the FAA limits restricted medicinal and toiletry articles to 2 kg (70 oz) or 2 L (68 fl oz) per person. Baby supplies get extra room of their own: formula, breast milk and baby food over 3.4 oz are allowed in carry-on, and TSA asks you to tell the officer at the start of screening.",
+    "packingTip": "Keep one soft pack of wipes in an outside pocket of the diaper bag for quick changes, and pack refills in checked luggage. Sanitizer and diaper cream tubes belong in your quart bag.",
     "amazonKeyword": "refillable travel baby wipes dispenser pouch",
     "relatedSlugs": [
       "baby-formula",
@@ -3182,16 +3182,24 @@
     ],
     "faqs": [
       {
-        "question": "Do baby wipes count as a liquid for TSA?",
-        "answer": "No, wet wipes and baby wipes are not subject to the 3.4 oz TSA liquid rule."
+        "question": "Do baby wipes count as liquids at TSA?",
+        "answer": "No. TSA lists Baby Wipes as Yes for carry-on with no 3.4 oz limit, unlike liquid toiletries such as lotion or shampoo."
       },
       {
-        "question": "Can I bring Clorox or Lysol disinfecting wipes on a plane?",
-        "answer": "Yes, disinfecting wipes are allowed in unlimited reasonable quantities in carry-on and checked bags."
+        "question": "Can I bring disinfecting wipes on a plane?",
+        "answer": "Yes. TSA lists Disinfecting Wipes as allowed in both carry-on and checked bags."
       },
       {
-        "question": "Do I need to put makeup remover wipes in my liquids bag?",
-        "answer": "No, pre-moistened makeup wipes can stay outside your quart-sized liquids bag."
+        "question": "How much hand sanitizer can I bring in my carry-on?",
+        "answer": "TSA limits hand sanitizer in carry-on to travel-size containers of 3.4 ounces (100 milliliters) or less under the 3-1-1 rule."
+      },
+      {
+        "question": "Can I pack makeup remover wipes in my carry-on?",
+        "answer": "Yes. TSA's Makeup Wipes entry is Yes for carry-on and checked bags, while liquid makeup remover is limited to 3.4 oz in carry-on."
+      },
+      {
+        "question": "Is there a limit on toiletries in checked luggage?",
+        "answer": "Yes. The FAA limits restricted medicinal and toiletry articles in checked bags to 2 kg (70 oz) or 2 L (68 fl oz) per person, with each container no more than 500 ml (17 fl oz)."
       }
     ]
   },
