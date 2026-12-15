@@ -270,9 +270,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Dry instant coffee and latte mix packets are permitted in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Dry coffee powders and mix sticks are allowed in carry-on bags. Liquid coffee concentrates or bottled drinks follow the 3.4 oz limit.",
-    "packingTip": "Ask a coffee shop or lounge for hot water after security to mix an instant cup. Keep packets sealed in a small pouch so they stay dry.",
+    "shortAnswer": "Yes. Dry instant coffee and latte stick packets are allowed in carry-on and checked bags. Brewed or bottled coffee in carry-on is limited to 3.4 oz (100 ml).",
+    "tsaRuleDetail": "TSA's list rates Coffee (Beans or Ground) as allowed in carry-on and checked bags, and dry instant coffee and latte sticks are likely screened the same way. Officers may ask you to take foods and powders out of your bag so they do not clutter the X-ray image. Large amounts of powder get handled differently: TSA says powder-like substances greater than 12 oz (350 mL) in carry-on must be placed in a separate bin for X-ray screening and may need more screening. A handful of single-serve sticks is far below that, but a big jar of instant coffee could draw extra attention. Most mix-ups come from look-alikes. Coffee (Liquid) is limited to 3.4 oz (100 ml) in carry-on, which covers cold brew, bottled lattes and liquid concentrate. Liquid creamer cups count as well, since TSA's Cream entry has the same carry-on limit. An empty coffee thermos is allowed in both bags, and TSA notes you may take empty drink containers through the checkpoint and fill them afterward.",
+    "packingTip": "Keep sticks in a small zip pouch near the top of your bag in case an officer wants to see them. Bring an empty mug or thermos and ask for hot water at a cafe after security.",
     "amazonKeyword": "instant coffee packets travel",
     "relatedSlugs": [
       "coffee-beans",
@@ -282,12 +282,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Instant Coffee & Latte Sticks in my carry-on bag?",
-        "answer": "Yes. Dry coffee powders and mix sticks are allowed in carry-on bags. Liquid coffee concentrates or bottled drinks follow the 3.4 oz limit."
+        "question": "Can I bring instant coffee packets in my carry-on?",
+        "answer": "Yes. TSA allows dry coffee in carry-on and checked bags, though officers may ask you to take food and powders out for screening."
       },
       {
-        "question": "Can I pack Instant Coffee & Latte Sticks in checked luggage?",
-        "answer": "Yes. Dry instant coffee and latte mix packets are permitted in both carry-on and checked luggage."
+        "question": "Is a large jar of instant coffee allowed in carry-on?",
+        "answer": "Yes, but TSA says powder-like substances over 12 oz (350 mL) in carry-on must be placed in a separate bin for X-ray screening."
+      },
+      {
+        "question": "Can I bring cold brew concentrate on a plane?",
+        "answer": "In carry-on, only in containers of 3.4 oz (100 ml) or less. TSA allows larger bottles of liquid coffee in checked bags."
+      },
+      {
+        "question": "Can I bring an empty travel mug for coffee?",
+        "answer": "Yes. TSA lists an empty coffee thermos as allowed in both bags, and you can fill it after you pass the checkpoint."
+      },
+      {
+        "question": "Are coffee creamer cups allowed in carry-on?",
+        "answer": "Yes, in containers of 3.4 oz (100 ml) or less inside your liquids bag, since TSA limits cream in carry-on to that size."
       }
     ]
   },
@@ -298,9 +310,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Puffed rice cakes and corn thins are dry solid snacks allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Dry packaged rice cakes are not restricted by the 3.4 oz liquid rule. International customs rules may still apply to certain agricultural products abroad.",
-    "packingTip": "Pack rice cakes in a rigid container or top of your bag so they do not break. Pair with nut butter packets for a filling travel snack.",
+    "shortAnswer": "Yes. Rice cakes and corn thins are solid foods, so TSA allows them in carry-on and checked bags with no size limit. Spreads follow the 3.4 oz carry-on rule.",
+    "tsaRuleDetail": "TSA lists Snacks and Solid Foods as allowed in both carry-on and checked bags, and explains that solid food items (not liquids or gels) can be transported in either one. Plain rice cakes, corn thins and rice crackers are dry, so the 3-1-1 liquids rule does not apply to them. All food still goes through X-ray screening, and TSA officers may ask you to separate foods and other items that clutter a bag and obstruct clear images on the X-ray machine. The toppings are what usually trip travelers up. Peanut butter, creamy cheese, jam and jelly, and other creamy dips and spreads are each limited to 3.4 oz (100 ml) per container in carry-on, though larger jars are fine in checked bags. Solid cheese, by contrast, is allowed in both bags. For international trips, arrival rules are separate from TSA screening. CBP requires travelers entering the United States to declare plant and animal products and other agricultural items, and prohibited items that are not declared are confiscated. TSA officers make the final decision on what passes the checkpoint.",
+    "packingTip": "Keep rice cakes in a hard container near the top of your bag so they do not crush and can come out quickly if an officer asks. Pack peanut butter in squeeze packs of 3.4 oz or less.",
     "amazonKeyword": "plain rice cakes snack pack",
     "relatedSlugs": [
       "chips-crackers-pretzels",
@@ -310,12 +322,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Rice Cakes & Corn Thins in my carry-on bag?",
-        "answer": "Yes. Dry packaged rice cakes are not restricted by the 3.4 oz liquid rule. International customs rules may still apply to certain agricultural products abroad."
+        "question": "Do rice cakes count toward the TSA liquid limit?",
+        "answer": "No. The 3-1-1 rule covers liquids, gels and aerosols, and TSA says solid food items can travel in either carry-on or checked bags."
       },
       {
-        "question": "Can I pack Rice Cakes & Corn Thins in checked luggage?",
-        "answer": "Yes. Puffed rice cakes and corn thins are dry solid snacks allowed in carry-on and checked bags."
+        "question": "Can I bring peanut butter for my rice cakes in carry-on?",
+        "answer": "Only in containers of 3.4 oz (100 ml) or less, because TSA lists peanut butter under the liquids limit for carry-on; bigger jars can go in checked bags."
+      },
+      {
+        "question": "Why did TSA ask me to take snacks out of my bag?",
+        "answer": "TSA officers may ask travelers to separate foods and other items that clutter bags and obstruct clear images on the X-ray machine."
+      },
+      {
+        "question": "Can I bring packaged snacks into the US from abroad?",
+        "answer": "CBP requires travelers to declare agricultural items, including plant and animal products, and civil penalties may apply for failing to declare prohibited ones."
+      },
+      {
+        "question": "Is cheese allowed with crackers in carry-on?",
+        "answer": "Solid cheese is allowed in both bags, while creamy cheese is limited to 3.4 oz (100 ml) per container in carry-on."
       }
     ]
   },
@@ -462,9 +486,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Foam, aluminum, or elastic finger splints are allowed in carry-on and checked luggage.",
-    "tsaRuleDetail": "Medical splints and finger supports are permitted in cabin and checked bags. Wearable splints can stay on during screening unless additional inspection is needed.",
-    "packingTip": "Bring a spare strap or wrap if you are recovering from a recent sprain. Keep rigid metal splints accessible in case of secondary screening.",
+    "shortAnswer": "Yes. Foam, aluminum and elastic finger splints are allowed in carry-on and checked bags. You may keep one on during screening, though it can get extra checks.",
+    "tsaRuleDetail": "TSA's list has no separate entry for finger splints, but the closest entries, Support Braces (Knee, Ankle, Wrist, Back) and Casts, are both allowed in carry-on and checked bags, so a splint is likely handled the same way. If you wear it to the checkpoint, TSA's disabilities and medical conditions guidance says you may voluntarily remove a cast, support brace, sling or support appliance and send it through the X-ray, but removal is not required. Expect extra steps if it alarms. Aluminum splints contain metal, and in standard lanes a device can get an inspection, a hand-held metal detector check and an explosives trace test. TSA adds that a support brace that alarms must be removed for X-ray screening. You can tell the officer about your condition with a TSA Notification Card or medical documentation, and TSA Cares can give you information on screening procedures before your trip. Liquid antiseptic in carry-on follows the 3.4 oz (100 ml) rule, although TSA allows larger amounts of medically necessary liquids in reasonable quantities if you declare them at the checkpoint.",
+    "packingTip": "Wear the splint you need through security and pack a spare in your carry-on in case you have to swap. Bring extra medical tape, since adhesive can loosen on a long travel day.",
     "amazonKeyword": "aluminum foam finger splint",
     "relatedSlugs": [
       "orthopedic-brace",
@@ -474,12 +498,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Finger Splint & Support in my carry-on bag?",
-        "answer": "Yes. Medical splints and finger supports are permitted in cabin and checked bags. Wearable splints can stay on during screening unless additional inspection is needed."
+        "question": "Do I have to take off my finger splint at airport security?",
+        "answer": "No. TSA says you may voluntarily remove a brace or support appliance for X-ray, but a support brace that alarms must be removed for screening."
       },
       {
-        "question": "Can I pack Finger Splint & Support in checked luggage?",
-        "answer": "Yes. Foam, aluminum, or elastic finger splints are allowed in carry-on and checked luggage."
+        "question": "Will an aluminum finger splint set off the metal detector?",
+        "answer": "It may, since it contains metal. If it alarms, TSA can inspect it, use a hand-held metal detector and run an explosives trace test."
+      },
+      {
+        "question": "Can I pack finger splints in checked luggage?",
+        "answer": "Yes. TSA lists support braces and casts as allowed in checked bags, and a splint is likely treated the same way."
+      },
+      {
+        "question": "How do I tell TSA about my hand injury?",
+        "answer": "You can show a TSA Notification Card or medical documentation, or contact TSA Cares before your trip for screening information."
+      },
+      {
+        "question": "Can I bring crutches along with my splint?",
+        "answer": "Yes. TSA allows crutches in carry-on and checked bags, and mobility aids must go through X-ray or be inspected if they do not fit."
       }
     ]
   },

@@ -45,9 +45,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, scuba regulators, dive computers, and BCDs are allowed in carry-on bags (always carry delicate regulators and dive computers in carry-on; dive knives must be checked).",
-    "tsaRuleDetail": "TSA allows scuba regulators, gauges, and dive computers in carry-on luggage. Compressed air scuba tanks must be completely empty with the regulator valve completely removed for inspection. Dive knives are prohibited in carry-on and must go in checked bags.",
-    "packingTip": "Pack your regulator and dive computer in a padded regulator bag inside your carry-on so baggage handlers never drop them.",
+    "shortAnswer": "Yes. Regulators, gauges and dive computers can go in carry-on. Dive knives and spear guns must be checked, and a scuba tank can fly only if empty with the valve off.",
+    "tsaRuleDetail": "TSA's list has no separate entry for scuba regulators, gauges or dive computers, and no entry on the list restricts them, so these fragile items can travel in your carry-on. A dive computer runs on a battery, so FAA rules for portable electronics apply: in a checked bag it must be completely powered off and protected from accidental activation, and spare lithium batteries must stay in the cabin. Tanks are the real limit. FAA's PackSafe chart says pressurized air tanks, including scuba tanks, are not allowed in carry-on or checked bags. TSA adds that you can only bring an empty compressed gas cylinder, and that a sealed cylinder, with the regulator valve still attached, is prohibited regardless of the pressure gauge reading. Sharp dive gear follows TSA's knife rule: knives are not allowed in carry-on but can go in checked bags, sheathed or securely wrapped. Spear guns are also checked only. Dive lights fall under FAA's battery-powered heat-producing devices, which are allowed with airline approval when the battery or another component is isolated, and are not restricted once the battery is completely removed.",
+    "packingTip": "Carry the regulator and dive computer in a padded bag inside your cabin luggage. If you must bring a tank, drain it and take the valve off before you leave, and pack your dive knife sheathed in checked luggage.",
     "amazonKeyword": "padded scuba regulator travel bag",
     "relatedSlugs": [
       "snorkel-scuba-gear",
@@ -56,12 +56,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring my scuba regulator in my carry-on bag?",
-        "answer": "Yes, scuba regulators and dive computers are allowed and recommended in carry-on luggage."
+        "question": "Can I bring a scuba tank on a plane?",
+        "answer": "Only if it is empty. FAA says pressurized scuba tanks are not allowed in either bag, and TSA prohibits a cylinder that is still sealed with the regulator valve attached."
       },
       {
-        "question": "Can I bring a scuba dive knife in my carry-on?",
-        "answer": "No. Dive knives are prohibited in carry-on and must be packed in checked luggage."
+        "question": "Can I pack my dive computer in checked luggage?",
+        "answer": "Yes, if it is completely powered off and protected from accidental activation, but FAA requires any spare lithium batteries to stay in carry-on."
+      },
+      {
+        "question": "Can I bring a dive knife in my carry-on?",
+        "answer": "No. TSA lists knives as not allowed in carry-on and allowed in checked bags, where sharp objects should be sheathed or securely wrapped."
+      },
+      {
+        "question": "Are spear guns allowed on planes?",
+        "answer": "Only in checked bags. TSA lists spear guns as No for carry-on and Yes for checked baggage, so check your airline's size rules as well."
+      },
+      {
+        "question": "Can I fly with an underwater dive light?",
+        "answer": "FAA allows battery-powered heat-producing devices such as diving lamps with airline approval, when the battery, fuse or heating element is isolated to prevent accidental activation."
       }
     ]
   },
@@ -111,9 +123,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, hockey sticks and lacrosse sticks are NOT allowed in carry-on bags and must be packed in checked luggage.",
-    "tsaRuleDetail": "TSA prohibits hockey sticks and lacrosse sticks in carry-on baggage because they can be used as blunt-force weapons. They are allowed in checked luggage per airline sporting-equipment policies.",
-    "packingTip": "Tape multiple sticks together inside a padded hockey stick travel bag when checking them.",
+    "shortAnswer": "No. TSA does not allow hockey sticks or lacrosse sticks in carry-on bags. Both are allowed in checked luggage, where your airline's size and sports gear rules apply.",
+    "tsaRuleDetail": "TSA lists Hockey Sticks and Lacrosse Sticks as Carry On Bags: No and Checked Bags: Yes. Neither entry explains why, but TSA's wording on baseball bats likely gives the reason: sports equipment that can be used as a bludgeon, such as bats and clubs, is prohibited in the cabin of the plane and must travel in checked baggage. The same list keeps golf clubs, cricket bats, pool cues and ski poles out of the cabin. Not every piece of hockey or lacrosse gear is banned, though. TSA's Skates entry, which includes ice skates and rollerblades, allows them in carry-on and checked bags. Sports balls are listed as allowed, and a lacrosse ball is likely treated the same way. Because sticks are long, checking them means following your airline's sports equipment policy, so check its size limits and any fees before you fly. A short souvenir mini stick is not addressed separately, so the officer at the checkpoint decides.",
+    "packingTip": "Tape the blade or head, slide the sticks into a padded bag, and put a name tag on the outside. If you want your skates with you, pack them in your carry-on with blade guards on.",
     "amazonKeyword": "padded hockey stick travel bag",
     "relatedSlugs": [
       "baseball-bat",
@@ -122,12 +134,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I carry on a hockey stick or lacrosse stick?",
-        "answer": "No. TSA prohibits hockey and lacrosse sticks in carry-on luggage."
+        "question": "Can I carry on a hockey stick?",
+        "answer": "No. TSA lists hockey sticks as not allowed in carry-on bags, so they have to go in checked luggage."
       },
       {
-        "question": "Can hockey sticks go in checked baggage?",
-        "answer": "Yes, they are allowed in checked luggage."
+        "question": "Can I bring a lacrosse stick on a plane?",
+        "answer": "Only in checked baggage. TSA's Lacrosse Sticks entry reads Carry On Bags No and Checked Bags Yes."
+      },
+      {
+        "question": "Why are hockey and lacrosse sticks banned from the cabin?",
+        "answer": "TSA does not say for these entries, but it likely follows TSA's rule that sports equipment that can be used as a bludgeon, such as bats and clubs, is prohibited in the cabin."
+      },
+      {
+        "question": "Can I bring hockey skates in my carry-on?",
+        "answer": "Yes. TSA's Skates entry, which covers ice skates and rollerblades, allows them in carry-on and checked bags."
+      },
+      {
+        "question": "Do airlines charge extra to check a hockey stick bag?",
+        "answer": "That depends on each airline's sports equipment policy, so read your airline's baggage page for size limits and fees before you fly."
       }
     ]
   },

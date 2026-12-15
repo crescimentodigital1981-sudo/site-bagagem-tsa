@@ -45,9 +45,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, Apple Watch chargers, magnetic pucks, and charging docks are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows smartwatch charging cables, magnetic pucks, and non-battery charging stands in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Use a 3-in-1 folding travel charger to charge your phone, watch, and earbuds from one outlet.",
+    "shortAnswer": "Yes. Smartwatch chargers, magnetic pucks and docks are allowed in carry-on and checked bags. A charger with a built-in battery pack must stay in carry-on.",
+    "tsaRuleDetail": "TSA lists Phone Chargers as Yes for carry-on and Yes for checked bags, which covers ordinary cables, wall plugs, magnetic charging pucks and charging stands with no battery inside. The catch is anything that stores power. TSA's Power Banks and Power Charger entries read Yes for carry-on and No for checked bags, because portable chargers or power banks containing a lithium ion battery must be packed in carry-on bags. A travel stand with a built-in battery, or a keychain watch charger that runs on its own battery, therefore belongs in the cabin. FAA limits lithium-ion batteries to 100 watt hours each; 101 to 160 Wh requires airline approval, and anything larger is forbidden. The watch itself is a portable electronic device. FAA names watches among the devices that should be carried in carry-on, and any device with a lithium battery that ends up in a checked bag must be completely powered off and protected from accidental activation. Damaged or recalled batteries must not be carried aboard at all unless the battery has been removed or otherwise made safe.",
+    "packingTip": "Coil the cable loosely and keep the puck in a small pouch with your phone charger. If your charger has its own battery, keep it in your personal item and never in the checked suitcase.",
     "amazonKeyword": "3 in 1 foldable travel charger apple watch",
     "relatedSlugs": [
       "smartwatch",
@@ -56,12 +56,24 @@
     ],
     "faqs": [
       {
-        "question": "Are smartwatch chargers allowed in carry-on bags?",
-        "answer": "Yes, watch chargers and cables are allowed in carry-on and checked luggage."
+        "question": "Can I put my Apple Watch charger in checked luggage?",
+        "answer": "Yes, a plain cable, puck or wall plug can be checked. TSA lists phone chargers as allowed in both carry-on and checked bags."
       },
       {
-        "question": "What if my watch charger has a built-in power bank?",
-        "answer": "Portable chargers with built-in lithium batteries must go in carry-on bags and are not allowed in checked luggage."
+        "question": "What about a 3-in-1 charging stand with a battery?",
+        "answer": "If it has a built-in battery, keep it in carry-on, since TSA says portable chargers containing a lithium ion battery must be packed in carry-on bags."
+      },
+      {
+        "question": "Can I bring a power bank to charge my smartwatch?",
+        "answer": "Yes, in carry-on only. TSA lists power banks as Yes for carry-on and No for checked bags."
+      },
+      {
+        "question": "What is the battery size limit for power banks on planes?",
+        "answer": "FAA allows lithium-ion batteries up to 100 Wh each, while 101 to 160 Wh requires airline approval and anything larger is forbidden."
+      },
+      {
+        "question": "Can I pack my smartwatch in a checked bag?",
+        "answer": "FAA says devices with lithium batteries should be carried in carry-on, and a device in checked baggage must be completely powered off and protected from accidental activation."
       }
     ]
   },
@@ -825,9 +837,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, crochet hooks (plastic, wood, or metal) and yarn are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows crochet hooks and yarn in carry-on and checked luggage. Any yarn-cutting scissors packed in your carry-on project bag must have blades under 4 inches measured from the pivot point.",
-    "packingTip": "Pack a blunt plastic yarn needle and a mini folding scissor under 4 inches in your project pouch.",
+    "shortAnswer": "Yes. TSA allows crochet hooks of any material and yarn in carry-on and checked bags. Scissors in a carry-on project bag must be under 4 inches from the pivot point.",
+    "tsaRuleDetail": "Crochet Hooks have their own entry on TSA's list: Carry On Bags Yes, Checked Bags Yes. Knitting Needles and Sewing Needles get the same rating. The entry does not limit material, so metal, bamboo, wood and plastic hooks all qualify. Yarn has no entry of its own, but it is a soft craft supply and is likely screened like clothing. What trips people up is the cutting tool in the project bag. TSA allows scissors in carry-on only if the blades are less than 4 inches from the pivot point; longer pairs belong in checked luggage. TSA's Sewing Needles entry says circular thread cutters or any other cutter that contains a blade must be placed in checked baggage, and box cutters and razor-type blades are not allowed in carry-on. In checked bags, TSA asks that sharp objects be sheathed or securely wrapped to prevent injury to baggage handlers. Whether you may crochet during the flight is a question for your airline and crew, not TSA.",
+    "packingTip": "Keep hooks in a zip case with caps on any pointed tips, and carry round-tip scissors under 4 inches. Wind yarn into cakes or put each skein in its own bag so nothing tangles when officers open your bag.",
     "amazonKeyword": "crochet hook organizer case travel",
     "relatedSlugs": [
       "knitting-needles",
@@ -836,12 +848,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring metal crochet hooks in my carry-on bag?",
-        "answer": "Yes, TSA allows both metal and wooden/plastic crochet hooks in carry-on luggage."
+        "question": "Can I bring metal crochet hooks on a plane?",
+        "answer": "Yes. TSA's Crochet Hooks entry allows them in carry-on and checked bags and does not restrict the material."
       },
       {
-        "question": "Can I crochet on an airplane?",
-        "answer": "Yes, crocheting and knitting are popular and allowed in-flight activities."
+        "question": "Can I crochet during my flight?",
+        "answer": "TSA allows the hooks onboard, but in-flight use is up to your airline and the crew, so follow their instructions."
+      },
+      {
+        "question": "What size scissors can I bring for cutting yarn?",
+        "answer": "Scissors with blades less than 4 inches from the pivot point are allowed in carry-on. Longer pairs must go in a checked bag."
+      },
+      {
+        "question": "Are knitting needles allowed in carry-on too?",
+        "answer": "Yes. TSA lists knitting needles as allowed in carry-on and checked bags, with the same advice to wrap sharp tips in checked luggage."
+      },
+      {
+        "question": "Can I bring a yarn cutter pendant in my carry-on?",
+        "answer": "Not if it has a blade. TSA's Sewing Needles entry says circular thread cutters or any other cutter that contains a blade must be placed in checked baggage."
       }
     ]
   },
@@ -852,9 +876,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, document folders, printed itineraries, and visa paperwork are allowed in carry-on and checked bags (always keep important documents in carry-on).",
-    "tsaRuleDetail": "TSA allows paper documents, folders, and travel organizers in carry-on and checked luggage. Always keep passports, visas, and travel insurance papers in your carry-on.",
-    "packingTip": "Use a zippered waterproof document pouch to keep passports, boarding passes, and hotel confirmations together.",
+    "shortAnswer": "Yes. A folder of passports, photos and printouts can go in carry-on or checked bags. Keep out the REAL ID, passport or other accepted ID you will show TSA.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no row for document wallets, and papers, photos and plastic sleeves fall under no TSA restriction, so a folder is allowed in both carry-on and checked bags. Pens to fill out forms are also rated Yes and Yes. The real issue is what you will need on the way. TSA says all travelers, including TSA PreCheck members, must have a REAL ID or another acceptable form of identification, and a passport is one of the accepted forms. A passport packed in a checked bag cannot be shown at the checkpoint, and if your identity cannot be verified, TSA says you will not be allowed to enter the screening area. Travelers who arrive without acceptable ID may still fly after providing extra information that confirms who they are. Look-alike items cause small delays too: TSA notes that books often need additional screening, and a thick folder of papers will likely get a second look too. A REAL ID comes from your state's driver's licensing agency.",
+    "packingTip": "Keep ID and boarding passes in an outer pocket of the folder so you can hand them over without opening everything. Put the folder in your personal item, never in a checked suitcase.",
     "amazonKeyword": "family travel document organizer rfid",
     "relatedSlugs": [
       "passport-holder-document-wallet",
@@ -863,12 +887,24 @@
     ],
     "faqs": [
       {
-        "question": "Are travel document folders allowed in carry-on bags?",
-        "answer": "Yes, document organizers and folders are allowed in carry-on and checked luggage."
+        "question": "Can I put my passport in checked luggage?",
+        "answer": "You can, but TSA requires a REAL ID or other acceptable ID such as a passport at the checkpoint, so keep the one you will show with you."
       },
       {
-        "question": "Should I put printed travel documents in checked luggage?",
-        "answer": "Keep important travel documents, visas, and IDs in your carry-on bag so you have them at immigration."
+        "question": "What happens if I forget my ID at the airport?",
+        "answer": "TSA may still let you fly if you provide extra information that confirms your identity. If it cannot be verified, you will not be allowed into the checkpoint."
+      },
+      {
+        "question": "Does a TSA PreCheck member still need a REAL ID?",
+        "answer": "Yes. TSA says all travelers, including PreCheck enrollees, must have a REAL ID or another acceptable form of identification."
+      },
+      {
+        "question": "Where do I get a REAL ID for flying?",
+        "answer": "TSA says to contact your state's driver's licensing agency to obtain a REAL ID."
+      },
+      {
+        "question": "Can I bring pens in my travel document folder?",
+        "answer": "Yes. TSA rates pens as allowed in carry-on and checked bags, handy for arrival or customs forms."
       }
     ]
   },

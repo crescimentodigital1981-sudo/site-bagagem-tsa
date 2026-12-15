@@ -298,9 +298,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Dry granola and baked oat clusters are solid snacks allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Dry cereal and granola are not subject to the 3.4 oz liquid restriction. International agricultural customs rules may still restrict certain seeds or ingredients abroad.",
-    "packingTip": "Pack granola in a resealable pouch or rigid container so it does not crush into crumbs. Bring single-serve bags for quick cabin snacks.",
+    "shortAnswer": "Yes. Dry granola is a solid food, so TSA allows it in carry-on and checked bags with no 3.4 oz limit. Milk or yogurt added to it must follow the liquids rule.",
+    "tsaRuleDetail": "Granola has no row of its own on TSA's What Can I Bring list, but the closest entries are clear. Cereal, snacks and nuts are each rated Yes for carry-on and Yes for checked bags, and TSA says solid food items, meaning foods that are not liquids or gels, can travel in either. That is why a bag of oat clusters is not held to the 3.4 oz (100 ml) container size that applies to liquids. What changes the answer is anything wet. Granola packed with yogurt, or with milk in a cup, is no longer a plain solid, and TSA says foods that are liquids, gels or aerosols must follow the 3-1-1 rule in carry-on. All food is X-rayed, and officers may ask you to take food out of your bag so the image is clear. Coming home from abroad is a separate matter: U.S. Customs and Border Protection says to declare all agricultural items, and failing to declare prohibited ones can bring a penalty of up to $1,000 for a first offense involving non-commercial quantities.",
+    "packingTip": "Carry granola in a sealed pouch or a hard snack box and keep it near the top of your bag in case an officer asks you to set food in a separate bin. Bring milk or yogurt only in small portions.",
     "amazonKeyword": "granola clusters snack pouch",
     "relatedSlugs": [
       "cereal-oatmeal",
@@ -310,12 +310,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Granola & Oat Clusters in my carry-on bag?",
-        "answer": "Yes. Dry cereal and granola are not subject to the 3.4 oz liquid restriction. International agricultural customs rules may still restrict certain seeds or ingredients abroad."
+        "question": "Can I bring a big bag of granola through airport security?",
+        "answer": "Yes. TSA rates cereal, snacks and nuts as allowed in carry-on, and solid foods are not limited to 3.4 oz containers."
       },
       {
-        "question": "Can I pack Granola & Oat Clusters in checked luggage?",
-        "answer": "Yes. Dry granola and baked oat clusters are solid snacks allowed in both carry-on and checked luggage."
+        "question": "Can I bring granola with yogurt on a plane?",
+        "answer": "The yogurt is the issue, since TSA says foods that are liquids or gels must follow 3-1-1 in carry-on. That means 3.4 oz (100 ml) or less per container."
+      },
+      {
+        "question": "Do I have to take granola out of my bag at TSA?",
+        "answer": "Sometimes. TSA says officers may ask travelers to separate foods and powders from carry-on bags so the X-ray image is clear."
+      },
+      {
+        "question": "Can I bring granola back into the U.S. from another country?",
+        "answer": "You must declare it, because CBP says all agricultural items have to be declared on entry. Undeclared prohibited items can draw a penalty of up to $1,000 for a first offense."
+      },
+      {
+        "question": "Can I bring a cereal bowl with milk through security?",
+        "answer": "Dry cereal is fine, but milk counts as a liquid. In carry-on it must be 3.4 oz (100 ml) or less and fit in your quart-sized bag."
       }
     ]
   },
@@ -630,9 +642,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Hanging fabric footrest slings that loop over a tray table are allowed in carry-on and checked bags, subject to airline seat etiquette.",
-    "tsaRuleDetail": "Fabric foot slings have no TSA restrictions in carry-on or checked luggage. Some airlines discourage attaching devices to seatbacks or tray tables during flight.",
-    "packingTip": "Ask the passenger in front before setting up a tray-table footrest so you do not jostle their seat. Pack it in an outer pocket for easy access once at cruising altitude.",
+    "shortAnswer": "Yes. A fabric footrest sling or hammock can go in carry-on and checked bags with no TSA limit. Whether you may hang it from a tray table is up to your airline.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for airplane footrest slings or hammocks. Most are a fabric loop with an adjustable strap, much like the soft travel items in TSA's Pillows and Blankets entries, which are allowed in carry-on and checked bags, so they are likely screened as ordinary soft goods. Security is not the hurdle; using one is a separate question. The sling hangs from the tray table of the seat in front of you, and TSA screens what you carry but does not decide what you may attach to a seat in flight. Airlines set those rules, so check with your airline before the trip and follow crew instructions on board. A look-alike can confuse travelers too. An inflatable footrest with a built-in electric pump is closer to TSA's Air Mattress with Built-in Pump entry, which allows the item in carry-on with special instructions and suggests checking with your airline about size limits. If the pump uses a lithium battery, the FAA says spare lithium batteries must stay in carry-on.",
+    "packingTip": "Roll the sling around its strap and keep it in an outer pocket so you can reach it after boarding. Before hooking it to the tray table, ask the passenger in front, since the strap can press on their seatback.",
     "amazonKeyword": "airplane footrest hammock travel",
     "relatedSlugs": [
       "travel-blanket",
@@ -642,12 +654,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Airplane Footrest Sling Hammock in my carry-on bag?",
-        "answer": "Yes. Fabric foot slings have no TSA restrictions in carry-on or checked luggage. Some airlines discourage attaching devices to seatbacks or tray tables during flight."
+        "question": "Is a footrest hammock allowed through TSA security?",
+        "answer": "Yes. TSA has no rule against fabric footrests, and similar soft items such as pillows and blankets are allowed in carry-on and checked bags."
       },
       {
-        "question": "Can I pack Airplane Footrest Sling Hammock in checked luggage?",
-        "answer": "Yes. Hanging fabric footrest slings that loop over a tray table are allowed in carry-on and checked bags, subject to airline seat etiquette."
+        "question": "Can I use a footrest hammock on any airline?",
+        "answer": "Use depends on each airline's rules for items attached to seats or tray tables, so check with your airline and follow crew instructions."
+      },
+      {
+        "question": "Can I bring an inflatable footrest pillow on a plane?",
+        "answer": "Yes. TSA allows pillows in both bags and lists air mattresses with built-in pumps as allowed in carry-on, with special instructions."
+      },
+      {
+        "question": "Can I pack a footrest sling in checked luggage?",
+        "answer": "Yes. Pillows, blankets and similar soft travel items are listed by TSA as allowed in checked bags."
+      },
+      {
+        "question": "Do I need to take the footrest out at the checkpoint?",
+        "answer": "Usually not, but TSA suggests packing your bag in neat layers so officers can see inside and you can avoid extra screening."
       }
     ]
   },

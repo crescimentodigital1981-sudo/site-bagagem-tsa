@@ -257,17 +257,29 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Crunchy roasted corn kernels and corn snacks are solid foods permitted in both carry-on and checked luggage.",
-    "packingTip": "Pack roasted corn in a resealable pouch or small container so it stays crisp during your trip.",
+    "shortAnswer": "Yes. Roasted corn snacks such as corn nuts are solid food and allowed in carry-on and checked bags. Officers may ask you to take food out of your bag at screening.",
+    "tsaRuleDetail": "TSA's list does not name roasted corn snacks, but its Snacks and Solid Foods entries say solid food items (not liquids or gels) can go in either carry-on or checked baggage, and the Nuts entry is rated Yes for both bags as well. All food goes through X-ray screening, and TSA officers may ask you to separate foods and other items that clutter the bag so the image stays clear. Confusion usually comes from what travels next to the snack. Queso, salsa or creamy dip for corn chips counts as a liquid or gel, so in carry-on each container must be 3.4 oz (100 ml) or less. A big tub of seasoning powder is dry, though TSA asks that powder-like substances over 12 oz (350 mL) go in a separate bin for X-ray. International trips add a step at the border. When you arrive in the United States, CBP says to always declare agricultural items, and failing to declare prohibited items can bring civil penalties of up to $1,000 for a first-time offense with non-commercial quantities. Other countries set their own food rules.",
+    "packingTip": "Pack corn nuts in a resealable pouch or hard container so they stay crisp and do not spill. Keep the pouch near the top of your bag so you can lift it out quickly if an officer asks.",
     "faqs": [
       {
-        "question": "Can I bring roasted corn snacks on a plane?",
-        "answer": "Yes, dry packaged corn snacks are allowed in carry-on and checked bags for domestic travel."
+        "question": "Can I bring corn nuts on a plane?",
+        "answer": "Yes. TSA allows solid snacks in carry-on and checked bags, and all food goes through X-ray screening."
       },
       {
-        "question": "Are there customs limits on international trips?",
-        "answer": "Yes, international border agricultural rules vary by country, so check customs requirements when traveling abroad."
+        "question": "Do I need to take snacks out of my carry-on at security?",
+        "answer": "Sometimes. TSA officers may instruct travelers to separate foods from carry-on bags so they do not block the X-ray image."
+      },
+      {
+        "question": "Can I bring a dip or cheese sauce for corn chips?",
+        "answer": "Only in containers of 3.4 oz (100 ml) or less in carry-on, since TSA treats creamy dips and spreads as liquids. Larger tubs can go in checked bags."
+      },
+      {
+        "question": "Do I have to declare packaged snacks when entering the US?",
+        "answer": "CBP says to always declare agricultural items on arrival, and failing to declare prohibited items can lead to a civil penalty of up to $1,000 for a first offense with non-commercial quantities."
+      },
+      {
+        "question": "Can I bring a big bag of corn snacks in my carry-on?",
+        "answer": "Yes. TSA's Snacks entry sets no size limit for solid food, but check that your bags fit your airline's carry-on rules."
       }
     ],
     "relatedSlugs": [
@@ -733,17 +745,29 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Child-sized travel blankets and stuffed comfort toys are permitted in carry-on and checked luggage.",
-    "packingTip": "Keep a favorite comfort toy or small blanket in your carry-on so it is not separated from your child in checked baggage.",
+    "shortAnswer": "Yes. TSA lists blankets and stuffed animals as allowed in carry-on and checked bags. Comfort items go on the X-ray belt, but a child can keep them for the flight.",
+    "tsaRuleDetail": "Both halves of this item are covered on TSA's What Can I Bring list. Blankets are rated Yes for carry-on and Yes for checked bags, and stuffed animals get the same rating. TSA's only note on stuffed animals is practical: if you plan to carry one on, check with your airline that it fits in the overhead bin or under the seat, which matters for oversized plush toys. At the checkpoint, TSA's page on traveling with children says to place carry-on items such as children's toys, bags and blankets on the X-ray belt for screening, so a child has to hand over a favorite buddy for a moment. The look-alikes are toys with something inside. A snow globe is limited to 3.4 oz (100 ml) of liquid in carry-on and must fit in the quart-sized bag, and larger ones go in checked baggage. TSA says carry-on property of all passengers, regardless of age, must be screened, so a plush toy with a hidden pocket is likely best emptied first. TSA notes that its standard screening applies to travelers 13 and older.",
+    "packingTip": "Tell your child before the line that the blanket and buddy will take a short ride through the X-ray and come right back out. Clip small plush toys to the backpack so they are not left in a bin.",
     "faqs": [
       {
-        "question": "Can kids bring a blanket and stuffed toy on a plane?",
-        "answer": "Yes, children's blankets and plush toys are allowed in carry-on and checked bags."
+        "question": "Does a stuffed animal have to go through the X-ray machine?",
+        "answer": "Yes. TSA asks families to place children's toys, bags and blankets on the X-ray belt for screening."
       },
       {
-        "question": "Will they go through the security belt?",
-        "answer": "Yes, items placed in bins or carried through checkpoints go through standard screening."
+        "question": "Is there a size limit for stuffed animals on a plane?",
+        "answer": "TSA's list sets none, but it says to check with your airline that a carry-on plush toy fits in the overhead bin or under the seat."
+      },
+      {
+        "question": "Can my child bring a weighted blanket on the plane?",
+        "answer": "TSA's list rates blankets as allowed in carry-on and checked bags with no note. Carry-on size and weight limits are set by your airline, so check with it for a bulky one."
+      },
+      {
+        "question": "Can kids bring a snow globe toy in carry-on?",
+        "answer": "Only if it holds 3.4 oz (100 ml) or less and fits in the quart-sized bag. TSA says larger snow globes must go in checked baggage."
+      },
+      {
+        "question": "Can I pack my child's favorite blanket in checked luggage?",
+        "answer": "Yes, blankets are allowed in checked bags. Keeping it in carry-on means it stays with your child if a checked bag is delayed."
       }
     ],
     "relatedSlugs": [
@@ -817,17 +841,29 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags subject to size/weight limits.",
-    "tsaRuleDetail": "Athletic and gym duffel bags with shoe or laundry compartments are permitted in carry-on and checked luggage within airline size and weight rules.",
-    "packingTip": "Check your airline's carry-on dimensions so a soft duffel does not get overstuffed past overhead-bin limits.",
+    "shortAnswer": "Yes. TSA has no rule against gym duffels in carry-on or checked bags; what is inside is screened. Shampoo and lotion in carry-on are held to 3.4 oz (100 ml).",
+    "tsaRuleDetail": "A gym duffel is just luggage, so TSA screens what is inside rather than the bag. Size and the number of carry-on pieces are set by each airline, so check with your airline before using a large duffel as a cabin bag. Most of what goes in a gym bag is simple. TSA rates belts, clothes and shoes as allowed in carry-on and checked bags, and sports cleats and shoe inserts get the same Yes and Yes. Solid deodorant and an empty water bottle are also allowed in both. The items that cause trouble are the wet ones. Shampoo, body wash and lotion are limited to 3.4 ounces (100 ml) per container in carry-on, and a gel heating pad is rated No for carry-on but Yes for checked bags. Gel ice packs must be frozen solid at screening. Protein powder is allowed, but TSA says powders over 12 ounces (350 ml) go in a separate bin for X-ray screening. TSA also suggests packing your bag in neat layers to help officers get a clear look and reduce the need for additional screening.",
+    "packingTip": "Put shoes in the shoe compartment and toiletries in one clear quart bag on top so they come out quickly. Pack protein powder in a single small tub to stay under 12 oz.",
     "faqs": [
       {
-        "question": "Can I use a gym duffel as my carry-on bag?",
-        "answer": "Yes, if the duffel meets your airline's carry-on size and bag-count limits."
+        "question": "Can I bring sneakers and gym clothes in my carry-on?",
+        "answer": "Yes. TSA rates belts, clothes and shoes as allowed in carry-on and checked bags, and sports cleats get the same rating."
       },
       {
-        "question": "Are workout clothes and sneakers allowed?",
-        "answer": "Yes, athletic apparel and footwear have no TSA restrictions."
+        "question": "Can I bring protein powder in a gym bag through TSA?",
+        "answer": "Yes, but TSA says powder-like substances over 12 oz (350 ml) must be placed in a separate bin for X-ray screening."
+      },
+      {
+        "question": "Can I bring a gel ice pack for an injury in my carry-on?",
+        "answer": "Yes, if it is frozen solid when screened. TSA says partially melted or slushy packs must meet the 3-1-1 liquids rule."
+      },
+      {
+        "question": "Can I bring a gel heating pad in my gym bag?",
+        "answer": "Not in carry-on. TSA rates gel heating pads No for carry-on and Yes for checked bags."
+      },
+      {
+        "question": "Can I bring an empty shaker bottle through security?",
+        "answer": "Yes. TSA rates an empty water bottle as allowed in carry-on and checked bags, so empty it before the checkpoint."
       }
     ],
     "relatedSlugs": [

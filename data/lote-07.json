@@ -150,9 +150,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, fireworks, sparklers, and flares are strictly prohibited in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Under FAA and TSA regulations, explosives and pyrotechnics—including fireworks, sparklers, party poppers with pyrotechnic charges, and signal flares—are strictly forbidden in both carry-on and checked baggage.",
-    "packingTip": "Never pack fireworks or sparklers in any bag; purchase them legally at your destination if allowed.",
+    "shortAnswer": "No. Fireworks, sparklers, party poppers and flares are banned from carry-on and checked bags. The FAA says all fireworks, no matter how small, are forbidden.",
+    "tsaRuleDetail": "TSA lists Fireworks, Sparklers, Firecracker, Party Poppers, Bang Snaps, Flares and Flare Guns as No for carry-on and No for checked bags. FAA's PackSafe chart is just as direct: all fireworks, no matter how small, are forbidden in carry-on and checked baggage. Its examples include firecrackers, bottle rockets, poppers, sparklers, M-80s and Roman candles. Signal flares and road flares sit in a separate FAA row with the same result, because flares and similar flammable or explosive products are forbidden in both bags. Gun powder, including black powder and percussion caps, is also banned from both bags. Several items look harmless but are still covered. Party poppers and bang snaps are tiny, yet TSA bans both. Sparkler candles sold for birthday cakes are likely treated as sparklers, so leave them out of your luggage too. Glow sticks are a different item: TSA allows them in both bags, and carry-on glow sticks must follow the 3-1-1 liquids rule. There is no checked-bag exception for any of these fireworks, and no special instructions that make them allowed.",
+    "packingTip": "Leave fireworks, poppers and sparkler candles at home and buy them at your destination where local law allows. For a light show at a party, pack glow sticks, keeping carry-on ones at 3.4 oz or less.",
     "amazonKeyword": "glow sticks party pack travel",
     "relatedSlugs": [
       "camping-stove-fuel",
@@ -161,12 +161,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I pack sparklers or fireworks in checked luggage?",
-        "answer": "No. Fireworks and sparklers are strictly prohibited in checked and carry-on bags."
+        "question": "Can I pack sparklers in my checked luggage?",
+        "answer": "No. TSA lists sparklers as not allowed in carry-on or checked bags, and FAA says all fireworks are forbidden in baggage."
       },
       {
-        "question": "Are glow sticks allowed on planes instead?",
-        "answer": "Standard non-pyrotechnic glow sticks are generally permitted, unlike pyrotechnic sparklers or flares."
+        "question": "Are party poppers allowed on planes?",
+        "answer": "No. TSA's Party Poppers entry reads No for carry-on and No for checked bags, and FAA lists poppers among its fireworks examples."
+      },
+      {
+        "question": "Can I bring glow sticks instead of sparklers?",
+        "answer": "Yes. TSA allows glow sticks in both bags, but carry-on glow sticks must follow the 3-1-1 liquids rule of 3.4 oz (100 ml) per container."
+      },
+      {
+        "question": "Can I fly with a flare gun or emergency road flares?",
+        "answer": "No. TSA lists flare guns and flares as prohibited in both bags, and FAA says flares and similar flammable or explosive products are forbidden."
+      },
+      {
+        "question": "Are bang snaps or snap pops allowed in luggage?",
+        "answer": "No. TSA lists Bang Snaps as not allowed in carry-on or checked bags."
       }
     ]
   },
@@ -519,9 +531,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Embroidery or craft scissors with blades under 4 inches from the pivot are allowed in carry-on; longer blades must go in checked bags.",
-    "tsaRuleDetail": "TSA allows scissors with blades less than 4 inches (about 10 cm) measured from the pivot point in carry-on luggage. Blades 4 inches or longer must go in checked luggage, subject to officer discretion.",
-    "packingTip": "Keep small craft scissors in a protective sheath inside your project pouch.",
+    "shortAnswer": "Yes, with limits. Embroidery and craft scissors can go in carry-on if the blades are less than 4 inches from the pivot point. Longer scissors belong in checked bags.",
+    "tsaRuleDetail": "TSA's Scissors entry reads Yes (Special Instructions) for carry-on and Yes for checked bags. The instruction is about length: if packed in carry-on, scissors must be less than 4 inches from the pivot point, the screw or rivet where the two blades meet. Measure from that point to the tip, not the full length including the handles. Anything that measures 4 inches or more goes in your checked bag, where TSA asks that sharp objects be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors. Other sewing supplies have their own rules, and this is where crafters get caught. TSA allows sewing needles, knitting needles and crochet hooks in both bags. However, circular thread cutters and any other cutter or needlepoint tool that contains a blade must be placed in checked baggage. Box cutters and utility knives are not allowed in carry-on at all, with or without blades, so a craft knife for trimming fabric likely needs to be checked. TSA officers make the final decision at the checkpoint, so a pair right at the limit may still be stopped.",
+    "packingTip": "Measure the blades from the pivot before you leave home, and keep small scissors in a sheath inside your project pouch. Wrap long fabric shears in cardboard or a sheath before they go in your checked suitcase.",
     "amazonKeyword": "embroidery scissors sheath travel case",
     "relatedSlugs": [
       "scissors",
@@ -530,12 +542,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring small embroidery scissors in my carry-on?",
-        "answer": "Yes, if the blades measure less than 4 inches from the pivot point, subject to TSA screening."
+        "question": "How do I measure scissors for TSA?",
+        "answer": "Measure the blade from the pivot point, where the blades are joined, to the tip. TSA allows carry-on scissors only when that distance is less than 4 inches."
       },
       {
-        "question": "Can large craft scissors go in checked luggage?",
-        "answer": "Yes, scissors of any size are permitted in checked bags."
+        "question": "Can I bring knitting needles or a crochet hook on a plane?",
+        "answer": "Yes. TSA lists knitting needles and crochet hooks as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring a circular thread cutter in my carry-on?",
+        "answer": "No. TSA says circular thread cutters and other cutters or needlepoint tools that contain blades must be placed in checked baggage."
+      },
+      {
+        "question": "Can I bring a craft knife for my sewing projects?",
+        "answer": "Likely not in carry-on. TSA lists box cutters and utility knives as not allowed in carry-on and allowed only in checked bags, with or without blades."
+      },
+      {
+        "question": "How should I pack large fabric shears in checked luggage?",
+        "answer": "TSA asks that any sharp objects in checked bags be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors."
       }
     ]
   }

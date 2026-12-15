@@ -45,9 +45,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "Standard travel cribs are generally too large for carry-on and should be checked as luggage (compact toddler inflatables vary by airline).",
-    "tsaRuleDetail": "TSA allows travel cribs and portable playards through security if needed, but standard travel cribs exceed airline cabin carry-on dimensions and are typically checked as luggage.",
-    "packingTip": "Check your airline's baggage policy—many airlines allow checking a travel crib or stroller with family baggage rules.",
+    "shortAnswer": "No, plan to check it. TSA has no travel crib rule, but cabin bag size is set by each airline, so ask yours. Baby gear that won't fit the X-ray is inspected by hand.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not name travel cribs or playards, so security is not what keeps one out of the cabin. Each airline sets carry-on size and piece limits, and that is why this site rates a full travel crib as a checked item. If yours folds small, ask your airline whether it counts as a carry-on or as baby gear. Nearby baby items show how TSA treats family equipment. A child car seat and a baby carrier are each rated Yes for carry-on and Yes for checked bags, with a note to confirm with the airline that the item fits in the overhead bin or under the seat. TSA's page on traveling with children says strollers, car seats and baby carriers must be screened by X-ray, and equipment that does not fit through the machine gets a visual and physical inspection by officers. The FAA child restraint page covers seats used on board, not cribs.",
+    "packingTip": "Ask your airline how it handles a travel crib before you fly, and pack it in its own carry bag or a padded case for the checked baggage trip. Tape the instructions inside the bag.",
     "amazonKeyword": "travel crib lightweight bag",
     "relatedSlugs": [
       "stroller",
@@ -56,12 +56,24 @@
     ],
     "faqs": [
       {
-        "question": "Can a travel crib fit as a carry-on bag?",
-        "answer": "Standard travel cribs are usually too large for overhead bins and are checked in luggage instead."
+        "question": "Does a travel crib count as a carry-on bag?",
+        "answer": "TSA does not rate travel cribs, so it depends on your airline's carry-on size and piece rules. Ask the airline before you fly."
       },
       {
-        "question": "Are travel cribs allowed in checked baggage?",
-        "answer": "Yes, travel cribs can be packed in checked luggage."
+        "question": "Can I check a pack and play as luggage?",
+        "answer": "Yes. TSA sets no limit on a travel crib in checked bags, though your airline's baggage allowance and fees still apply."
+      },
+      {
+        "question": "What happens if baby gear does not fit through the X-ray?",
+        "answer": "TSA says equipment that does not fit through the X-ray machine gets a visual and physical inspection by officers."
+      },
+      {
+        "question": "Can I bring a car seat through airport security?",
+        "answer": "Yes. TSA rates a child car seat Yes for carry-on and checked bags, and it must be screened by X-ray at the checkpoint."
+      },
+      {
+        "question": "Is a baby carrier allowed in carry-on?",
+        "answer": "Yes. TSA lists baby carriers as allowed in carry-on and checked bags and says they must go through the X-ray."
       }
     ]
   },
@@ -72,9 +84,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, swimsuits, goggles, swim caps, and fins are allowed in carry-on and checked bags (long fins may exceed carry-on size limits).",
-    "tsaRuleDetail": "TSA allows swimwear, goggles, caps, and swim fins in carry-on and checked luggage. Long diving or training fins may not fit inside cabin baggage dimensions and are better suited for checked bags.",
-    "packingTip": "Pack a wet/dry bag if you have damp swim gear on the return trip.",
+    "shortAnswer": "Yes. Swimsuits, goggles, swim caps and fins can go in carry-on and checked bags with no TSA limit, but long fins still have to fit your airline's carry-on size.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no separate entry for swimsuits, goggles, swim caps or fins. Swimwear falls under Belts, Clothes and Shoes, which TSA allows in carry-on and checked bags, and TSA suggests packing in neat layers so officers can see inside the bag. Goggles and fins have no blade, fuel or liquid, so they are likely to pass like other soft sports gear. For fins the real limit is size: long freediving or training fins may not fit your airline's carry-on dimensions, so check with your airline or put them in a checked bag. The gear packed next to them causes more trouble. Sunscreen and anti-fog drops are liquids, so carry-on containers must be 3.4 oz (100 ml) or less in one quart-size bag. A dive knife falls under TSA's Knives entry (carry-on No, checked Yes), and TSA lists spear guns as checked only. Because swim gear has no item entry, the officer at the checkpoint makes the final call on anything unusual.",
+    "packingTip": "Rinse goggles and fins in fresh water and let them dry before packing. Lay fins flat along the back panel of your suitcase, and keep a damp suit in a separate waterproof pouch so it does not soak your clothes.",
     "amazonKeyword": "swim goggles case travel wet bag",
     "relatedSlugs": [
       "packing-cubes",
@@ -83,12 +95,24 @@
     ],
     "faqs": [
       {
-        "question": "Are swim goggles and swimsuits allowed in carry-on?",
-        "answer": "Yes, swimsuits, caps, and goggles are allowed in carry-on bags."
+        "question": "Can I bring swim goggles in my carry-on bag?",
+        "answer": "Yes. TSA has no entry restricting goggles, and they go through the X-ray like clothing and other small sports gear."
       },
       {
-        "question": "Can I pack swim fins in checked luggage?",
-        "answer": "Yes, swim fins are allowed in checked bags."
+        "question": "Can I pack long swim fins in my carry-on?",
+        "answer": "TSA does not restrict fins, but long freediving fins may exceed your airline's carry-on size. Check your airline's limits or pack them in a checked bag."
+      },
+      {
+        "question": "Can I bring a wet swimsuit on a plane?",
+        "answer": "Yes. Clothing is allowed in carry-on and checked bags under TSA's Belts, Clothes and Shoes entry, and a sealed wet bag keeps the rest of your luggage dry."
+      },
+      {
+        "question": "Is sunscreen for the pool allowed in my carry-on?",
+        "answer": "Only in containers of 3.4 oz (100 ml) or less inside your quart-size liquids bag. TSA lists larger sunscreen bottles as allowed in checked bags."
+      },
+      {
+        "question": "Can I bring a dive knife with my snorkel gear?",
+        "answer": "Not in carry-on. TSA's Knives entry is carry-on No and checked Yes, and TSA asks that sharp objects in checked bags be sheathed or securely wrapped."
       }
     ]
   },
@@ -126,9 +150,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "No, drills and power tools are NOT allowed in carry-on; tool bodies may be checked, but loose spare lithium tool batteries must stay in carry-on.",
-    "tsaRuleDetail": "TSA prohibits drills and power tools in carry-on baggage. Power tool bodies are generally permitted in checked luggage, while spare lithium-ion battery packs must be carried in the cabin with terminals protected and within FAA watt-hour limits.",
-    "packingTip": "Remove spare lithium tool batteries and pack them in your carry-on with covered terminals while checking the tool body.",
+    "shortAnswer": "No for carry-on. TSA says drills and power tools must be packed in checked bags. Spare lithium tool batteries cannot be checked and must ride in your carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates drills and drill bits No for carry-on and Yes for checked bags, and its power tools entry says power tools must be packed in checked bags. TSA's general tools rule also says power tools must go in checked bags, so a cordless drill or impact driver is out of the cabin regardless of its length. Checked bags bring a second set of rules from the FAA because of lithium batteries. A battery-powered tool can be checked only if it is completely powered off and protected from accidental activation, for example in the manufacturer's hard case. The FAA recommends removing the battery and carrying it in carry-on. Spare lithium batteries must be carried on and cannot be checked, each protected from short circuits in retail packaging or its own bag. Each lithium ion battery is limited to 100 watt hours, and up to two spares of 101 to 160 Wh are allowed with airline approval. Gas-powered tools differ again: the FAA bars equipment with residual fuel from both bags.",
+    "packingTip": "Check the tool in its hard case with the trigger locked, and carry each battery pack in your cabin bag inside its own pouch or original packaging. Leave the drill bits in the checked case too.",
     "amazonKeyword": "lithium battery protective case storage",
     "relatedSlugs": [
       "hammer-wrench",
@@ -137,12 +161,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a cordless drill in my carry-on bag?",
-        "answer": "No. Drills and power tools are prohibited in carry-on luggage."
+        "question": "Can I bring drill bits in my carry-on?",
+        "answer": "No. TSA rates drills and drill bits No for carry-on and Yes for checked bags."
       },
       {
-        "question": "Can I put power tool batteries in checked luggage?",
-        "answer": "Spare loose lithium batteries must be packed in carry-on baggage rather than checked bags."
+        "question": "Can I pack a cordless drill battery in checked luggage?",
+        "answer": "Not as a spare. The FAA says spare lithium batteries must be carried in carry-on and cannot be checked."
+      },
+      {
+        "question": "Can a cordless drill go in a checked bag with the battery attached?",
+        "answer": "The FAA allows it only if the tool is completely powered off and protected from accidental activation, but it recommends removing the battery and carrying it on."
+      },
+      {
+        "question": "What size power tool battery can I fly with?",
+        "answer": "The FAA limits lithium ion batteries to 100 Wh each. With airline approval you may carry up to two spares rated 101 to 160 Wh."
+      },
+      {
+        "question": "Can I fly with a gas-powered tool?",
+        "answer": "The FAA lists equipment with residual fuel as not allowed in carry-on or checked bags. Ask your airline before packing any fuel-powered tool."
       }
     ]
   },

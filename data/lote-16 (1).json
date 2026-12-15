@@ -422,9 +422,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Individually sealed medical alcohol prep pads are allowed in carry-on and checked luggage.",
-    "tsaRuleDetail": "Sealed medical alcohol swabs are permitted in cabin and checked bags. Keep them in their original box or medical kit.",
-    "packingTip": "Useful for wiping skin before injections or glucose checks. Avoid carrying bulk flammable liquids in carry-on bags.",
+    "shortAnswer": "Yes. Sealed alcohol prep pads are allowed in carry-on and checked bags like other wipes. Loose rubbing alcohol in carry-on must follow the 3.4 oz (100 ml) rule.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no row for alcohol prep pads, but it rates disinfecting wipes and makeup wipes as Yes for carry-on and Yes for checked bags. A prep pad is a small sealed wipe, so it travels the same way. For people carrying them with diabetes gear, TSA rates insulin supplies as allowed in carry-on with special instructions: tell the officer you carry medically necessary supplies and mention any pump or monitor you wear. The look-alike that causes trouble is a bottle of rubbing alcohol. It is a liquid, so in carry-on it falls under the 3-1-1 rule of 3.4 ounces (100 ml) per container in one quart-sized bag. The FAA lists rubbing alcohol among medicinal and toiletry articles and caps each container at 18 ounces or 500 ml (17 fluid ounces), with no more than 70 ounces (2 kg) total per person. Medically necessary liquids over 3.4 ounces are allowed in reasonable quantities if you declare them at the checkpoint.",
+    "packingTip": "Keep a strip of prep pads in the same pouch as your meter, needles or pen so the officer sees one tidy medical kit. Pack only what the trip needs plus a few spares.",
     "amazonKeyword": "sterile alcohol prep pads box",
     "relatedSlugs": [
       "first-aid-kit",
@@ -434,12 +434,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Sterile Alcohol Prep Pads in my carry-on bag?",
-        "answer": "Yes. Sealed medical alcohol swabs are permitted in cabin and checked bags. Keep them in their original box or medical kit."
+        "question": "Do alcohol swabs need to go in my quart-sized liquids bag?",
+        "answer": "TSA's list has no swab row, but it rates disinfecting wipes Yes for carry-on with no 3.4 oz limit. Sealed wipes are not a free liquid like a bottle."
       },
       {
-        "question": "Can I pack Sterile Alcohol Prep Pads in checked luggage?",
-        "answer": "Yes. Individually sealed medical alcohol prep pads are allowed in carry-on and checked luggage."
+        "question": "Can I bring a bottle of rubbing alcohol in my carry-on?",
+        "answer": "Only in a container of 3.4 oz (100 ml) or less inside your quart-sized bag. The FAA caps each container at 18 oz in checked bags too."
+      },
+      {
+        "question": "How do I bring diabetes supplies through TSA?",
+        "answer": "TSA asks you to tell the officer you have medically necessary supplies and to mention any insulin pump or glucose monitor. Insulin itself is allowed in carry-on with special instructions."
+      },
+      {
+        "question": "Can I bring a full box of 200 prep pads?",
+        "answer": "TSA's list sets no count limit for disinfecting wipes, which are allowed in both bags. A large box simply goes through the X-ray like any other item."
+      },
+      {
+        "question": "How much rubbing alcohol can I pack in checked luggage?",
+        "answer": "The FAA allows medicinal and toiletry articles such as rubbing alcohol up to 18 oz or 500 ml (17 fl oz) per container. The total per person cannot exceed 70 oz (2 kg)."
       }
     ]
   },
@@ -588,11 +600,11 @@
     "name": "Eyeglass Cleaning Cloth & Spray",
     "category": "Personal & Gear",
     "categorySlug": "personal-gear",
-    "carryOnStatus": "YES",
+    "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Microfiber lens cloths are allowed in any bag, while liquid lens cleaner sprays follow the 3.4 oz carry-on limit.",
-    "tsaRuleDetail": "Microfiber cloths and wipes have no liquid restrictions. Liquid lens spray bottles in carry-on bags must be 3.4 oz (100 ml) or less.",
-    "packingTip": "Avoid using clothing or paper napkins on coated lenses to prevent fine scratches. Keep a cloth in your glasses case for quick smudges.",
+    "shortAnswer": "Yes, with limits. Microfiber lens cloths have no TSA limit, but liquid lens cleaner spray in carry-on must be 3.4 oz (100 ml) or less in your quart-size bag.",
+    "tsaRuleDetail": "TSA's list has no entry for eyeglass cloths or lens cleaner, so the general rules apply. A dry microfiber cloth is fabric and can go in either bag. Lens cleaner spray is a liquid, and TSA's liquids rule limits carry-on liquids to travel-size containers of 3.4 oz (100 ml) or less, packed in one quart-size bag per passenger. A larger bottle belongs in your checked luggage. Pre-moistened lens wipes are likely treated like TSA's Wet Wipes entry, which is allowed in carry-on and checked bags. People often confuse lens spray with contact lens solution, which works differently: TSA allows larger amounts of medically necessary liquids in reasonable quantities if you declare them at the checkpoint, and it recommends packing solution over 3.4 oz in checked bags. Eye drops are listed with the regular 3.4 oz carry-on limit. A small eyeglass repair kit is usually fine too, because TSA allows screwdrivers shorter than 7 inches in carry-on and checked bags.",
+    "packingTip": "Keep a cloth inside your glasses case and a small spray bottle in your liquids bag. A few sealed lens wipes make a good backup if the spray runs out mid-trip.",
     "amazonKeyword": "microfiber eyeglass cleaning cloth",
     "relatedSlugs": [
       "lens-cleaning-kit",
@@ -602,12 +614,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Eyeglass Cleaning Cloth & Spray in my carry-on bag?",
-        "answer": "Yes. Microfiber cloths and wipes have no liquid restrictions. Liquid lens spray bottles in carry-on bags must be 3.4 oz (100 ml) or less."
+        "question": "Can I bring lens cleaner spray in my carry-on?",
+        "answer": "Yes, in a container of 3.4 oz (100 ml) or less that fits in your quart-size liquids bag. Bigger bottles go in checked luggage."
       },
       {
-        "question": "Can I pack Eyeglass Cleaning Cloth & Spray in checked luggage?",
-        "answer": "Yes. Microfiber lens cloths are allowed in any bag, while liquid lens cleaner sprays follow the 3.4 oz carry-on limit."
+        "question": "Do microfiber cleaning cloths go in the liquids bag?",
+        "answer": "No. A dry cloth is not a liquid, so it can travel anywhere in your carry-on or checked bag."
+      },
+      {
+        "question": "Are pre-moistened lens wipes allowed on a plane?",
+        "answer": "They are likely treated like wet wipes, which TSA allows in both carry-on and checked bags."
+      },
+      {
+        "question": "Is contact lens solution under the same 3.4 oz rule?",
+        "answer": "Not always. TSA allows larger medically necessary amounts if you declare them, but recommends packing bottles over 3.4 oz in checked bags."
+      },
+      {
+        "question": "Can I bring an eyeglass repair kit in my carry-on?",
+        "answer": "Yes. TSA allows screwdrivers shorter than 7 inches in carry-on, which covers the tiny drivers found in eyeglass kits."
       }
     ]
   },

@@ -6,9 +6,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Maple syrup and agave in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles must go in checked bags.",
-    "tsaRuleDetail": "TSA classifies maple syrup, pancake syrup, and agave nectar as liquids under the 3-1-1 rule. Only mini bottles of 3.4 oz (100 ml) or less are allowed in carry-on; souvenir glass bottles over 3.4 oz must be packed in checked luggage.",
-    "packingTip": "Wrap glass maple syrup bottles in bubble wrap or padded bottle sleeves inside your checked suitcase.",
+    "shortAnswer": "Yes, with limits. Maple syrup and agave nectar in carry-on must be 3.4 oz (100 ml) or less per container. Larger bottles are allowed in checked bags.",
+    "tsaRuleDetail": "TSA lists Maple Syrup as allowed in carry-on in containers of 3.4 oz (100 ml) or less and allowed in checked bags, and Honey carries the same ruling. Agave nectar has no entry of its own, but TSA's food FAQ says foods that are liquids, gels or aerosols must comply with the 3-1-1 rule, so a pourable sweetener is treated like syrup. That means travel-size containers that fit in your one quart-size bag. It is also why a full jug from a sugar shack or gift shop has to go in your checked suitcase. All food must go through X-ray screening, and officers may ask you to take food out of your bag so it can be screened separately. Maple candy and maple sugar are a different case, since TSA allows solid candy in both bags and applies the 3.4 oz carry-on limit only to liquid or gel foods. Spreadable maple butter is likely treated like a creamy spread, which TSA limits to 3.4 oz in carry-on. If you are flying into the United States, CBP requires travelers to declare plant and animal products, along with meats, fruits, vegetables, plants and seeds.",
+    "packingTip": "Tape the cap shut, seal each bottle in a zip-top bag, and wrap glass in clothing in the middle of your checked suitcase. Keep small sample bottles in your quart bag for the cabin.",
     "amazonKeyword": "bottle protector sleeves checked luggage",
     "relatedSlugs": [
       "honey",
@@ -17,12 +17,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a bottle of Vermont or Canadian maple syrup in my carry-on?",
-        "answer": "Only if the bottle is 3.4 oz (100 ml) or less and fits in your quart-sized liquids bag; larger bottles must be checked."
+        "question": "Can I bring maple syrup from Canada on a plane?",
+        "answer": "Yes, but in carry-on each container must be 3.4 oz (100 ml) or less; larger bottles go in checked bags, and CBP requires you to declare plant products entering the US."
       },
       {
-        "question": "Can maple syrup go in checked luggage?",
-        "answer": "Yes, full-size bottles of maple syrup are allowed in checked bags."
+        "question": "Is maple candy allowed in carry-on?",
+        "answer": "Yes. TSA allows candy and other solid foods in both carry-on and checked bags, since solid food items are not liquids or gels."
+      },
+      {
+        "question": "Can I bring honey through airport security?",
+        "answer": "Honey has the same TSA ruling as maple syrup: up to 3.4 oz (100 ml) per container in carry-on, and allowed in checked bags."
+      },
+      {
+        "question": "Does agave nectar count as a liquid at TSA?",
+        "answer": "TSA has no separate agave entry, but its food FAQ says foods that are liquids or gels must follow the 3-1-1 rule, so plan on the 3.4 oz limit."
+      },
+      {
+        "question": "What happens if I do not declare food at US customs?",
+        "answer": "CBP says undeclared prohibited agricultural items are confiscated, and civil penalties may reach up to $1,000 for a first-time, non-commercial offense."
       }
     ]
   },
@@ -33,9 +45,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, solid pizza slices and dry takeout food are allowed through TSA carry-on (dipping sauces over 3.4 oz are not allowed in carry-on).",
-    "tsaRuleDetail": "TSA allows solid cooked foods—including pizza, burgers, burritos, and dry takeout—in carry-on and checked luggage. Any side cups of liquid sauce, salsa, or dressing over 3.4 oz must be left behind or checked.",
-    "packingTip": "Pack pizza slices in a flat zip bag or airtight container so the box doesn't take up overhead bin space.",
+    "shortAnswer": "Yes. TSA allows pizza and solid takeout food in carry-on and checked bags. Sauces, dressings and gravy in carry-on must be 3.4 oz (100 ml) or less per container.",
+    "tsaRuleDetail": "Pizza has its own entry on TSA's What Can I Bring list: Carry On Bags Yes, Checked Bags Yes. Most solid leftovers work the same way, since TSA says solid food items (not liquids or gels) can travel in either bag, and its list also allows cooked meat, seafood and vegetables with no liquid. All food goes through X-ray, and officers may ask you to take food out of your bag so it does not clutter the image. The catch is anything you can pour or spread. Salsa and sauces, salad dressing, gravy, soups and creamy dips are limited to 3.4 oz (100 ml) per container in carry-on, so a large tub of marinara or ranch has to go in a checked bag or stay behind. Curry or noodles sitting in broth are likely to be treated like soup. Ice packs used to keep leftovers cold must be frozen solid at screening, and TSA officers make the final decision on what goes through the checkpoint.",
+    "packingTip": "Stack slices in a flat airtight container instead of carrying the whole box, and be ready to pull it out at the checkpoint. Pour extra sauce into small cups of 3.4 oz or less and put them in your liquids bag.",
     "amazonKeyword": "reusable silicone food storage bags travel",
     "relatedSlugs": [
       "sandwiches-wraps",
@@ -44,12 +56,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I carry a whole pizza box through TSA security?",
-        "answer": "Yes, solid pizza is allowed through TSA, though airlines may count a large box toward your carry-on or personal item limit."
+        "question": "Can I bring a whole pizza box through TSA?",
+        "answer": "Yes. Pizza is listed as allowed in carry-on and checked bags, but check that a large box fits within your airline's carry-on rules."
       },
       {
-        "question": "Are dipping sauces allowed with takeout food in carry-on?",
-        "answer": "Only if each sauce container is 3.4 oz (100 ml) or less and fits inside your quart-sized liquids bag."
+        "question": "Are dipping sauce cups allowed in a carry-on?",
+        "answer": "Yes, if each cup holds 3.4 oz (100 ml) or less and fits in your quart-size liquids bag, under TSA's Salsa and Sauces entry."
+      },
+      {
+        "question": "Can I bring leftover soup or curry in my carry-on?",
+        "answer": "Only in portions of 3.4 oz (100 ml) or less, since TSA limits soups in carry-on to that size. Larger amounts are allowed in checked bags."
+      },
+      {
+        "question": "Does takeout food have to come out of my bag at security?",
+        "answer": "Sometimes. TSA officers may ask travelers to separate foods from carry-on bags so the X-ray image stays clear."
+      },
+      {
+        "question": "Can I keep leftovers cold with an ice pack on a plane?",
+        "answer": "Yes, if the pack is frozen solid at screening. TSA says partially melted or slushy packs must meet the 3-1-1 liquids rule."
       }
     ]
   },

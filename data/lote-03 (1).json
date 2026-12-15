@@ -177,9 +177,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, wet wipes, hand wipes, and disinfecting wipes are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows pre-moistened wipes—such as hand wipes, sanitizing wipes, and cleansing wipes—in carry-on and checked luggage without counting them toward the 3.4 oz liquid bottle limit, provided there is no free-standing liquid pooling in the package.",
-    "packingTip": "Keep a travel pack of wipes sealed tightly so they do not dry out before your trip.",
+    "shortAnswer": "Yes. TSA lists wet wipes, baby wipes, makeup wipes and disinfecting wipes as allowed in carry-on and checked bags, with no 3.4 oz limit on those entries.",
+    "tsaRuleDetail": "TSA's list has separate entries for Wet Wipes, Baby Wipes, Makeup Wipes and Disinfecting Wipes, and every one reads Yes for carry-on and Yes for checked bags. Unlike hand sanitizer or liquid soap, none of these entries carries the 3.4 oz (100 ml) container limit, so a pack of wipes is not one of the items listed under the liquids rule. The look-alikes are what cause trouble. TSA allows hand sanitizer in a carry-on bag under the 3-1-1 liquids rule, meaning travel-size containers in your quart bag, and liquid soap has the same 3.4 oz limit, while bar soap has none. A liquid disinfectant in a bottle is held to 3-1-1 in carry-on, and the FAA forbids flammable non-toiletry aerosols in both carry-on and checked bags, so check the label on any spray can. Parents often pack wipes next to formula, breast milk and baby food; those can exceed 3.4 oz in carry-on, but TSA asks you to tell the officer at the start of screening and remove them to be screened separately. As with any item, TSA officers make the final decision at the checkpoint.",
+    "packingTip": "Keep a resealable travel pack in your personal item for tray tables and armrests, and press the lid shut so the wipes stay moist. Switch to bar soap if your quart bag is already full.",
     "amazonKeyword": "travel sanitizing wipes packs",
     "relatedSlugs": [
       "diapers-wipes",
@@ -188,12 +188,24 @@
     ],
     "faqs": [
       {
-        "question": "Do wet wipes count toward the TSA 3.4 oz liquid limit?",
-        "answer": "No. TSA permits wet wipes in carry-on and checked bags without counting them as 3.4 oz liquid containers, as long as there is no excess free liquid."
+        "question": "Do baby wipes have to go in the TSA liquids bag?",
+        "answer": "No. TSA lists Baby Wipes as allowed in carry-on and checked bags without the 3.4 oz container limit that applies to liquids."
       },
       {
-        "question": "Can I pack wet wipes in checked luggage?",
-        "answer": "Yes, wet wipes are allowed in checked bags."
+        "question": "Can I bring disinfecting wipes on a plane?",
+        "answer": "Yes. TSA's Disinfecting Wipes entry reads Yes for carry-on and Yes for checked bags."
+      },
+      {
+        "question": "Are makeup remover wipes allowed in carry-on?",
+        "answer": "Yes. TSA lists Makeup Wipes as allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "Is hand sanitizer treated the same as sanitizing wipes?",
+        "answer": "No. TSA allows hand sanitizer in carry-on under the 3-1-1 liquids rule, with containers of 3.4 oz (100 ml) or less, while wipes have no such limit on the list."
+      },
+      {
+        "question": "Can I bring liquid soap instead of wipes?",
+        "answer": "Liquid soap is limited to 3.4 oz (100 ml) per container in carry-on, while TSA allows bar soap in both bags with no size limit."
       }
     ]
   },

@@ -885,9 +885,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, Bluetooth sleep headbands are allowed in carry-on bags (and can be checked, though carry-on is safer for lithium batteries).",
-    "tsaRuleDetail": "TSA allows wearable Bluetooth sleep headphones in carry-on and checked luggage. Because they contain small lithium batteries, keeping them in carry-on is recommended.",
-    "packingTip": "Charge your sleep headband before boarding an overnight flight so you can sleep comfortably against the window.",
+    "shortAnswer": "Yes. TSA allows headphones in carry-on and checked bags. A Bluetooth headband with a lithium battery should fly in carry-on, or be fully powered off if checked.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates headphones Yes for carry-on and Yes for checked bags, with no special note, and a sleep headband with thin speakers sewn into fabric falls under that entry. The extra care comes from the battery rather than from TSA. The FAA says devices with lithium batteries should be carried in carry-on baggage, and if one goes in a checked bag it must be completely powered off and protected to prevent unintentional activation or damage. That is why this site lists checked bags as limited. A headband with a sealed, built-in battery is treated as a device, not as a spare battery. The look-alike that does matter is the charging gear. A small power bank brought to top up the headband is a spare lithium battery, and TSA says power banks must be packed in carry-on only. If the band ever gets hot, swells or smokes, the FAA says to tell the flight crew right away. Wearing the band through the checkpoint is not covered by TSA's list, so an officer will likely ask you to place it in a bin.",
+    "packingTip": "Charge the headband the night before so you can leave the cable and any power bank in your personal item. If you check it, switch it fully off and pack it where buttons cannot be pressed.",
     "amazonKeyword": "bluetooth sleep headband headphones travel",
     "relatedSlugs": [
       "blackout-sleep-mask",
@@ -896,12 +896,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I wear a Bluetooth sleep headband on a plane?",
-        "answer": "Yes, Bluetooth sleep headbands are allowed through TSA and on board flights."
+        "question": "Can I put Bluetooth sleep headphones in checked luggage?",
+        "answer": "Yes, but the FAA says devices with lithium batteries in checked bags must be completely powered off and protected from accidental activation."
       },
       {
-        "question": "Can I pack a sleep headband in checked luggage?",
-        "answer": "Yes, though carry-on is recommended for lithium-battery electronics."
+        "question": "Do Bluetooth headphones count as a spare battery?",
+        "answer": "No. A battery built into the device makes it a device, while a loose battery or power bank counts as a spare and must stay in carry-on."
+      },
+      {
+        "question": "Can I bring a power bank to charge my sleep headband?",
+        "answer": "Yes, in carry-on only. TSA says power banks with a lithium ion battery must be packed in carry-on bags."
+      },
+      {
+        "question": "Are wired sleep headphones treated differently by TSA?",
+        "answer": "TSA lists headphones as allowed in carry-on and checked bags without a note, and a wired band has no battery to raise FAA concerns."
+      },
+      {
+        "question": "What should I do if my headband overheats in flight?",
+        "answer": "The FAA says to tell the flight crew right away if a battery or device overheats, swells, smokes or burns."
       }
     ]
   },

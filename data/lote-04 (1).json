@@ -72,9 +72,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Digital cameras are allowed in carry-on and checked bags, though carry-on is safer for fragile optics and lithium batteries.",
-    "tsaRuleDetail": "TSA permits digital cameras and DSLRs in carry-on and checked luggage. Because cameras contain delicate glass/sensors and often lithium batteries, keeping them in your carry-on is generally recommended.",
-    "packingTip": "Keep your camera in a padded bag in your carry-on and carry spare lithium batteries separately with protected terminals.",
+    "shortAnswer": "Yes. Digital cameras and DSLRs are allowed in carry-on and checked bags. Spare lithium batteries must stay in carry-on, and a checked camera must be powered off.",
+    "tsaRuleDetail": "TSA's list rates Digital Cameras Yes for carry-on and Yes for checked bags, and suggests checking with your airline that a carry-on item will fit in the overhead bin or under the seat. The limits come from the battery. Under FAA rules, a camera with its lithium battery installed can go in a checked bag only if it is completely powered off and protected from accidental activation or damage. TSA says spare lithium batteries, including power banks and cell phone battery charging cases, must be carried in carry-on baggage only. Lithium-ion batteries are limited to 100 watt hours each; batteries from 101 to 160 Wh need airline approval, and anything above 160 Wh is forbidden. Film is a separate case that confuses many photographers. TSA recommends putting undeveloped film, and cameras loaded with it, in your carry-on, or taking the film to the checkpoint and asking for a hand inspection. Tripods and camera monopods are listed as allowed in both bags. FAA also says damaged or recalled batteries must not be carried aboard unless the battery has been removed or otherwise made safe.",
+    "packingTip": "Pack the body and lenses in a padded insert inside your carry-on, and keep spare batteries in their cases or with taped terminals so they cannot short. If the camera has to be checked, switch it fully off first.",
     "amazonKeyword": "dslr camera bag travel padded",
     "relatedSlugs": [
       "camera-lens",
@@ -83,12 +83,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I take a DSLR camera in my carry-on bag?",
-        "answer": "Yes, digital and DSLR cameras are allowed in carry-on luggage."
+        "question": "Can I put spare camera batteries in my checked bag?",
+        "answer": "No. FAA and TSA say spare lithium batteries must be carried in carry-on baggage only, so keep them in your personal item or cabin bag."
       },
       {
-        "question": "Can I pack a camera in checked luggage?",
-        "answer": "Yes, though carry-on is recommended to protect delicate parts and keep spare lithium batteries in the cabin."
+        "question": "Will the TSA X-ray damage film in my camera?",
+        "answer": "TSA recommends keeping undeveloped film and cameras containing undeveloped film in your carry-on, or asking for a hand inspection of the film at the checkpoint."
+      },
+      {
+        "question": "Can I bring a camera tripod in my carry-on?",
+        "answer": "Yes. TSA lists tripods and camera monopods as allowed in both carry-on and checked bags, though your airline's size limits for cabin bags still apply."
+      },
+      {
+        "question": "What battery size can I fly with for a professional camera?",
+        "answer": "FAA allows lithium-ion batteries up to 100 Wh; batteries from 101 to 160 Wh need airline approval, with a limit of two spares of that size per passenger."
+      },
+      {
+        "question": "Can I take photos at the TSA checkpoint?",
+        "answer": "TSA's FAQ says it does not prohibit photographing, videotaping or filming at checkpoints as long as it does not interfere with screening, though shielded equipment monitors are off limits."
       }
     ]
   },

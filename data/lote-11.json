@@ -683,10 +683,10 @@
     "category": "Electronics",
     "categorySlug": "electronics",
     "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Electric wine openers without a separate foil-cutter blade are generally allowed in carry-on and checked bags (check battery rules if rechargeable).",
-    "tsaRuleDetail": "TSA generally allows bladeless corkscrews and electric wine openers in carry-on and checked luggage, though officers have final discretion on the metal spiral screw. Remove any detached foil cutter with a sharp blade and pack it in checked luggage.",
-    "packingTip": "Checked luggage is the safest option for electric wine openers so you don't risk checkpoint discretion.",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, with limits. Electric wine openers with no blade can go in carry-on, bladed foil cutters go in checked bags, and rechargeable units must be off when checked.",
+    "tsaRuleDetail": "TSA's list splits corkscrews into two entries. Corkscrews (with no blade) are allowed in carry-on and checked bags. Corkscrews (with blade) are No in carry-on and Yes in checked, where sharp objects should be sheathed or securely wrapped. The metal spiral on an electric opener is not a blade, so a model without a knife is likely treated like the no-blade corkscrew. The foil cutter is where travelers get caught. Some kits include a separate cutter, and if yours has a blade, pack it in your checked bag. Rechargeable openers usually run on a lithium battery. TSA allows lithium batteries of 100 watt hours or less in a device in carry-on, while checked bags come with special instructions: the FAA says such devices can be checked only if they are completely powered off and protected from accidental activation. Spare lithium batteries must stay in carry-on. Wine is a separate rule. Bottles over 3.4 oz (100 ml) cannot go in carry-on, but checked bags may hold wine of 24% alcohol or less without TSA limits.",
+    "packingTip": "Carry a bladeless opener in your carry-on so the battery stays with you, and put any bladed foil cutter in checked luggage. If the opener must be checked, switch it off and wrap it so the button cannot be pressed.",
     "amazonKeyword": "rechargeable electric wine opener travel",
     "relatedSlugs": [
       "corkscrew-bottle-opener",
@@ -696,11 +696,23 @@
     "faqs": [
       {
         "question": "Can I bring an electric wine opener in my carry-on?",
-        "answer": "Bladeless electric wine openers are generally allowed, though checked luggage avoids any checkpoint uncertainty."
+        "answer": "Yes, if it has no blade. TSA allows corkscrews with no blade in carry-on, while corkscrews with a blade must go in checked bags."
       },
       {
-        "question": "Can an electric wine opener go in checked luggage?",
-        "answer": "Yes, ensure it is switched off and protected from accidental activation."
+        "question": "Can I pack a rechargeable wine opener in checked luggage?",
+        "answer": "Yes, but the FAA says lithium battery devices can be checked only if completely powered off and protected from accidental activation."
+      },
+      {
+        "question": "Is the foil cutter from a wine opener kit allowed in carry-on?",
+        "answer": "If it has a blade, likely not. TSA lists corkscrews with a blade as carry-on No and checked Yes, so a bladed cutter belongs in checked luggage."
+      },
+      {
+        "question": "Can I bring a bottle of wine in my carry-on with the opener?",
+        "answer": "Only in containers of 3.4 oz (100 ml) or less. Full bottles go in checked bags, where TSA sets no limit on wine of 24% alcohol or less."
+      },
+      {
+        "question": "Can I bring spare batteries for my wine opener?",
+        "answer": "AA and AAA cells are allowed in either bag if protected from damage. The FAA says spare lithium batteries must be carried on and cannot be checked."
       }
     ]
   },

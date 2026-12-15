@@ -5,10 +5,10 @@
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Hairspray and styling mousse in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger cans can go in checked bags.",
-    "tsaRuleDetail": "TSA treats hairspray and mousse as liquids/gels/aerosols. In carry-on luggage, each container must be 3.4 oz (100 ml) or less and fit inside your quart-sized liquids bag. Larger bottles are allowed in checked baggage.",
-    "packingTip": "Make sure the spray nozzle cap is secure so it does not discharge inside your luggage.",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, with limits. Hairspray and mousse must be 3.4 oz (100 ml) or less in carry-on. In checked bags, each can is capped at 18 oz (500 ml), 70 oz (2 L) in total.",
+    "tsaRuleDetail": "TSA lists Hair Spray as allowed in carry-on in containers of 3.4 oz (100 ml) or less, and allowed in checked bags with special instructions. In the cabin, each can or bottle goes in your quart-size bag of liquids, gels and aerosols, and each passenger is limited to one such bag. Styling mousse has no entry of its own, but as an aerosol foam it is likely screened the same way. Checked bags have their own ceiling. The FAA treats hairspray as a medicinal and toiletry article and caps each container at 0.5 kg (18 oz) or 500 ml (17 fl oz), with a total of 2 kg (70 oz) or 2 L (68 fl oz) per person across all such toiletries. TSA adds that the button or nozzle must be protected by a cap or other suitable means to prevent accidental release. Look-alikes differ. Spray paint and spray starch are not toiletries, and TSA bars both from carry-on and checked bags. Aerosol insecticide is not allowed in carry-on and can go in checked bags only if it is not labeled as hazardous material. Dry shampoo in aerosol form follows the same 3.4 oz carry-on limit as hairspray.",
+    "packingTip": "Snap the original cap back on every can, or tape a cap over the nozzle, and stand cans upright in a zip-top bag. Add up all your checked toiletry sprays so the total stays under 70 oz.",
     "amazonKeyword": "travel size hairspray styling mousse",
     "relatedSlugs": [
       "hair-dryer",
@@ -17,12 +17,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a 10 oz can of hairspray in my carry-on?",
-        "answer": "No. Carry-on liquid and aerosol containers must be 3.4 oz (100 ml) or less."
+        "question": "Can I bring a full-size can of hairspray in my carry-on?",
+        "answer": "Not if it holds more than 3.4 oz (100 ml). TSA limits carry-on hair spray to travel-size containers, so larger cans belong in checked luggage."
       },
       {
-        "question": "Can I pack full-size hairspray in checked luggage?",
-        "answer": "Yes, larger hairspray cans are allowed in checked bags."
+        "question": "How much hairspray can I pack in checked luggage?",
+        "answer": "FAA limits each toiletry container to 18 oz (500 ml) and the combined total of medicinal and toiletry articles to 70 oz (2 L) per person."
+      },
+      {
+        "question": "Does hair mousse count as a liquid at TSA?",
+        "answer": "Likely yes. TSA has no mousse entry, but the 3-1-1 rule covers liquids, gels and aerosols, so a carry-on can of mousse must hold 3.4 oz (100 ml) or less and fit in your quart bag."
+      },
+      {
+        "question": "Do hairspray cans need a cap when flying?",
+        "answer": "Yes. TSA says permitted aerosol release devices, the button or nozzle, must be protected by caps or other suitable means to prevent accidental release."
+      },
+      {
+        "question": "Can I bring aerosol dry shampoo on a plane?",
+        "answer": "Yes. TSA lists Dry Shampoo (aerosol) as allowed in carry-on up to 3.4 oz (100 ml) and allowed in checked bags, where FAA toiletry limits apply."
       }
     ]
   },
@@ -72,9 +84,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Bottle warmers are allowed in carry-on and checked bags, with lithium battery rules if cordless and liquid rules on any water/milk inside.",
-    "tsaRuleDetail": "TSA allows baby bottle warmers in carry-on and checked luggage. Empty any water before screening (or follow liquid/exempt infant rules if applicable), and keep cordless lithium-powered warmers safe from accidental activation with spare lithium batteries in carry-on.",
-    "packingTip": "Keep the warmer empty during screening and pack spare bottles or formula separately for easy access.",
+    "shortAnswer": "Yes, with conditions. Bottle warmers can fly in both bags, but battery models must be protected from switching on, and spare lithium batteries stay in carry-on.",
+    "tsaRuleDetail": "TSA's list has no entry for baby bottle warmers, so the rules come from the parts. A plug-in warmer with no battery is a small appliance, and TSA lists similar items, such as a hot plate, as allowed in both bags. Cordless warmers are where the conditions start. FAA's PackSafe chart has a category for battery-powered heat-producing devices, which likely covers a rechargeable warmer. Those are allowed in carry-on and checked bags, with airline approval, when the battery, fuse or heating element is isolated to prevent accidental activation and heat. If the battery is completely removed, the device is not restricted as hazardous material, but a loose lithium battery or power bank must travel in carry-on only. Most confusion is about what goes into the warmer. TSA allows water for babies in reasonable quantities in carry-on, and formula, breast milk and baby food over 3.4 oz (100 ml) are allowed too and do not need to fit in a quart bag. Tell the TSA officer at the start of screening and remove these items so they can be screened separately. Ice packs used to cool breast milk or formula are also allowed in carry-on.",
+    "packingTip": "Pack a cordless warmer with its battery removed or its switch locked, and keep spare batteries in your carry-on. Put formula, breast milk and water in one pouch you can lift out for screening.",
     "amazonKeyword": "portable baby bottle warmer travel",
     "relatedSlugs": [
       "stroller",
@@ -83,12 +95,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a portable bottle warmer in my carry-on?",
-        "answer": "Yes, bottle warmers are allowed in carry-on bags."
+        "question": "Can I bring water for the bottle warmer through security?",
+        "answer": "Yes. TSA allows water for babies in reasonable quantities in carry-on bags, but remove it from your bag so it can be screened separately."
       },
       {
-        "question": "Can I put a bottle warmer in checked luggage?",
-        "answer": "Yes, though any spare loose lithium batteries should stay in carry-on."
+        "question": "Do I need to tell TSA about breast milk or formula over 3.4 oz?",
+        "answer": "Yes. TSA asks you to inform the officer at the beginning of screening and to remove these items to be screened separately from your other belongings."
+      },
+      {
+        "question": "Can I pack a rechargeable bottle warmer in checked luggage?",
+        "answer": "Likely yes. FAA allows battery-powered heat-producing devices in checked bags with airline approval and the battery or heating element isolated. Spare lithium batteries cannot be checked."
+      },
+      {
+        "question": "Can I bring ice packs to keep breast milk cold?",
+        "answer": "Yes. TSA allows ice packs, freezer packs and gel packs used to cool breast milk or formula in carry-on, whether or not breast milk is present."
+      },
+      {
+        "question": "Does my baby need to fly with me for me to bring breast milk?",
+        "answer": "No. TSA says your child or infant does not need to be present or traveling with you to bring breast milk, formula or related supplies."
       }
     ]
   }

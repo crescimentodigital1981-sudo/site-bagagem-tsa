@@ -522,9 +522,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, USB-C, Lightning, and charging cables of any length are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows all standard charging cords, adapters, and braided cables in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Keep one 6-foot cable in your personal item so you can comfortably reach airplane seat power outlets.",
+    "shortAnswer": "Yes. TSA lists phone chargers as allowed in carry-on and checked bags, with no length limit for cables. A power bank with a lithium battery must stay in carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates phone chargers as allowed in both carry-on and checked bags, and extension cords get the same Yes and Yes. Plain cables, wall plugs and travel adapters hold no battery, and the list sets no length or quantity limit on the list. The confusion usually comes from chargers that look alike but are not. A portable charger or power bank contains a lithium ion battery, and TSA says it must be packed in carry-on bags, never in checked luggage. The FAA rule matches: spare lithium batteries must be carry-on only and protected from damage and short circuit, batteries of 101 to 160 Wh need airline approval, and those over 160 Wh are forbidden. For the plain cord, TSA's note on extension cords asks travelers to pack electronics carefully with all cords wrapped. TSA's travel tips also ask travelers to de-clutter and organize carry-on bags, which helps screening move faster.",
+    "packingTip": "Coil each cable loosely and keep them together in one small zip pouch near the top of your carry-on. If a power bank travels with them, keep it in the same carry-on and never in a checked suitcase.",
     "amazonKeyword": "6ft braided usb c travel charging cable",
     "relatedSlugs": [
       "macbook-charger-power-brick",
@@ -533,12 +533,24 @@
     ],
     "faqs": [
       {
-        "question": "Are charging cables allowed in carry-on bags?",
-        "answer": "Yes, all phone and laptop charging cables are allowed in carry-on and checked luggage."
+        "question": "Can I put phone charging cables in my checked bag?",
+        "answer": "Yes. TSA's list rates phone chargers as allowed in checked bags as well as carry-on, and the plain cord contains no battery."
       },
       {
-        "question": "Is there a limit on how many cables I can bring?",
-        "answer": "No, TSA has no limit on charging cords or adapters."
+        "question": "Can I pack a power bank with my cables in checked luggage?",
+        "answer": "No. TSA says portable chargers and power banks with a lithium ion battery must be packed in carry-on bags only."
+      },
+      {
+        "question": "Is there a limit on how many charging cords I can bring through TSA?",
+        "answer": "TSA's list sets no quantity limit for phone chargers or extension cords. Wrapping the cords neatly, as TSA's extension cord note asks, keeps the X-ray image clear."
+      },
+      {
+        "question": "Can I bring an extension cord or power strip cable on a plane?",
+        "answer": "TSA's list rates extension cords Yes for carry-on and Yes for checked bags. Its note asks you to pack electronics carefully and wrap all cords."
+      },
+      {
+        "question": "How do I know if my battery pack is over the FAA limit?",
+        "answer": "The FAA says to multiply the battery voltage by its amp hours to get watt hours. Lithium ion batteries up to 100 Wh are allowed, and 101 to 160 Wh needs airline approval."
       }
     ]
   },
@@ -798,9 +810,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, travel mousepads and roll-up desk mats are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows cloth, leather, and silicone mousepads in carry-on and checked luggage without restriction.",
-    "packingTip": "Slide a thin leather mousepad flat inside your laptop compartment.",
+    "shortAnswer": "Yes. A travel mousepad or roll-up desk mat has no TSA restriction and can go in carry-on or checked bags. The laptop it rides with may need its own bin at screening.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not name mousepads or desk mats, and a flat piece of cloth, cork, felt or leather holds no liquid or battery, so it can travel in either bag. The rules that matter belong to the gear around it. TSA rates laptops and tablets as allowed in carry-on and checked bags, and its laptop note asks travelers to take the laptop out of the bag and put it in a separate bin for X-ray screening, unless they are in the TSA PreCheck lane. A thin mousepad tucked in a laptop sleeve should come out with it if the officer asks. Look-alikes are where a mat could get questions. TSA does not list gel wrist rests, so for those the officer at the checkpoint makes the final call. A gel heating pad, a different item, is rated No for carry-on, so a gel-filled rest is likely safer in a checked bag. A wireless mouse with a lithium cell follows FAA device rules, including being powered off if checked.",
+    "packingTip": "Roll the desk mat around a charging cable or slide it flat behind your laptop so it adds no bulk. Keep it easy to pull out when you place your laptop in a bin.",
     "amazonKeyword": "slim travel mousepad laptop sleeve",
     "relatedSlugs": [
       "wireless-presenter-mouse",
@@ -809,12 +821,24 @@
     ],
     "faqs": [
       {
-        "question": "Are mousepads allowed in carry-on luggage?",
-        "answer": "Yes, mousepads and desk mats are allowed in carry-on and checked bags."
+        "question": "Can I bring a large roll-up desk mat in my carry-on?",
+        "answer": "Yes. TSA's list does not name desk mats, so the likely limit is your airline's carry-on size."
       },
       {
-        "question": "Can gel wrist-rest mousepads go in carry-on?",
-        "answer": "Solid foam wrist rests are fine; liquid/gel-filled wrist pads may draw extra scrutiny."
+        "question": "Do I have to take my mousepad out of my bag at security?",
+        "answer": "Usually not, but TSA asks you to put laptops in a separate bin for X-ray screening, and a pad in the sleeve may come out with it."
+      },
+      {
+        "question": "Is a gel wrist rest mousepad allowed through TSA?",
+        "answer": "TSA's list does not name gel wrist rests, so the officer decides at the checkpoint. Packing it in a checked bag avoids the question."
+      },
+      {
+        "question": "Do PreCheck travelers have to remove laptops?",
+        "answer": "No. TSA says PreCheck travelers do not need to remove laptops, 3-1-1 liquids, shoes, belts or light jackets."
+      },
+      {
+        "question": "Can I pack my wireless mouse in checked luggage?",
+        "answer": "Yes, but the FAA says lithium battery devices in checked bags must be completely powered off and protected from accidental activation."
       }
     ]
   },
