@@ -37,9 +37,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, snowshoes are allowed in both carry-on and checked bags, as long as they fit your airline's size limits.",
-    "tsaRuleDetail": "TSA permits snowshoes in carry-on and checked baggage. The practical limit is your airline's carry-on size and weight allowance, since full-size snowshoes are bulky.",
-    "packingTip": "Strap the pair together with the crampon teeth facing inward, then wrap the teeth with a towel so they do not snag other gear in the bin.",
+    "shortAnswer": "Yes. TSA lists snowshoes as allowed in carry-on and checked bags with no special limits. Ski poles and trekking poles are different and must go in checked luggage.",
+    "tsaRuleDetail": "Snowshoes have their own entry on TSA's What Can I Bring list, rated Yes for carry-on bags and Yes for checked bags with no special instructions. Fitting a pair in the overhead bin or under a seat is an airline question, so check your carrier's size limits. Trouble comes from the gear packed alongside. Ski Poles and Hiking Poles are both No for carry-on and Yes for checked bags. Crampons are listed as generally permitted in carry-on bags, though TSA notes that officers have the discretion to prohibit an item if they feel it may pose a security threat. Avalanche airbag backpacks are a hazmat question rather than a security one: the FAA says self-inflating avalanche rescue packs that contain a squib are not allowed in carry-on or checked bags, and models with only compressed gas follow its rules for self-inflating personal safety devices. Snowboards are Yes for both bags, and TSA asks you to check with your airline for any size or weight restrictions.",
+    "packingTip": "Strap the pair together with the cleats facing each other and slide them into a padded bag so the teeth do not tear your other luggage. Put collapsible poles in your checked bag.",
     "amazonKeyword": "snowshoe carry bag pair",
     "relatedSlugs": [
       "hiking-poles",
@@ -48,16 +48,24 @@
     ],
     "faqs": [
       {
-        "question": "Do the metal teeth on snowshoes cause problems at security?",
-        "answer": "TSA lists snowshoes as allowed in carry-on. Expect a possible bag check if the teeth show up on the X-ray."
+        "question": "Can I bring snowshoes as a carry-on?",
+        "answer": "Yes. TSA's Snowshoes entry is Yes for carry-on bags, but whether a pair fits as your carry-on item depends on your airline's size limits."
       },
       {
-        "question": "Can I wear snowshoes through the checkpoint?",
-        "answer": "No. Pack them in your bag. They have to go through the X-ray like other gear."
+        "question": "Can I bring trekking poles with my snowshoes?",
+        "answer": "Only in checked bags. TSA rates Hiking Poles and Ski Poles as No for carry-on and Yes for checked."
       },
       {
-        "question": "Can I bring my snowshoe poles too?",
-        "answer": "Trekking and hiking poles follow their own rule. See our hiking poles page before packing them in your carry-on."
+        "question": "Are crampons allowed in carry-on bags?",
+        "answer": "TSA says crampons are generally permitted in carry-on bags, but officers can prohibit any item they feel may pose a security threat."
+      },
+      {
+        "question": "Can I fly with an avalanche airbag backpack?",
+        "answer": "Not one with a squib, which the FAA bars from carry-on and checked bags. Gas-only models follow FAA limits for self-inflating personal safety devices."
+      },
+      {
+        "question": "Can I fly with a snowboard too?",
+        "answer": "Yes. TSA lists Snowboards as Yes for carry-on and checked bags and asks travelers to check with the airline for size or weight restrictions."
       }
     ]
   },
@@ -99,9 +107,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, fire extinguishers are not allowed in carry-on or checked bags.",
-    "tsaRuleDetail": "TSA lists fire extinguishers and other compressed gas cylinders as prohibited in both carry-on and checked baggage. An empty cylinder can be accepted only if its regulator valve has been removed so the officer can see that it is empty.",
-    "packingTip": "Leave the extinguisher at home or buy one at your destination. If you are moving an empty cylinder, remove the valve before you get to the airport.",
+    "shortAnswer": "No. TSA does not allow fire extinguishers in carry-on or checked bags, and the FAA lists fire extinguishers among its common examples of Class 2 gases.",
+    "tsaRuleDetail": "TSA's What Can I Bring list groups Fire Extinguishers and Other Compressed Gas Cylinders in one entry, rated No for carry-on bags and No for checked bags. The entry lists no size exception, so a small car or kitchen extinguisher is covered too. On its dangerous goods page, the FAA lists fire extinguishers among common examples of Class 2 gases, alongside oxygen and CO2 cartridges. The FAA PackSafe chart adds that compressed gas cylinders, canisters and cartridges with a volume larger than 50 ml are forbidden in baggage unless another exception covers them. A few look-alikes do have exceptions. Small CO2 cartridges in or with a device are not allowed in carry-on bags, but up to four nonflammable gas cartridges of no more than 50 ml each may go in checked bags. Self-inflating life jackets are allowed with no more than two small gas cartridges per device plus two spares, and the FAA requires airline approval. Pressurized scuba and other air tanks are not allowed in either bag.",
+    "packingTip": "Leave the extinguisher at home and buy one at your destination if you need it for a car, boat or cabin.",
     "amazonKeyword": "compact car fire extinguisher",
     "relatedSlugs": [
       "car-jump-starter-lithium",
@@ -110,16 +118,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I check a small car fire extinguisher?",
-        "answer": "No. TSA prohibits fire extinguishers in checked bags as well as carry-on bags."
+        "question": "Can I bring a small fire extinguisher in my checked luggage?",
+        "answer": "No. TSA's Fire Extinguishers and Other Compressed Gas Cylinders entry is No for checked bags as well as carry-on bags."
       },
       {
-        "question": "Why is a fire extinguisher banned in checked bags too?",
-        "answer": "It is a pressurized gas cylinder, which TSA does not allow in either bag unless it is empty with the valve removed."
+        "question": "Why are fire extinguishers banned on planes?",
+        "answer": "The FAA lists fire extinguishers among common examples of Class 2 gases, the hazardous materials class that also includes oxygen and CO2 cartridges."
       },
       {
-        "question": "Can TSA remove the valve for me?",
-        "answer": "No. TSA officers will not remove a seal or regulator valve. The cylinder must already be open when you arrive."
+        "question": "Can I pack small CO2 cartridges instead?",
+        "answer": "Only in checked bags, in or with a device. The FAA allows up to four nonflammable gas cartridges of no more than 50 ml each there, and none in carry-on bags."
+      },
+      {
+        "question": "Can I fly with a self-inflating life jacket?",
+        "answer": "Yes, within FAA limits and with airline approval: no more than two devices, each fitted with no more than two small gas cartridges, plus two spare cartridges per device."
+      },
+      {
+        "question": "Are scuba tanks allowed like other cylinders?",
+        "answer": "Only when not pressurized. The FAA says pressurized air tanks, including scuba tanks, are not allowed in carry-on or checked bags."
       }
     ]
   },
@@ -130,9 +146,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, parachutes can go in carry-on or checked bags, but you must be available for inspection, so allow extra time.",
-    "tsaRuleDetail": "TSA allows parachutes with or without automatic activation devices in carry-on and checked bags. Pack them separately from other baggage. If an officer needs to open the bag, you must be present to help, and TSA is not responsible for repacking.",
-    "packingTip": "Arrive about 30 minutes earlier than your airline recommends, and have a rigger inspect the parachute at your destination before you jump.",
+    "shortAnswer": "Yes, with conditions. TSA allows parachutes, with or without an automatic activation device, in carry-on or checked bags. Pack them separately and arrive early.",
+    "tsaRuleDetail": "TSA's Parachutes entry is Yes (Special Instructions) for both carry-on and checked bags, and it says you may transport parachutes either with or without Automatic Activation Devices. The instructions explain why it is not a plain yes. TSA asks that parachutes always be packed separately from other baggage. If an officer needs to open a bag to inspect the parachute, you must be present to assist. If you are not in the screening area, you will be paged on the airport intercom system, and if you are not there to help, the parachute will not be allowed on the plane. For that reason TSA encourages travelers with parachutes to add 30 minutes to the airline's recommended arrival window. TSA also says it is not responsible for repacking parachutes, and that every parachute should be thoroughly inspected at its destination to make sure the equipment is still safe to use. Skydivers often forget the hook knife clipped to the rig. TSA rates Knives No for carry-on and Yes for checked, except rounded-blade butter knives and plastic cutlery, so a hook knife will likely need to move to checked luggage.",
+    "packingTip": "Carry the rig in its own gear bag, not mixed in with clothes, and remove the hook knife before the checkpoint. If you check the parachute, stay within earshot of airport pages until your flight boards.",
     "amazonKeyword": "skydiving parachute rig travel bag",
     "relatedSlugs": [
       "climbing-harness",
@@ -141,16 +157,24 @@
     ],
     "faqs": [
       {
-        "question": "Why do I need extra time with a parachute?",
-        "answer": "If TSA must open the bag, you will be paged to assist. If you are not there, the parachute will not be allowed on the plane."
+        "question": "Can I bring my parachute as a carry-on?",
+        "answer": "Yes. TSA rates Parachutes as Yes (Special Instructions) for carry-on bags and asks that they be packed separately from other baggage."
       },
       {
-        "question": "Will TSA repack my parachute?",
-        "answer": "No. TSA does not repack parachutes, so have it inspected at your destination."
+        "question": "Can I fly with a parachute that has an AAD?",
+        "answer": "Yes. TSA says parachutes may be transported with or without Automatic Activation Devices, in carry-on or checked bags."
       },
       {
-        "question": "Is an AAD allowed?",
-        "answer": "Yes. TSA allows parachutes with or without automatic activation devices."
+        "question": "What happens if TSA needs to inspect my parachute?",
+        "answer": "You must be present to assist. If you are not in the screening area, TSA pages you on the airport intercom, and if you are not there to help, the parachute will not be allowed on the plane."
+      },
+      {
+        "question": "How early should I get to the airport with a parachute?",
+        "answer": "TSA encourages travelers with parachutes to add 30 minutes to the airline's recommended arrival window, in case an officer needs you present for an inspection."
+      },
+      {
+        "question": "Will TSA repack my parachute after screening?",
+        "answer": "No. TSA says it is not responsible for repacking parachutes, so inspect yours thoroughly at your destination before you jump."
       }
     ]
   },
@@ -161,9 +185,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, slingshots are not allowed in carry-on bags, but you can pack them in checked luggage.",
-    "tsaRuleDetail": "TSA prohibits slingshots in the cabin and allows them in checked baggage. Keep any ammunition such as steel balls in your checked bag as well.",
-    "packingTip": "Pack the slingshot and its ammo pouch in your checked suitcase, wrapped in clothing so the bands do not stretch or tear.",
+    "shortAnswer": "No for carry-on. TSA lists slingshots as not allowed in carry-on bags but allowed in checked bags, so pack yours in your checked suitcase before you fly.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates slingshots No for carry-on bags and Yes for checked bags, with no extra instructions. That matches how TSA treats other gear built to launch a projectile: Bows and Arrows carry the same rating, No in the cabin and Yes in the hold. The list offers no size or material exception, so a compact folding model, a wrist-brace hunting slingshot and a simple wooden kids' version all fall under the same entry. Toy weapons are the look-alike case that trips people up. TSA rates Toy Guns and Weapons as Yes (Special Instructions) in carry-on, but it recommends packing them in checked baggage, and toys that resemble realistic weapons are prohibited. A slingshot sold as a toy most likely still falls under the Slingshots entry, so plan on checked baggage only. Steel shot and clay pellets have no separate entry, which makes the checked bag the simplest home for the whole set.",
+    "packingTip": "Wrap the slingshot in a shirt inside your checked suitcase so the bands and pouch are not pinched by heavier gear, and keep any loose ammo in a closed pouch right beside it.",
     "amazonKeyword": "slingshot storage pouch",
     "relatedSlugs": [
       "archery-bow-arrows",
@@ -172,16 +196,24 @@
     ],
     "faqs": [
       {
-        "question": "Can a child bring a toy slingshot on the plane?",
-        "answer": "TSA lists slingshots as not allowed in carry-on. Put any slingshot, toy or not, in checked luggage."
+        "question": "Can I bring a kids' toy slingshot in my carry-on?",
+        "answer": "TSA's list gives slingshots a No for carry-on and does not carve out toys. Put a child's slingshot in checked luggage instead."
       },
       {
-        "question": "Can I carry slingshot ammo in my carry-on?",
-        "answer": "It is safest to pack ammo with the slingshot in your checked bag to avoid extra screening."
+        "question": "Is a slingshot allowed in checked luggage?",
+        "answer": "Yes. TSA rates slingshots Yes for checked bags, and the entry lists no special instructions."
       },
       {
-        "question": "What happens if TSA finds one in my bag?",
-        "answer": "You will be asked to check it, take it back to your car, or surrender it at the checkpoint."
+        "question": "Can I carry slingshot ammo like steel balls on the plane?",
+        "answer": "TSA's What Can I Bring list has no separate entry for slingshot ammo. Packing it with the slingshot in your checked bag keeps both out of the cabin."
+      },
+      {
+        "question": "Are wrist rocket slingshots treated differently?",
+        "answer": "No separate entry exists for wrist-brace models, so they fall under the general Slingshots rating: No in carry-on, Yes in checked."
+      },
+      {
+        "question": "Can I bring a bow and arrows instead?",
+        "answer": "Bows and Arrows have the same TSA rating as slingshots: not allowed in carry-on bags, allowed in checked bags, with no special instructions."
       }
     ]
   },
@@ -192,9 +224,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, cowboy spurs are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists cowboy spurs as permitted in carry-on and checked baggage. Expect a possible bag search, since the metal rowels can look unusual on the X-ray.",
-    "packingTip": "Take spurs off your boots before screening and wrap the rowels in a sock so they cannot scratch other items.",
+    "shortAnswer": "Yes. TSA's What Can I Bring list allows cowboy spurs in both carry-on and checked bags, with no special instructions or size limit attached to the entry.",
+    "tsaRuleDetail": "Cowboy Spurs have their own entry on TSA's What Can I Bring list, rated Yes for carry-on bags and Yes for checked bags with no added notes. Riders are sometimes surprised, because the rowel, the small spiked wheel, looks like it could count as a sharp object. TSA has not grouped spurs with knives, so the same rating applies whether you carry decorative show spurs, working ranch spurs or a vintage pair headed to a collector. Other tack can be rated differently. Hoof picks and grooming combs have no TSA entry at all, while knives are not allowed in carry-on bags and can go in checked luggage, where TSA says sharp objects should be sheathed or securely wrapped. That means a farrier's or hoof knife packed next to the spurs changes where the bag can go. TSA states that the final decision rests with the TSA officer on whether an item is allowed through the checkpoint.",
+    "packingTip": "Slip each spur into a cloth bag or a spare sock so the rowels do not snag clothing, and keep heirloom or engraved pairs in your carry-on rather than a checked suitcase.",
     "amazonKeyword": "western boot spur straps",
     "relatedSlugs": [
       "shoes-boots-sneakers",
@@ -203,16 +235,24 @@
     ],
     "faqs": [
       {
-        "question": "Do I have to remove spurs from my boots at security?",
-        "answer": "You will usually have to send your boots through the X-ray, so removing spurs first saves time."
+        "question": "Do cowboy spurs have to go in checked luggage?",
+        "answer": "No. TSA rates cowboy spurs Yes for carry-on, so they can ride in your cabin bag or your checked suitcase."
       },
       {
-        "question": "Can I check spurs instead?",
-        "answer": "Yes. Spurs are allowed in checked bags too."
+        "question": "Are spur straps and leathers allowed?",
+        "answer": "TSA's list has no entry for spur straps. They are plain leather or fabric goods, so they are likely screened like any other clothing accessory."
       },
       {
-        "question": "Are horse tack items allowed?",
-        "answer": "Many tack items have no TSA rule of their own. Sharp tools such as hoof knives follow the knife rules."
+        "question": "Can I pack a hoof knife with my spurs in carry-on?",
+        "answer": "No. TSA does not allow knives in carry-on bags, except rounded-blade butter knives and plastic cutlery. In checked bags, TSA says sharp objects should be sheathed or securely wrapped."
+      },
+      {
+        "question": "Are antique or decorative spurs treated differently?",
+        "answer": "TSA's Cowboy Spurs entry makes no distinction between working, show or antique spurs; all are rated Yes in carry-on and checked bags."
+      },
+      {
+        "question": "Do I need to tell the TSA officer about spurs in my bag?",
+        "answer": "TSA's Cowboy Spurs entry lists no special instructions, so it does not ask you to declare them. The officer still has the final say if a bag needs a closer look."
       }
     ]
   },
@@ -223,9 +263,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, flares and flare guns are not allowed in carry-on or checked bags.",
-    "tsaRuleDetail": "TSA prohibits both flares and flare guns in carry-on and checked baggage. They contain explosive or flammable material that cannot travel on passenger aircraft.",
-    "packingTip": "For boating or hiking trips, buy signal flares at your destination, or bring a non-pyrotechnic signal such as an LED beacon or whistle.",
+    "shortAnswer": "No. TSA bans flares and flare guns from both carry-on and checked bags, and the FAA forbids flares and similar flammable or explosive products in any bag.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates both Flares and Flare Guns as No for carry-on bags and No for checked bags. The FAA's PackSafe chart gives the reason in its row for signal flares and road flares: flares and other similar flammable or explosive products are forbidden in carry-on and checked baggage. The ban reaches marine distress flares, the road flares in a car emergency kit and pistol-style signal launchers alike. Flare guns get their own line on the TSA list, and that entry makes no exception for an empty launcher, so expect it to be refused in both bags. Related pyrotechnics sit on the same side of the line: Fireworks and Gun Powder are also rated No in carry-on and checked bags, and the FAA says all fireworks, no matter how small, are forbidden. Battery-powered LED safety lights are a different product with no pyrotechnic charge. TSA has no entry for them, so the FAA battery rules are what apply to the lithium cells inside.",
+    "packingTip": "Leave pyrotechnic flares at home and buy replacements near your boat or campsite, or pack a battery-powered LED signal light and keep its spare lithium batteries in your carry-on.",
     "amazonKeyword": "electronic led safety flare",
     "relatedSlugs": [
       "fireworks-sparklers",
@@ -234,16 +274,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I check a flare gun with no flares?",
-        "answer": "No. TSA lists flare guns as prohibited in checked bags as well as carry-on."
+        "question": "Can I check an empty flare gun?",
+        "answer": "No. TSA lists Flare Guns as not allowed in checked bags as well as carry-on, and the entry makes no exception for a launcher with no cartridges."
       },
       {
-        "question": "Are electronic LED flares allowed?",
-        "answer": "LED flares are not pyrotechnic, but check battery rules for the type of battery inside."
+        "question": "Can I fly with road flares from my car emergency kit?",
+        "answer": "No. The FAA PackSafe chart lists signal flares and road flares as forbidden in both carry-on and checked baggage."
       },
       {
-        "question": "What about road flares in my car kit?",
-        "answer": "Road flares are flares, so they cannot go in either bag."
+        "question": "Are electronic LED flares allowed on a plane?",
+        "answer": "TSA has no entry for LED flares. The FAA battery rules apply instead: spare lithium batteries must be carried on and cannot be checked."
+      },
+      {
+        "question": "Can I bring marine distress flares for a boat trip?",
+        "answer": "No. Marine flares are still flares, and TSA rates Flares No in both bags. Plan to buy them close to where the boat is kept."
+      },
+      {
+        "question": "Are fireworks and sparklers treated the same as flares?",
+        "answer": "Yes. TSA rates Fireworks No in both bags, and the FAA says all fireworks, no matter how small, are forbidden in carry-on and checked baggage."
       }
     ]
   },
@@ -254,9 +302,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, turpentine and paint thinner are not allowed in carry-on or checked bags.",
-    "tsaRuleDetail": "TSA prohibits turpentine and paint thinner in both carry-on and checked baggage because they are flammable liquids. Flammable paints are also prohibited.",
-    "packingTip": "Artists can buy solvent at the destination or switch to an odorless, non-flammable brush cleaner that follows the liquids rules.",
+    "shortAnswer": "No. Turpentine and paint thinner are banned from carry-on and checked bags because the FAA regulates them as flammable liquids, so no small size is allowed.",
+    "tsaRuleDetail": "Turpentine and Paint Thinner have their own entry on TSA's What Can I Bring list, rated No for carry-on bags and No for checked bags. The FAA's PackSafe chart explains why. Its row for flammable paints and solvents names thinners, turpentine, MEK, acetone, lacquers and varnishes as examples, and says most paints and paint-related solvents are regulated as flammable liquids and are forbidden in carry-on or checked baggage. Since the restriction comes from the hazard rather than the container size, the 3-1-1 liquids allowance does not open a door for a travel-size bottle. TSA gives the same No rating to Flammable Paints, Flammable Liquid, Gel, or Aerosol Paint, and Spray Paint. Artists are often unsure about odorless mineral spirits and citrus-based brush cleaners. TSA has no separate entries for them, so read the label and the safety data sheet; a product marked flammable likely falls under the FAA ban. Water-based paints such as acrylics and watercolors have no specific TSA entry either, and liquid paint in carry-on likely has to follow the 3.4 oz (100 ml) container limit.",
+    "packingTip": "Leave solvents at home and buy them after you land. For travel painting, a dry watercolor pan set or solid paint sticks keeps flammable liquids out of your bag, and brushes can be rinsed in water.",
     "amazonKeyword": "travel watercolor paint set",
     "relatedSlugs": [
       "whiteboard-markers-highlighters",
@@ -265,16 +313,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring oil paints?",
-        "answer": "Non-flammable paints follow the normal liquids rules. Flammable paints are not allowed in either bag."
+        "question": "Can I bring a small bottle of turpentine in my carry-on?",
+        "answer": "No. TSA rates turpentine No for carry-on with no size exception, so even a travel-size bottle is not allowed."
       },
       {
-        "question": "Is a tiny bottle of turpentine okay?",
-        "answer": "No. The ban applies regardless of size because it is a flammable liquid."
+        "question": "Can I pack paint thinner in checked luggage?",
+        "answer": "No. TSA lists Turpentine and Paint Thinner as not allowed in checked bags, and the FAA forbids flammable paint solvents in any baggage."
       },
       {
-        "question": "Can I ship turpentine instead?",
-        "answer": "Shipping flammable liquids has its own carrier rules. Check with the shipping company first."
+        "question": "Are oil paints allowed on a plane?",
+        "answer": "TSA has no entry for oil paints, but Flammable Paints are rated No in both bags. Check the tube label; a paint marked flammable cannot fly."
+      },
+      {
+        "question": "Is spray paint allowed in checked bags?",
+        "answer": "No. TSA rates Spray Paint No for both carry-on and checked bags."
+      },
+      {
+        "question": "Are lacquer and varnish allowed?",
+        "answer": "Usually not. The FAA chart names lacquers and varnishes alongside turpentine as flammable paint-related solvents forbidden in carry-on and checked baggage."
       }
     ]
   },
@@ -425,9 +481,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, Play-Doh is allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists Play-doh as permitted in both carry-on and checked baggage. Officers may ask you to take food-like or dense items out of your bag so they do not clutter the X-ray image.",
-    "packingTip": "Bring the small single-serve tubs for the flight and keep them in a zip bag so dried crumbs do not spread through the backpack.",
+    "shortAnswer": "Yes. TSA lists Play-doh as allowed in carry-on and checked bags with no 3.4 oz (100 ml) liquid limit attached, so kids can keep a few tubs handy on board.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has a Play-doh entry rated Yes for carry-on bags and Yes for checked bags, with no special instructions. TSA's 3-1-1 guidance is aimed at things you can spill, spread, spray, pump or pour, and the Play-doh rating is a plain Yes rather than the 3.4 oz (100 ml) rating TSA gives to gels and creamy foods. Look-alike toys differ: TSA has no entry for slime, kinetic sand or therapy putty. Slime is wet and can be poured, so it is likely to be screened as a gel and held to 3.4 oz (100 ml) per container in carry-on. Snow globes, another kids' favorite, can go in carry-on only if the whole globe, base included, fits in your quart-size bag. A tightly packed toy bag can be hard to read on the X-ray, and TSA officers may ask you to take items out so the image is clear.",
+    "packingTip": "Pack two or three small tubs in a zip bag with a plastic roller and cutters, and press the lids on firmly after each use so the dough stays soft for the trip home.",
     "amazonKeyword": "mini play dough tubs pack",
     "relatedSlugs": [
       "kids-activity-tray-travel",
@@ -436,16 +492,24 @@
     ],
     "faqs": [
       {
-        "question": "Does Play-Doh count as a liquid or gel?",
-        "answer": "No. TSA lists it as allowed in carry-on without the liquids limit."
+        "question": "Does Play-Doh have to go in my liquids bag?",
+        "answer": "No. TSA rates Play-doh a plain Yes for carry-on rather than the 3.4 oz (100 ml) liquids rating, so it does not need to fit in the quart-size bag."
       },
       {
-        "question": "Is slime treated the same way?",
-        "answer": "Slime is wetter and may be treated like a gel. Pack slime in checked luggage or keep containers at 3.4 oz or less."
+        "question": "Is there a limit on how many tubs of Play-Doh I can bring?",
+        "answer": "TSA lists no quantity limit for Play-doh in carry-on or checked bags. Your airline's carry-on size and weight limits still apply."
       },
       {
-        "question": "Can I bring Play-Doh tools?",
-        "answer": "Yes. Plastic cutters and rollers are fine."
+        "question": "Is slime allowed in carry-on?",
+        "answer": "TSA has no slime entry. Because slime can be poured, it will likely be treated as a gel, so keep each container at 3.4 oz (100 ml) or less in your quart-size bag."
+      },
+      {
+        "question": "Are Play-Doh tools and molds allowed?",
+        "answer": "TSA has no entry for dough tools, and plastic rollers and cutters are likely fine. Scissors in carry-on must be less than 4 inches from the pivot point."
+      },
+      {
+        "question": "Can I put Play-Doh in checked luggage?",
+        "answer": "Yes. TSA rates Play-doh Yes for checked bags too, so extra tubs can travel in your suitcase."
       }
     ]
   },
@@ -456,9 +520,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, remote control cars are allowed in carry-on and checked bags. Spare lithium batteries must stay in your carry-on.",
-    "tsaRuleDetail": "TSA permits remote controlled cars in carry-on and checked baggage. Spare lithium-ion batteries, including RC packs, are not allowed in checked bags and must be carried on.",
-    "packingTip": "Disconnect the battery pack from the car, cover the terminals with tape and carry the spares in a fireproof pouch in your carry-on.",
+    "shortAnswer": "Yes. TSA allows remote controlled cars in carry-on and checked bags. Spare lithium RC batteries must ride in your carry-on and cannot go in checked luggage.",
+    "tsaRuleDetail": "Remote Controlled Cars are rated Yes for carry-on bags and Yes for checked bags on TSA's What Can I Bring list, with a note to pack electronics carefully and make sure all cords are wrapped. FAA rules say spare lithium batteries must be carried on and cannot be checked. If the battery stays installed and the car goes in a checked bag, the FAA says a rechargeable lithium device can be checked only if it is completely powered off and protected from accidental activation. Toy cars that run on AA or AAA cells are simpler, since TSA rates ordinary dry batteries Yes in both bags as long as they are protected from damage. Fuel-powered nitro models are a separate case: TSA rates Fuels No in both bags, and the FAA does not allow equipment that still holds residual fuel.",
+    "packingTip": "Carry the car in your cabin bag with the battery unplugged, keep spare packs in a battery pouch so the terminals cannot touch metal, and wrap the charger cord so it does not tangle.",
     "amazonKeyword": "lipo battery safe bag",
     "relatedSlugs": [
       "toy-robots",
@@ -467,16 +531,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I check my RC car with the battery inside?",
-        "answer": "Batteries installed in a device can often go in checked bags, but disconnect them. Spares must be in carry-on."
+        "question": "Can I put my RC car battery in checked luggage?",
+        "answer": "Only installed in the car, with the car completely powered off and protected from accidental activation. The FAA says spare lithium batteries must be carried on and cannot be checked."
       },
       {
-        "question": "Is the remote control allowed?",
-        "answer": "Yes. The transmitter is a normal electronic device."
+        "question": "How big an RC LiPo battery can I fly with?",
+        "answer": "The FAA allows rechargeable lithium batteries up to 100 Wh. Batteries of 101 to 160 Wh need airline approval, and anything over 160 Wh is forbidden."
       },
       {
-        "question": "What about nitro RC cars?",
-        "answer": "Fuel-powered models follow the engine and fuel rules. Drain all fuel and check with your airline."
+        "question": "Is the remote control transmitter allowed in carry-on?",
+        "answer": "TSA has no separate entry for transmitters, which travel as part of a remote controlled car rated Yes in both bags. Spare lithium cells for it stay in carry-on."
+      },
+      {
+        "question": "Can I bring a nitro RC car on a plane?",
+        "answer": "Not with fuel. TSA rates Fuels No in both bags, and the FAA does not allow flammable fuels, or equipment that still holds residual fuel, in carry-on or checked bags."
+      },
+      {
+        "question": "Are RC drones treated the same as RC cars?",
+        "answer": "No. TSA rates drones Check with Airline for both bags, while remote controlled cars get a plain Yes."
       }
     ]
   },
@@ -487,9 +559,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Gravy is allowed in carry-on only in containers of 3.4 oz (100 ml) or less. Larger jars or cans of gravy go in checked bags.",
-    "tsaRuleDetail": "TSA treats gravy as a liquid. In carry-on it must be 3.4 oz (100 ml) or less and fit in your quart-size liquids bag. Homemade gravy and gravy in a jar or can should be packed in checked baggage.",
-    "packingTip": "Freeze homemade gravy in a sealed container and double-bag it in your checked suitcase so it cannot leak if it thaws.",
+    "shortAnswer": "Yes, with limits. Gravy in carry-on must be 3.4 oz (100 ml) or less per container in your quart-size bag. Larger amounts, homemade or canned, go in checked bags.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Gravy as Yes (Less than or equal to 3.4oz/100 ml allowed) for carry-on bags and Yes for checked bags. Gravy pours, so it falls under the 3-1-1 liquids rule: containers of 3.4 ounces (100 ml) or less, all fitting in one quart-size bag per passenger. TSA's Thanksgiving travel guidance goes a step further and puts gravy, homemade or in a jar or can, on its list of foods to pack in checked baggage. Dry gravy mix is a powder, not a liquid, and TSA asks that powder-like substances over 12 oz (350 ml) go in a separate bin for X-ray screening. Frozen gravy is a frozen liquid; TSA allows frozen liquid items through the checkpoint only if they are frozen solid when presented, and once partly melted or slushy they must meet 3-1-1.",
+    "packingTip": "For checked bags, freeze gravy in a screw-top container, seal it inside a zip bag and pack it in the middle of your suitcase with clothing on every side as padding.",
     "amazonKeyword": "leakproof freezer soup containers",
     "relatedSlugs": [
       "cranberry-sauce",
@@ -498,16 +570,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring gravy packets?",
-        "answer": "Dry gravy mix is a solid powder and can go in carry-on. Prepared gravy follows the liquids rule."
+        "question": "Can I bring a jar of gravy in my carry-on?",
+        "answer": "Only if the jar holds 3.4 oz (100 ml) or less and fits in your quart-size bag. TSA's Thanksgiving tips say to check homemade or jarred gravy."
+      },
+      {
+        "question": "Are dry gravy mix packets allowed in carry-on?",
+        "answer": "Likely yes. TSA has no gravy mix entry, but dry mix is a powder, and TSA asks that powders over 12 oz (350 ml) be placed in a separate bin for X-ray screening."
       },
       {
         "question": "Can frozen gravy go through security?",
-        "answer": "Frozen items must be solid at screening. If they are partly melted, the liquids rule applies."
+        "answer": "Frozen liquids are allowed if they are frozen solid when screened. If the gravy is partly melted or slushy, it must meet the 3.4 oz (100 ml) rule."
       },
       {
-        "question": "Does canned gravy count as a liquid?",
-        "answer": "Yes. TSA says to pack canned gravy in checked luggage."
+        "question": "Is canned gravy allowed in checked luggage?",
+        "answer": "Yes. TSA rates gravy Yes for checked bags, and its holiday guidance names gravy in a jar or can as a checked-bag food."
+      },
+      {
+        "question": "Can I bring homemade gravy into the US from abroad?",
+        "answer": "Declare it. CBP requires travelers entering the United States to declare meats and animal products, and products with meat from restricted countries are usually prohibited."
       }
     ]
   },
@@ -518,9 +598,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Cranberry sauce is spreadable, so TSA says to check it. In carry-on it must be 3.4 oz (100 ml) or less.",
-    "tsaRuleDetail": "TSA counts cranberry sauce, homemade or canned, as spreadable and recommends packing it in checked baggage. A small container of 3.4 oz (100 ml) or less can go in your liquids bag.",
-    "packingTip": "Leave canned cranberry sauce in its sealed can and wrap it in a plastic bag in the middle of your checked suitcase.",
+    "shortAnswer": "Yes, with limits. TSA calls cranberry sauce spreadable, so carry-on amounts must be 3.4 oz (100 ml) or less. Bigger cans or homemade batches go in checked bags.",
+    "tsaRuleDetail": "Cranberry sauce has no row of its own on TSA's What Can I Bring list, but TSA's Thanksgiving travel guidance covers it directly: homemade or canned cranberry sauce is spreadable, so check it. In carry-on, that places it under the 3-1-1 liquids rule, which allows containers of 3.4 ounces (100 ml) or less inside one quart-size bag per passenger. Jam and Jelly follow the same logic, rated Yes (Less than or equal to 3.4oz/100 ml allowed) for carry-on and Yes for checked bags. Many travelers assume the firm, can-shaped jellied version counts as a solid. TSA's guidance names canned cranberry sauce as spreadable, so it does not get the solid-food treatment. Fresh cranberries are another matter: TSA's holiday list includes them among fresh fruits that can be carried through the checkpoint. Dried cranberries fall under Dried Fruits, rated Yes in both bags. Travelers flying from Hawaii, Puerto Rico or the U.S. Virgin Islands to the mainland generally cannot bring most fresh fruits and vegetables.",
+    "packingTip": "Leave cranberry sauce in its sealed can for checked luggage, or spoon a single serving into a 3 oz leak-proof container that fits in your carry-on liquids bag.",
     "amazonKeyword": "jar bottle protector sleeves",
     "relatedSlugs": [
       "gravy",
@@ -529,16 +609,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I carry dried cranberries?",
-        "answer": "Yes. Dried fruit is a solid food and can go in carry-on."
+        "question": "Is canned cranberry sauce allowed in carry-on?",
+        "answer": "Only in containers of 3.4 oz (100 ml) or less. TSA's Thanksgiving guidance says homemade or canned cranberry sauce is spreadable and should be checked."
       },
       {
-        "question": "Is jellied cranberry sauce a solid?",
-        "answer": "No. TSA treats it as spreadable, so the liquids rule applies."
+        "question": "Does jellied cranberry sauce count as a solid?",
+        "answer": "No. TSA describes canned cranberry sauce as spreadable, so the liquids rule applies even to the firm jellied kind."
       },
       {
-        "question": "Can I bring fresh cranberries?",
-        "answer": "TSA allows solid foods, but agricultural rules may apply when you fly from Hawaii, Puerto Rico or abroad."
+        "question": "Can I carry fresh cranberries on a plane?",
+        "answer": "Yes. TSA's Thanksgiving list includes cranberries among fresh fruits that can go through the checkpoint. Flights from Hawaii, Puerto Rico or the U.S. Virgin Islands have tighter rules."
+      },
+      {
+        "question": "Are dried cranberries okay in carry-on?",
+        "answer": "Yes. TSA rates Dried Fruits Yes for carry-on and checked bags, though officers may ask you to take food out of your bag for screening."
+      },
+      {
+        "question": "Can I pack cranberry sauce in checked luggage?",
+        "answer": "Yes. TSA's holiday guidance names checked baggage as the place for homemade or canned cranberry sauce."
       }
     ]
   },
@@ -549,9 +637,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, cooked turkey can go in carry-on or checked bags. Ice packs must be frozen solid at screening.",
-    "tsaRuleDetail": "TSA allows turkey and other meats, whether frozen, cooked or uncooked, through the checkpoint. If you use ice packs to keep it cold, they must be frozen solid when screened. Sauces and gravy with it follow the liquids rule.",
-    "packingTip": "Slice the turkey, pack it flat in freezer bags and surround it with frozen-solid ice packs inside a small soft cooler.",
+    "shortAnswer": "Yes. TSA allows turkey, frozen, cooked or uncooked, in carry-on and checked bags. Ice packs in your cooler must be completely frozen when you reach screening.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Cooked Meat, Seafood and Vegetable (No Liquid) as Yes for carry-on bags and Yes for checked bags. TSA's Thanksgiving guidance also lists turkey, chicken, ham and steak, frozen, cooked or uncooked, among foods that can be carried through the checkpoint, and stuffing and casseroles appear on the same list. The catch is what travels with the meat. TSA's Frozen Food entry says that if food is packed with ice or ice packs in a cooler, the ice must be completely frozen when brought through screening, and ice packs that are partly melted with liquid at the bottom will not be permitted. Dry ice is another option, but TSA rates it Check with Airline: the FAA limits you to 5.5 pounds that is properly packaged, vented and marked, and airline approval is required. Gravy is rated Yes only up to 3.4 oz (100 ml) in carry-on, so keep it apart from the meat.",
+    "packingTip": "Chill leftovers overnight, pack them in sealed containers inside a soft cooler with fully frozen ice packs, and keep the cooler near the top of your carry-on so it lifts out quickly.",
     "amazonKeyword": "soft cooler bag for travel",
     "relatedSlugs": [
       "gravy",
@@ -560,16 +648,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a whole frozen turkey on the plane?",
-        "answer": "TSA allows frozen meat. It still has to fit your airline's carry-on size limits."
+        "question": "Can I bring a whole frozen turkey on a plane?",
+        "answer": "Yes. TSA's Thanksgiving guidance lists turkey as allowed through the checkpoint frozen, cooked or uncooked. It still has to fit your airline's carry-on size limits."
       },
       {
-        "question": "Can I pack stuffing with my turkey?",
-        "answer": "Yes. Stuffing is a solid food."
+        "question": "Can I use dry ice to keep turkey cold?",
+        "answer": "Yes, with airline approval. TSA rates Dry Ice as Check with Airline, and the FAA limits you to 5.5 pounds that is properly packaged, vented and marked."
       },
       {
-        "question": "What if my ice pack starts to melt?",
-        "answer": "Ice packs with any liquid at the bottom are not permitted in carry-on. Refreeze them or use dry ice."
+        "question": "What if my ice packs start melting before security?",
+        "answer": "TSA's Frozen Food entry says ice packs that are partly melted with any liquid at the bottom of the container will not be permitted."
+      },
+      {
+        "question": "Can I pack turkey leftovers with stuffing?",
+        "answer": "Yes. TSA's Thanksgiving list includes stuffing, cooked or uncooked, among foods that can go through the checkpoint."
+      },
+      {
+        "question": "Can I bring cooked turkey back from another country?",
+        "answer": "Declare it. CBP requires travelers to declare meats, and many fresh, dried and some canned meats are prohibited entry into the United States."
       }
     ]
   },
@@ -580,9 +676,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Mashed potatoes count as a spreadable food, so pack them in checked bags. In carry-on they must be 3.4 oz (100 ml) or less.",
-    "tsaRuleDetail": "TSA treats foods you can spill, spread or scoop as liquids or gels, so mashed potatoes over 3.4 oz (100 ml) belong in checked baggage. Whole raw potatoes are solid and fine in carry-on to cook at your destination.",
-    "packingTip": "Fly with whole raw potatoes in your carry-on, or freeze leftover mashed potatoes in a sealed container for your checked bag.",
+    "shortAnswer": "Yes, with limits. TSA puts mashed potatoes with spreadable foods, so carry-on portions must be 3.4 oz (100 ml) or less. Pack larger amounts in your checked bag.",
+    "tsaRuleDetail": "Mashed potatoes have no row of their own on TSA's What Can I Bring list, but TSA has addressed them in holiday travel guidance. A TSA Thanksgiving release lists mashed potatoes among foods that belong in checked luggage, observing that once mashed they are not exactly a solid, and adds that it is okay to bring uncooked potatoes to cook and mash at your destination. TSA's broader rule of thumb is that if you can spill it, spread it, spray it, pump it or pour it and it is larger than 3.4 ounces, it should go in a checked bag. Whole potatoes and yams appear on TSA's list of fresh vegetables that can go through the checkpoint, though fresh produce leaving Hawaii, Puerto Rico or the U.S. Virgin Islands faces extra limits. Dry instant potato flakes are a powder, and TSA asks that powder-like substances over 12 oz (350 ml) be screened in a separate bin.",
+    "packingTip": "Bring raw potatoes and mash them after you land, or freeze cooked mashed potatoes flat in a zip bag, double-bag them and pack them in the center of your checked suitcase.",
     "amazonKeyword": "reusable silicone food storage bags",
     "relatedSlugs": [
       "gravy",
@@ -591,16 +687,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring raw potatoes?",
-        "answer": "Yes. Uncooked potatoes are solid and can go in carry-on."
+        "question": "Can I bring mashed potatoes in my carry-on?",
+        "answer": "Only a small portion of 3.4 oz (100 ml) or less in your quart-size bag. TSA's holiday guidance puts larger amounts of mashed potatoes in checked luggage."
       },
       {
-        "question": "Are instant potato flakes allowed?",
-        "answer": "Yes. Dry flakes are a solid powder."
+        "question": "Can I fly with raw potatoes?",
+        "answer": "Yes. TSA says it is okay to bring uncooked potatoes to cook and mash at your destination, and lists potatoes among fresh vegetables allowed through the checkpoint."
       },
       {
-        "question": "Do mashed sweet potatoes count too?",
-        "answer": "Yes. Under the 3-1-1 rule, any mashed or puréed side you can spread is treated like a gel."
+        "question": "Are instant mashed potato flakes allowed in carry-on?",
+        "answer": "Yes. They are a dry powder, and TSA asks that powders over 12 oz (350 ml) go in a separate bin for X-ray screening."
+      },
+      {
+        "question": "Can frozen mashed potatoes go through security?",
+        "answer": "They are likely screened like other frozen liquid items, which TSA allows only if frozen solid when presented. Slushy items must meet the 3.4 oz (100 ml) rule."
+      },
+      {
+        "question": "Can I bring a potato casserole instead?",
+        "answer": "TSA's Thanksgiving guidance lists casseroles among foods that can be carried through the checkpoint, while mashed potatoes are on its checked-bag list."
       }
     ]
   },

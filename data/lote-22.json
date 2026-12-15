@@ -309,9 +309,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, reusable silicone food storage bags are allowed in both carry-on and checked bags, either empty or filled with solid snacks.",
-    "tsaRuleDetail": "Allowed in carry-on luggage. If you fill them with solid snacks like pretzels or sliced fruit, they pass easily; liquids or dips inside must follow the 3.4 oz rule. Allowed in checked bags with no restrictions.",
-    "packingTip": "Use a clear quart-sized silicone bag to organize dry snacks or even as a reusable 3-1-1 toiletries pouch if it is transparent. Press the pinch-lock seal firmly so crumbs do not spill into your backpack.",
+    "shortAnswer": "Yes. Empty or snack-filled silicone storage bags are fine in carry-on and checked bags. Dips, soups or spreads inside are limited to 3.4 oz (100 ml) in carry-on.",
+    "tsaRuleDetail": "TSA has no entry for food storage bags, and a reusable silicone pouch is just a container, so it is likely screened like any other item. What matters is what is inside. TSA rates Snacks and Solid Foods Yes for carry-on and checked bags, and its FAQ adds that all food must undergo x-ray screening. Officers may ask you to separate foods and other items that clutter bags and obstruct clear X-ray images. Soft food is the catch. TSA says foods that are liquids, gels or aerosols must comply with the 3-1-1 rule, so hummus, yogurt, soup or sauce in a silicone bag is limited to 3.4 oz (100 ml) per container in a carry-on, while checked bags have no such limit.",
+    "packingTip": "Keep dry snacks in one silicone bag and wet foods in small containers of 3.4 oz or less, so you can lift them out quickly if an officer asks. Lay the bags flat near the top of your carry-on.",
     "amazonKeyword": "reusable clear silicone food storage bags travel",
     "relatedSlugs": [
       "snacks-solid-food",
@@ -320,12 +320,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I use a reusable silicone bag for my TSA 3-1-1 liquids?",
-        "answer": "Yes, as long as the bag is clear (transparent), roughly one quart in size, and seals securely at the top."
+        "question": "Can I bring a silicone bag of fresh fruit through airport security?",
+        "answer": "Yes at the TSA checkpoint, since TSA rates solid food Yes in both bags. Flying into the US from abroad, CBP requires you to declare fruits, vegetables and other plant and animal products."
       },
       {
-        "question": "Are Stasher bags allowed through airport security?",
-        "answer": "Yes, Stasher and similar reusable silicone bags are permitted in both carry-on and checked luggage."
+        "question": "Can I bring frozen soup in a silicone bag in my carry-on?",
+        "answer": "Only if it is frozen solid when you reach screening. TSA says frozen items that are partially melted or slushy must meet the 3-1-1 liquids limits."
+      },
+      {
+        "question": "Do I have to take silicone snack bags out of my carry-on at TSA?",
+        "answer": "Not as a rule, but TSA officers may ask you to separate foods from your bag so the X-ray image is clear."
+      },
+      {
+        "question": "Can I use a silicone bag as my TSA liquids bag?",
+        "answer": "TSA asks for one quart-sized, clear, plastic, zip-top bag per passenger. Silicone is not mentioned, so a standard plastic zip-top bag avoids questions at the checkpoint."
+      },
+      {
+        "question": "Is there a limit on how many silicone food bags I can pack?",
+        "answer": "TSA lists no quantity limit for solid food in carry-on or checked bags."
       }
     ]
   },
@@ -363,9 +375,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, a bamboo matcha whisk (chasen) is allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags. It is made of lightweight bamboo with no sharp blades. Allowed in checked bags, though the delicate bamboo tines can easily bend or snap if not protected inside a hard tube.",
-    "packingTip": "Keep the whisk inside its original clear plastic cylinder tube to protect the fragile prongs. If you are also carrying matcha powder in your carry-on, keep containers under 12 oz (350 ml) to avoid extra powder screening.",
+    "shortAnswer": "Yes. A bamboo matcha whisk (chasen) is fine in carry-on and checked bags. Matcha powder over 12 oz (350 ml) in carry-on must go in a separate bin for X-ray.",
+    "tsaRuleDetail": "TSA's list has no entry for matcha whisks, but a chasen is a small bamboo tool with no blade, fuel or battery, so it is likely screened like any other kitchen item. Questions usually come from the tea. TSA rates dry tea bags or loose tea leaves Yes in both bags, but matcha is a fine powder, and TSA's powder rule says powder-like substances greater than 12 oz. / 350 mL must be placed in a separate bin for X-ray screening. Such powders may require additional screening, containers may need to be opened, and powder that cannot be resolved at the checkpoint will not be allowed into the cabin. Brewed matcha is a different case: as a drink it is a liquid, so the 3-1-1 rule limits it to 3.4 oz (100 ml) per container in a carry-on.",
+    "packingTip": "Keep the whisk on its plastic holder or in a small rigid case so the thin tines are not crushed. Leave matcha in its sealed, labeled tin, and if you carry more than 12 oz, pack it near the top of your bag.",
     "amazonKeyword": "bamboo matcha whisk with protective travel tube",
     "relatedSlugs": [
       "matcha-green-tea-powder",
@@ -374,12 +386,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a metal milk frother wand in my carry-on too?",
-        "answer": "Yes, handheld battery-powered milk frothers are allowed in both carry-on and checked bags."
+        "question": "Can I bring matcha powder on a plane?",
+        "answer": "Yes, in carry-on and checked bags. In a carry-on, powders over 12 oz (350 ml) must be placed in a separate bin for X-ray screening."
       },
       {
-        "question": "Is a bamboo whisk allowed on international flights?",
-        "answer": "Yes, finished and treated bamboo kitchen utensils are generally allowed, though you should declare wooden items if asked by customs."
+        "question": "Does TSA count matcha powder as a liquid?",
+        "answer": "No, dry matcha is a powder. It only falls under the 3.4 oz (100 ml) liquids limit once it is mixed into a drink."
+      },
+      {
+        "question": "Can I bring an iced matcha latte through security?",
+        "answer": "Not in a cup larger than 3.4 oz (100 ml), because TSA applies the 3-1-1 rule to drinks. You can bring the empty cup through and fill it after the checkpoint."
+      },
+      {
+        "question": "Will TSA open my matcha tin at the checkpoint?",
+        "answer": "It can happen. TSA says powders may require additional screening and containers may need to be opened."
+      },
+      {
+        "question": "Do I need to declare matcha bought in Japan when I land in the US?",
+        "answer": "CBP requires travelers entering the US to declare plants and plant products, so list the tea on your customs declaration."
       }
     ]
   },
@@ -390,9 +414,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, diabetic blood glucose test strips are allowed in unlimited quantities in both carry-on and checked bags, and should always be kept in your carry-on.",
-    "tsaRuleDetail": "Allowed in carry-on luggage. Medical supplies are exempt from standard baggage limits, and keeping them with you protects them from extreme cargo temperatures. Allowed in checked bags, but not recommended because extreme heat or cold in the cargo hold can ruin strip accuracy.",
-    "packingTip": "Keep test strips tightly sealed in their original vial to protect them from humidity and cabin pressure changes. Pack all diabetic supplies together in a dedicated medical pouch for smooth TSA screening. Bring extra vials in case of flight delays.",
+    "shortAnswer": "Yes. TSA allows blood sugar test kits, including test strips and meters, in carry-on and checked bags. Let the officer know you have diabetes supplies with you.",
+    "tsaRuleDetail": "Test strips fall under TSA's Blood Sugar Test Kit entry, rated Yes for carry-on and Yes for checked bags, with one instruction: please notify the TSA officer that you have diabetes and are carrying your supplies with you. TSA has stated that diabetes related supplies, equipment and medication, including liquids, are allowed through the checkpoint once screened. Medical supplies get separate screening, and you can request a visual inspection of your insulin and diabetes supplies instead of X-ray. Other items in the same kit follow their own rules. Insulin and other medically necessary liquids are allowed above 3.4 oz (100 ml) in reasonable quantities if you declare them. A pump or glucose monitor attached to your body does not have to be removed, though it is subject to additional screening. TSA does not require strips in your carry-on, but checked bags are out of reach until you land.",
+    "packingTip": "Keep strips capped in their original vial and group the meter, strips, lancets and medication in one clear pouch you can hand over at screening. A TSA notification card is optional but can quietly explain your condition.",
     "amazonKeyword": "insulated diabetic travel organizer case strips meter",
     "relatedSlugs": [
       "blood-sugar-glucometer",
@@ -401,12 +425,24 @@
     ],
     "faqs": [
       {
-        "question": "Will airport X-ray machines damage diabetic test strips?",
-        "answer": "No. Standard carry-on X-ray scanners do not affect blood glucose test strips."
+        "question": "Do I need a doctor's note to fly with diabetic test strips?",
+        "answer": "TSA lists no such requirement. Its Blood Sugar Test Kit entry asks only that you tell the officer about your supplies, and TSA says its notification card is not required."
       },
       {
-        "question": "Do I need a doctor's note for diabetic test strips?",
-        "answer": "No, TSA does not require a prescription or doctor's note for test strips, though keeping them in original packaging helps."
+        "question": "Can I ask TSA not to X-ray my diabetes supplies?",
+        "answer": "Yes. TSA says you can request a visual inspection of your insulin and diabetes supplies; tell the officer before screening starts."
+      },
+      {
+        "question": "Can I bring glucose control solution in my carry-on?",
+        "answer": "Likely yes, as a medically necessary liquid, which TSA allows above 3.4 oz (100 ml) in reasonable quantities when you declare it at the checkpoint."
+      },
+      {
+        "question": "Do I have to take off my continuous glucose monitor at security?",
+        "answer": "No. TSA says you will not be required to remove medical devices attached to your body, but the device is subject to additional screening."
+      },
+      {
+        "question": "Who can I contact before my flight about diabetes screening?",
+        "answer": "TSA Cares, at 855-787-2227. TSA suggests calling 72 hours before your trip."
       }
     ]
   },
@@ -417,9 +453,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, capped medical lancets and lancing devices are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags as long as the lancets are capped and accompanied by a blood glucose meter bearing the manufacturer's name. Allowed in checked luggage, though carrying your daily diabetes kit in your carry-on is always safer.",
-    "packingTip": "Keep unused lancets in their sealed sterile packaging or capped inside your lancing device. Bring a small travel sharps container to safely dispose of used lancets during your trip. Notify the TSA officer at the start of screening that you are carrying medical lancets.",
+    "shortAnswer": "Yes. Lancets and lancing devices are allowed in carry-on and checked bags as part of a blood sugar test kit. Tell the officer you are carrying diabetes supplies.",
+    "tsaRuleDetail": "TSA's list has no separate entry for lancets. They belong to a glucose testing kit, and TSA's Blood Sugar Test Kit entry is Yes for carry-on and checked bags, with the instruction to notify the TSA officer that you have diabetes and are carrying your supplies with you. TSA has said diabetes related supplies and equipment are allowed through the checkpoint once screened. Some websites say lancets must be capped and paired with a meter showing the maker's name; TSA's current Blood Sugar Test Kit entry does not say that. The sharps rules people mix up belong to syringes. TSA allows unused syringes when accompanied by injectable medication and asks you to declare them, and it says used syringes should travel in a sharps disposal container or other similar hard-surface container.",
+    "packingTip": "Keep unused lancets in their sealed box or loaded in the lancing device with the cap on. Bring a small hard-sided sharps container for used ones and pack it with your meter and strips in one pouch.",
     "amazonKeyword": "compact travel sharps container for diabetic lancets",
     "relatedSlugs": [
       "diabetic-test-strips",
@@ -428,12 +464,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a travel sharps container in my carry-on?",
-        "answer": "Yes, compact hard-plastic sharps disposal containers are allowed in carry-on luggage for used lancets and pen needles."
+        "question": "Are lancets considered sharps by TSA?",
+        "answer": "TSA has no lancet entry. They are screened as part of your blood sugar test kit, which TSA rates Yes in carry-on and checked bags."
       },
       {
-        "question": "Will TSA confiscate my lancing device?",
-        "answer": "No, lancing devices are recognized medical equipment and are permitted through security when properly capped."
+        "question": "How do I fly with used lancets?",
+        "answer": "For used syringes, TSA calls for a sharps disposal container or other similar hard-surface container, and that is a practical way to carry used lancets too."
+      },
+      {
+        "question": "Can I bring insulin pen needles with my lancets?",
+        "answer": "Likely yes. TSA has no pen needle entry, but it allows unused syringes when accompanied by injectable medication, and you must declare them."
+      },
+      {
+        "question": "Do I need to tell TSA I have lancets?",
+        "answer": "TSA asks you to notify the officer that you have diabetes and are carrying your supplies, and medical supplies get separate screening."
+      },
+      {
+        "question": "Can I keep my lancing device in checked luggage?",
+        "answer": "Yes, TSA rates blood sugar test kits Yes for checked bags. Keep what you need during the flight in your carry-on, since checked bags are out of reach until you land."
       }
     ]
   },
@@ -444,9 +492,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, a rolled acupressure mat with plastic spikes is allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "Allowed in carry-on luggage. Although the plastic rosettes look spiky on an X-ray, they are blunt plastic and are permitted by TSA. Allowed in checked bags, which is often more convenient if you have a full-size mat and neck pillow set.",
-    "packingTip": "Roll the mat with the plastic spikes facing inward and place it inside its zippered fabric carry bag. Pack it near the top of your carry-on in case a TSA officer wants to visually confirm the spikes are plastic.",
+    "shortAnswer": "Yes. A rolled acupressure mat with plastic spikes is fine in carry-on and checked bags. TSA rates yoga mats and massagers Yes in both bags, with no special rules.",
+    "tsaRuleDetail": "There is no acupressure mat entry on TSA's list, so the closest matches are Yoga Mat and Massagers, both rated Yes for carry-on and Yes for checked bags with no special instructions. A mat dotted with blunt plastic rosettes is likely screened the same way. A thick roll can be hard to read on X-ray, and TSA suggests packing in neat layers to help officers get a clear look and reduce the need for additional screening. Look-alike products follow different rules. A heated or vibrating mat with a built-in lithium battery is a portable electronic device; TSA says devices containing lithium batteries should be carried in carry-on baggage, and the FAA requires any device you check to be completely powered off and protected from accidental activation. A spare battery pack must stay in the carry-on, since TSA rates power banks No for checked bags.",
+    "packingTip": "Roll the mat spikes-in and slide it into its own cloth bag so it does not snag clothing. Pack it upright along the side of your carry-on, leaving the middle of the bag in neat layers.",
     "amazonKeyword": "compact foldable travel acupressure mat carry bag",
     "relatedSlugs": [
       "yoga-mat",
@@ -455,12 +503,24 @@
     ],
     "faqs": [
       {
-        "question": "Will TSA consider an acupressure mat a weapon?",
-        "answer": "No. The short plastic pressure points are not sharp blades and are routinely cleared by TSA."
+        "question": "Can I bring an acupressure pillow with my mat?",
+        "answer": "Yes. TSA rates Pillows Yes for carry-on and checked bags, and a spiked pillow is likely treated the same way as the mat."
       },
       {
-        "question": "Can I use an acupressure mat on the airplane seat?",
-        "answer": "Yes, compact travel acupressure mats or pillows can be used against your lower back or neck during a flight."
+        "question": "Is an electric acupressure mat allowed on a plane?",
+        "answer": "Likely yes, as TSA rates electric heating pads Yes in both bags. A lithium battery adds FAA rules: a checked device must be completely powered off and protected, and spare batteries must be carried on."
+      },
+      {
+        "question": "Can I pack a massage gun with my acupressure mat?",
+        "answer": "TSA rates Massagers Yes in both bags. A rechargeable massage gun is a lithium battery device, so the FAA powered-off rule applies if you check it."
+      },
+      {
+        "question": "Can I bring heat packs to use with my mat?",
+        "answer": "TSA rates Hand Warmers and Instant Hot/Cold Packs Yes in both bags, but gel heating pads are No in a carry-on."
+      },
+      {
+        "question": "Does an acupressure mat count as a personal item?",
+        "answer": "TSA does not list a bag count, and it says carry-on size dimensions vary by airline, so check your airline rules."
       }
     ]
   },
@@ -471,9 +531,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, vinyl records are allowed in both carry-on and checked bags, and carry-on is strongly recommended to prevent warping or cracking.",
-    "tsaRuleDetail": "Allowed in carry-on luggage. Standard 12-inch LPs fit easily in a sturdy tote bag or record mailer that slides under the seat or into the overhead bin. Allowed in checked bags, but cargo hold temperature swings and rough baggage handling can warp or snap vinyl records.",
-    "packingTip": "Remove each record from its outer cardboard jacket (keeping it in the inner sleeve) to prevent seam splits during transit. Sandwich the records between two stiff corrugated cardboard pads inside a dedicated record bag. Keep records upright rather than stacked flat under heavy suitcases.",
+    "shortAnswer": "Yes. Vinyl LPs can go in carry-on or checked bags, and TSA lists no rule against them. A portable turntable with a lithium battery follows FAA battery rules.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for vinyl records or other music media. A record is a plain object with no liquid, blade, battery or fuel, so it is likely screened like any other item. A tight stack of discs can be dense on an X-ray image, and TSA suggests packing in neat layers to help officers get a clear look and reduce the need for additional screening. Most real questions involve the gear bought with records. A portable turntable with a built-in lithium battery is a portable electronic device: if checked, the FAA says it must be completely powered off and protected from accidental activation, and lithium ion batteries of 101 to 160 Wh need airline approval. Spare batteries and power banks must ride in the carry-on. Record cleaning fluid is a liquid, so carry-on bottles are limited to 3.4 oz (100 ml).",
+    "packingTip": "Carry records upright in a stiff-sided record bag, each disc in its inner sleeve and the jackets stored separately. If an officer wants a look, slide out one sleeve at a time instead of unpacking the whole stack.",
     "amazonKeyword": "vinyl record carry bag 12 inch",
     "relatedSlugs": [
       "portable-record-player",
@@ -482,12 +542,24 @@
     ],
     "faqs": [
       {
-        "question": "Will airport X-ray scanners damage vinyl records?",
-        "answer": "No. X-ray machines have zero effect on vinyl records."
+        "question": "Do I have to take vinyl records out of my bag at TSA?",
+        "answer": "TSA has no rule requiring it, but an officer may ask, since TSA officers make the final decision on what enters the secured area."
       },
       {
-        "question": "Do vinyl records fit under an airplane seat?",
-        "answer": "Yes, a standard 12-inch LP tote or mailer easily fits flat or angled under most airplane seats."
+        "question": "Can I fly with a portable record player?",
+        "answer": "Yes. If it has a lithium battery, the FAA requires a checked unit to be completely powered off and protected, and spare batteries must stay in your carry-on."
+      },
+      {
+        "question": "Can I bring record cleaning solution in my carry-on?",
+        "answer": "Only in containers of 3.4 oz (100 ml) or less inside your one quart-sized liquids bag. Larger bottles belong in checked luggage."
+      },
+      {
+        "question": "Is there a limit on how many records I can bring from a record fair?",
+        "answer": "TSA's list sets no count for records. The limits that matter are your airline's carry-on size and checked bag weight rules."
+      },
+      {
+        "question": "Can I pack vinyl records in checked luggage?",
+        "answer": "Yes, nothing on TSA's list bars them from checked bags. Pack them upright between stiff boards."
       }
     ]
   },
@@ -498,9 +570,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, smokeless chewing tobacco, snus, and nicotine pouches (like Zyn) are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags with no TSA quantity limit for personal use on domestic flights. Allowed in checked luggage. For international travel, check your destination country's duty-free tobacco limits.",
-    "packingTip": "Keep tins sealed in their original retail cans so security can quickly see what they are. Check your airline's policy before using smokeless tobacco on board, as some U.S. airlines prohibit chewing tobacco during flights.",
+    "shortAnswer": "Yes. TSA allows tobacco in carry-on and checked bags, so chewing tobacco, snus and nicotine pouches can fly. E-cigarettes and vapes are carry-on only.",
+    "tsaRuleDetail": "TSA's list rates Tobacco Yes for carry-on and Yes for checked bags, with no special instructions. Chewing tobacco, dip and snus are tobacco products, so they fall under that entry. Nicotine pouches such as Zyn are not named on TSA's list; they are dry pouches with no battery or flame, so they are likely treated the same way. The confusing cases are the items people keep next to their tins. Electronic cigarettes and vaping devices are rated Yes (Special Instructions) for carry-on and No for checked bags, because the FAA prohibits them in checked luggage. Lighters are limited too: the FAA allows one butane or absorbed-liquid lighter per passenger in carry-on or on your person, and TSA bans torch lighters in both bags. Other countries set their own import rules for tobacco, so check them before an international trip.",
+    "packingTip": "Keep pouches and dip in their original labeled cans so an officer can see what they are at a glance. If you also vape, keep the device and any spare batteries in your carry-on, never in a checked bag.",
     "amazonKeyword": "metal travel can holder for nicotine pouches",
     "relatedSlugs": [
       "vape-e-cigarette",
@@ -509,12 +581,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Zyn nicotine pouches on a plane?",
-        "answer": "Yes, Zyn and other tobacco-free nicotine pouches are completely allowed in both carry-on and checked bags."
+        "question": "Can I bring Zyn on a plane?",
+        "answer": "Likely yes, in both bags. TSA has no nicotine pouch entry, but it rates Tobacco Yes for carry-on and checked bags."
       },
       {
-        "question": "Do nicotine pouch cans need to go in my liquids bag?",
-        "answer": "No. Dry or moistened nicotine pouches are solid items and do not count toward the 3-1-1 liquid rule."
+        "question": "Is there a limit on how many cans of dip I can bring?",
+        "answer": "TSA's Tobacco entry lists no quantity limit. For international trips, the destination country may limit how much tobacco you can bring in duty-free."
+      },
+      {
+        "question": "Can I bring a vape along with my nicotine pouches?",
+        "answer": "Only in your carry-on or on your person, since TSA rates vapes No for checked bags. If your carry-on is checked at the gate, TSA says to remove the vape first."
+      },
+      {
+        "question": "Can I use chewing tobacco during the flight?",
+        "answer": "TSA rules cover what you can bring through screening, not what you use on board, so ask your airline."
+      },
+      {
+        "question": "Can I pack a lighter with my tobacco?",
+        "answer": "The FAA allows one butane or absorbed-liquid lighter per passenger in carry-on or on your person. Torch lighters are banned in both bags, and fueled lighters cannot be checked unless they meet the DOT exemption."
       }
     ]
   },
@@ -525,9 +609,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, cigars and a travel humidor case are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags. If your travel humidor uses a humidity pack (like Boveda) or gel bead tube, keep liquid or gel humidifiers under 3.4 oz (100 ml). Allowed in checked bags, though keeping a crushproof travel humidor in your carry-on protects cigars from extreme cargo temperatures.",
-    "packingTip": "Use a 2-way humidity control pouch (such as a small Boveda pack) instead of loose distilled water. Do not pack a torch lighter with your cigars—torch lighters are strictly banned in both carry-on and checked bags.",
+    "shortAnswer": "Yes. Cigars and a travel humidor are allowed in carry-on and checked bags. Torch lighters are banned in both, and humidor liquid follows the 3.4 oz carry-on rule.",
+    "tsaRuleDetail": "TSA rates Cigars Yes for carry-on and Yes for checked bags, with no special instructions. A travel humidor is a case, so it is likely screened like any container as long as what is inside is allowed. The accessories are where travelers get caught. Cigar cutters are rated Yes (Special Instructions) for carry-on: TSA says they are generally permitted but recommends packing them in checked baggage. Torch lighters are rated No in both bags; TSA notes their thin, needle-like flame can reach 2,500 F. The FAA limits passengers to one butane or absorbed-liquid lighter in carry-on or on their person, and lighters with fuel are prohibited in checked bags unless they follow the Department of Transportation exemption. Humidification is the last catch. A bottle of humidor solution or distilled water in a carry-on must be 3.4 oz (100 ml) or less and fit in your quart bag.",
+    "packingTip": "Pack cigars in a crushproof, latching humidor and put the cutter in your checked bag. If you need a flame, carry one plain disposable or Zippo-style lighter on your person rather than a torch.",
     "amazonKeyword": "crushproof waterproof 5 cigar travel humidor case",
     "relatedSlugs": [
       "cigar-cutter-guillotine",
@@ -536,12 +620,24 @@
     ],
     "faqs": [
       {
-        "question": "Are Boveda humidity packs allowed in carry-on?",
-        "answer": "Yes, small Boveda packs are well under the 3.4 oz limit and pass through TSA smoothly inside your humidor or liquids bag."
+        "question": "Can I bring a torch lighter for my cigars?",
+        "answer": "No. TSA rates torch lighters No for carry-on and checked bags, and the FAA does not allow them in either."
       },
       {
-        "question": "Can I bring a butane torch lighter for my cigars?",
-        "answer": "No. Blue-flame torch lighters are banned in both carry-on and checked luggage. Bring a standard disposable Bic lighter in your carry-on instead."
+        "question": "Can I bring a cigar cutter in my carry-on?",
+        "answer": "TSA rates cigar cutters Yes (Special Instructions) for carry-on, but it recommends packing them in checked baggage."
+      },
+      {
+        "question": "How many cigars can I take on a plane?",
+        "answer": "TSA's Cigars entry lists no quantity limit for carry-on or checked bags. Customs allowances for bringing cigars into a country are set separately."
+      },
+      {
+        "question": "Can I bring humidor solution in my carry-on?",
+        "answer": "Only in a container of 3.4 oz (100 ml) or less inside your quart-sized liquids bag. Larger bottles can go in checked bags."
+      },
+      {
+        "question": "Can I bring matches to light my cigars?",
+        "answer": "TSA permits one book of safety matches as a carry-on item, but matches are not allowed in checked bags."
       }
     ]
   },
@@ -579,9 +675,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, a satin or silk sleep bonnet is allowed in both carry-on and checked bags, and you can wear it on the plane.",
-    "tsaRuleDetail": "Allowed in carry-on luggage with zero restrictions. You may be asked to remove headwear briefly if you wear it through the airport body scanner. Allowed in checked bags with no restrictions.",
-    "packingTip": "Tuck your bonnet into a small breathable pouch inside your personal item so it stays clean until you board. Put it on after passing through TSA security if you want to avoid removing it at the checkpoint.",
+    "shortAnswer": "Yes. A satin or silk sleep bonnet is fine in carry-on and checked bags. If you wear it through screening, TSA may give it extra screening as a head covering.",
+    "tsaRuleDetail": "TSA has no bonnet entry. A satin or silk bonnet is clothing, and TSA's Belts, Clothes and Shoes entry is Yes for carry-on and checked bags, with a tip to pack in neat layers so officers get a clear look at your bag. Packing one is simple; wearing one through the checkpoint is where questions come up. The TSA FAQ says persons wearing head coverings, loose fitting or bulky garments may undergo additional security screening, and if an alarm cannot be resolved through a pat-down, you may ask to remove the head covering in a private screening area. Children are treated differently: TSA says children 12 and under can leave their shoes, light jackets and headwear on during screening. The products packed with a bonnet follow their own rules. Hair oil, leave-in conditioner or edge gel in a carry-on is limited to 3.4 oz (100 ml) per container in your quart-sized bag, while larger bottles can go in checked luggage.",
+    "packingTip": "Pack the bonnet in a small pouch in your personal item and put it on after you clear security. That skips a possible headwear check and keeps the satin off the bins and the airport floor.",
     "amazonKeyword": "silk satin sleep bonnet with travel pouch",
     "relatedSlugs": [
       "silk-pillowcase-travel",
@@ -590,12 +686,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I wear a satin bonnet through TSA security?",
-        "answer": "You can, though TSA may ask you to remove it or undergo a quick pat-down if it triggers an alert on the body scanner."
+        "question": "Do I have to take off my bonnet at TSA?",
+        "answer": "Not necessarily. TSA says head coverings may get additional screening. If a pat-down does not resolve an alarm, you can ask to remove it in a private screening area."
       },
       {
-        "question": "Are silk hair wraps allowed on flights?",
-        "answer": "Yes, silk scarves, bonnets, and sleep caps are completely allowed in the cabin."
+        "question": "Can I wear a bonnet on the plane?",
+        "answer": "Yes. TSA rules deal with screening, not with what you wear in your seat, so it is your choice once you are past the checkpoint."
+      },
+      {
+        "question": "Can I bring a silk pillowcase with my bonnet?",
+        "answer": "Yes. TSA rates both clothing and pillows Yes for carry-on and checked bags."
+      },
+      {
+        "question": "Can my child keep a bonnet or headwrap on during screening?",
+        "answer": "Yes. TSA says children 12 and under can leave their shoes, light jackets and headwear on during screening."
+      },
+      {
+        "question": "Can I bring hair oil for my night routine in my carry-on?",
+        "answer": "Yes, in containers of 3.4 oz (100 ml) or less inside your quart-sized liquids bag; larger bottles can go in checked luggage."
       }
     ]
   },
@@ -606,9 +714,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, self-heating disposable steam eye masks are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags. They use air-activated iron powder (similar to hand warmers) and contain no liquid. Allowed in checked bags with no quantity restrictions.",
-    "packingTip": "Keep each mask sealed in its individual foil packet until you are seated on the plane, as exposure to air starts the heating reaction. Pack unscented versions if you are sensitive to fragrances in an enclosed airplane cabin.",
+    "shortAnswer": "Yes. Sealed self-heating steam eye masks are fine in carry-on and checked bags. They heat like hand warmers, which TSA and the FAA allow in both bags.",
+    "tsaRuleDetail": "TSA's list has no entry for steam eye masks, but they heat the same way as air-activated hand warmers: opening the packet typically lets air reach an iron powder blend. TSA rates Hand Warmers Yes for carry-on and Yes for checked bags, and the FAA PackSafe chart says air-activated body-warming pads are not regulated as hazardous materials for transportation and may be carried in carry-on or checked baggage. Steam masks likely fall under that row, although the FAA does not name them. Look-alike products follow different rules. A gel eye mask you chill in the freezer is judged by TSA's frozen gel pack wording: in a carry-on it should be frozen solid at screening, or else meet the 3-1-1 limits. A rechargeable heated eye mask is a lithium battery device, so the FAA requires it to be completely powered off and protected if checked.",
+    "packingTip": "Leave each mask sealed in its foil packet until you are in your seat, because air starts the heat. Pack the box flat in your personal item so the packets do not tear.",
     "amazonKeyword": "unscented disposable self heating steam eye masks",
     "relatedSlugs": [
       "blackout-sleep-mask",
@@ -617,12 +725,24 @@
     ],
     "faqs": [
       {
-        "question": "Do self-heating steam eye masks count as liquids?",
-        "answer": "No. They are completely dry inside the packet and do not need to go in your 3-1-1 liquids bag."
+        "question": "Are steam eye masks considered liquids by TSA?",
+        "answer": "Disposable steam masks are dry pads, so they are likely not liquids. Gel masks differ: TSA requires frozen gel items to be frozen solid at screening or meet 3-1-1 limits."
       },
       {
-        "question": "Are air-activated warming eye masks safe on airplanes?",
-        "answer": "Yes, TSA allows air-activated warming masks and hand warmers in both carry-on and checked luggage."
+        "question": "How many steam eye masks can I pack?",
+        "answer": "TSA lists no quantity limit for hand warmers, the closest entry, and the FAA says air-activated warmers are not regulated as hazardous materials."
+      },
+      {
+        "question": "Can I bring an electric heated eye mask on a plane?",
+        "answer": "Yes, but its lithium battery brings FAA rules: a checked device must be completely powered off and protected, and spare batteries must be in your carry-on."
+      },
+      {
+        "question": "Can I use a scented steam eye mask during the flight?",
+        "answer": "TSA rules cover screening, not use on board. For toiletries, the FAA advises consulting the flight crew before using items that give off strong odors or vapors."
+      },
+      {
+        "question": "Can I put heat packs and steam masks in checked luggage?",
+        "answer": "Yes. TSA rates Hand Warmers and Instant Hot/Cold Packs Yes for checked bags, and the FAA allows air-activated warmers in checked baggage."
       }
     ]
   },
@@ -633,9 +753,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, TSA allows personal airplane seat belt extenders in carry-on and checked bags, but most airlines prohibit using personal extenders and require you to use theirs.",
-    "tsaRuleDetail": "Allowed through TSA security in carry-on bags. However, FAA and airline safety rules usually require passengers to use an airline-provided, certified extender on board. Allowed in checked luggage.",
-    "packingTip": "Simply ask a flight attendant discreetly as you board for a complimentary airline-certified seat belt extender. Note that Southwest Airlines uses a different buckle type (Type B) than most other U.S. carriers (Type A), so personal extenders often do not fit anyway.",
+    "shortAnswer": "Yes. TSA lists no rule against packing a personal seat belt extender in either bag, but the FAA says passenger-provided extenders should not be used on board.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for seat belt extenders, and a fabric strap with a metal buckle fits none of the restricted categories, so one will likely pass the checkpoint in a carry-on or checked bag. Using it in your seat is a question for the FAA and your airline, not TSA. In its Information for Operators notice InFO 12012, the FAA told airlines that seat belt extenders marketed to the public as FAA-approved should not be permitted for use. The reason is that they are not inspected and maintained under each airline's FAA-accepted maintenance program. The same notice asks operators to write procedures for passenger-provided extenders into their crewmember manuals, so a flight attendant may ask you to put yours away.",
+    "packingTip": "If you need an extender, ask a flight attendant or the gate agent for the airline's own when you board. Keep a personal one only as a backup.",
     "amazonKeyword": "padded airplane seat cushion for long flights",
     "relatedSlugs": [
       "inflatable-seat-cushion-travel",
@@ -644,12 +764,24 @@
     ],
     "faqs": [
       {
-        "question": "Do airlines charge for seat belt extenders?",
-        "answer": "No. Every major U.S. airline provides seat belt extenders free of charge upon request."
+        "question": "Can I bring my own seat belt extender through TSA security?",
+        "answer": "Likely yes. TSA's item list has no seat belt extender entry and no rule that covers a strap and buckle, so it can ride in a carry-on or checked bag."
       },
       {
-        "question": "Will TSA confiscate my personal seat belt extender?",
-        "answer": "No, TSA allows them through security, though flight attendants may ask you to swap it for an airline-issued one during the flight."
+        "question": "Can I use my own seat belt extender on the plane?",
+        "answer": "Usually not. FAA notice InFO 12012 says passenger-provided extenders should not be used because they are not inspected and maintained under the airline's FAA-accepted program."
+      },
+      {
+        "question": "Is a seat belt extender labeled FAA-approved allowed on board?",
+        "answer": "Not according to the FAA. It notes some extenders sold to the public carry an FAA-approved label and claim to meet TSO-C22g, yet it still says they should not be permitted for use."
+      },
+      {
+        "question": "How do I get a seat belt extender during a flight?",
+        "answer": "Ask a flight attendant. The FAA asks airlines to set procedures for passenger-provided extenders in their crewmember manuals, so check with your airline about its own extenders."
+      },
+      {
+        "question": "Which rules require passengers to wear seat belts?",
+        "answer": "FAA regulations in 14 CFR 91.107, 121.311 and 135.128 require passenger seat belts during specified phases of flight, including takeoff and landing."
       }
     ]
   },
@@ -660,9 +792,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, fabric or disposable airplane tray table covers are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags. They fold flat and take up almost no space in a personal item. Allowed in checked bags with no restrictions.",
-    "packingTip": "Keep the cover in the front pocket of your backpack so you can slip it onto the tray table right after boarding. Bring a small zip-top bag to store the used fabric cover until you can machine-wash it at home.",
+    "shortAnswer": "Yes. A fabric or disposable tray table cover can go in carry-on or checked bags. Any sanitizer or liquid cleaner you carry on must be 3.4 oz (100 ml) or less.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not name tray table covers, and a sheet of fabric, plastic film or paper with elastic edges matches no restricted category, so it is likely fine in either bag. The rules start with what you bring to clean the tray. Disinfecting Wipes, Wet Wipes and Baby Wipes are each rated Yes for carry-on and checked bags with no size note. Hand Sanitizers are limited to travel-size containers of 3.4 ounces (100 milliliters) or less in carry-on bags, and any liquid or gel cleaner follows the 3-1-1 rule: containers of 3.4 ounces or less, packed in one quart-size bag per passenger. Spray cans are a different case. The FAA says flammable aerosols that are not toiletries or medicinal items are forbidden in both carry-on and checked baggage.",
+    "packingTip": "Fold the cover flat and slip it into the outer pocket of your personal item, next to a pack of wipes. Wipe the tray first, then lay the cover down. Keep sanitizer in your quart-size liquids bag.",
     "amazonKeyword": "washable airplane tray table cover organizer pockets",
     "relatedSlugs": [
       "antibacterial-hand-wipes-travel",
@@ -671,12 +803,24 @@
     ],
     "faqs": [
       {
-        "question": "Do airlines allow tray table covers with storage pockets?",
-        "answer": "Yes, slip-on tray table covers are allowed during cruise, though you must fold the tray table up and stow loose items for takeoff and landing."
+        "question": "Does TSA allow tray table covers in carry-on bags?",
+        "answer": "TSA has no tray table cover entry, but fabric and plastic covers contain nothing on its restricted lists, so they are likely allowed in carry-on and checked bags."
       },
       {
-        "question": "Are disposable adhesive tray covers allowed?",
-        "answer": "Yes, just be sure to peel them off cleanly and throw them in the cabin trash before deplaning."
+        "question": "Can I bring disinfecting wipes to clean my tray table?",
+        "answer": "Yes. TSA lists Disinfecting Wipes as Yes for carry-on and Yes for checked bags, with no size limit stated."
+      },
+      {
+        "question": "How much hand sanitizer can I carry on a plane?",
+        "answer": "Carry-on hand sanitizer is limited to travel-size containers of 3.4 ounces (100 milliliters) or less. Larger bottles can go in checked bags within FAA toiletry limits of 18 oz (500 ml) per container and 70 oz (2 L) total."
+      },
+      {
+        "question": "Can I pack a can of disinfectant spray with my tray cover?",
+        "answer": "Not if it is a flammable aerosol. The FAA forbids flammable aerosols that are not toiletries or medicinal items in both carry-on and checked baggage."
+      },
+      {
+        "question": "Do sanitizer bottles need to go in my quart-size bag?",
+        "answer": "Yes. Under TSA's 3-1-1 rule, each passenger may carry one quart-size bag of liquids, gels and aerosols in containers of 3.4 ounces or less."
       }
     ]
   },
@@ -687,9 +831,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, muslin, cotton, or Velcro infant swaddle blankets are completely allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "Allowed in carry-on luggage or diaper bags with no restrictions. Allowed in checked bags with no restrictions.",
-    "packingTip": "Pack at least two lightweight muslin swaddles in your diaper bag—they double as a nursing cover, burp cloth, or makeshift changing surface. Remember that babies must be unswaddled from any carrier or held properly according to crew instructions during takeoff and landing.",
+    "shortAnswer": "Yes. Swaddle blankets are allowed in carry-on and checked bags and TSA lists no limit. Place spare swaddles on the X-ray belt with your baby's other items.",
+    "tsaRuleDetail": "TSA's Blankets entry reads Yes for carry-on bags and Yes for checked bags, with no special instructions. A muslin wrap, a velcro swaddle or a zip-up sleep sack has no separate row, but each is a blanket in practice and likely follows the same rating. Screening is where parents notice the rules. TSA's Traveling with Children page says to place all carry-on baggage, such as children's toys, bags and blankets, on the X-ray belt for screening. The same page says strollers, umbrella strollers, baby carriers, car and booster seats and backpacks must be screened by X-ray, and asks you to remove infants from strollers and car seats and carry them in arms through the walk-through metal detector. Formula, breast milk and baby food in amounts over 3.4 ounces are allowed in carry-on bags and do not need to fit in a quart-size bag; tell the officer about them at the start of screening.",
+    "packingTip": "Roll two or three swaddles tightly and keep them at the top of the diaper bag so they are easy to lift onto the belt.",
     "amazonKeyword": "lightweight muslin baby swaddle blanket travel set",
     "relatedSlugs": [
       "diaper-bag-backpack",
@@ -698,12 +842,24 @@
     ],
     "faqs": [
       {
-        "question": "Are weighted baby sleep sacks allowed in carry-on?",
-        "answer": "Yes, weighted sleep sacks are permitted, though the dense bead filling may trigger a quick manual bag check at TSA."
+        "question": "Can I bring a swaddle blanket in my carry-on?",
+        "answer": "Yes. TSA lists Blankets as Yes for carry-on and Yes for checked bags, with no special instructions."
       },
       {
-        "question": "Does a diaper bag count as a carry-on?",
-        "answer": "Most major U.S. airlines allow one diaper bag per traveling infant in addition to your standard carry-on allowance."
+        "question": "Does a baby blanket have to go through the X-ray machine?",
+        "answer": "Yes. TSA's Traveling with Children page says to place children's toys, bags and blankets on the X-ray belt for screening."
+      },
+      {
+        "question": "Do I have to take my baby out of the carrier at security?",
+        "answer": "Not always. TSA says infants may be carried in a sling or carrier through the walk-through metal detector but may get additional screening. Babies in strollers or car seats must be lifted out."
+      },
+      {
+        "question": "Can I pack formula in the diaper bag with the swaddles?",
+        "answer": "Yes. Formula, breast milk and baby food over 3.4 ounces are allowed in carry-on bags without a quart-size bag; tell the officer at the start of screening."
+      },
+      {
+        "question": "Is a sleep sack treated differently from a blanket?",
+        "answer": "TSA has no sleep sack entry. As a wearable blanket with a zipper or snaps, it likely follows the same Yes rating as Blankets for both bags."
       }
     ]
   },
@@ -714,9 +870,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, a toddler safety harness backpack with a detachable tether strap is allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags. Your toddler can wear it through the airport, though it must be removed and sent through the X-ray belt at TSA security. Allowed in checked bags with no restrictions.",
-    "packingTip": "Detach the tether strap before stepping up to the TSA conveyor belt so it does not snag on the rollers. Fill the mini backpack with lightweight snacks and a favorite small toy to keep your toddler engaged at the gate.",
+    "shortAnswer": "Yes. A toddler harness backpack is allowed in carry-on and checked bags. TSA says backpacks must be X-rayed, so it comes off your child at the checkpoint.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for child harnesses, leashes or tethers. A padded backpack with a fabric strap contains nothing on the restricted lists, so it likely travels in either bag without limits. The screening steps for families are where it matters. TSA's Traveling with Children page says strollers, umbrella strollers, baby carriers, car and booster seats and backpacks must be screened by X-ray, so the harness backpack has to come off your toddler and ride the belt while you walk through together. Children 12 and under can leave their shoes, light jackets and headwear on. What you pack inside follows the usual rules. TSA's Baby Formula entry covers formula, breast milk, toddler drinks and baby or toddler food, including puree pouches, in amounts over 3.4 ounces in carry-on bags. Plush animal-style backpacks likely fall under Stuffed Animals, rated Yes for both bags.",
+    "packingTip": "Unclip the tether and tuck it inside the backpack before you reach the belt so it does not snag in the X-ray tunnel. Keep pouches and snacks near the top in case an officer wants a closer look.",
     "amazonKeyword": "toddler safety harness mini backpack detachable leash",
     "relatedSlugs": [
       "kids-snack-cup-spill-proof",
@@ -725,12 +881,24 @@
     ],
     "faqs": [
       {
-        "question": "Can my child wear a harness backpack through the metal detector?",
-        "answer": "No. Like all backpacks, it must be removed and placed on the X-ray belt for screening."
+        "question": "Can my toddler wear a harness backpack through airport security?",
+        "answer": "No. TSA says backpacks must be screened by X-ray, so take it off your child and place it on the belt before walking through."
       },
       {
-        "question": "Does a toddler's mini backpack count as a personal item?",
-        "answer": "If your toddler has their own paid seat, they get their own personal item allowance. For lap infants, it may count toward the parent's allowance."
+        "question": "Does a child leash or tether count as a restricted item?",
+        "answer": "TSA lists no rule for child leashes or tethers, so a fabric strap likely passes in carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack toddler drinks in the harness backpack?",
+        "answer": "Yes. TSA's Baby Formula entry covers toddler drinks and baby food, including puree pouches, above 3.4 ounces in carry-on bags."
+      },
+      {
+        "question": "Does my toddler have to take off shoes at TSA?",
+        "answer": "No. TSA says children 12 and under can leave their shoes, light jackets and headwear on during screening."
+      },
+      {
+        "question": "Is a stuffed animal backpack allowed as a carry-on?",
+        "answer": "Yes. TSA rates Stuffed Animals Yes for both bags and suggests checking with your airline that a carried-on item fits in the overhead bin or under the seat."
       }
     ]
   },
@@ -741,9 +909,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, manual bulb syringes, NoseFrida tube aspirators, and battery-powered baby nasal aspirators are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "Allowed in carry-on luggage and diaper bags. If it is rechargeable with a lithium battery, keep it in your carry-on. Allowed in checked bags (remove or keep lithium batteries in carry-on).",
-    "packingTip": "Store the aspirator and extra hygiene filters inside a clean zippered pouch in your diaper bag. If you pack baby saline nasal drops alongside it, keep the bottle 3.4 oz or under—or declare medically necessary saline at TSA.",
+    "shortAnswer": "Likely yes. TSA has no nasal aspirator entry, but bulb and electric models can go in either bag. Carry-on saline is held to 3.4 oz (100 ml) unless medically necessary.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no nasal aspirator entry. A rubber bulb or a tube-and-mouthpiece model is plastic and silicone with no blade or battery, so it will likely pass in either bag. Electric aspirators need one more check. Models with a built-in rechargeable lithium battery fall under FAA guidance: such devices can be checked only if they are completely powered off and protected from accidental activation, and spare lithium batteries must be carried on and cannot be checked. The saline that often goes with an aspirator is a liquid. Under the 3-1-1 rule, carry-on liquids must be in containers of 3.4 ounces or less that fit in one quart-size bag. TSA does allow larger amounts of medically necessary liquids in reasonable quantities for your trip, which you declare to the officer at the checkpoint for inspection.",
+    "packingTip": "Pack the aspirator and spare tips in a small zip bag inside the diaper bag, and put saline drops in your quart-size liquids bag. Carry battery-powered models in your carry-on and switch them fully off.",
     "amazonKeyword": "portable baby nasal aspirator with travel case",
     "relatedSlugs": [
       "saline-nasal-rinse",
@@ -752,12 +920,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a NoseFrida on an airplane?",
-        "answer": "Yes, NoseFrida and similar manual suction aspirators are completely allowed in carry-on bags."
+        "question": "Can I bring a manual baby nasal aspirator on a plane?",
+        "answer": "Likely yes. TSA has no nasal aspirator entry, and a bulb or tube model contains nothing on its restricted lists, so it can go in carry-on or checked bags."
       },
       {
-        "question": "Are electric baby nasal aspirators allowed in carry-on?",
-        "answer": "Yes, battery-operated and USB-rechargeable nasal aspirators are permitted in carry-on luggage."
+        "question": "Can an electric nasal aspirator go in checked luggage?",
+        "answer": "If it has a rechargeable lithium battery, the FAA allows it in checked bags only when completely powered off and protected from accidental activation."
+      },
+      {
+        "question": "How much saline solution can I bring for my baby?",
+        "answer": "Carry-on saline is held to 3.4 oz (100 ml) per container in a quart-size bag, unless it is medically necessary, which TSA allows in reasonable quantities when declared."
+      },
+      {
+        "question": "Can I bring baby wipes with the aspirator?",
+        "answer": "Yes. TSA lists Baby Wipes as Yes for carry-on and checked bags, with no size limit stated."
+      },
+      {
+        "question": "Where do spare batteries for an electric aspirator go?",
+        "answer": "Spare lithium batteries must travel in your carry-on. The FAA says they cannot be packed in checked bags."
       }
     ]
   },
@@ -768,9 +948,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, pickleball paddles and plastic pickleballs are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags. Unlike baseball bats or golf clubs, TSA specifically permits pickleball paddles in the cabin. Allowed in checked bags with no restrictions.",
-    "packingTip": "Slip a neoprene paddle cover over the face of your paddle to prevent scratches from zippers or other gear. Pack pickleballs inside your shoes or a mesh pocket so they do not get crushed flat in a soft duffel.",
+    "shortAnswer": "Yes. TSA lists pickleball paddles as allowed in carry-on and checked bags, and plastic pickleballs likely pass too. Check your airline's size limit for a paddle bag.",
+    "tsaRuleDetail": "Pickleball Paddle has its own entry on TSA's What Can I Bring list: Yes for carry-on bags and Yes for checked bags, with no special instructions. Tennis Rackets are rated the same way. TSA has no separate row for pickleballs, but the balls it does list, such as Golf Balls and the Basketballs/Baseballs/Footballs/Soccer Balls entry, are Yes for both bags, so hollow plastic pickleballs likely pass without trouble. The confusion comes from other paddle and stick sports. TSA says sports equipment that can be used as a bludgeon, such as bats and clubs, is prohibited in the cabin of the plane. That is why Baseball Bats, Golf Clubs, Cricket Bats and Hockey Sticks are No for carry-on and Yes for checked, and Canoe/Kayak Paddles are No for carry-on as well. Whether a full paddle bag counts as your carry-on or personal item is up to your airline, so check its size rules before you fly.",
+    "packingTip": "Slide paddles into a padded sleeve with the balls in a mesh pouch, and stand the bag upright in the bin so the paddle faces are easy to see on the X-ray screen.",
     "amazonKeyword": "neoprene pickleball paddle cover travel sling bag",
     "relatedSlugs": [
       "tennis-racket",
@@ -779,12 +959,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring two pickleball paddles in my carry-on backpack?",
-        "answer": "Yes, you can carry multiple pickleball paddles in your carry-on as long as your bag meets airline size limits."
+        "question": "Can I take a pickleball paddle in my carry-on?",
+        "answer": "Yes. TSA's Pickleball Paddle entry is Yes for carry-on bags and Yes for checked bags, with no special instructions."
       },
       {
-        "question": "Are carbon fiber pickleball paddles allowed by TSA?",
-        "answer": "Yes, wooden, fiberglass, and carbon fiber pickleball paddles are all permitted in carry-on luggage."
+        "question": "Are pickleballs allowed through airport security?",
+        "answer": "TSA has no pickleball row, but listed balls such as Golf Balls and Basketballs/Baseballs/Footballs/Soccer Balls are Yes for both bags, so plastic pickleballs likely are too."
+      },
+      {
+        "question": "Why is a pickleball paddle allowed when a baseball bat is not?",
+        "answer": "TSA bans sports equipment that can be used as a bludgeon, such as bats and clubs, from the cabin. Baseball Bats are No for carry-on but Yes for checked."
+      },
+      {
+        "question": "Can I carry on a tennis racket as well?",
+        "answer": "Yes. TSA lists Tennis Rackets as Yes for carry-on and Yes for checked bags."
+      },
+      {
+        "question": "Can a TSA officer still stop my paddle bag?",
+        "answer": "Yes. TSA says its officers make the final decision on whether certain items are permitted into the secured areas of the airport."
       }
     ]
   },
@@ -834,9 +1026,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, standard frisbees and plastic disc golf discs are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags with no TSA restrictions. A disc golf backpack can easily serve as your personal item or carry-on. Allowed in checked bags with no restrictions.",
-    "packingTip": "Stack discs tightly together in your bag so they support each other and do not warp under pressure. Keep discs away from hot surfaces or heavy metal items that could dent the rim.",
+    "shortAnswer": "Yes, most likely. TSA lists no rule for Frisbees or disc golf discs, and plastic discs fit no banned category, so they can go in carry-on or checked bags.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no row for Frisbees, Ultimate discs or disc golf drivers, mid-ranges and putters. A molded plastic disc has no blade, point, fuel or battery, so it likely screens like the light sports gear TSA rates Yes for carry-on and checked bags, such as Golf Balls, Tennis Rackets and the Basketballs/Baseballs/Footballs/Soccer Balls entry. The rule that catches some athletes is about blunt objects. TSA says sports equipment that can be used as a bludgeon, such as bats and clubs, is prohibited in the cabin of the plane, so Golf Clubs, Baseball Bats and Hockey Sticks are No for carry-on but Yes for checked. Light-up night discs add one more rule: if a disc has a rechargeable lithium battery, the FAA says such devices can be checked only when completely powered off and protected from accidental activation.",
+    "packingTip": "Stack discs flat in your bag with soft clothes between them so the rims do not bend under heavier gear.",
     "amazonKeyword": "compact disc golf travel backpack bag",
     "relatedSlugs": [
       "pickleball-paddle-balls",
@@ -845,12 +1037,24 @@
     ],
     "faqs": [
       {
-        "question": "Will TSA flag a stack of disc golf discs on the X-ray?",
-        "answer": "Rarely, though a dense stack of 15+ plastic discs can sometimes prompt a quick peek inside your bag."
+        "question": "Can I bring a Frisbee in my carry-on bag?",
+        "answer": "Most likely yes. TSA has no Frisbee entry, and a plastic disc has none of the features its restricted lists target, such as blades, fuel or batteries."
       },
       {
-        "question": "Can I bring a disc golf retriever pole in my carry-on?",
-        "answer": "Long extendable metal retriever poles should go in checked luggage, as TSA may view long rigid poles as bludgeoning items."
+        "question": "Can I fly with a full bag of disc golf discs?",
+        "answer": "The discs likely pass in either bag; whether the whole bag counts as your carry-on or personal item is set by your airline, so check its size rules."
+      },
+      {
+        "question": "Why are golf clubs banned in carry-on but discs are not?",
+        "answer": "TSA prohibits sports equipment that can be used as a bludgeon, such as bats and clubs, from the cabin, so Golf Clubs are No for carry-on and Yes for checked."
+      },
+      {
+        "question": "Are light-up night discs allowed on planes?",
+        "answer": "Yes, within FAA battery rules. A disc with a rechargeable lithium battery can be checked only when completely powered off and protected from accidental activation."
+      },
+      {
+        "question": "Who makes the final call on my discs at security?",
+        "answer": "TSA says its officers make the final decision on whether certain items are permitted into the secured areas of the airport."
       }
     ]
   },
