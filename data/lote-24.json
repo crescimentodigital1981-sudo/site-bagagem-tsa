@@ -942,9 +942,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, stuffed animals are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists stuffed animals as permitted in carry-on and checked baggage. Large plush toys still have to fit your airline's carry-on size limits.",
-    "packingTip": "Let your child carry a favorite plush on board, and squash bigger ones into a compression bag in checked luggage.",
+    "shortAnswer": "Yes. TSA allows stuffed animals and plush toys in carry-on and checked bags. TSA says to check that a carried-on plush fits the bin or under the seat.",
+    "tsaRuleDetail": "Stuffed Animals appear on TSA's What Can I Bring list as allowed in both carry-on and checked baggage, and the entry sets no size or quantity limit. The only note on the entry is about space: TSA suggests checking with your airline that a carried-on item will fit in the overhead bin or underneath the seat. Every plush still goes through screening. TSA's page on traveling with children asks families to place toys, bags and blankets on the X-ray belt, so a child will need to let go of a favorite bear for a moment. Plush toys that talk, sing or light up hold batteries. Ordinary AA or AAA cells fall under TSA's dry battery entry, which is Yes in both bags, while toys with built-in lithium batteries follow FAA device rules: in a checked bag they must be completely powered off and protected from accidental activation.",
+    "packingTip": "Let your child hold a favorite plush until the X-ray belt, then hand it straight back after screening. Squeeze larger toys into a compression bag in checked luggage, and switch off any battery-powered plush before packing it.",
     "amazonKeyword": "giant stuffed animal storage bag",
     "relatedSlugs": [
       "kids-travel-blanket-stuffed-buddy",
@@ -953,16 +953,24 @@
     ],
     "faqs": [
       {
-        "question": "Does a stuffed animal go through the X-ray?",
-        "answer": "Yes. Hand it over with the bags."
+        "question": "Does a stuffed animal have to go through the X-ray?",
+        "answer": "Yes. TSA's guidance for families says toys, bags and blankets go on the X-ray belt for screening."
       },
       {
-        "question": "Are plush toys with batteries allowed?",
-        "answer": "Yes. Follow battery rules."
+        "question": "Can I bring a talking or light-up plush toy on a plane?",
+        "answer": "Yes. The FAA says lithium-powered devices, such as these toys, in a checked bag must be completely powered off and protected from accidental activation."
       },
       {
-        "question": "Can a large carnival prize fly in carry-on?",
-        "answer": "Only if it fits the airline's size limits."
+        "question": "Is there a size limit for stuffed animals in carry-on?",
+        "answer": "TSA sets none, but its entry advises checking with your airline that the toy fits in the overhead bin or under the seat."
+      },
+      {
+        "question": "Can I pack spare batteries for a plush toy in checked luggage?",
+        "answer": "Not lithium ones; the FAA prohibits spare lithium batteries in checked baggage. AA and AAA alkaline cells are allowed in both bags."
+      },
+      {
+        "question": "Is a snow globe gift set allowed in carry-on with the plush?",
+        "answer": "Only if the globe appears to hold 3.4 ounces of liquid or less, about tennis ball size. TSA says larger snow globes must be packed in checked baggage."
       }
     ]
   },
@@ -973,9 +981,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, toy wands are allowed in carry-on and checked bags. TSA even lists the Harry Potter wand by name.",
-    "tsaRuleDetail": "TSA lists the Harry Potter wand as permitted in carry-on and checked baggage. Plastic and resin toy wands follow the same rule.",
-    "packingTip": "Keep the wand in its box or a pencil case so the tip does not snap in the overhead bin.",
+    "shortAnswer": "Yes. TSA allows toy magic wands in carry-on and checked bags and even lists the Harry Potter wand by name. Light-up wands follow battery rules.",
+    "tsaRuleDetail": "The Harry Potter wand has its own line on TSA's What Can I Bring list, marked Yes for carry-on bags and Yes for checked bags with no special instructions. Plastic, resin and wooden toy wands are the same kind of item, so they are very likely treated the same way. Interactive wands that light up, vibrate or respond to sensors contain batteries. Swappable AA or AAA cells are allowed in both bags under TSA's dry battery entry. If the wand has a built-in lithium battery, the FAA says it should be carried in carry-on baggage, and if it goes in a checked bag it must be completely powered off and protected from accidental activation. TSA's Toy Guns and Weapons entry recommends packing toy weapons in checked baggage and says toy swords and items that resemble realistic weapons are prohibited, and Foam Toy Sword is listed as checked only. A toy lightsaber, by contrast, is allowed in both bags.",
+    "packingTip": "Pack the wand in its box or a pencil case so the tip does not snap under a heavy bag in the overhead bin. If it has a power switch, turn it off before it goes in your luggage.",
     "amazonKeyword": "wand display box",
     "relatedSlugs": [
       "toy-lightsaber",
@@ -984,16 +992,24 @@
     ],
     "faqs": [
       {
-        "question": "Are interactive wands with batteries allowed?",
-        "answer": "Yes. Follow battery rules."
+        "question": "Can I bring a Harry Potter wand from a theme park on a plane?",
+        "answer": "Yes. TSA lists the Harry Potter wand as allowed in carry-on and checked bags, with no special instructions."
       },
       {
-        "question": "Can my child wave the wand at security?",
-        "answer": "Please keep it in the bag for screening."
+        "question": "Are interactive wands with batteries allowed in checked luggage?",
+        "answer": "Yes, but the FAA says lithium-powered devices in checked bags must be completely powered off and protected from accidental activation."
       },
       {
-        "question": "Are costume swords allowed too?",
-        "answer": "Realistic toy swords are not allowed in carry-on."
+        "question": "Can a TSA officer still stop a toy wand?",
+        "answer": "Possibly. TSA says its officers make the final decision on whether certain items are permitted into the secured areas of the airport."
+      },
+      {
+        "question": "Is a toy sword allowed in carry-on like a wand?",
+        "answer": "No. TSA lists Foam Toy Sword as No for carry-on and Yes for checked."
+      },
+      {
+        "question": "Can I bring a toy lightsaber along with the wand?",
+        "answer": "Yes. TSA's Light Saber entry says you can pack a toy lightsaber in your carry-on or checked bag."
       }
     ]
   },
@@ -1004,9 +1020,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, cap guns are not allowed in carry-on. You can pack them in checked luggage.",
-    "tsaRuleDetail": "TSA lists cap guns as prohibited in carry-on bags and allowed in checked baggage. Realistic toy guns follow the same carry-on ban.",
-    "packingTip": "Pack the cap gun in your checked bag and buy the caps at your destination.",
+    "shortAnswer": "No. TSA does not allow cap guns in carry-on bags, but you can pack them in checked luggage. Realistic replica firearms follow the same carry-on ban.",
+    "tsaRuleDetail": "TSA's What Can I Bring list gives Cap Guns a No for carry-on bags and a Yes for checked bags. Toy guns in general sit under a separate entry, Toy Guns and Weapons, which is Yes with special instructions in carry-on: TSA says these toys are generally permitted but recommends packing them in checked baggage, and items that resemble realistic firearms or weapons are prohibited. Realistic Replicas of Firearms are No in carry-on and Yes in checked, so a metal or lifelike cap pistol belongs in the checked bag on two counts. The caps themselves are a separate question. TSA's list has no entry for paper cap rolls or ring caps, while Bang Snaps and Party Poppers, two other noise-making novelties, are banned from both bags. Because no official entry covers toy caps, ask your airline before packing any, or buy them after you land. The same Toy Guns and Weapons entry says replicas of explosives, such as hand grenades, are prohibited in checked and carry-on baggage.",
+    "packingTip": "Pack the cap gun in your checked suitcase, wrapped in clothing to protect it. Leave cap rolls out unless your airline confirms they are allowed, and give your child a plush or book for the cabin.",
     "amazonKeyword": "kids toy storage bin",
     "relatedSlugs": [
       "toy-guns-nerf-water-guns",
@@ -1015,16 +1031,24 @@
     ],
     "faqs": [
       {
-        "question": "Can a child bring a cap gun on the plane?",
-        "answer": "No. It must be checked."
+        "question": "Can a child bring a cap gun in a backpack on the plane?",
+        "answer": "No. TSA lists Cap Guns as No for carry-on bags, so the toy has to travel in checked luggage."
       },
       {
-        "question": "Are plastic toy pistols allowed in carry-on?",
-        "answer": "Only if they do not look realistic. Most should be checked."
+        "question": "Are cap guns allowed in checked bags?",
+        "answer": "Yes. TSA marks Cap Guns as Yes for checked bags, and Realistic Replicas of Firearms are also allowed in checked baggage."
       },
       {
-        "question": "Can I bring a cap gun to a costume party?",
-        "answer": "Yes, in checked luggage."
+        "question": "Are bang snaps or snap pops allowed on a plane?",
+        "answer": "No. TSA lists Bang Snaps as No for both carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring a plastic toy pistol in carry-on?",
+        "answer": "TSA's Toy Guns and Weapons entry says such toys are generally permitted but recommends checked baggage, and items that resemble realistic firearms are prohibited."
+      },
+      {
+        "question": "Are water guns treated the same as cap guns?",
+        "answer": "Not exactly. TSA's Toy Guns and Weapons entry recommends emptying water guns, which must follow the 3-1-1 liquids rule, but it also names squirt guns among items that resemble weapons and are prohibited, so checked baggage is the safer place."
       }
     ]
   },
@@ -1035,9 +1059,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, party poppers are not allowed in carry-on or checked bags.",
-    "tsaRuleDetail": "TSA lists party poppers as prohibited in both carry-on and checked baggage. Most use a small pyrotechnic charge to burst.",
-    "packingTip": "Use confetti cannons powered by compressed air bought at your destination, or plain confetti for celebrations.",
+    "shortAnswer": "No. TSA bans party poppers from both carry-on and checked bags, and the FAA lists poppers among fireworks, which are forbidden however small.",
+    "tsaRuleDetail": "Party Poppers are marked No for carry-on bags and No for checked bags on TSA's What Can I Bring list, so there is no bag you can pack them in. The FAA explains the reasoning. Its PackSafe chart lists poppers among its fireworks examples, next to firecrackers, bottle rockets and sparklers, and states that all fireworks, no matter how small, are forbidden in carry-on and checked baggage. A tiny tabletop popper still counts. Several related party items get the same treatment: TSA lists Bang Snaps, Firecracker, Fireworks and Sparklers as No in both bags. Confetti cannons are less clear-cut. TSA's list has no entry for them, so read the product label and ask your airline before packing one. Plain loose confetti and paper streamers have no TSA entry either. Glow sticks, often bought for the same parties, are allowed in both bags but must follow the 3-1-1 liquids rule in carry-on.",
+    "packingTip": "Buy party poppers at your destination instead of packing them. For celebrations on the road, bring plain paper confetti or streamers, which weigh almost nothing and fit in a side pocket.",
     "amazonKeyword": "biodegradable confetti pack",
     "relatedSlugs": [
       "fireworks-sparklers",
@@ -1046,16 +1070,24 @@
     ],
     "faqs": [
       {
-        "question": "Are confetti cannons allowed?",
-        "answer": "Many use compressed gas or explosive charges. Buy them at your destination."
+        "question": "Are party poppers allowed in checked luggage?",
+        "answer": "No. TSA marks Party Poppers as No for checked bags as well as for carry-on bags."
       },
       {
-        "question": "Can I bring plain confetti?",
-        "answer": "Yes. Loose confetti has no TSA restriction."
+        "question": "Why are party poppers banned on planes?",
+        "answer": "The FAA lists poppers as an example of fireworks, and its rule says all fireworks, no matter how small, are forbidden in carry-on and checked baggage."
       },
       {
-        "question": "Are party poppers allowed in checked bags?",
-        "answer": "No. TSA prohibits them in checked bags too."
+        "question": "Can I bring bang snaps or snappers for the kids?",
+        "answer": "No. TSA lists Bang Snaps as No for both carry-on and checked bags."
+      },
+      {
+        "question": "Are glow sticks allowed for a party trip?",
+        "answer": "Yes. TSA allows glow sticks in carry-on and checked bags, but in carry-on they must follow the 3-1-1 liquids rule."
+      },
+      {
+        "question": "Can I bring birthday sparklers in my suitcase?",
+        "answer": "No. TSA lists Sparklers as No in both carry-on and checked bags, and the FAA names sparklers among forbidden fireworks."
       }
     ]
   },
@@ -1066,9 +1098,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, aerosol cooking spray is not allowed in carry-on or checked bags.",
-    "tsaRuleDetail": "TSA lists cooking spray as prohibited in both carry-on and checked baggage. Oils and vinegars in bottles follow the 3.4 oz (100 ml) rule in carry-on and are allowed in checked bags.",
-    "packingTip": "Pour a little oil into a small leak-proof travel bottle instead of packing a spray can.",
+    "shortAnswer": "No. TSA bans aerosol cooking spray from carry-on and checked bags because the FAA treats it as a flammable aerosol. Bring oil in a bottle instead.",
+    "tsaRuleDetail": "Cooking spray is listed as No for carry-on bags and No for checked bags on TSA's What Can I Bring list. The reason comes from the FAA. Its PackSafe aerosols guidance names cooking spray, along with WD-40, spray paint and spray starch, as examples of flammable non-toiletry aerosols, and says flammable aerosols that do not qualify as a medicinal or toiletry article are forbidden in carry-on and checked baggage. The FAA adds that some of these products are flammable only because of the propellant gas. A pump mister or squeeze bottle of oil is not an aerosol, but in carry-on it is a liquid food, and TSA says foods that are liquids, gels or aerosols must comply with the 3-1-1 rule: containers of 3.4 ounces (100 ml) or less, all in one quart-size bag. TSA's liquids rule says to pack containers larger than 3.4 ounces in checked baggage.",
+    "packingTip": "Pour a little cooking oil into a leak-proof travel bottle of 3.4 ounces or less for your quart bag, or seal a larger bottle in a zip bag inside checked luggage. Buy spray cans after you land.",
     "amazonKeyword": "refillable oil mister bottle",
     "relatedSlugs": [
       "olive-oil-vinegar",
@@ -1077,16 +1109,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring olive oil in a bottle?",
-        "answer": "Yes, up to 3.4 oz in carry-on. Larger bottles go in checked bags."
+        "question": "Can I pack cooking spray in my checked suitcase?",
+        "answer": "No. TSA lists cooking spray as No for checked bags too, and the FAA forbids flammable non-toiletry aerosols in both carry-on and checked baggage."
       },
       {
-        "question": "Why is cooking spray banned in checked bags?",
-        "answer": "TSA lists it as No in both bags."
+        "question": "Why is cooking spray banned on planes?",
+        "answer": "The FAA names cooking spray as an example of a flammable non-toiletry aerosol and notes that some such products are flammable only because of the propellant gas."
       },
       {
-        "question": "Are pump oil misters allowed?",
-        "answer": "Non-aerosol misters follow the liquids rule."
+        "question": "Can I bring a pump oil mister in carry-on?",
+        "answer": "A non-aerosol mister holds a liquid, so in carry-on it must be 3.4 ounces (100 ml) or less and fit in your one quart-size bag."
+      },
+      {
+        "question": "Can I bring a big bottle of olive oil in my checked bag?",
+        "answer": "TSA's liquids rule says to pack containers larger than 3.4 ounces or 100 milliliters in checked baggage."
+      },
+      {
+        "question": "Are any kitchen aerosols allowed?",
+        "answer": "The FAA allows nonflammable aerosols in hazard class 2.2 with no other hazard in either bag if the nozzle is capped, up to 18 oz per can, but says very few aerosols are nonflammable, so check the label. Carry-on cans still face the 3.4 ounce (100 ml) limit."
       }
     ]
   },
@@ -1097,9 +1137,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, you can fly with a cast. Casts are allowed through the checkpoint.",
-    "tsaRuleDetail": "TSA lists casts as permitted through the checkpoint. Expect possible additional screening of the cast area.",
-    "packingTip": "Tell the officer about your cast at the start of screening, and wear loose clothing that fits over it.",
+    "shortAnswer": "Yes. You can fly with a cast. TSA allows casts through the checkpoint, but tell the officer where it is and expect extra screening of the cast area.",
+    "tsaRuleDetail": "Casts are listed as Yes for carry-on and Yes for checked bags on TSA's What Can I Bring list, so wearing one does not stop you from getting through security. TSA's page on disabilities and medical conditions explains what happens at the checkpoint. Before screening begins, tell the officer where your cast, support brace or sling is. The cast is subject to additional screening, which can include inspection, a hand-held metal detector, a test of your hands and a test of the cast for traces of explosives. You may voluntarily remove a removable cast or brace and submit it for X-ray, and a support brace that alarms must be removed for X-ray screening. You can tell the officer about your condition verbally, with a TSA Notification Card or with medical documentation. Crutches, canes and walkers are allowed too, but they must go through X-ray screening, and an officer inspects any that cannot fit.",
+    "packingTip": "Wear loose pants or sleeves that slide over the cast, and allow extra time at the checkpoint for the added screening. Keep a waterproof cast cover in your carry-on.",
     "amazonKeyword": "cast cover for shower",
     "relatedSlugs": [
       "orthopedic-brace",
@@ -1108,16 +1148,24 @@
     ],
     "faqs": [
       {
-        "question": "Is a walking boot treated like a cast?",
-        "answer": "Medical boots and braces are allowed. Tell the officer before screening."
+        "question": "Do I need a doctor's note to fly with a cast?",
+        "answer": "TSA does not require one; you can tell the officer about your condition verbally, with a TSA Notification Card, or by providing medical documentation."
       },
       {
-        "question": "Can I bring crutches?",
-        "answer": "Yes. Crutches are allowed in carry-on."
+        "question": "Will my cast set off the metal detector?",
+        "answer": "It might. TSA says additional screening is required if a cast or support appliance sets off the alarms in the walk-through metal detector or body scanner."
       },
       {
-        "question": "Should I bring a doctor's note?",
-        "answer": "It is not required, but it can help."
+        "question": "Is a walking boot screened like a cast?",
+        "answer": "TSA's medical page groups casts, support braces, slings and support appliances together, so a removable boot is likely screened the same way and can be removed for X-ray if you choose."
+      },
+      {
+        "question": "Can I bring crutches through airport security?",
+        "answer": "Yes. TSA lists crutches as allowed in carry-on and checked bags, and they must go through X-ray screening; an officer inspects them if they cannot fit through the machine."
+      },
+      {
+        "question": "Can I keep my arm sling on during screening?",
+        "answer": "Yes, but TSA says a sling is subject to additional screening, which can include an explosives trace test."
       }
     ]
   }

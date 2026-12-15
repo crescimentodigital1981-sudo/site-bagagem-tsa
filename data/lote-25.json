@@ -45,9 +45,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, E-ZPass and other toll transponders are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists E-Z Pass transponders as permitted in carry-on and checked baggage. Bring yours if you plan to drive a rental car in toll areas.",
-    "packingTip": "Keep the transponder in a foil or signal-blocking bag so it is not read by toll gantries on the way to the airport.",
+    "shortAnswer": "Yes. TSA allows E-ZPass and similar toll transponders in carry-on and checked bags. Its list names E-Z Pass Transponders with no special limits.",
+    "tsaRuleDetail": "TSA's What Can I Bring list includes E-Z Pass Transponders and marks them Yes for carry-on bags and Yes for checked bags, with no special instructions attached. The list does not name other toll tags such as SunPass, FasTrak, I-PASS or TxTag. They do the same job and are similar small devices, so they are likely treated the same way, but the only listed entry is E-Z Pass. Like anything in a carry-on, the transponder rides through X-ray screening inside your bag, and TSA officers make the final decision on what is permitted past the checkpoint. Do not leave the tag in a jacket pocket, since TSA asks travelers to empty their pockets before the body scanner. Whether the tag works in another state, or inside a rental car that already has its own toll device, depends on the toll agency and the rental company rather than TSA, so read both sets of terms before you travel.",
+    "packingTip": "Keep the transponder in a padded pocket of your carry-on so the case and mounting strips are not crushed. If the toll agency gave you a shielded storage bag, use it on the way to the airport.",
     "amazonKeyword": "toll pass blocker bag",
     "relatedSlugs": [
       "car-keys-key-fob",
@@ -56,16 +56,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I use my E-ZPass in a rental car?",
-        "answer": "Often yes, but check the rental company's toll policy."
+        "question": "Can I take my E-ZPass on a plane?",
+        "answer": "Yes. TSA lists E-Z Pass Transponders as Yes for both carry-on and checked bags."
       },
       {
-        "question": "Will the transponder set off the metal detector?",
-        "answer": "Put it in your bag so it goes through the X-ray."
+        "question": "Is a SunPass or FasTrak allowed in carry-on?",
+        "answer": "TSA's list names only E-Z Pass Transponders, but other toll tags are similar small devices and are likely treated the same; TSA officers make the final decision."
       },
       {
-        "question": "Is a SunPass or FasTrak treated the same?",
-        "answer": "TSA lists E-Z Pass transponders as allowed, and other toll transponders are similar small electronic devices."
+        "question": "Can I pack my E-ZPass in checked luggage?",
+        "answer": "Yes. The TSA entry for E-Z Pass Transponders is Yes for checked bags as well as for carry-on."
+      },
+      {
+        "question": "Can I keep the transponder in my pocket through the body scanner?",
+        "answer": "No. TSA asks travelers to remove all items from their pockets, including non-metallic items, before walking into the imaging portal."
+      },
+      {
+        "question": "Does an E-ZPass need special screening at security?",
+        "answer": "No special instructions apply. TSA's entry for E-Z Pass Transponders is a plain Yes in both bags, so it goes through the X-ray with the rest of your carry-on."
       }
     ]
   },
@@ -76,9 +84,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, Christmas crackers are not allowed in carry-on or checked bags.",
-    "tsaRuleDetail": "TSA lists English Christmas crackers as prohibited in both carry-on and checked baggage. The snap strip inside each cracker contains a small explosive charge.",
-    "packingTip": "Buy crackers at your destination, or pack cracker kits without snaps and add the paper hats and jokes yourself.",
+    "shortAnswer": "No. TSA bans English Christmas crackers from carry-on and checked bags. Pack the paper hats and small gifts on their own and buy crackers there.",
+    "tsaRuleDetail": "English Christmas Crackers have their own line on TSA's What Can I Bring list, marked No for carry-on bags and No for checked bags. TSA does not give a reason in the entry. The likely issue is the snap, the strip that makes a small bang when the cracker is pulled, since TSA treats other noise-making novelties the same way: Party Poppers, Bang Snaps and Firecracker are all No in both bags. The FAA's fireworks rule points in the same direction, saying all fireworks, no matter how small, are forbidden in carry-on and checked baggage, with poppers named among its examples, although the FAA chart does not name Christmas crackers. Paper crowns, printed jokes and small trinkets have no TSA entry restricting them, so they are likely fine loose in your bag. A homemade cracker built from a cardboard tube with no snap strip is mostly paper and likely clears screening, but the TSA officer makes the final decision.",
+    "packingTip": "Buy crackers after you land, or pack a snap-free cracker kit and fill it at your destination with the hats, jokes and gifts. Keep store-bought crackers out of every bag, checked or carry-on.",
     "amazonKeyword": "make your own christmas crackers kit",
     "relatedSlugs": [
       "party-poppers",
@@ -87,16 +95,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring crackers without the snap?",
-        "answer": "Kits sold without snaps avoid the explosive part. The snap is the issue."
+        "question": "Can I put Christmas crackers in my checked suitcase?",
+        "answer": "No. TSA marks English Christmas Crackers as No for checked bags as well as for carry-on bags."
       },
       {
-        "question": "Are Christmas cracker toys allowed?",
-        "answer": "Small toys and paper hats are fine on their own."
+        "question": "Why are Christmas crackers not allowed on planes?",
+        "answer": "TSA does not state a reason, but the bang from the snap is the likely issue; TSA also bans Party Poppers and Bang Snaps in both bags."
       },
       {
-        "question": "Can I ship Christmas crackers instead?",
-        "answer": "Shipping rules for items with snaps vary. Ask the carrier first."
+        "question": "Can I bring cracker kits without the snaps?",
+        "answer": "TSA has no entry for snap-free kits. Without a snap they are mostly paper, so they are likely fine, and TSA officers make the final decision."
+      },
+      {
+        "question": "Are other holiday party items banned too?",
+        "answer": "Sparklers, Fireworks and Party Poppers are all No in both bags on TSA's list, while glow sticks are allowed if they follow the 3-1-1 rule in carry-on."
+      },
+      {
+        "question": "Can I carry Christmas crackers on if I declare them?",
+        "answer": "No. TSA's ruling for English Christmas Crackers is No in carry-on and in checked bags, and declaring them at the checkpoint does not change that listing."
       }
     ]
   },
@@ -107,9 +123,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, fidget spinners are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists fidget spinners as permitted in carry-on and checked baggage. Light-up spinners with batteries follow battery rules.",
-    "packingTip": "Keep one in a pocket of your child's backpack for takeoff and landing.",
+    "shortAnswer": "Yes. TSA allows fidget spinners in carry-on and checked bags with no special limits. Light-up spinners with lithium batteries follow FAA device rules.",
+    "tsaRuleDetail": "Fidget Spinners are listed on TSA's What Can I Bring list as Yes for carry-on bags and Yes for checked bags, with no special instructions. The entry does not separate plastic, metal or ceramic-bearing models, and TSA officers still make the final decision at the checkpoint. Light-up and Bluetooth spinners contain small batteries. If the battery is lithium, the FAA says devices powered by lithium batteries should be carried in carry-on baggage, and any packed in a checked bag must be completely powered off and protected from accidental activation. Spare lithium batteries cannot go in checked bags at all, so carry replacements in the cabin and protect them from short circuit. A spinner with blade-shaped arms or sharp edges is likely to get a closer look and could be treated as a sharp object. Children 12 and under can keep shoes and light jackets on during screening, but the spinner still has to come out of their pocket and go through the X-ray with the bags.",
+    "packingTip": "Keep a spinner in an outer pocket of your child's backpack for takeoff and landing, and put it in the bin before walking through screening.",
     "amazonKeyword": "quiet fidget toys travel pack",
     "relatedSlugs": [
       "toy-robots",
@@ -118,16 +134,24 @@
     ],
     "faqs": [
       {
-        "question": "Are metal fidget spinners allowed?",
-        "answer": "Yes."
+        "question": "Are metal fidget spinners allowed in carry-on?",
+        "answer": "Yes. TSA's Fidget Spinners entry is Yes for carry-on and checked bags and does not separate metal from plastic models."
       },
       {
-        "question": "Are other fidget toys allowed?",
-        "answer": "Most small fidget toys have no TSA restrictions."
+        "question": "Can I bring a light-up fidget spinner in checked luggage?",
+        "answer": "Yes, but the FAA says lithium-powered devices in checked bags must be completely powered off and protected from accidental activation."
       },
       {
-        "question": "Can I bring a spinner with LED lights?",
-        "answer": "Yes. Follow battery rules."
+        "question": "Do I need to take a fidget spinner out of my pocket at security?",
+        "answer": "Yes. TSA asks travelers to remove all items from their pockets, including non-metallic items, before entering the imaging portal."
+      },
+      {
+        "question": "Are spare batteries for a spinner allowed in checked bags?",
+        "answer": "Not lithium ones. The FAA says spare lithium metal and lithium ion batteries are always prohibited in checked baggage and must be placed in carry-on."
+      },
+      {
+        "question": "Are other kids' toys like toy robots allowed on planes?",
+        "answer": "Yes. TSA lists Toy Robots as Yes in both bags, noting that a carried-on item should fit in the overhead bin or under the seat."
       }
     ]
   },
@@ -138,9 +162,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, foam toy swords are not allowed in carry-on. Pack them in checked luggage.",
-    "tsaRuleDetail": "TSA lists foam toy swords as prohibited in carry-on bags and allowed in checked baggage. Toy lightsabers are a separate item and are allowed in carry-on.",
-    "packingTip": "Slide foam swords along the side of the checked suitcase and give your child a lightsaber or plush toy for the cabin.",
+    "shortAnswer": "No. TSA does not allow foam toy swords in carry-on bags, but they can go in checked luggage. Toy lightsabers are a separate entry and are allowed.",
+    "tsaRuleDetail": "Foam Toy Sword is listed on TSA's What Can I Bring list as No for carry-on bags and Yes for checked bags. This matches TSA's broader Toy Guns and Weapons entry, which says these toys are generally permitted yet recommends packing them in checked baggage, and states that squirt guns, Nerf guns, toy swords or other items that resemble realistic firearms or weapons are prohibited. The confusing part is the toy lightsaber. TSA's Light Saber entry is Yes in both bags and says you can pack a toy lightsaber in your carry-on or checked bag, so a plastic lightsaber can ride in the cabin while a foam sword cannot. Real swords and sabers differ: TSA lists both as No in carry-on and Yes in checked, and sharp objects in checked bags should be sheathed or securely wrapped. Pool noodles have no TSA entry, so a noodle sword likely falls under the foam toy sword rule.",
+    "packingTip": "Lay foam swords flat along the side of the checked suitcase so they do not bend. For the cabin, give your child a plush toy or a toy lightsaber instead.",
     "amazonKeyword": "foam sword set kids",
     "relatedSlugs": [
       "toy-lightsaber",
@@ -149,16 +173,24 @@
     ],
     "faqs": [
       {
-        "question": "Why is a foam sword not allowed but a lightsaber is?",
-        "answer": "TSA lists them separately: foam swords are checked only, while toy lightsabers are allowed in carry-on."
+        "question": "Why is a foam sword banned in carry-on but a lightsaber is allowed?",
+        "answer": "TSA lists them as separate items: Foam Toy Sword is No for carry-on, while its Light Saber entry says a toy lightsaber can go in carry-on or checked bags."
       },
       {
-        "question": "Can a pool noodle sword go in carry-on?",
-        "answer": "TSA lists foam toy swords as checked only. Check it."
+        "question": "Can I pack a foam sword in checked luggage?",
+        "answer": "Yes. TSA marks Foam Toy Sword as Yes for checked bags."
       },
       {
-        "question": "Are costume swords allowed?",
-        "answer": "Realistic swords must be checked."
+        "question": "Are Nerf swords and blasters allowed in carry-on?",
+        "answer": "TSA's Toy Guns and Weapons entry names Nerf guns and toy swords among items that resemble weapons and are prohibited, and it recommends checking toy weapons."
+      },
+      {
+        "question": "Can I bring a costume sword for cosplay?",
+        "answer": "Pack it in checked baggage. TSA lists Swords and Sabers as No for carry-on and Yes for checked, and sharp objects should be sheathed or securely wrapped."
+      },
+      {
+        "question": "Can a child carry a very small foam sword on board?",
+        "answer": "No. TSA's Foam Toy Sword entry has no size exception for carry-on, and TSA officers may prohibit any item they believe poses a security threat."
       }
     ]
   },
@@ -169,9 +201,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, football helmets are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits football helmets in carry-on and checked baggage. A helmet is bulky, so check your airline's carry-on size limit.",
-    "packingTip": "Stuff the helmet with socks and pads to save space and protect the face mask.",
+    "shortAnswer": "Yes. TSA lists football helmets as allowed in both carry-on and checked bags with no special limits. Your airline's size rules decide if it fits in the cabin.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Football Helmets as Yes for carry-on bags and Yes for checked bags, with no special instructions. A general Helmets entry carries the same rating, so youth and adult helmets are very likely covered alike. The ball is fine too: the Basketballs/Baseballs/Footballs/Soccer Balls entry is Yes in both bags, and Sports Cleats are rated Yes as well. Where travelers get caught is the rest of the gear bag. TSA says sports equipment that can be used as a bludgeon, such as bats and clubs, is prohibited in the cabin of the plane, so a baseball bat packed beside the helmet has to go in checked luggage. TSA sets no size rule for helmets, which means the practical limit in the cabin is your airline's carry-on size and bag count.",
+    "packingTip": "Fill the helmet shell with socks, gloves or a mouthguard case so the space is not wasted, and wrap the face mask in a towel. If you check it, use a padded bag or a hard case so heavier luggage cannot crack the shell.",
     "amazonKeyword": "football helmet bag",
     "relatedSlugs": [
       "baseball-glove-cleats",
@@ -180,16 +212,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring shoulder pads?",
-        "answer": "Yes. Pads have no restrictions."
+        "question": "Can I carry a football helmet onto the plane?",
+        "answer": "Yes. TSA rates Football Helmets as Yes for carry-on bags, but it may count toward your airline's carry-on allowance, so check the airline's size and bag limits first."
       },
       {
-        "question": "Are cleats allowed in carry-on?",
-        "answer": "TSA lists sports cleats as allowed."
+        "question": "Can I bring a football in my carry-on?",
+        "answer": "Yes. TSA's Basketballs/Baseballs/Footballs/Soccer Balls entry is Yes for both carry-on and checked bags."
       },
       {
-        "question": "Can I bring a signed collectible helmet?",
-        "answer": "Yes. Carry it on to protect it."
+        "question": "Are football cleats allowed through TSA security?",
+        "answer": "Yes. TSA lists Sports Cleats as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack a baseball bat in the same carry-on as my helmet?",
+        "answer": "No. Baseball Bats are No for carry-on and Yes for checked, because TSA bans sports equipment that can be used as a bludgeon from the cabin."
+      },
+      {
+        "question": "Can I bring a bike or motorcycle helmet too?",
+        "answer": "Yes. TSA's general Helmets entry is rated Yes for both carry-on and checked bags."
       }
     ]
   },
@@ -200,9 +240,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, gel-type candles are not allowed in carry-on, but they can go in checked bags. Solid wax candles are allowed in both.",
-    "tsaRuleDetail": "TSA lists gel-type candles as prohibited in carry-on bags and allowed in checked baggage. Gel candles are treated differently from solid wax candles, which can go in carry-on.",
-    "packingTip": "Pack gel candles upright in a sealed bag in your checked suitcase, cushioned so the glass cannot crack.",
+    "shortAnswer": "No for carry-on. TSA bans gel-type candles from carry-on bags but allows them in checked luggage. Solid wax candles are allowed in both carry-on and checked bags.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Gel-Type Candles as No for carry-on bags and Yes for checked bags. The entry gives no explanation, but gel candles are made from a soft, jelly-like material rather than hard wax, which likely explains why TSA keeps them out of the cabin entirely instead of handling them under the 3.4 oz liquids rule. The entry has no size exception, so even a small gel candle is not listed as allowed in carry-on. Confusion usually comes from look-alikes. Solid Candles are rated Yes in both bags, which covers ordinary wax and soy candles. A clear candle in a glass jar can look like wax but be gel, so read the label before you pack. TSA lists Glass as Yes in both bags, so the jar itself is not the issue. Lighting supplies have separate rules: disposable and Zippo lighters are allowed in carry-on, and TSA allows them in checked bags only without fuel.",
+    "packingTip": "Pack gel candles in your checked suitcase, upright inside a zip bag and wrapped in clothing so the gel and glass stay intact. If you want a candle in your carry-on, choose a solid wax or soy one instead.",
     "amazonKeyword": "candle travel tin set",
     "relatedSlugs": [
       "candles-wax",
@@ -211,16 +251,24 @@
     ],
     "faqs": [
       {
-        "question": "How do I know if my candle is gel?",
-        "answer": "Gel candles are clear or translucent and jelly-like."
+        "question": "Can I bring a gel candle in my carry-on if it is under 3.4 oz?",
+        "answer": "No. TSA lists Gel-Type Candles as No for carry-on with no size exception, so even a small one belongs in checked luggage."
       },
       {
-        "question": "Are wax candles allowed in carry-on?",
-        "answer": "Yes. Solid wax candles are allowed."
+        "question": "Are soy or wax jar candles allowed in a carry-on?",
+        "answer": "Yes. TSA's Solid Candles entry is Yes for both carry-on and checked bags."
       },
       {
-        "question": "Can I bring matches for the candle?",
-        "answer": "One book of safety matches is allowed in carry-on, but not in checked bags. Strike-anywhere matches are banned in both."
+        "question": "Can I put a gel candle in my checked suitcase?",
+        "answer": "Yes. TSA rates Gel-Type Candles as Yes for checked bags."
+      },
+      {
+        "question": "Can I pack a lighter with my candles?",
+        "answer": "A disposable or Zippo lighter is allowed in your carry-on, and TSA allows those lighters in checked bags only without fuel."
+      },
+      {
+        "question": "Is a candle in a glass jar a problem at security?",
+        "answer": "Not because of the glass, since TSA lists Glass as Yes in both bags; what matters is whether the candle is solid wax or gel."
       }
     ]
   },
@@ -231,9 +279,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, glass picture frames are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits glass picture frames in carry-on and checked baggage. Glass breaks easily in checked bags, so carry fragile frames on board.",
-    "packingTip": "Tape an X across the glass and wrap the frame in a sweater, so if it cracks the shards stay in place.",
+    "shortAnswer": "Yes. TSA allows glass picture frames in both carry-on and checked bags and set no size limit. A frame in your carry-on still has to fit your airline's bag size rules.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has a Glass Picture Frame entry rated Yes for carry-on bags and Yes for checked bags, with no special instructions. A separate Glass entry has the same rating, so TSA does not list a glass pane among banned sharp objects. Framed photos, certificates and diplomas can all go through the checkpoint. The artwork inside is fine as well, because TSA lists Paintings as Yes in both bags. The real limits come from elsewhere. TSA sets no size rule for frames, so a large frame in the cabin must meet your airline's carry-on size and count rules, and an oversized one may need to be checked or shipped. Breakage is the other practical concern, since glass travels poorly when bags are stacked.",
+    "packingTip": "Put an X of painter's tape across the glass so any crack stays in place, then sandwich the frame between cardboard or folded clothes. Carrying it on lets you keep it flat and away from heavy suitcases.",
     "amazonKeyword": "picture frame moving boxes",
     "relatedSlugs": [
       "paintings-artwork",
@@ -242,16 +290,24 @@
     ],
     "faqs": [
       {
-        "question": "Will a large frame fit in carry-on?",
-        "answer": "TSA allows it; airline size limits decide."
+        "question": "Can I bring a large framed picture on a plane?",
+        "answer": "TSA rates Glass Picture Frame as Yes in carry-on bags, but your airline decides whether a large frame fits its carry-on size limits."
       },
       {
-        "question": "Can I bring a framed diploma?",
-        "answer": "Yes."
+        "question": "Is it better to carry on or check a framed photo?",
+        "answer": "Both are allowed, since TSA lists Glass Picture Frame as Yes in each; carrying it on keeps it away from rough baggage handling."
       },
       {
-        "question": "Should I remove the glass?",
-        "answer": "It is safer to pack the glass separately in cardboard."
+        "question": "Can I bring a framed painting or print?",
+        "answer": "Yes. TSA lists both Paintings and Glass Picture Frame as Yes for carry-on and checked bags."
+      },
+      {
+        "question": "Does glass count as a sharp object at TSA?",
+        "answer": "Not on TSA's list. Its Glass entry is rated Yes for both carry-on and checked bags, though officers make the final decision at the checkpoint."
+      },
+      {
+        "question": "Can I bring a snow globe along with a framed gift?",
+        "answer": "In carry-on only if it holds 3.4 oz or less and the whole globe, base included, fits in your quart-size bag; TSA says larger snow globes must be packed in checked baggage."
       }
     ]
   },
@@ -262,9 +318,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, an empty glass vase is allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists empty glass vases as permitted in carry-on and checked baggage. A vase holding water would fall under the liquids rule.",
-    "packingTip": "Fill the empty vase with socks, then wrap it in bubble wrap and place it in the center of your bag.",
+    "shortAnswer": "Yes. TSA allows an empty glass vase in carry-on and checked bags. Fresh flowers can come too, but only without water, so pour it out before the checkpoint.",
+    "tsaRuleDetail": "TSA's What Can I Bring list includes Glass Vase (empty) and rates it Yes for carry-on bags and Yes for checked bags. The word empty is the key detail. Water left in a vase counts as a liquid, and TSA's 3-1-1 rule limits carry-on liquids to containers of 3.4 ounces (100 ml) or less that fit in one quart-size bag, so a vase holding water will not clear the checkpoint as is. Flowers raise the same issue: TSA's Flowers entry says fresh flowers are allowed through the checkpoint without water. Size is something TSA does not address; a tall vase in the cabin has to fit your airline's carry-on limits. Flying into the US from abroad adds another layer, since CBP requires travelers to declare plants and plant products.",
+    "packingTip": "Dry the vase completely, stuff the inside with socks or tissue so it cannot flex, and wrap the outside in a sweater. In a carry-on, stand it upright in the middle of the bag, away from shoes and other hard items.",
     "amazonKeyword": "glass vase protective sleeve",
     "relatedSlugs": [
       "flowers-bouquet-plants",
@@ -273,16 +329,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I carry flowers in a vase with water?",
-        "answer": "Pour out the water before screening. Flowers are allowed."
+        "question": "Can I bring a vase with flowers in it through TSA?",
+        "answer": "Yes, as long as there is no water in it; TSA's Flowers entry says fresh flowers are allowed through the checkpoint without water."
       },
       {
-        "question": "Is crystal allowed?",
-        "answer": "Yes. Pack it carefully."
+        "question": "Can I check a glass vase in my suitcase?",
+        "answer": "Yes. TSA lists Glass Vase (empty) as Yes for checked bags, but padding it well is up to you."
       },
       {
-        "question": "Should I check a fragile vase?",
-        "answer": "TSA allows both, but carry-on protects it better."
+        "question": "What if my vase still has a little water in it?",
+        "answer": "Water is a liquid, so in a carry-on it falls under the 3-1-1 rule of 3.4 ounces (100 ml) or less per container in one quart-size bag; pour it out before screening."
+      },
+      {
+        "question": "Is a crystal or ceramic vase treated differently?",
+        "answer": "TSA has no separate entry for crystal or ceramic vases; its Glass and Glass Vase (empty) entries are both Yes, and other empty vases are likely handled the same way."
+      },
+      {
+        "question": "Do I need to declare flowers when flying into the US?",
+        "answer": "Yes. CBP requires travelers entering the United States to declare plants, seeds and plant products, and fresh flowers are plant material."
       }
     ]
   },
@@ -293,9 +357,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, cheese graters are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists graters as permitted in carry-on and checked baggage. Officers can still take a closer look at sharp kitchen tools.",
-    "packingTip": "Cover the grating surface with a cardboard sleeve so it does not snag fabric in your bag.",
+    "shortAnswer": "Yes. TSA lists graters as allowed in both carry-on and checked bags. Keep real knives and loose slicing blades out of your carry-on, since knives must be checked.",
+    "tsaRuleDetail": "A cheese grater falls under the Grater entry on TSA's What Can I Bring list, rated Yes for carry-on bags and Yes for checked bags with no special instructions. Box graters, flat rasp graters and rotary graters are not listed separately, but they share the same perforated metal design, so the Grater rating is likely the one that applies. TSA draws its line at true blades. The Knives entry is No for carry-on and Yes for checked, except knives with rounded blades and blunt edges without serration, such as butter knives, or plastic cutlery. Meat Cleavers are also No in carry-on. A mandoline slicer has no entry of its own; with an exposed straight blade it is likely treated like a knife, so checking it is the safer choice. Utensils are Yes in both bags.",
+    "packingTip": "Cover the grating surface with cardboard or a silicone sleeve so it cannot snag clothes or slice a bag lining. If the grater has a removable slicing blade, pack that piece in checked luggage instead.",
     "amazonKeyword": "microplane grater blade cover",
     "relatedSlugs": [
       "cutting-board",
@@ -304,16 +368,24 @@
     ],
     "faqs": [
       {
-        "question": "Is a mandoline slicer allowed?",
-        "answer": "Slicers have blades and are not covered by the grater rule. Check them."
+        "question": "Can I bring a microplane zester in my carry-on?",
+        "answer": "TSA has no separate zester entry, but its Grater entry is Yes for carry-on and checked bags, and a rasp-style zester is likely covered by it."
       },
       {
-        "question": "Can I bring a zester?",
-        "answer": "Small zesters are similar to graters, but officers decide."
+        "question": "Can I bring a block of cheese with my grater?",
+        "answer": "Yes. TSA lists Cheese (Solid) as Yes in both bags, while creamy cheese is limited to 3.4 oz in carry-on."
       },
       {
-        "question": "Can I bring a block of cheese to grate?",
-        "answer": "Solid cheese is allowed in carry-on."
+        "question": "Can I pack a mandoline slicer in my carry-on?",
+        "answer": "TSA has no mandoline entry; its Knives entry bans blades other than rounded butter knives and plastic cutlery from carry-on, so a bladed slicer is safer in checked luggage."
+      },
+      {
+        "question": "Is a cutting board allowed through security?",
+        "answer": "TSA says plastic and small wood cutting boards are generally allowed, but the final decision rests with checkpoint officers."
+      },
+      {
+        "question": "Can I bring cheese home from another country?",
+        "answer": "Declare it. CBP requires travelers entering the United States to declare meats, fruits, vegetables, plants, seeds, plant and animal products."
       }
     ]
   },
@@ -324,9 +396,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Hoverboards are allowed through the checkpoint, but whether they can fly depends on your airline. Many airlines ban them.",
-    "tsaRuleDetail": "TSA lists hoverboards as Check with Airline for both carry-on and checked baggage. Hoverboards are allowed through the checkpoint, but the airline decides because of their large lithium batteries.",
-    "packingTip": "Call your airline before you go to the airport. If it refuses hoverboards, ship it or rent one at your destination.",
+    "shortAnswer": "Check with your airline. TSA lets hoverboards through the checkpoint, but the airline decides, and FAA bans any with a lithium battery over 160 Wh in all bags.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Hoverboards as Check with Airline for both carry-on and checked bags and says they are allowed through the checkpoint, but you should check with your airline for its policy. The reason is the battery. The FAA's PackSafe page on portable recreational vehicles covers hover boards and self-balancing scooters and says the airline must approve them. A lithium ion battery over 100 watt hours needs airline approval, and a device whose battery exceeds 160 Wh is prohibited in both carry-on and checked baggage. The FAA notes that most board-type self-balancing scooters are rated about 158.4 Wh, just under that cap, while most unicycle and Segway-type scooters exceed 160 Wh and are prohibited. An airline may refuse these devices entirely, limit them to carry-on, or ask for proof of the battery size if it is not clearly marked. The device must also be protected from accidental activation.",
+    "packingTip": "Find the watt-hour rating on the battery label, or multiply volts by amp hours, and save a photo of it before you fly. Get your airline's answer before the trip, and if it says no, ship the board or rent one where you are going.",
     "amazonKeyword": "hoverboard carrying bag",
     "relatedSlugs": [
       "segway",
@@ -335,16 +407,24 @@
     ],
     "faqs": [
       {
-        "question": "Why do so many airlines ban hoverboards?",
-        "answer": "Their lithium batteries are usually large, and airlines set their own rules."
+        "question": "How many watt hours is a typical hoverboard battery?",
+        "answer": "The FAA says most board-type self-balancing scooters are rated about 158.4 Wh, under the 160 Wh cap but above the 100 Wh level that needs airline approval."
       },
       {
-        "question": "Can I remove the battery and carry it on?",
-        "answer": "Only if your airline allows it and the battery meets watt-hour limits."
+        "question": "Can I bring an electric unicycle or Segway on a plane?",
+        "answer": "Usually not. The FAA says most unicycle and Segway-type scooters have batteries over 160 Wh, and any such device is prohibited in carry-on and checked bags."
       },
       {
-        "question": "Is an electric scooter treated the same?",
-        "answer": "Battery-powered mobility devices follow airline battery rules too."
+        "question": "How do I calculate my hoverboard's watt hours?",
+        "answer": "Multiply volts by amp hours; the FAA's own example is 36 volts x 4.4 Ah, which equals 158.4 Wh."
+      },
+      {
+        "question": "Can I fly with a hoverboard that was recalled?",
+        "answer": "Not unless the recalled battery has been removed or otherwise made safe, according to the FAA's PackSafe guidance."
+      },
+      {
+        "question": "Will TSA stop my hoverboard at security?",
+        "answer": "TSA says hoverboards are allowed through the checkpoint, so whether it can fly is up to your airline's policy."
       }
     ]
   },
@@ -355,9 +435,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, a kirpan is not allowed in carry-on bags. It can be packed in checked luggage.",
-    "tsaRuleDetail": "TSA lists kirpans as prohibited in carry-on bags and allowed in checked baggage. Sharp items in checked bags should be sheathed or securely wrapped. Travelers can request private screening for religious items.",
-    "packingTip": "Keep the kirpan in its sheath and wrap it in cloth inside your checked bag, and tell the officer if you need private screening for other religious items.",
+    "shortAnswer": "No for carry-on. TSA bans kirpans from carry-on bags and allows them in checked luggage, where any sharp blade should be sheathed or securely wrapped.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has a Kirpans entry rated No for carry-on bags and Yes for checked bags. TSA describes the kirpan with the same words it uses for Swords, as a cutting or thrusting weapon, and the entry adds that any sharp objects in checked baggage should be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors. The entry sets no minimum blade length, so a small kirpan is rated the same as a large one, and since the carry-on rating covers what passes through the checkpoint, a kirpan worn under clothing likely gets the same No as one in a bag. The entry lists no religious exception. Other knife rules point the same way: TSA's Knives entry is No for carry-on except for knives with rounded blades and blunt edges, such as butter knives, or plastic cutlery.",
+    "packingTip": "Keep the kirpan in its sheath, then wrap it in a thick cloth or place it in a small hard case inside your checked bag. Decide this before you leave home, because a kirpan found at the checkpoint cannot continue in the cabin.",
     "amazonKeyword": "kirpan gatra holder",
     "relatedSlugs": [
       "pocket-knife",
@@ -366,16 +446,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I wear a kirpan through the checkpoint?",
-        "answer": "No. TSA lists kirpans as checked only."
+        "question": "Can a Sikh traveler wear a kirpan through airport security?",
+        "answer": "Likely not. TSA rates Kirpans as No for carry-on bags and lists no exception for one that is worn, so plan to pack it in checked luggage."
       },
       {
-        "question": "Can I wear my kara and dastar?",
-        "answer": "Yes. You may request private screening if additional screening is needed."
+        "question": "Is there a size limit for a kirpan in checked bags?",
+        "answer": "TSA lists no size limit for Kirpans in checked bags; it asks that sharp objects there be sheathed or securely wrapped."
       },
       {
-        "question": "Are small symbolic kirpans allowed?",
-        "answer": "TSA's listing does not set a size exception. Pack it in checked bags."
+        "question": "Can I bring a small symbolic kirpan pendant with no edge?",
+        "answer": "TSA has no separate entry for kirpan jewelry, so it is a judgment call; TSA says the final decision rests with the officer on whether an item is allowed through the checkpoint."
+      },
+      {
+        "question": "How should I pack a kirpan in checked luggage?",
+        "answer": "Keep it sheathed or securely wrapped, which TSA asks for all sharp objects in checked baggage to protect baggage handlers and inspectors."
+      },
+      {
+        "question": "Does TSA treat kirpans the same as swords?",
+        "answer": "Yes. Both entries are No for carry-on and Yes for checked bags, and both use the same cutting or thrusting weapons wording."
       }
     ]
   },
@@ -386,9 +474,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, kubotans are not allowed in carry-on. Pack them in checked luggage.",
-    "tsaRuleDetail": "TSA lists kubatons (kubotans) as prohibited in carry-on bags and allowed in checked baggage. Remove the kubotan from your keys before you get to security.",
-    "packingTip": "Take the kubotan off your key ring at home and pack it in your checked suitcase.",
+    "shortAnswer": "No for carry-on. TSA lists kubotans (spelled Kubatons) as banned from carry-on bags but allowed in checked luggage, even when one hangs on your key ring.",
+    "tsaRuleDetail": "TSA's What Can I Bring list spells it Kubatons and rates it No for carry-on bags and Yes for checked bags, with no description or exceptions. A kubotan is a short rod, often sold as a keychain, meant for striking or pressure points in self-defense. That likely puts it alongside the blunt weapons TSA keeps out of the cabin, such as Night Sticks and Billy Clubs, both rated No for carry-on and Yes for checked. Attaching it to your keys does not change the rating, and because keys travel in a pocket or screening bin, the rod is easy to forget until an officer finds it. Other self-defense items have their own entries: Brass Knuckles are No in carry-on and Yes in checked, and TSA notes they are still illegal in some states. Pepper spray is No in carry-on, and one 4 fl. oz. (118 ml) container with a safety mechanism to prevent accidental discharge is allowed in checked baggage.",
+    "packingTip": "Take the kubotan off your key ring at home and pack it in your checked bag, so you are not asked to give it up at the checkpoint. If you fly with a carry-on only, leave it at home or ship it ahead.",
     "amazonKeyword": "detachable keychain clip",
     "relatedSlugs": [
       "keychain-pepper-alarm-whistle",
@@ -397,16 +485,24 @@
     ],
     "faqs": [
       {
-        "question": "Is a personal alarm keychain allowed?",
-        "answer": "Personal alarms without sprays or blades are generally allowed."
+        "question": "Can I keep a kubotan on my keychain through security?",
+        "answer": "No. TSA lists Kubatons as No for carry-on bags, so take it off your keys and pack it in checked luggage."
       },
       {
-        "question": "Can I bring pepper spray on my keys?",
-        "answer": "No. Self-defense sprays are not allowed in carry-on."
+        "question": "Is a plastic or aluminum kubotan allowed in carry-on?",
+        "answer": "TSA's Kubatons entry has no material exception, so both plastic and metal versions are rated No for carry-on."
       },
       {
-        "question": "Will TSA take my keys?",
-        "answer": "Only the prohibited item. Remove it first to avoid delays."
+        "question": "Can I bring pepper spray on my keychain?",
+        "answer": "Not in carry-on; TSA allows one 4 fl. oz. (118 ml) container in checked baggage if it has a safety mechanism to prevent accidental discharge."
+      },
+      {
+        "question": "Are cat ear self-defense keychains allowed in carry-on?",
+        "answer": "TSA has no separate entry for them; Brass Knuckles are No for carry-on, and TSA says the final decision on any item rests with the officer at the checkpoint."
+      },
+      {
+        "question": "Are stun guns allowed in checked luggage?",
+        "answer": "TSA lists Stun Guns/Shocking Devices as No for carry-on and Yes (Special Instructions) for checked bags."
       }
     ]
   },
@@ -417,9 +513,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, at-home laser and IPL hair removal devices are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists laser hair removers as permitted in carry-on and checked baggage. Devices with lithium batteries follow battery rules, and fragile electronics are safer in carry-on.",
-    "packingTip": "Pack the device in its original foam case with the charger, and switch on the safety lock if it has one.",
+    "shortAnswer": "Yes. TSA allows laser hair removers in carry-on and checked bags. Lithium battery models must be fully off in checked bags, and spare lithium batteries stay in carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has its own Laser Hair Remover entry, rated Yes for carry-on bags and Yes for checked bags with no special instructions. TSA's Laser Pointers entry is also Yes in both bags, so the laser itself is not what draws limits. Batteries are where the FAA adds conditions. Its PackSafe guidance says devices powered by lithium batteries should be carried in carry-on baggage, and when they are in checked baggage they must be completely powered off and protected to prevent unintentional activation or damage. Spare lithium batteries are always prohibited in checked baggage, and rechargeable lithium ion batteries are limited to 100 watt hours each unless the airline approves a larger one. Some treatments use a cooling gel or skin prep product; in a carry-on those follow the 3-1-1 liquids rule, meaning containers of 3.4 ounces (100 ml) or less in one quart-size bag.",
+    "packingTip": "Pack the device in your carry-on in its original case so the treatment window stays clean and unscratched. If it has to go in a checked bag, switch it fully off, use its lock mode if it has one, and keep the charger with it.",
     "amazonKeyword": "ipl device travel case",
     "relatedSlugs": [
       "epilator",
@@ -428,16 +524,24 @@
     ],
     "faqs": [
       {
-        "question": "Do I need to remove it for X-ray?",
-        "answer": "Officers may ask you to remove it."
+        "question": "Can I bring an IPL hair removal device on a plane?",
+        "answer": "TSA has no separate IPL entry; its Laser Hair Remover entry is Yes for carry-on and checked bags, and an IPL handset is likely treated the same way."
       },
       {
-        "question": "Can I bring the eye protection goggles?",
-        "answer": "Yes."
+        "question": "Can I pack a cordless laser hair remover in checked luggage?",
+        "answer": "Yes, but the FAA requires lithium-powered devices in checked baggage to be completely powered off and protected from unintentional activation."
       },
       {
-        "question": "Is a cordless model allowed in checked bags?",
-        "answer": "Installed batteries are usually fine. Spare lithium batteries must be in carry-on."
+        "question": "Can I bring the cooling gel in my carry-on?",
+        "answer": "Only in containers of 3.4 ounces (100 ml) or less inside your one quart-size liquids bag; larger tubes belong in checked luggage."
+      },
+      {
+        "question": "What battery limits apply to a rechargeable hair removal device?",
+        "answer": "The FAA limits lithium ion batteries to 100 watt hours each, and with airline approval you may carry up to two spare batteries rated 101 to 160 Wh."
+      },
+      {
+        "question": "Can I bring an electric razor too?",
+        "answer": "Yes. TSA lists Electric Razors as Yes for both carry-on and checked bags."
       }
     ]
   },
@@ -448,9 +552,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, mallets are not allowed in carry-on. Pack them in checked luggage.",
-    "tsaRuleDetail": "TSA lists mallets as prohibited in carry-on bags and allowed in checked baggage. This includes rubber mallets for camping and woodworking mallets.",
-    "packingTip": "Pack the mallet with your tent stakes in your checked bag so all your camp tools are in one place.",
+    "shortAnswer": "No for carry-on. TSA lists mallets as banned from carry-on bags and allowed in checked luggage, the same rating it gives hammers, axes and hatchets.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has a Mallets entry rated No for carry-on bags and Yes for checked bags, with no description or size exception. Hammers carry the identical rating, and so do Axes and Hatchets. The entry does not separate rubber, wooden or metal heads, so a rubber mallet for tile or camping and a wooden carpenter's mallet are likely covered alike. TSA's wording on sports gear shows the logic: equipment that can be used as a bludgeon, such as bats and clubs, is prohibited in the cabin of the plane. The confusing case is music. TSA lists Drumsticks as Yes in both bags, so soft percussion mallets for a xylophone or timpani likely follow that entry rather than the tool rule, although the officer makes the final call. TSA's Wrenches/Pliers entry, by contrast, bans tools longer than 7 inches, measured end to end when assembled, from carry-on.",
+    "packingTip": "Pack the mallet in checked luggage with the head wrapped in a towel or bubble wrap so it cannot dent other items. Lay it flat along the bottom of the suitcase near the wheels to keep the weight low.",
     "amazonKeyword": "rubber camping mallet",
     "relatedSlugs": [
       "hammer-wrench",
@@ -459,16 +563,24 @@
     ],
     "faqs": [
       {
-        "question": "Is a croquet mallet treated the same?",
-        "answer": "TSA lists mallets as checked only. Pack croquet mallets in checked bags."
+        "question": "Can I bring a rubber mallet in my carry-on?",
+        "answer": "No. TSA's Mallets entry is No for carry-on bags and makes no exception for rubber heads, so pack it in checked luggage."
       },
       {
-        "question": "Can I bring a meat tenderizer mallet?",
-        "answer": "It is a mallet. Check it."
+        "question": "Are drum mallets allowed in carry-on bags?",
+        "answer": "TSA has no drum mallet entry, but Drumsticks are Yes for carry-on and checked bags, and soft percussion mallets are likely treated the same way."
       },
       {
-        "question": "Are hammers allowed in carry-on?",
-        "answer": "No. TSA lists hammers as checked only."
+        "question": "Can I bring a hammer in my checked bag?",
+        "answer": "Yes. TSA lists Hammers as No for carry-on and Yes for checked bags, the same rating as Mallets."
+      },
+      {
+        "question": "Is a croquet mallet allowed on a plane?",
+        "answer": "TSA has no croquet entry; given the Mallets rating and the cabin ban on sports gear that can be used as a bludgeon, it likely belongs in checked luggage."
+      },
+      {
+        "question": "Can I bring tent stakes along with a camping mallet?",
+        "answer": "Not in carry-on. TSA lists Tent Spikes as No for carry-on and Yes for checked bags, so pack both in your checked bag."
       }
     ]
   },
@@ -479,9 +591,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, meat cleavers are not allowed in carry-on. Pack them, sheathed, in checked luggage.",
-    "tsaRuleDetail": "TSA lists meat cleavers as prohibited in carry-on bags and allowed in checked baggage. Sharp items in checked bags should be sheathed or securely wrapped to protect baggage handlers.",
-    "packingTip": "Use a blade guard or a folded cardboard sleeve taped shut before packing the cleaver in your checked bag.",
+    "shortAnswer": "No. Meat cleavers are banned from carry-on bags but allowed in checked luggage, where TSA says sharp objects should be sheathed or securely wrapped.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Meat Cleavers as No for carry-on and Yes for checked bags. The general Knives entry works the same way: only knives with rounded blades and blunt edges without serration, such as butter knives, plus plastic cutlery, may go in the cabin. The Meat Cleavers entry gives no size exception, so even a small cleaver stays out of the cabin. In checked luggage, TSA asks that any sharp object be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors. Related kitchen gear is treated differently. TSA lists Cutting Boards as Yes in both bags and says plastic and small wood boards are generally allowed, while Cast Iron Cookware is No for carry-on and Yes for checked. A cook flying with a full knife roll should plan to check the entire set.",
+    "packingTip": "Slide the cleaver into a rigid blade guard or wrap the edge in thick cardboard taped shut, then place it in the middle of your checked suitcase between clothes so the blade cannot shift or cut through the bag.",
     "amazonKeyword": "cleaver blade guard",
     "relatedSlugs": [
       "cutting-board",
@@ -490,16 +602,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a chef's knife?",
-        "answer": "Knives, except plastic or round-bladed butter knives, must be checked."
+        "question": "Can I bring a meat cleaver in my carry-on bag?",
+        "answer": "No. TSA lists meat cleavers as not allowed in carry-on bags, so one cannot pass the checkpoint into the cabin."
       },
       {
-        "question": "Do I need a hard case?",
-        "answer": "A blade guard is enough if it covers the edge securely."
+        "question": "How should I pack a cleaver in checked luggage?",
+        "answer": "TSA says sharp objects in checked bags should be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors."
       },
       {
-        "question": "Can I bring a knife roll in carry-on?",
-        "answer": "No. Knife rolls with blades must be checked."
+        "question": "Can I fly with a chef's knife roll?",
+        "answer": "Only in checked bags. TSA's Knives entry is No for carry-on and Yes for checked, with an exception only for rounded, blunt blades like butter knives."
+      },
+      {
+        "question": "Is a cutting board allowed in carry-on?",
+        "answer": "Generally yes. TSA says plastic and small wood cutting boards are allowed, though the final decision rests with checkpoint officers."
+      },
+      {
+        "question": "Can I carry a cast iron skillet with my cleaver?",
+        "answer": "Not in the cabin. TSA's Pots and Pans entry says cast iron skillets are prohibited in carry-on bags and must be placed in checked baggage."
       }
     ]
   },
@@ -510,9 +630,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, nail guns are not allowed in carry-on. Pack them in checked luggage.",
-    "tsaRuleDetail": "TSA lists nail guns as prohibited in carry-on bags and allowed in checked baggage. Gas-powered nailers also need their fuel cells removed, since fuels and flammable gas are prohibited.",
-    "packingTip": "Remove the battery and any gas cartridge, then pack the nail gun in its hard case inside your checked bag.",
+    "shortAnswer": "No. Nail guns are not allowed in carry-on bags. TSA allows them in checked luggage, but spare lithium batteries must ride in the cabin instead.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Nail Guns as No for carry-on and Yes for checked bags, with no extra description. The broader Power Tools entry points the same way: power tools must be packed in checked bags, including drills and drill bits, and batteries installed in devices must be protected from accidental activation. Cordless nailers add FAA battery rules. A lithium battery-powered tool can be checked only if it is completely powered off and protected from accidental activation, such as in the manufacturer's hard case, and the FAA suggests removing the battery and packing it in your carry-on while checking the tool. Spare lithium batteries must be packed in carry-on baggage and cannot be checked. Gas-powered framing and trim nailers are the tricky case. The FAA's hazmat overview lists flammable gas powered machinery and equipment, along with CO2 cartridges, under Class 2 gases, and TSA permits compressed gas cylinders only when they are empty, so a sealed fuel cell likely cannot fly in either bag.",
+    "packingTip": "Remove the battery or fuel cell, clear any nails from the magazine and engage the trigger lock if the tool has one. Pack the nailer in its hard case in your checked bag and keep spare lithium batteries in your carry-on with the terminals protected.",
     "amazonKeyword": "nail gun hard case",
     "relatedSlugs": [
       "drill-power-tools",
@@ -521,16 +641,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring nails in my carry-on?",
-        "answer": "Loose nails have no specific rule, but pack them with the tool."
+        "question": "Can I take a cordless nail gun in my carry-on?",
+        "answer": "No. TSA lists nail guns as not allowed in carry-on bags, and its Power Tools entry says power tools must be packed in checked bags."
       },
       {
-        "question": "Is a cordless nailer's battery allowed?",
-        "answer": "Spare lithium batteries must be in carry-on."
+        "question": "Where do nail gun batteries go when I fly?",
+        "answer": "Spare lithium batteries must travel in carry-on baggage. If a battery stays in a checked tool, the FAA says the tool must be completely powered off and protected from accidental activation."
       },
       {
-        "question": "Can I bring a staple gun?",
-        "answer": "Staplers for paper are allowed. Heavy-duty staple guns are tools; officers decide."
+        "question": "Can I bring nailer fuel cells on a plane?",
+        "answer": "Sealed fuel cells likely count as prohibited under TSA's Small Compressed Gas Cartridges entry, which allows only an empty cylinder in either bag."
+      },
+      {
+        "question": "Is a regular office stapler allowed in carry-on?",
+        "answer": "Yes. TSA lists staplers as allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Can I fly with a cordless drill instead?",
+        "answer": "Only in checked bags. TSA's Power Tools entry names drills and drill bits as items that must be packed in checked baggage."
       }
     ]
   },
@@ -541,9 +669,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Segways can fly only if your airline approves. TSA says to check with the airline for both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists Segways as Check with Airline for carry-on and checked baggage. Most airlines handle them as mobility devices or refuse them because of their batteries.",
-    "packingTip": "Contact your airline's special assistance or baggage line well before your trip and ask about battery requirements.",
+    "shortAnswer": "Check with your airline. TSA lets Segways through the checkpoint, but airlines decide, and FAA bans any with a lithium ion battery over 160 Wh.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Segways as Check with Airline for both carry-on and checked bags. The entry says Segways are allowed through the checkpoint and asks travelers to check with the airline for its policy. Hoverboards and Bicycles carry the same rating. The real limit is the battery. The FAA's PackSafe page on portable recreational vehicles covers hover boards, self-balancing scooters and unicycle scooters, and says airline approval is required for any lithium ion battery exceeding 100 watt hours (Wh). A device with a lithium ion battery over 160 Wh is prohibited as carry-on or checked baggage, and the FAA tells travelers to contact the airline to see whether it accepts these vehicles at all. The FAA adds that most Segway-type scooters have a battery over 160 Wh and are therefore prohibited. A Segway used as a mobility aid likely falls under the FAA's mobility device guidance instead, where advance arrangements and extra check-in time may be necessary.",
+    "packingTip": "Call your airline's accessibility or baggage desk with the battery's watt hour rating from the label or manual, and get any approval confirmed before you reach the airport.",
     "amazonKeyword": "segway carrying bag",
     "relatedSlugs": [
       "hoverboard",
@@ -552,16 +680,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I use a Segway as a mobility aid?",
-        "answer": "Ask your airline. Mobility device rules differ from leisure rules."
+        "question": "Will TSA let a Segway through the security checkpoint?",
+        "answer": "Yes. TSA says Segways are allowed through the checkpoint, but it rates them Check with Airline, so the airline decides whether one flies."
       },
       {
-        "question": "Does TSA screen Segways at the checkpoint?",
-        "answer": "If your airline accepts it, TSA screens it like other large items."
+        "question": "What battery size is too big to fly?",
+        "answer": "The FAA prohibits a recreational device with a lithium ion battery over 160 Wh in carry-on or checked bags, and anything over 100 Wh needs airline approval."
       },
       {
-        "question": "Are electric unicycles treated the same?",
-        "answer": "Battery-powered rideables depend on airline policy."
+        "question": "Are hoverboards treated the same as Segways?",
+        "answer": "Yes. TSA rates hoverboards Check with Airline for both bags, and the FAA's portable recreational vehicle rules cover hover boards and self-balancing scooters alike."
+      },
+      {
+        "question": "Can I use a Segway as a mobility device on a flight?",
+        "answer": "Ask your airline early. FAA mobility device guidance says advance arrangements and extra check-in time may be necessary."
+      },
+      {
+        "question": "Can I bring a spare Segway battery?",
+        "answer": "Spare lithium batteries must be in carry-on only. TSA allows up to two spares rated 101 to 160 Wh with airline approval, and larger ones cannot fly."
       }
     ]
   },
@@ -572,9 +708,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, sewing machines are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists sewing machines as permitted in carry-on and checked baggage. Sewing needles are allowed too, but scissors have their own rule.",
-    "packingTip": "Lower the presser foot, remove the needle and pack the machine in a padded rolling case.",
+    "shortAnswer": "Yes. Sewing machines are allowed in carry-on and checked bags. For the cabin, TSA says to confirm with your airline that it fits the overhead bin or seat.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Sewing Machine as Yes for both carry-on and checked bags. The only note is practical: for items you wish to carry on, check with the airline to make sure the item will fit in the overhead bin or underneath the seat. The accessories cause more confusion than the machine. Sewing Needles are Yes in both bags, and TSA says knitting needles and needlepoint tools can generally go in carry-on or checked baggage. Scissors may go in carry-on only if they are less than 4 inches from the pivot point. Circular thread cutters and any other cutter or needlepoint tool that contains a blade must be placed in checked baggage, which likely covers rotary cutters too. TSA lists Safety pin and Stick Pins as Yes in both bags, while bobbins and thread have no entries of their own.",
+    "packingTip": "Remove the needle, lower the presser foot onto a fabric scrap and pad the machine inside its case. Put scissors with blades 4 inches or longer from the pivot point and any rotary cutter in your checked bag.",
     "amazonKeyword": "sewing machine rolling case",
     "relatedSlugs": [
       "sewing-kit",
@@ -583,16 +719,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring sewing scissors?",
-        "answer": "Scissors with blades shorter than 4 inches from the pivot are allowed in carry-on."
+        "question": "Can I bring a sewing machine as a carry-on?",
+        "answer": "Yes. TSA allows it, but says to check with your airline that the item will fit in the overhead bin or under the seat."
       },
       {
-        "question": "Is a serger treated the same?",
-        "answer": "A serger is a sewing machine. It is allowed."
+        "question": "Are sewing scissors allowed in my carry-on?",
+        "answer": "Yes, if the blades are less than 4 inches from the pivot point. Longer scissors must go in checked bags."
       },
       {
-        "question": "Can I bring rotary cutters?",
-        "answer": "Rotary cutters have blades. Pack them in checked bags."
+        "question": "Can I take a rotary cutter on a plane?",
+        "answer": "Pack it in checked bags. TSA says circular thread cutters and other cutters that contain blades must be placed in checked baggage, and a rotary cutter likely falls under that."
+      },
+      {
+        "question": "Are sewing needles allowed in carry-on?",
+        "answer": "Yes. TSA rates sewing needles as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack a serger or embroidery machine?",
+        "answer": "TSA has no separate entry for sergers, but they are likely treated like the Sewing Machine entry, which is Yes for both bags."
       }
     ]
   },
@@ -603,9 +747,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, spear guns are not allowed in carry-on. Pack them in checked luggage.",
-    "tsaRuleDetail": "TSA lists spear guns as prohibited in carry-on bags and allowed in checked baggage. Remove or unload the spear and secure the bands before packing.",
-    "packingTip": "Pack the spear gun in a padded gun bag with the shafts separate and the tips covered.",
+    "shortAnswer": "No. TSA bans spear guns from carry-on bags but allows them in checked luggage. Cover the spear tips, and leave sealed CO2 or gas cylinders at home.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Spear Guns as No for carry-on and Yes for checked bags, with no added description. The shafts and tips likely belong in checked luggage with the gun, and TSA's general advice for sharp objects is to sheathe or securely wrap them to prevent injury to baggage handlers and inspectors. Spare gas cylinders are a separate problem. TSA's CO2 Cartridge and Small Compressed Gas Cartridges entries are No for both bags unless the cylinder is empty, and it must be clearly visible to the officer that it is empty. Other dive and fishing gear follows its own entries. A dive knife falls under the Knives entry, which is No for carry-on and Yes for checked. Fishing rods are permitted in carry-on and checked bags, but TSA says sharp tackle such as large fish hooks should be sheathed, wrapped and packed in checked baggage. TSA also tells anglers to check with the airline about fishing rods, which is likely wise for a long spear gun case too.",
+    "packingTip": "Remove or loosen the bands, cap every spear tip and pack the gun and shafts together in a padded case inside your checked bag so nothing sharp can poke through.",
     "amazonKeyword": "speargun travel bag",
     "relatedSlugs": [
       "snorkel-mask-full-face",
@@ -614,16 +758,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring the spear shafts in carry-on?",
-        "answer": "No. Pack them with the gun in checked bags."
+        "question": "Can I bring a spear gun in my carry-on?",
+        "answer": "No. TSA lists spear guns as not allowed in carry-on bags, so the gun must travel in checked baggage."
       },
       {
-        "question": "Are dive knives allowed in carry-on?",
-        "answer": "No. Knives must be checked."
+        "question": "How do I pack spear tips in checked luggage?",
+        "answer": "TSA says any sharp objects in checked bags should be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors."
       },
       {
-        "question": "Is a pole spear treated the same?",
-        "answer": "Spearfishing gear with sharp tips should be checked."
+        "question": "Can I fly with CO2 cartridges for dive gear?",
+        "answer": "Not loose sealed ones. TSA allows only an empty cylinder that is clearly empty to the officer, except a life vest with up to two cartridges inside plus two spares."
+      },
+      {
+        "question": "Is a dive knife allowed in carry-on?",
+        "answer": "No. TSA's Knives entry is No for carry-on and Yes for checked, with exceptions only for rounded, blunt blades like butter knives."
+      },
+      {
+        "question": "Can I bring a fishing rod on the same trip?",
+        "answer": "Yes. TSA permits fishing rods in carry-on and checked bags, but large fish hooks should be sheathed and packed in checked baggage."
       }
     ]
   },
@@ -634,9 +786,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, spray starch is not allowed in carry-on or checked bags.",
-    "tsaRuleDetail": "TSA lists spray starch as prohibited in both carry-on and checked baggage. Use a non-aerosol alternative if you need crisp clothes on the trip.",
-    "packingTip": "Bring a small pump bottle of wrinkle releaser under 3.4 oz, or ask the hotel for an iron.",
+    "shortAnswer": "No. TSA bans spray starch from carry-on and checked bags. The FAA lists it as a non-toiletry aerosol, a group banned when flammable, so buy a can after you land.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Spray Starch as No for both carry-on and checked bags, the same as Spray Paint and Cooking Spray. The FAA's aerosol rules likely explain why. Its PackSafe aerosols page lists spray starch next to WD-40, spray paint and cooking spray as non-toiletry aerosols, and says flammable aerosols that do not qualify as a medicinal or toiletry article are forbidden in carry-on and checked baggage. The FAA adds that some of these products may be flammable only because of the propellant gas. That likely explains why a can of starch is handled differently from hair spray, which TSA allows in carry-on at 3.4 oz (100 ml) or less and in checked bags. A non-aerosol pump bottle is a different product. As a liquid, it follows the 3-1-1 rule in carry-on, with travel-size containers of 3.4 oz or less in one quart-sized bag.",
+    "packingTip": "Leave the aerosol can at home and pick one up at your destination, or pack a pump-style wrinkle spray in a bottle of 3.4 oz or less inside your quart-sized liquids bag.",
     "amazonKeyword": "travel steamer wrinkle remover",
     "relatedSlugs": [
       "wrinkle-releaser-spray",
@@ -645,16 +797,24 @@
     ],
     "faqs": [
       {
-        "question": "Is wrinkle releaser spray allowed?",
-        "answer": "Non-aerosol pump sprays follow the 3.4 oz liquids rule."
+        "question": "Can I put spray starch in my checked suitcase?",
+        "answer": "No. TSA lists spray starch as not allowed in checked bags, and the FAA forbids non-toiletry flammable aerosols in carry-on and checked baggage."
       },
       {
-        "question": "Can I buy starch at my destination?",
-        "answer": "Yes. That is the easiest option."
+        "question": "Why is hair spray allowed but spray starch is not?",
+        "answer": "The FAA allows toiletry aerosols with limits, but it groups spray starch with non-toiletry aerosols like WD-40 and spray paint, which are forbidden when flammable."
       },
       {
-        "question": "Are all aerosols banned?",
-        "answer": "No. Many toiletry aerosols are allowed under 3.4 oz. Spray starch is listed as prohibited."
+        "question": "Is a pump-bottle wrinkle releaser allowed in carry-on?",
+        "answer": "A non-aerosol liquid follows the 3-1-1 rule, so carry-on containers must be 3.4 oz (100 ml) or less and fit in a quart-sized bag."
+      },
+      {
+        "question": "Are any non-toiletry aerosols allowed in checked bags?",
+        "answer": "The FAA chart allows nonflammable Division 2.2 aerosols with no subsidiary risk if the nozzle is capped, but TSA still rates spray starch No."
+      },
+      {
+        "question": "Is a small travel can of spray starch allowed?",
+        "answer": "No. TSA gives spray starch no size exception, unlike toiletry aerosols, which can go in carry-on at 3.4 oz (100 ml) or less."
       }
     ]
   },
@@ -665,9 +825,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, steel toe boots are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists steel toe boots as permitted in carry-on and checked baggage. Since July 2025, TSA no longer requires travelers to remove shoes at the checkpoint, though officers may still ask you to remove footwear if it alarms.",
-    "packingTip": "Wear other shoes on travel day and pack the boots in your checked bag, or wear them to save suitcase space.",
+    "shortAnswer": "Yes. TSA allows steel toe boots in carry-on and checked bags, and you can wear them through security. TSA PreCheck travelers do not need to remove shoes.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Steel Toe Boots as Yes for both carry-on and checked bags, and the entry sets no size or quantity limit. The entry is about smoother screening rather than restrictions. To help officers get a clear look at your bag and reduce the need for additional screening, TSA suggests packing in neat layers. It also notes that TSA PreCheck travelers do not need to remove shoes, laptops, 3-1-1 liquids, belts or light jackets, and that the final decision on whether an item is allowed through the checkpoint rests with the TSA officer. That last point matters here, because a metal toe cap worn through a metal detector could alarm, which would likely mean extra screening. Composite and alloy toe boots have no separate entry and likely fall under the general Belts, Clothes and Shoes entry, also Yes for both bags. Tools you might pack with work boots are different: TSA rates hammers No for carry-on and Yes for checked.",
+    "packingTip": "If you pack the boots, stuff socks inside them and lay them flat along the bottom of the bag so the contents stay in neat layers. Wearing them saves suitcase space.",
     "amazonKeyword": "work boot travel bag",
     "relatedSlugs": [
       "shoes-boots-sneakers",
@@ -676,16 +836,24 @@
     ],
     "faqs": [
       {
-        "question": "Will steel toes set off the metal detector?",
-        "answer": "They might. If they alarm, officers may ask you to remove them or do additional screening."
+        "question": "Can I wear steel toe boots through airport security?",
+        "answer": "Yes. TSA allows steel toe boots, and TSA PreCheck travelers do not need to remove their shoes at the checkpoint."
       },
       {
-        "question": "Are composite toe boots better for travel?",
-        "answer": "They have no metal, which can speed screening."
+        "question": "Will steel toe boots set off the metal detector?",
+        "answer": "They might, since the toe cap is metal, and an alarm likely means extra screening. TSA says the officer makes the final decision at the checkpoint."
       },
       {
-        "question": "Can I bring work gloves and a hard hat?",
-        "answer": "Yes."
+        "question": "Should I pack work boots in my carry-on or checked bag?",
+        "answer": "Either works. TSA rates steel toe boots Yes for both bags and suggests packing in neat layers to reduce additional screening."
+      },
+      {
+        "question": "Are composite toe boots allowed on planes?",
+        "answer": "Likely yes. TSA has no separate composite toe entry, and its Belts, Clothes and Shoes entry is Yes for both carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring a hammer in my carry-on with my work boots?",
+        "answer": "No. TSA rates hammers No for carry-on and Yes for checked bags, so pack the hammer in checked luggage."
       }
     ]
   },
@@ -696,9 +864,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, robot vacuums are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists vacuum robots as permitted in carry-on and checked baggage. Their lithium batteries follow battery rules.",
-    "packingTip": "Turn off the robot, remove the brush roll and pack it in its original box with the charging dock.",
+    "shortAnswer": "Yes. TSA allows robot vacuums in carry-on and checked bags. A lithium powered robot must be fully off in a checked bag, and spare batteries stay in the cabin.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Vacuum Robots as Yes for both carry-on and checked bags, with no special instructions. The battery is the part that needs attention. If your robot runs on a lithium ion battery, which the label or manual will state, FAA rules apply: devices with lithium batteries should be carried in carry-on baggage, and when packed in checked baggage they must be completely powered off and protected to prevent unintentional activation or damage. A spare battery is treated differently from one installed in the robot. TSA says spare lithium ion and lithium metal batteries, including power banks, must be carried in carry-on baggage only, and lithium ion batteries are limited to 100 watt hours (Wh) each, with up to two spares of 101 to 160 Wh allowed only with airline approval. TSA's entry adds no size note, but a boxed robot is bulky, so it is worth checking your airline's carry-on size limits.",
+    "packingTip": "Switch the robot fully off, protect the power button from being pressed and pack it in its original box with the dock. Carry any spare battery in your carry-on with the terminals covered.",
     "amazonKeyword": "robot vacuum accessories kit",
     "relatedSlugs": [
       "mini-vacuum-keyboard-cleaner",
@@ -707,16 +875,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a handheld vacuum?",
-        "answer": "Small vacuums are electronic devices. Follow battery rules."
+        "question": "Can I bring a robot vacuum in my carry-on?",
+        "answer": "Yes. TSA lists vacuum robots as allowed in carry-on bags, though your airline's size limits for the bag still apply."
       },
       {
-        "question": "Should I remove the battery?",
-        "answer": "Installed batteries are fine. Spare batteries go in carry-on."
+        "question": "Can I pack a robot vacuum in checked luggage?",
+        "answer": "Yes. If it has a lithium battery, the FAA says it must be completely powered off and protected from unintentional activation in checked baggage."
       },
       {
-        "question": "Will TSA need to inspect it?",
-        "answer": "Possibly. Large electronics may be removed for screening."
+        "question": "Where does a spare robot vacuum battery go?",
+        "answer": "In carry-on only. TSA says spare lithium ion and lithium metal batteries must be carried in carry-on baggage, not checked."
+      },
+      {
+        "question": "What if the robot's battery is over 100 watt hours?",
+        "answer": "The FAA requires airline approval for lithium ion batteries of 101 to 160 Wh and forbids anything over 160 Wh."
+      },
+      {
+        "question": "Is a handheld cordless vacuum treated the same?",
+        "answer": "TSA has no handheld vacuum entry, but a cordless model likely follows the same FAA lithium device rules: powered off in checked bags, spares in the cabin."
       }
     ]
   },
@@ -727,9 +903,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, vehicle airbags are not allowed in carry-on or checked bags.",
-    "tsaRuleDetail": "TSA lists vehicle airbags as prohibited in both carry-on and checked baggage. Airbag modules contain an inflator charge.",
-    "packingTip": "Order replacement airbags for delivery to your destination by a carrier that handles hazardous materials.",
+    "shortAnswer": "No. TSA prohibits vehicle airbags in both carry-on and checked bags, with no exception. Other car parts can fly if they are free of fuel and traces of fuel.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Vehicle Airbags as No for both carry-on and checked bags, and the entry carries no special instructions or exceptions. That makes airbags stricter than most auto parts. TSA's Car Parts entry is Yes with special instructions in both bags, saying car engine parts and other car parts without fuel or traces of fuel are allowed in carry-on or checked bags. A steering wheel, seat or dashboard piece that still holds an airbag module is likely covered by the airbag ban, so the module would have to come out first. Batteries from the same vehicle are also restricted, since TSA rates Spillable Batteries No for both bags except those in wheelchairs. The FAA's PackSafe chart sums up the approach with a simple line: when in doubt, leave it out. Seat belts and other safety parts have no TSA entry, so ask your airline before packing anything you are unsure about.",
+    "packingTip": "Leave airbag modules out of your luggage entirely. If you need a replacement at your destination, order it there, and pack only fuel-free car parts in your bags.",
     "amazonKeyword": "car repair manual",
     "relatedSlugs": [
       "car-jump-starter-lithium",
@@ -738,16 +914,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a steering wheel without the airbag?",
-        "answer": "Yes, if the airbag module is removed. TSA lists car parts as allowed with special instructions: no fuel or traces of fuel, and engine parts only in checked bags in their original box."
+        "question": "Can I put a car airbag in my checked luggage?",
+        "answer": "No. TSA lists vehicle airbags as not allowed in checked bags, the same as in carry-on."
       },
       {
-        "question": "Are seat belts allowed?",
-        "answer": "Seat belts have no specific TSA rule."
+        "question": "Can I fly with a steering wheel that has the airbag removed?",
+        "answer": "Likely yes. TSA's Car Parts entry allows car parts without fuel or traces of fuel in carry-on or checked bags, with special instructions."
       },
       {
-        "question": "How do mechanics ship airbags?",
-        "answer": "Through carriers approved for hazardous materials."
+        "question": "Are car engine parts allowed on planes?",
+        "answer": "Yes, with special instructions. TSA says car engine parts and other car parts without fuel or traces of fuel are allowed in carry-on or checked bags."
+      },
+      {
+        "question": "Can I bring a car battery along with auto parts?",
+        "answer": "Not a spillable one. TSA lists spillable batteries as No for both carry-on and checked bags, except those in wheelchairs."
+      },
+      {
+        "question": "What if I am unsure whether a part is hazardous?",
+        "answer": "The FAA's PackSafe chart says when in doubt, leave it out, and TSA officers make the final decision on items at the checkpoint."
       }
     ]
   },
@@ -758,9 +942,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, spillable batteries such as standard car batteries are not allowed in carry-on or checked bags.",
-    "tsaRuleDetail": "TSA lists spillable batteries as prohibited in both carry-on and checked baggage. The exception is batteries in wheelchairs, which follow airline mobility device rules. Non-spillable wet batteries are a separate item with special instructions.",
-    "packingTip": "Buy a battery at your destination instead of flying with one.",
+    "shortAnswer": "No. Spillable batteries like standard car batteries are banned from carry-on and checked bags. The only TSA exception is a battery installed in a wheelchair.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Spillable Batteries as No for both carry-on and checked bags, except those in wheelchairs. The FAA's hazardous materials overview explains the concern by listing wet batteries and battery acid among Class 8 corrosives. The wheelchair exception comes with conditions. TSA's entry for battery-powered wheelchairs and mobility devices is No for carry-on and Yes with special instructions for checked. The FAA says a spillable battery may remain installed if it is securely attached, its housing protects it from damage, the terminals are protected from short circuit and it stays upright when stowed, and the airline may need to remove and package it separately. Sealed batteries are the usual point of confusion. TSA's Non-Spillable Wet Batteries entry covers gel cell and absorbed glass mat batteries used in portable electronic devices, limited to 12 volts and 100 watt hours, and it says it does not cover large vehicle batteries. A sealed car or motorcycle battery therefore likely does not qualify either.",
+    "packingTip": "Do not pack a car, boat or motorcycle battery in any bag; buy one at your destination. If you use a battery-powered wheelchair, call your airline early so it can plan how the battery is handled.",
     "amazonKeyword": "battery terminal protector caps",
     "relatedSlugs": [
       "car-jump-starter-lithium",
@@ -769,16 +953,24 @@
     ],
     "faqs": [
       {
-        "question": "Is a sealed AGM battery spillable?",
-        "answer": "AGM batteries are non-spillable, but TSA's non-spillable battery rule covers only small batteries in portable electronics (12 volts or less, 100 watt-hours or less). Sealed car or motorcycle batteries are not covered, so do not pack them."
+        "question": "Can I check a car battery on a plane?",
+        "answer": "No. TSA lists spillable batteries as not allowed in checked bags or carry-on, with an exception only for those in wheelchairs."
       },
       {
-        "question": "Can I bring a motorcycle battery?",
-        "answer": "If it is spillable, no."
+        "question": "Is a sealed AGM car battery allowed?",
+        "answer": "Probably not. TSA's non-spillable battery entry covers batteries for portable electronic devices up to 12 volts and 100 Wh, and it does not cover large vehicle batteries."
       },
       {
-        "question": "What about wheelchair batteries?",
-        "answer": "They follow airline mobility device procedures."
+        "question": "Can I fly with a wheelchair that uses a spillable battery?",
+        "answer": "Yes, with conditions. The FAA says the battery must be securely attached, protected from damage and short circuit, and kept upright when stowed."
+      },
+      {
+        "question": "Why are wet batteries considered hazardous?",
+        "answer": "The FAA classes wet batteries and battery acid as Class 8 corrosive materials."
+      },
+      {
+        "question": "How many spare non-spillable batteries can I bring?",
+        "answer": "TSA allows no more than two spare non-spillable batteries, each limited to 12 volts and 100 watt hours."
       }
     ]
   },

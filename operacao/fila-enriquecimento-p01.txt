@@ -1,36 +1,6 @@
 # Fila de enriquecimento do P01 (ordem: mais impressoes no Search Console 3 meses, export 15/12/2026)
 # Paginas com menos de 160 palavras. Feitas em 11/12 e 15/12: 70 paginas (ondas 0, 1 e 2); 15/12 ondas 3 e 4: mais 59; noite 15-16/12: blocos de 30.
 # Ao terminar cada onda, apague as linhas feitas deste arquivo no mesmo commit.
-stuffed-animals
-toy-magic-wand
-cap-guns
-party-poppers
-cooking-spray
-orthopedic-cast
-ez-pass-toll-transponder
-english-christmas-crackers
-fidget-spinner
-foam-toy-sword
-football-helmet
-gel-candles
-glass-picture-frame
-glass-vase-empty
-cheese-grater
-hoverboard
-kirpan
-kubotan-keychain
-laser-hair-remover
-mallet
-meat-cleaver
-nail-gun
-segway
-sewing-machine
-spear-gun
-spray-starch
-steel-toe-boots
-robot-vacuum
-vehicle-airbags
-spillable-car-battery
 body-armor
 biological-specimens-preserved
 mercury-thermometer
