@@ -754,9 +754,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, rocks and sand are allowed in carry-on and checked bags, though they may need extra screening.",
-    "tsaRuleDetail": "TSA lists both rocks and sand as permitted in carry-on and checked baggage. Dense items can block the X-ray image, so officers may ask you to remove them from your bag.",
-    "packingTip": "Put sand in a sealed, clear container and keep rocks in a separate pouch near the top of your bag so they are easy to pull out.",
+    "shortAnswer": "Yes. TSA lists rocks and sand as allowed in carry-on and checked bags. Bringing them into the US from abroad, declare them and make sure they are free of soil.",
+    "tsaRuleDetail": "TSA's What Can I Bring list gives rocks, sand and sea shells a plain Yes for both carry-on and checked bags. When you return from another country, USDA APHIS says travelers must declare all agricultural or wildlife products, and souvenir rocks, sand, peat and clay must be shown to be entirely free of soil or other organic matter, such as algae. An inspector examines them before deciding whether they can enter. Soil itself is a separate case: APHIS prohibits soil from most countries, and from Hawaii, Puerto Rico and all U.S. territories, without a permit or USDA-approved treatment. Shells can run into their own limits, since some countries restrict collecting and exporting them and USDA regulates land snail shells and many freshwater snail shells.",
+    "packingTip": "Rinse sand and brush dirt off rocks, then keep them in a sealed, clear container near the top of your bag so you can declare and show them quickly at customs.",
     "amazonKeyword": "clear sample jars with lids",
     "relatedSlugs": [
       "souvenir-magnet-keychain",
@@ -765,16 +765,24 @@
     ],
     "faqs": [
       {
-        "question": "Is there a size limit for sand?",
-        "answer": "TSA does not set a limit, but officers can refuse anything they cannot clear."
+        "question": "Is there a limit on how much sand I can bring through TSA?",
+        "answer": "TSA's Sand entry is a plain Yes for carry-on and checked bags and lists no quantity or 3.4 oz limit. The officer at the checkpoint still makes the final decision on any item."
       },
       {
-        "question": "Can I take rocks from a national park?",
-        "answer": "Many parks forbid collecting rocks. Check the park rules, not just TSA."
+        "question": "Can I bring sand or rocks home from a trip abroad?",
+        "answer": "Yes, if you declare them and they pass inspection. USDA APHIS requires proof that souvenir rocks and sand are entirely free of soil and organic matter such as algae."
       },
       {
-        "question": "Can I bring sand from Hawaii?",
-        "answer": "Agricultural inspections apply to flights from Hawaii. Ask the USDA about sand and soil."
+        "question": "Can I take soil or dirt home from Hawaii?",
+        "answer": "APHIS lists soil from Hawaii, Puerto Rico and all U.S. territories among soil that needs a permit or USDA-approved treatment. Contact USDA APHIS before packing any soil."
+      },
+      {
+        "question": "Can I fly with seashells from the beach?",
+        "answer": "TSA lists sea shells as allowed in carry-on and checked bags. On international trips, note that some countries limit collecting and exporting shells and USDA regulates land snail shells and many freshwater snail shells."
+      },
+      {
+        "question": "What happens if customs will not accept my declared sand?",
+        "answer": "APHIS says travelers who declare everything will not face penalties, even if an inspector decides the products cannot enter."
       }
     ]
   },
@@ -785,9 +793,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, license plates are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits license plates in carry-on and checked baggage. A metal plate may cause a quick bag search because of its size and edges.",
-    "packingTip": "Slip the plate between clothing layers flat against the back panel of your suitcase so the edges cannot bend.",
+    "shortAnswer": "Yes. TSA lists license plates as allowed in both carry-on and checked bags with no special instructions. Screwdrivers over 7 inches must go in checked bags.",
+    "tsaRuleDetail": "A license plate gets a plain Yes on TSA's What Can I Bring list for both carry-on and checked bags, and the entry carries no description or extra conditions. Any tools you pack with it have entries of their own. TSA's Screwdrivers entry allows tools 7 inches or shorter, measured end to end when assembled, in carry-on bags, while longer ones are prohibited there and must be checked. Wrenches and pliers follow the same 7 inch line. TSA's packing advice is to pack your bag in neat layers to help officers get a clear look and reduce the need for additional screening. Edges matter more in checked bags, where TSA asks that sharp objects be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors.",
+    "packingTip": "Lay the plate flat against the back panel of your suitcase between layers of clothing. Tape cardboard over any bent or sharp corners so the plate cannot cut the lining or get bent in transit.",
     "amazonKeyword": "license plate frame protector",
     "relatedSlugs": [
       "car-keys-key-fob",
@@ -796,16 +804,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I carry a souvenir license plate?",
-        "answer": "Yes. Collectible and souvenir plates are allowed."
+        "question": "Can I bring a license plate in my carry-on?",
+        "answer": "Yes. TSA's License Plate entry reads Yes for carry-on bags, with no size limit or special instructions listed."
       },
       {
-        "question": "Do I need to declare it?",
-        "answer": "No, but officers may ask you to take it out of the bag."
+        "question": "Can I pack an old license plate in checked luggage?",
+        "answer": "Yes, the entry is also Yes for checked bags. TSA recommends that sharp objects in checked bags be sheathed or securely wrapped, which helps with a plate that has rough edges."
       },
       {
-        "question": "Are plate screwdrivers allowed?",
-        "answer": "Screwdrivers 7 inches or shorter can go in carry-on. Longer ones must be checked."
+        "question": "Can I bring a screwdriver to install the plate?",
+        "answer": "Screwdrivers 7 inches or shorter, measured end to end when assembled, may go in carry-on bags. Longer screwdrivers have to be packed in checked bags."
+      },
+      {
+        "question": "Can I pack a wrench for the plate bolts?",
+        "answer": "TSA's Wrenches/Pliers entry says tools longer than 7 inches, measured end to end when assembled, are prohibited in carry-on bags and must be checked."
+      },
+      {
+        "question": "Why did TSA search my bag with a license plate in it?",
+        "answer": "TSA suggests packing in neat layers so officers get a clear look at your bag and to reduce the need for additional screening. The final decision on any item rests with the TSA officer."
       }
     ]
   },
@@ -855,9 +871,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, dog shock collars and electronic training collars are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists shock collars as permitted in carry-on and checked baggage. Collars with lithium batteries follow battery rules, so spare batteries belong in carry-on.",
-    "packingTip": "Turn the collar and remote off and keep them in a small case with the charging cable so the prongs do not press on other items.",
+    "shortAnswer": "Yes. TSA lists shock collars as allowed in carry-on and checked bags. If the collar runs on a lithium battery, keep any spare batteries in your carry-on.",
+    "tsaRuleDetail": "Dog shock collars appear on TSA's list as Shock Collars with a plain Yes for both carry-on and checked bags. The battery is where FAA rules come in. Devices with lithium metal or lithium ion batteries should be carried in carry-on baggage, according to the FAA, and if you check one it must be completely powered off and protected to prevent unintentional activation or damage. Spare lithium batteries are always prohibited in checked baggage. Collars that take replaceable non-lithium cells, such as 9-volt or button batteries, fall under the FAA dry battery row, which asks that terminals be protected from short circuit. TSA lists small pets as Check with Airline, and at the checkpoint you remove the pet from its carrier, send the carrier through the X-ray machine and keep control of the pet with a leash.",
+    "packingTip": "Switch off both the collar and the remote, then pack them in a small hard case so the buttons cannot be pressed and the contact points cannot scratch other gear.",
     "amazonKeyword": "dog training collar case",
     "relatedSlugs": [
       "dog-leash-harness-waste-bags",
@@ -866,16 +882,24 @@
     ],
     "faqs": [
       {
-        "question": "How does my dog go through security?",
-        "answer": "TSA asks you to take your pet out of the carrier, keep it on a leash, and remove the leash when you walk through the metal detector together."
+        "question": "Can I put my dog's e-collar in checked luggage?",
+        "answer": "Yes, TSA allows shock collars in checked bags. If it holds a lithium battery, the FAA requires it to be completely powered off and protected from accidental activation."
       },
       {
-        "question": "Is the remote allowed?",
-        "answer": "Yes. It is a small electronic device."
+        "question": "Is the training collar remote allowed in my carry-on?",
+        "answer": "The Shock Collars entry is Yes for carry-on bags, and the remote is likely covered as part of the same system. The FAA says devices with lithium batteries should be carried in carry-on baggage."
       },
       {
-        "question": "Are GPS pet trackers allowed?",
-        "answer": "Yes. Follow normal battery rules."
+        "question": "What happens with my dog at the security checkpoint?",
+        "answer": "TSA asks you to take your pet out of its carrier, keep it on a leash and remove the leash when carrying the pet through the metal detector."
+      },
+      {
+        "question": "Can I fly with spare collar batteries?",
+        "answer": "Spare lithium batteries must go in carry-on bags only and be protected from damage and short circuit. Lithium ion batteries are limited to 100 watt hours each."
+      },
+      {
+        "question": "Can my dog fly in the cabin with me?",
+        "answer": "TSA lists small pets as Check with Airline for both carry-on and checked bags, so the airline sets its own pet policy."
       }
     ]
   },
@@ -886,9 +910,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, light bulbs are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits light bulbs in carry-on and checked baggage. The main risk is breakage, so fragile bulbs are safer in your carry-on.",
-    "packingTip": "Keep bulbs in their original boxes and stand them upright in the middle of your bag, cushioned by soft clothing.",
+    "shortAnswer": "Yes. TSA lists light bulbs as allowed in carry-on and checked bags with no special instructions. Fragile glass bulbs travel best cushioned in their original box.",
+    "tsaRuleDetail": "Light bulbs get a plain Yes on TSA's What Can I Bring list for both carry-on and checked bags. The entry has no size, type or quantity condition, and TSA does not list LED, halogen or compact fluorescent bulbs as separate items. TSA's food entries note that officers may instruct travelers to separate items from carry-on bags, including materials that can clutter bags and obstruct clear images on the X-ray machine, so a large carton of bulbs could likely be pulled out the same way. Battery-powered bulbs, such as rechargeable puck lights or lanterns, add battery rules. The FAA says devices with lithium batteries should be carried in carry-on baggage, and in checked bags they must be completely powered off and protected from activation.",
+    "packingTip": "Keep bulbs in their original cartons, stand them upright in the middle of your bag and surround them with soft clothing. In a carry-on, put the carton near the top so you can lift it out if an officer asks.",
     "amazonKeyword": "light bulb storage box",
     "relatedSlugs": [
       "led-string-lights",
@@ -897,16 +921,24 @@
     ],
     "faqs": [
       {
-        "question": "Are CFL bulbs allowed?",
-        "answer": "TSA lists light bulbs without restriction. CFLs contain mercury, so pack them carefully to avoid breakage."
+        "question": "Can I bring LED bulbs on a plane?",
+        "answer": "Yes. TSA's Light Bulbs entry is a plain Yes for carry-on and checked bags, and it does not single out LED bulbs."
       },
       {
-        "question": "Can I check a box of bulbs?",
-        "answer": "Yes. Wrap them well."
+        "question": "Can I pack a box of light bulbs in checked luggage?",
+        "answer": "Yes. The Light Bulbs entry lists Yes for checked bags as well as carry-on bags, with no quantity limit stated."
       },
       {
-        "question": "Are vintage Edison bulbs allowed?",
-        "answer": "Yes. They are light bulbs."
+        "question": "Are compact fluorescent bulbs allowed through TSA?",
+        "answer": "TSA does not list CFLs separately, so they likely fall under the general Light Bulbs entry, which is Yes in both bags."
+      },
+      {
+        "question": "Can I bring batteries for battery-powered lights?",
+        "answer": "Dry batteries such as AA, AAA, C and D are allowed in both bags, and TSA says they must be protected from damage and creating sparks. Spare lithium batteries must stay in carry-on bags."
+      },
+      {
+        "question": "Are flashlights treated the same as bulbs?",
+        "answer": "Yes, TSA's Flashlights entry is also Yes for carry-on and checked bags. If a flashlight runs on a lithium battery, FAA device rules apply in checked bags."
       }
     ]
   },
@@ -917,9 +949,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, LED string lights are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits LED lights in carry-on and checked baggage. Battery-powered strings follow battery rules, and spare lithium batteries must stay in your carry-on.",
-    "packingTip": "Wrap the string around a piece of cardboard and remove AA batteries from the battery box so it does not switch on in your bag.",
+    "shortAnswer": "Yes. TSA lists Christmas and holiday lights as allowed in carry-on and checked bags. Keep battery packs switched off and spare lithium batteries in your carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list covers string lights under two entries, Christmas Lights and Holiday lights, and both read Yes for carry-on and checked bags with no special instructions. Battery-powered strings add the battery rules. Packs that take AA or AAA cells fall under TSA's dry battery entry, which says batteries must be protected from damage and creating sparks or a dangerous evolution of heat; the FAA suggests retail packaging, tape over the terminals or a plastic bag. Strings with a built-in rechargeable lithium battery count as portable electronic devices. The FAA says those should be carried in carry-on baggage, and in checked bags they must be completely powered off and protected to prevent unintentional activation or damage. Spare lithium batteries are always prohibited in checked baggage, and TSA lists power banks, often used to run USB lights, as allowed in carry-on bags but not in checked bags.",
+    "packingTip": "Wind the string around a flat piece of cardboard, slide the battery box switch to off, and tape over the switch so the weight of your clothes cannot turn it on during the flight.",
     "amazonKeyword": "battery fairy string lights",
     "relatedSlugs": [
       "light-bulbs",
@@ -928,16 +960,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring holiday decorations with lights?",
-        "answer": "Yes. LED lights are allowed. Remove batteries for the flight."
+        "question": "Can I bring Christmas lights in my carry-on?",
+        "answer": "Yes. TSA's Christmas Lights entry is Yes for carry-on bags and Yes for checked bags, with no special instructions."
       },
       {
-        "question": "Are USB-powered lights allowed?",
-        "answer": "Yes."
+        "question": "Can I check fairy lights with a built-in battery?",
+        "answer": "Yes, if the lithium-powered string is completely powered off and protected from accidental activation, as the FAA requires for devices in checked baggage."
       },
       {
-        "question": "What about light strings with a built-in rechargeable battery?",
-        "answer": "Installed batteries are fine. Keep spare lithium batteries in carry-on."
+        "question": "Can I pack AA batteries for my string lights?",
+        "answer": "Yes. The FAA allows dry cell batteries like AA and AAA in carry-on and checked bags with terminals protected from short circuit, for example in retail packaging."
+      },
+      {
+        "question": "Are USB string lights powered by a power bank allowed?",
+        "answer": "The lights are fine in either bag, but TSA lists power banks as Yes for carry-on bags and No for checked bags."
+      },
+      {
+        "question": "Do wrapped decorations with lights need special screening?",
+        "answer": "TSA lists holiday lights as a plain Yes, but officers can still inspect any item. The final decision rests with the TSA officer at the checkpoint."
       }
     ]
   },
@@ -948,9 +988,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "EPIRBs are allowed only if your airline approves them, in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists emergency position-indicating radiobeacons (EPIRBs) as Check with Airline for both carry-on and checked baggage. The airline decides whether the device and its battery can fly.",
-    "packingTip": "Contact your airline before you book, and carry the beacon's manual or battery spec sheet to show at check-in.",
+    "shortAnswer": "Check with your airline. TSA lists EPIRB emergency beacons as Check with Airline for carry-on and checked bags, so the carrier decides if yours can fly.",
+    "tsaRuleDetail": "Emergency position-indicating radiobeacons (EPIRBs) appear on TSA's What Can I Bring list as Check with Airline for both carry-on and checked baggage, with no further description. TSA leaves the decision to each airline, so a beacon that one carrier accepts may be refused by another. The battery is usually what matters. Beacons with lithium batteries are covered by the FAA rules for portable electronic devices: they should be carried in carry-on baggage, and in checked bags they must be completely powered off and protected to prevent unintentional activation or damage. The FAA limits lithium metal batteries to 2 grams of lithium per battery and lithium ion batteries to 100 watt hours each. TSA's list has no separate entry for personal locator beacons (PLBs) or satellite messengers, so it is worth asking your airline about those as well.",
+    "packingTip": "Message or call your airline before you fly and give the beacon model and battery type. Keep the beacon in your carry-on, in a case or holder that covers the activation switch.",
     "amazonKeyword": "personal locator beacon pouch",
     "relatedSlugs": [
       "compass-map-gps",
@@ -959,16 +999,24 @@
     ],
     "faqs": [
       {
+        "question": "Can I bring an EPIRB in my carry-on?",
+        "answer": "TSA lists EPIRBs as Check with Airline for carry-on bags, so you need your airline's okay. The FAA says devices with lithium batteries should go in carry-on baggage."
+      },
+      {
+        "question": "Can an emergency beacon go in checked luggage?",
+        "answer": "Only if your airline allows it, since TSA lists checked bags as Check with Airline too. A lithium-powered device in checked baggage must be completely powered off and protected from activation."
+      },
+      {
         "question": "Is a personal locator beacon treated like an EPIRB?",
-        "answer": "Ask your airline. Most rules focus on the type of battery inside."
+        "answer": "TSA's list has no separate PLB entry. If yours runs on lithium batteries, the FAA device and battery rules apply, so ask your airline as well."
       },
       {
-        "question": "Can I carry a satellite messenger?",
-        "answer": "Satellite messengers are small electronic devices. Follow battery rules and airline policies."
+        "question": "Can I bring a spare battery for my beacon?",
+        "answer": "Spare lithium batteries must be carried in carry-on bags and protected from damage and short circuit. Lithium metal batteries are limited to 2 grams of lithium each."
       },
       {
-        "question": "Should the beacon be armed in flight?",
-        "answer": "No. Make sure it cannot activate accidentally."
+        "question": "What if a lithium device overheats during the flight?",
+        "answer": "The FAA says passengers should notify the flight crew immediately if a lithium battery or device is overheating, expanding, smoking or burning."
       }
     ]
   },
@@ -979,9 +1027,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Heated jackets are allowed in carry-on and checked bags with special instructions: spare lithium batteries must go in your carry-on.",
-    "tsaRuleDetail": "TSA permits heated jackets and sweaters in carry-on and checked bags with special instructions. The garment is fine; the battery is what is regulated. Spare uninstalled lithium batteries and power banks must be carried in carry-on only.",
-    "packingTip": "Unplug the battery pack from the jacket, cover its port and carry it in your personal item so you can grab it at screening.",
+    "shortAnswer": "Yes, with limits. TSA allows heated jackets in carry-on and checked bags under FAA battery rules, and spare lithium battery packs must stay in your carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Heated Jackets / Sweaters as Yes (Special Instructions) for both carry-on and checked bags, and the instruction is to see the FAA regulations on batteries. Under FAA rules, a lithium ion battery is limited to 100 watt hours, and spare lithium batteries, including power banks, must be carried in the cabin and cannot be checked. A pack unplugged from the jacket is uninstalled, so it counts as a spare and belongs in your carry-on with its terminals protected from short circuit. If the battery stays connected and you check the jacket, the FAA requires lithium devices in checked baggage to be completely powered off and protected to prevent unintentional activation. With airline approval, you may carry up to two spare packs rated 101 to 160 watt hours.",
+    "packingTip": "Unplug the battery from the jacket before you leave for the airport, cap or tape its connector, and put it in a small pouch in your personal item so it is easy to reach at screening.",
     "amazonKeyword": "heated vest battery pack",
     "relatedSlugs": [
       "heated-blanket-travel",
@@ -990,16 +1038,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I wear my heated jacket through security?",
-        "answer": "You can wear it, but you may need to remove the battery or the jacket for screening."
+        "question": "Can I bring a heated jacket in my carry-on?",
+        "answer": "Yes. TSA rates heated jackets as Yes (Special Instructions) in carry-on bags and points travelers to the FAA battery regulations."
       },
       {
-        "question": "Can I check a heated jacket?",
-        "answer": "Yes, but take out the battery pack and carry it on."
+        "question": "Can I pack a heated vest in my checked bag?",
+        "answer": "Yes. If the battery stays connected, the FAA requires the vest to be completely powered off and protected from activation. A pack you unplug counts as a spare and must go in your carry-on."
       },
       {
-        "question": "Can I use the heated jacket on the plane?",
-        "answer": "Airlines set the rules for using devices on board. Ask your airline."
+        "question": "What size battery can a heated jacket have?",
+        "answer": "FAA rules limit lithium ion batteries to 100 watt hours each. With airline approval, you may also carry up to two spare batteries rated 101 to 160 watt hours."
+      },
+      {
+        "question": "Can I use my heated jacket during the flight?",
+        "answer": "In-flight use is up to the airline, so check with your airline. The FAA says to notify the flight crew immediately if a lithium battery is overheating, expanding, smoking or burning."
+      },
+      {
+        "question": "Are heated gloves and socks allowed on planes?",
+        "answer": "TSA does not list them separately, but they likely follow the same FAA battery rules as heated jackets."
       }
     ]
   },
@@ -1010,9 +1066,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, lock picks are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists lock picks as permitted in carry-on and checked baggage. Tools in carry-on must be 7 inches or shorter, and sharp items in checked bags should be wrapped. Local laws on owning lock picks vary.",
-    "packingTip": "Keep the picks in their zippered case so the thin tension wrenches do not bend or poke through your bag.",
+    "shortAnswer": "Yes. TSA lists lock picks as allowed in carry-on and checked bags, and its entry allows tools 7 inches or less in carry-on. Check local laws on traveling with picks.",
+    "tsaRuleDetail": "Lock picks get a Yes for both carry-on and checked bags on TSA's What Can I Bring list. The item page adds that tools 7 inches or less in length are allowed in carry-on bags, which likely covers a typical pocket set of picks and tension wrenches. TSA also tells travelers to check with local law enforcement regarding traveling with this item, so passing screening does not mean picks are legal everywhere you go. In checked bags, TSA asks that sharp objects be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors. Confusion usually comes from what else is in the kit. A multi-tool with a knife of any length is not allowed in carry-on bags, while box cutters and utility knives must be checked. Screwdrivers and wrenches longer than 7 inches also have to go in checked bags.",
+    "packingTip": "Keep picks and tension wrenches together in a zippered case, and leave any knife or long tool out of your carry-on kit. In checked bags, wrap the case so no tips can poke through.",
     "amazonKeyword": "lock pick set case",
     "relatedSlugs": [
       "multi-tool-pliers",
@@ -1021,16 +1077,24 @@
     ],
     "faqs": [
       {
-        "question": "Are lock pick sets legal everywhere?",
-        "answer": "TSA allows them, but some states and countries restrict them. Check local law."
+        "question": "Can I bring a lock pick set in my carry-on?",
+        "answer": "Yes. TSA allows lock picks in carry-on bags, and its item page says tools 7 inches or less in length are allowed there."
       },
       {
-        "question": "Will TSA question me?",
-        "answer": "Officers may ask about unusual tools. A brief answer is usually enough."
+        "question": "Are lock picks legal to travel with?",
+        "answer": "TSA permits them through screening, but its item page tells travelers to check with local law enforcement about traveling with lock picks."
       },
       {
-        "question": "Can I bring a travel padlock?",
-        "answer": "Yes. Locks are allowed."
+        "question": "Can I pack lock picks in checked luggage?",
+        "answer": "Yes, checked bags are also a Yes. TSA asks that sharp objects in checked bags be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors."
+      },
+      {
+        "question": "Can I bring a lock pick kit that includes a knife?",
+        "answer": "Not in your carry-on. TSA prohibits multi-tools with knives of any length in carry-on bags and asks travelers to pack them in checked bags."
+      },
+      {
+        "question": "Are long screwdrivers in a locksmith kit allowed?",
+        "answer": "TSA's Screwdrivers entry allows tools 7 inches or shorter, measured end to end when assembled, in carry-on bags. Anything longer has to be checked."
       }
     ]
   },
@@ -1041,9 +1105,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, small CO2 cartridges for bike tire inflators are not allowed in carry-on or checked bags.",
-    "tsaRuleDetail": "TSA lists small compressed gas cartridges as prohibited in carry-on and checked baggage. The exception is a life vest, which may travel with up to two CO2 cartridges inside plus two spare cartridges.",
-    "packingTip": "Pack a mini hand pump for your bike instead and buy CO2 cartridges at a bike shop near your destination.",
+    "shortAnswer": "No. TSA lists CO2 cartridges as not allowed in carry-on or checked bags unless the cylinder is clearly empty. Life vest cartridges are a separate exception.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates CO2 Cartridge as No for both carry-on and checked baggage. The item page explains that, apart from personal medical oxygen cylinders, you can only carry an empty compressed gas cylinder, and it must be clearly visible to the TSA officer that the cylinder is empty. The listed exception is safety gear: TSA allows a life vest with up to two CO2 cartridges inside, plus two spare cartridges, and says you may not transport CO2 cartridges without the associated life jacket. The FAA PackSafe chart allows up to four small nonflammable gas cartridges in or with a device in checked bags, each no larger than 50 ml and none in carry-on, but TSA's entry still reads No for both bags, so a full bike cartridge is likely to be refused at screening.",
+    "packingTip": "Pack a mini hand pump or frame pump instead, and buy CO2 cartridges at a bike shop after you land. Bring used cartridges only if they are fully spent.",
     "amazonKeyword": "mini bike pump frame mount",
     "relatedSlugs": [
       "bicycle-bike-box",
@@ -1052,16 +1116,24 @@
     ],
     "faqs": [
       {
+        "question": "Can I bring a CO2 bike inflator in checked luggage?",
+        "answer": "Not with full cartridges. TSA's CO2 Cartridge entry is No for checked bags as well as carry-on bags."
+      },
+      {
         "question": "Can I bring the inflator head without cartridges?",
-        "answer": "Yes. The empty inflator head is not a gas cartridge."
+        "answer": "Likely yes. TSA has no separate entry for inflator heads, but bicycle pumps are listed as Yes for carry-on and checked bags."
+      },
+      {
+        "question": "Can I fly with an empty CO2 cartridge?",
+        "answer": "Yes, if it is clearly visible to the TSA officer that the cylinder is empty, as TSA's item page requires for compressed gas cylinders."
       },
       {
         "question": "Are CO2 cartridges for an inflatable life vest allowed?",
-        "answer": "Yes. Up to two inside the vest plus two spares."
+        "answer": "Yes. TSA allows a life vest with up to two CO2 cartridges inside plus two spare cartridges, in carry-on or checked bags."
       },
       {
-        "question": "Can I fly with a used CO2 cartridge?",
-        "answer": "TSA accepts empty gas cylinders only when an officer can clearly see they are empty. A sealed cartridge will be refused."
+        "question": "What does the FAA say about small gas cartridges in checked bags?",
+        "answer": "The FAA PackSafe chart lists up to four nonflammable gas cartridges in or with a device in checked bags, each 50 ml or less, and none in carry-on. TSA's own CO2 Cartridge entry still reads No for both bags."
       }
     ]
   }
