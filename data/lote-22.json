@@ -87,9 +87,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, a clip-on guitar tuner is allowed in both carry-on and checked bags without any issues.",
-    "tsaRuleDetail": "Allowed in carry-on luggage or tucked inside your instrument gig bag pocket. Allowed in checked luggage. Most clip-on tuners use a tiny CR2032 coin battery, which is safe in either bag when installed.",
-    "packingTip": "Unclip the tuner from the guitar headstock before flying so it does not snap off or scratch the finish. Store it inside a small zippered pouch with your guitar picks and capo. If your tuner is USB-rechargeable, keep it in your carry-on bag.",
+    "shortAnswer": "Yes. Clip-on guitar tuners can go in carry-on and checked bags. Spare lithium coin cells must stay in carry-on, and the guitar itself gets its own screening.",
+    "tsaRuleDetail": "TSA has no entry for tuners, so it follows the battery rules rather than the instrument rules. If your tuner uses a lithium metal coin cell, the FAA allows the installed battery in either bag, but spare lithium batteries must be carried on and cannot be checked, with 2 grams or less of lithium per battery. Alkaline button cells are allowed in both bags. A rechargeable tuner with a lithium-ion battery can be checked only if it is completely powered off and protected from accidental activation. TSA rates Guitar as Yes (Special Instructions) for both bags: musical instruments must undergo screening, those carried on require a physical inspection at the security checkpoint, and you should tell the officer if it needs special care. TSA also says to check with your airline for its policy.",
+    "packingTip": "Take the tuner off the headstock and pack it in a case pocket so the clip does not snap under pressure. Keep any spare coin cells in their original packaging or a small case in your carry-on.",
     "amazonKeyword": "clip on guitar tuner hard travel pouch",
     "relatedSlugs": [
       "guitar-musical-instrument",
@@ -98,12 +98,24 @@
     ],
     "faqs": [
       {
-        "question": "Are spare CR2032 tuner batteries allowed in carry-on?",
-        "answer": "Yes. Spare lithium coin batteries should be kept in your carry-on bag in their original blister pack."
+        "question": "Can I put a guitar tuner in my checked bag?",
+        "answer": "Yes, with its battery installed. FAA rules say spare lithium batteries must be carried on and cannot be checked, and rechargeable devices must be completely powered off when checked."
       },
       {
-        "question": "Can I bring extra guitar strings in my carry-on?",
-        "answer": "Yes, coiled guitar strings are generally permitted in carry-on luggage, though wire cutters longer than 7 inches must be checked."
+        "question": "Is a lithium coin battery allowed in carry-on?",
+        "answer": "Yes. The FAA allows non-rechargeable lithium metal batteries, with spares in carry-on only, 2 grams or less of lithium each, and protected from short circuit."
+      },
+      {
+        "question": "Can I bring my guitar as a carry-on?",
+        "answer": "TSA allows guitars in carry-on bags with special instructions, including a physical inspection at the checkpoint. Cabin space is set by your airline."
+      },
+      {
+        "question": "Are pedal tuners and effects pedals allowed on a plane?",
+        "answer": "TSA has no pedal entry. Under FAA rules, a pedal with a rechargeable lithium battery can be checked only if completely powered off and protected from accidental activation."
+      },
+      {
+        "question": "Should I tell the TSA officer about my instrument?",
+        "answer": "Yes, if it needs special care. TSA says to inform the officer if your instrument requires special care and handling, and the final decision on any item rests with the officer."
       }
     ]
   },
@@ -114,9 +126,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, oil blotting papers are completely dry and allowed in unlimited quantities in both carry-on and checked bags.",
-    "tsaRuleDetail": "Allowed in carry-on luggage. Because they are dry paper sheets with no liquid, they do not count toward your 3-1-1 liquids bag. Allowed in checked bags with no restrictions.",
-    "packingTip": "Keep the booklet in an outer purse or seat-back pocket for quick touch-ups before landing. Store them away from liquids or damp wipes so the sheets do not stick together.",
+    "shortAnswer": "Yes. Oil blotting papers are dry sheets, so they can go in carry-on and checked bags. Mattifying gels or setting sprays still follow the 3.4 oz (100 ml) rule.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not name blotting papers, but they are thin sheets of paper or film with no liquid, so the 3-1-1 rule should not apply and they likely pass in either bag. Related grooming items such as Makeup Wipes and Wet Wipes are listed as allowed in carry-on and checked bags. Some blotting sheets are coated with a light powder. TSA lists Powder Makeup as allowed in both bags and says powder-like substances greater than 12 oz (350 mL) must be placed in a separate bin for X-ray screening, an amount a pack of sheets will not come close to. Mattifying primers, setting sprays and face mists are liquids, gels or aerosols, so in carry-on they must be in travel-sized containers of 3.4 ounces (100 milliliters) or less, inside your quart-sized bag. TSA says to pack larger containers in checked baggage.",
+    "packingTip": "Keep a booklet of blotting sheets in an outer pocket of your personal item so you can reach it in flight without opening your liquids bag.",
     "amazonKeyword": "travel oil blotting papers compact mirror case",
     "relatedSlugs": [
       "face-wash-cleanser",
@@ -125,12 +137,24 @@
     ],
     "faqs": [
       {
-        "question": "Do oil blotting sheets need to go in my quart-sized TSA liquid bag?",
-        "answer": "No. They are completely dry paper products and can stay loose in your makeup bag or pocket."
+        "question": "Do blotting papers need to go in my liquids bag?",
+        "answer": "No. Blotting papers are dry sheets, and TSA's quart-sized bag rule covers liquids, aerosols, gels, creams and pastes."
       },
       {
-        "question": "Are powdered blotting papers allowed in carry-on?",
-        "answer": "Yes, standard booklets contain only a trace amount of powder and pass through TSA screening with no issues."
+        "question": "Are powder-coated blotting sheets allowed on a plane?",
+        "answer": "Yes, they are likely treated like Powder Makeup, which TSA allows in both bags. Only powders over 12 oz (350 mL) must go in a separate bin for X-ray."
+      },
+      {
+        "question": "Can I bring setting spray in my carry-on?",
+        "answer": "Yes, in a travel-sized container of 3.4 oz (100 ml) or less that fits in your quart-sized bag. TSA says larger containers go in checked baggage."
+      },
+      {
+        "question": "Can I bring makeup wipes along with blotting papers?",
+        "answer": "Yes. TSA lists Makeup Wipes and Wet Wipes as allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Is pressed powder allowed in carry-on?",
+        "answer": "Yes. TSA lists Powder Makeup as allowed in carry-on and checked bags, and encourages travelers to put non-essential powders over 12 oz in checked bags."
       }
     ]
   },
@@ -168,9 +192,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, pressed or loose powder blush and bronzer are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags without going into your liquids bag. Loose powder containers larger than 12 oz (350 ml) may require extra screening, though standard makeup compacts are much smaller. Allowed in checked bags with no size limit, but wrap compacts carefully to avoid cracking.",
-    "packingTip": "Keep cream blush sticks or liquid bronzer drops inside your 3-1-1 quart-sized bag, as TSA treats creams and gels as liquids. Tighten the sifter lid on loose mineral bronzers and tape it shut to prevent spills.",
+    "shortAnswer": "Yes. TSA allows powder blush and bronzer in carry-on and checked bags with no 3.4 oz limit. Only powders over 12 oz (350 mL) must go in a separate X-ray bin.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Powder Makeup as Yes for carry-on and Yes for checked bags. Pressed and loose powders are not liquids, so they stay outside the 3-1-1 rule and do not need to go in your quart-sized bag. TSA does have a powder rule, but it targets large amounts: powder-like substances greater than 12 oz (350 mL) must be placed in a separate bin for X-ray screening, may require additional screening, and containers may need to be opened. TSA encourages travelers to place non-essential powders over 12 oz in checked bags. Cream blush and liquid bronzer are treated differently, because TSA lists Cream and Foundation as allowed in carry-on only in containers of 3.4 oz (100 ml) or less. Stick products likely fall under Solid Makeup, which is allowed in both bags.",
+    "packingTip": "Pressed powder pans can crack when bags get tossed, so lay a cotton pad or tissue inside the compact before closing it.",
     "amazonKeyword": "travel compact organizer for blush and bronzer",
     "relatedSlugs": [
       "powder-eyeshadow-palette",
@@ -179,12 +203,24 @@
     ],
     "faqs": [
       {
-        "question": "Is cream blush considered a liquid by TSA?",
-        "answer": "Yes. Cream, gel, and liquid blushes must be 3.4 oz (100 ml) or less and fit inside your quart-sized carry-on liquids bag."
+        "question": "Does powder blush need to go in my quart-sized bag?",
+        "answer": "No. Powder Makeup is not a liquid, and TSA's quart-bag rule applies to liquids, aerosols, gels, creams and pastes."
       },
       {
-        "question": "Can I pack a blush brush in my carry-on?",
-        "answer": "Yes, makeup brushes of any size are allowed in both carry-on and checked luggage."
+        "question": "Is cream blush allowed in carry-on?",
+        "answer": "Yes, in small sizes. TSA lists Cream as allowed in carry-on only in containers of 3.4 oz (100 ml) or less, with larger sizes going in checked bags."
+      },
+      {
+        "question": "Do I have to take my makeup palette out at security?",
+        "answer": "TSA's separate-bin rule applies to powder-like substances over 12 oz (350 mL), well above the size of a typical blush or bronzer palette."
+      },
+      {
+        "question": "Can I bring loose bronzer powder on an international flight?",
+        "answer": "Yes, but on flights to the U.S. from abroad, powders over 350 mL or 12 oz in carry-on may require additional screening at the central checkpoint."
+      },
+      {
+        "question": "Is liquid bronzer allowed in carry-on?",
+        "answer": "Only in travel sizes. TSA lists Foundation as allowed in carry-on in containers of 3.4 oz (100 ml) or less, and a liquid bronzer falls under the same liquids rule."
       }
     ]
   },
@@ -195,9 +231,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, wooden or retractable lip liner pencils are solid items and are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "Allowed in carry-on luggage. Solid makeup pencils do not need to be placed in your 3-1-1 quart-sized liquids bag. Allowed in checked bags with no restrictions.",
-    "packingTip": "Keep the cap firmly snapped on so the wax tip does not melt or mark the inside of your makeup bag. Small plastic cosmetic pencil sharpeners with enclosed blades are also permitted in carry-on bags.",
+    "shortAnswer": "Yes. Lip liner pencils are allowed in carry-on and checked bags, just like lipstick. Liquid lip products must follow the 3.4 oz (100 ml) carry-on liquids rule.",
+    "tsaRuleDetail": "TSA does not list lip liner on its own, but the closest entries are clear. Lipsticks and Solid Makeup are both rated Yes for carry-on and checked bags, and a wooden or twist-up lip pencil is a solid cosmetic of the same kind. The small sharpener you use with it is also fine, since TSA lists Pencil Sharpeners as allowed in both bags. Liquid lipstick, lip gloss and lip stains are spreadable or pourable, so they are likely treated as liquids or gels. TSA's liquids rule limits those to travel-sized containers of 3.4 ounces (100 milliliters) or less, packed in a quart-sized bag, and says to pack larger containers in checked baggage. TSA applies the same 3.4 oz carry-on limit to Eye Liners (liquid) and Mascara.",
+    "packingTip": "Sharpen the pencil at home and cap it so you are not carrying loose shavings. Keep it in your makeup pouch next to your lipstick, since neither needs to go in your liquids bag.",
     "amazonKeyword": "slim cosmetic pencil pouch for travel",
     "relatedSlugs": [
       "eyeliner-pencil-liquid",
@@ -206,12 +242,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a makeup pencil sharpener in my carry-on?",
-        "answer": "Yes. Small enclosed cosmetic sharpeners are allowed by TSA in carry-on luggage."
+        "question": "Do I need to put lip liner in my clear liquids bag?",
+        "answer": "No. TSA lists Lipsticks and Solid Makeup as allowed in carry-on without the 3.4 oz limit, and a pencil liner is a solid product."
       },
       {
-        "question": "Does lip liner count as a liquid?",
-        "answer": "No, solid wax lip pencils are not liquids and can stay in your regular cosmetic pouch."
+        "question": "Can I bring a makeup pencil sharpener on a plane?",
+        "answer": "Yes. TSA lists Pencil Sharpeners as allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Is liquid lipstick allowed in carry-on?",
+        "answer": "Liquid lipstick is likely treated as a liquid, so keep it in a container of 3.4 oz (100 ml) or less inside your quart-sized bag."
+      },
+      {
+        "question": "Are eyeliner pencils treated the same as lip liners?",
+        "answer": "TSA's only eyeliner entry is Eye Liners (liquid), limited to 3.4 oz (100 ml) in carry-on. A solid pencil is likely handled like Solid Makeup, which is allowed in both bags."
+      },
+      {
+        "question": "Can I bring a lip balm stick through TSA?",
+        "answer": "Yes. TSA rates Chapsticks as allowed in carry-on and checked bags, the same as Lipsticks."
       }
     ]
   },
@@ -222,9 +270,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, metal or silicone loose leaf tea infusers are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags. Make sure the infuser is completely empty and dry before passing through security. Allowed in checked luggage with no restrictions.",
-    "packingTip": "Store your tea infuser inside a small tin or silicone pouch so the fine mesh does not get crushed. Pack dry loose leaf tea in a sealed zip-top bag or tin; once past security, you can ask a coffee shop or flight attendant for hot water.",
+    "shortAnswer": "Yes. Tea infusers and dry loose-leaf tea are allowed in carry-on and checked bags. Brewed tea in a carry-on is limited to 3.4 oz (100 ml) at the checkpoint.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Tea (dry tea bags or loose tea leaves) as Yes for carry-on and checked bags, noting that solid food items can go in either. There is no infuser entry, but a mesh ball or tea stick is likely treated as a utensil, and TSA lists Utensils as allowed in both bags. Bottle-style infusers are fine when empty, since TSA says you may take empty drink containers through the checkpoint and fill them afterward. Liquid or gel food items larger than 3.4 oz are not allowed in carry-on bags, so finish or pour out brewed tea before screening. Officers may also instruct travelers to separate foods, powders and other materials that clutter bags and obstruct clear X-ray images. If you are flying into the U.S. from abroad, CBP requires travelers to declare plant products, and civil penalties for failing to declare prohibited agricultural items may range up to $1,000 per first-time offense for non-commercial quantities.",
+    "packingTip": "Pack loose tea in a sealed tin or zip bag so leaves do not scatter through your luggage. Fill the infuser bottle with hot water after security.",
     "amazonKeyword": "stainless steel travel loose leaf tea infuser",
     "relatedSlugs": [
       "tea-bags",
@@ -233,12 +281,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring loose leaf tea in my carry-on?",
-        "answer": "Yes, dry loose leaf tea is allowed in carry-on bags, though large bags of finely ground tea over 12 oz may be screened separately."
+        "question": "Can I bring loose-leaf tea in my carry-on?",
+        "answer": "Yes. TSA lists dry tea bags and loose tea leaves as allowed in carry-on and checked bags."
       },
       {
-        "question": "Are stainless steel tea balls allowed through TSA?",
-        "answer": "Yes, stainless steel mesh tea balls and basket infusers are completely permitted in carry-on bags."
+        "question": "Can I bring a tea infuser bottle through airport security?",
+        "answer": "Yes, if it is empty. TSA says you may take empty drink containers through the checkpoint and fill them afterward."
+      },
+      {
+        "question": "Can I bring brewed iced tea through TSA?",
+        "answer": "Only in small amounts. Liquid food items over 3.4 oz are not allowed in carry-on bags and should be placed in checked bags if possible."
+      },
+      {
+        "question": "Do I need to declare tea when entering the United States?",
+        "answer": "CBP requires travelers to declare plant products, among other agricultural items. Undeclared prohibited items can be confiscated, and penalties may reach $1,000 for a first offense with non-commercial quantities."
+      },
+      {
+        "question": "Why did TSA pull my bag of tea out for inspection?",
+        "answer": "TSA says officers may instruct travelers to separate foods, powders and other materials that clutter bags and obstruct clear X-ray images."
       }
     ]
   },

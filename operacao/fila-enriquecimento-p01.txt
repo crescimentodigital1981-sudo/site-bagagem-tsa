@@ -1,36 +1,6 @@
 # Fila de enriquecimento do P01 (ordem: mais impressoes no Search Console 3 meses, export 15/12/2026)
 # Paginas com menos de 160 palavras. Feitas em 11/12 e 15/12: 70 paginas (ondas 0, 1 e 2); 15/12 ondas 3 e 4: mais 59; noite 15-16/12: blocos de 30.
 # Ao terminar cada onda, apague as linhas feitas deste arquivo no mesmo commit.
-pocket-ashtray
-airplane-seat-back-organizer
-sleep-mouth-tape
-electric-baby-nail-file
-foldable-travel-potty-seat
-kids-magnetic-building-tiles
-swim-kickboard-pull-buoy
-climbing-harness
-portable-cd-player
-midi-keyboard-controller
-usb-mug-warmer
-bar-soap
-shaving-brush-travel
-pimple-extractor-tool
-tamales-cooked
-n95-surgical-face-masks
-motion-sickness-wristbands
-handcuffs-metal
-mini-travel-humidifier
-weighted-blanket
-cooling-neck-towel
-foldable-baby-play-mat
-bottle-sterilizer-bags
-boxing-gloves
-kayak-paddle-collapsible
-clip-on-guitar-tuner
-oil-blotting-papers
-powder-blush-bronzer
-lip-liner-pencil
-loose-leaf-tea-infuser
 silicone-food-storage-bags
 bamboo-matcha-whisk
 diabetic-test-strips
