@@ -318,9 +318,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, perfume and cologne sample vials are allowed in carry-on inside your quart-sized liquids bag, and in checked bags.",
-    "tsaRuleDetail": "Because sample vials contain liquid fragrance (typically 1.5 ml to 5 ml), they are well under the 3.4 oz (100 ml) cap and must be placed inside your single quart-sized clear liquids bag when carried on.",
-    "packingTip": "Keep tiny glass sample vials inside a small padded pouch inside your liquids bag so they do not crack.",
+    "shortAnswer": "Yes, with limits. Fragrance sample vials go in carry-on if each holds 3.4 oz (100 ml) or less and fits in your quart-size liquids bag. Checked bags are fine too.",
+    "tsaRuleDetail": "TSA lists both Perfume and Cologne as allowed in carry-on in containers of 3.4 oz (100 ml) or less, and allowed in checked bags. Size is rarely the issue with samples. The catch is the bag: every vial counts as a liquid under the 3-1-1 rule, which means it rides in your single quart-size, clear, zip-top bag along with your other liquids, gels and aerosols. Rollerball and spray samples are liquids too, so they likely follow the same rule as dab vials. In checked luggage, the Perfume entry notes FAA limits on toiletry articles: no more than 2 kg (70 oz) or 2 L (68 fl oz) in total per person, and no single container over 0.5 kg (18 oz) or 500 ml (17 fl oz). Spray nozzles must be capped or otherwise protected so they cannot go off by accident.",
+    "packingTip": "Stand vials upright in a small hard case or pill box inside your quart-size bag, and tape over spray tops so a bumped nozzle does not leak.",
     "amazonKeyword": "perfume sample vial travel case",
     "relatedSlugs": [
       "perfume",
@@ -329,12 +329,24 @@
     ],
     "faqs": [
       {
-        "question": "Do tiny perfume sample vials need to go in my TSA liquids bag?",
-        "answer": "Yes. Even very small liquid vials should be placed inside your quart-sized clear liquids bag for carry-on screening."
+        "question": "Do perfume samples count toward my 3-1-1 liquids bag?",
+        "answer": "Yes. TSA's 3-1-1 rule covers liquids, gels and aerosols in containers of 3.4 oz or less, and all of them must fit in one quart-size bag per passenger."
       },
       {
-        "question": "Can I pack perfume samples in checked luggage?",
-        "answer": "Yes, sample vials are allowed in checked bags."
+        "question": "How many perfume sample vials can I bring in carry-on?",
+        "answer": "TSA's list sets no count for samples. The practical limit is how many fit in your one quart-size, clear, zip-top liquids bag."
+      },
+      {
+        "question": "Can I pack a full bottle of cologne in checked luggage?",
+        "answer": "Yes. TSA allows cologne in checked bags, and the FAA caps each toiletry container at 500 ml (17 fl oz) and the per-person total at 2 L (68 fl oz)."
+      },
+      {
+        "question": "Are travel spray atomizers of perfume treated differently from vials?",
+        "answer": "No. An atomizer is a liquid container, so it follows the same 3.4 oz (100 ml) carry-on limit, and its nozzle should be capped in checked bags."
+      },
+      {
+        "question": "Who decides if my fragrance samples can pass?",
+        "answer": "The TSA officer. The Perfume page says the final decision on whether an item is allowed through the checkpoint rests with the officer."
       }
     ]
   },

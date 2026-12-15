@@ -279,9 +279,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, pool cues (even two-piece unscrewed cues) are NOT allowed in carry-on bags and must go in checked luggage.",
-    "tsaRuleDetail": "TSA prohibits pool cues in carry-on baggage because they can be used as blunt-force objects. Two-piece cues in a protective case are allowed in checked luggage.",
-    "packingTip": "Use a hard tube pool cue case inside your checked duffel or check it as a separate sports item.",
+    "shortAnswer": "No. TSA does not allow pool cues in carry-on bags, even two-piece cues in a case. Pack them in checked baggage and check your airline's sports equipment rules.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Pool Cues as No for carry-on and Yes for checked bags, and the entry lists no exception for short, jointed or unscrewed cues. TSA gives no reason on the pool cue row itself, but its Baseball Bats entry explains that sports equipment that can be used as a bludgeon is prohibited in the cabin and must be packed in checked baggage, and the pool cue rule likely follows that same reasoning. Other long sticks share the rating: golf clubs, cricket bats and walking sticks are all No for carry-on and Yes for checked bags. The confusion usually comes from the case. Putting the cue in a hard case does not change the rating, so a cased cue still goes in checked baggage. Size limits, fees and whether a cue case counts as a standard bag are set by each airline, so check with your airline before you fly.",
+    "packingTip": "Pack cues in a hard, padded tube case with the joints protected, and tag it with your name and phone number. Keep chalk and gloves in the same case so nothing gets separated.",
     "amazonKeyword": "hard pool cue travel case 2x2",
     "relatedSlugs": [
       "baseball-bat",
@@ -290,12 +290,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I carry on a two-piece unscrewed pool cue?",
-        "answer": "No. TSA prohibits pool cues in carry-on bags even when disassembled."
+        "question": "Can I carry on a two-piece pool cue?",
+        "answer": "No. TSA rates Pool Cues No for carry-on bags and lists no exception for two-piece cues."
       },
       {
-        "question": "Can a pool cue go in checked luggage?",
-        "answer": "Yes, pool cues are allowed in checked bags."
+        "question": "Can I check a pool cue case at the airport?",
+        "answer": "Yes. TSA rates Pool Cues Yes for checked bags. Check with your airline about size limits and fees."
+      },
+      {
+        "question": "Why are pool cues banned from carry-on?",
+        "answer": "TSA does not state a reason on the pool cue entry. Its baseball bat rule bans sports equipment that can be used as a bludgeon, which likely applies."
+      },
+      {
+        "question": "Can I bring billiard chalk in my carry-on?",
+        "answer": "TSA has no chalk entry. A small cube of chalk is a solid and is likely fine in either bag."
+      },
+      {
+        "question": "Are golf clubs and cricket bats treated the same way as pool cues?",
+        "answer": "Yes. TSA rates golf clubs and cricket bats No for carry-on and Yes for checked bags, the same as pool cues."
       }
     ]
   },
@@ -411,9 +423,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, empty Neti pots, squeeze rinse bottles, and dry saline packets are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows empty sinus rinse bottles, ceramic/plastic Neti pots, and dry salt packets in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Pack a lightweight plastic squeeze bottle instead of a fragile ceramic Neti pot, and buy distilled water at your destination.",
+    "shortAnswer": "Yes. An empty neti pot or rinse bottle and dry saline packets are fine in carry-on and checked bags. Water or premixed rinse over 3.4 oz (100 ml) needs care.",
+    "tsaRuleDetail": "TSA has no entry for neti pots or sinus rinse kits, so the ruling comes from related items. An empty container is not a liquid; TSA's Empty Water Bottle entry is Yes for both carry-on and checked bags. Glass is also Yes in both, which likely covers a ceramic or glass pot. Dry saline packets are a powder, and Salt is listed as Yes in both bags. Powders over 12 oz (350 mL) need a separate bin for X-ray screening. The catch is the water. Bottled Water is allowed in carry-on only in containers of 3.4 oz (100 ml) or less, inside your quart-size bag. TSA does let travelers bring larger, reasonable quantities of medically necessary liquids under its Medications (Liquid) entry, but you must declare them to officers for inspection. Whether a rinse qualifies is likely up to the officer, so buying distilled water after landing is the simplest plan.",
+    "packingTip": "Pack the pot or bottle dry, with packets in a zip bag inside it to save space. Plan to buy distilled or sterile water at your destination instead of carrying a big bottle through security.",
     "amazonKeyword": "travel sinus rinse bottle saline packets",
     "relatedSlugs": [
       "saline-nasal-rinse",
@@ -422,12 +434,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a Neti pot and saline packets in my carry-on?",
-        "answer": "Yes, empty Neti pots and dry saline packets are allowed in carry-on bags."
+        "question": "Can I bring saline rinse packets through airport security?",
+        "answer": "Yes. Salt is allowed in carry-on and checked bags, and only powders over 12 oz (350 mL) need a separate bin at the checkpoint."
       },
       {
-        "question": "Can I bring distilled water for my Neti pot in carry-on?",
-        "answer": "Only in containers of 3.4 oz (100 ml) or less unless declared as medically necessary—buying distilled water after landing is easiest."
+        "question": "Is a premixed sinus rinse bottle allowed in carry-on?",
+        "answer": "Only up to 3.4 oz (100 ml) in your liquids bag, unless you declare it as a medically necessary liquid for officers to inspect."
+      },
+      {
+        "question": "Can I fill my neti pot with water after security?",
+        "answer": "Yes. TSA says you may take empty drink containers through the checkpoint and fill them afterward, and the same logic likely applies to a rinse bottle."
+      },
+      {
+        "question": "Do I need a prescription to fly with sinus rinse supplies?",
+        "answer": "TSA's list does not mention a prescription for these items. Its liquid medications entry asks you to declare larger amounts of medically necessary liquids at the checkpoint."
+      },
+      {
+        "question": "Can I pack a ceramic neti pot in checked luggage?",
+        "answer": "Yes. Glass items are allowed in checked bags, so wrap a ceramic or glass pot in clothing to protect it from breaking."
       }
     ]
   },
@@ -609,9 +633,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Solid wax candles are allowed in carry-on and checked bags, while gel candles are NOT allowed in carry-on (over 3.4 oz) and must be checked.",
-    "tsaRuleDetail": "TSA allows solid wax candles (soy, beeswax, paraffin) in carry-on and checked luggage. However, gel-type candles are prohibited in carry-on over 3.4 oz and must go in checked bags. Solid candles sometimes prompt an extra X-ray inspection because dense wax looks similar to certain organic materials.",
-    "packingTip": "Pack glass jar candles in checked luggage wrapped in soft clothes to avoid both breakage and carry-on X-ray delays.",
+    "shortAnswer": "Yes, with limits. Solid wax candles, including jar and soy candles, are allowed in carry-on and checked bags. Gel-type candles are not allowed in carry-on at all.",
+    "tsaRuleDetail": "TSA lists Solid Candles as Yes for carry-on and Yes for checked bags, and the entry states no size limit. Soy, beeswax and paraffin candles poured into a jar or tin likely count as solid once the wax has set. Gel-Type Candles are a separate entry: No for carry-on, Yes for checked bags. The 3.4 oz liquid rule does not help here, since the gel entry has no small-size exception. Gel candles usually look clear or jelly-like, which is the easiest way to tell them apart. The glass jar itself is not a problem; TSA lists Glass as allowed in both bags. The fire source is where travelers slip up. Safety Matches are allowed in carry-on only, one book, and are barred from checked bags. Disposable and Zippo lighters are allowed in carry-on, and in checked bags only without fuel unless they are in a DOT-approved case. A dense jar may also get a closer look at the X-ray, which is likely just routine screening.",
+    "packingTip": "Wrap a glass jar candle in a sweater and place it in the center of your bag, lid on. Leave the matches and lighter for your destination, or keep one book of safety matches in your carry-on.",
     "amazonKeyword": "padded glass jar protector travel",
     "relatedSlugs": [
       "candles-wax",
@@ -620,12 +644,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a Bath & Body Works candle in my carry-on?",
-        "answer": "Yes, solid wax candles are allowed in carry-on, though they often trigger a quick bag check at X-ray."
+        "question": "Can I bring a three-wick jar candle in my carry-on?",
+        "answer": "Yes, if the wax is solid. TSA lists solid candles as allowed in carry-on and checked bags, and the entry states no size limit."
       },
       {
-        "question": "Are gel candles allowed in carry-on bags?",
-        "answer": "No. Gel candles over 3.4 oz are not allowed in carry-on and must go in checked luggage."
+        "question": "Why are gel candles banned in carry-on bags?",
+        "answer": "TSA's Gel-Type Candles entry gives no reason, only the ruling: No for carry-on and Yes for checked bags."
+      },
+      {
+        "question": "Can I pack matches with my candle in checked luggage?",
+        "answer": "No. TSA allows one book of safety matches in carry-on only and bars matches from checked bags."
+      },
+      {
+        "question": "Is a candle in a tin treated differently than one in glass?",
+        "answer": "Likely not. TSA's entries split candles by whether they are solid or gel, not by the container."
+      },
+      {
+        "question": "Can I bring a wax melt or wax cube through security?",
+        "answer": "Solid wax melts are likely treated like solid candles, which TSA allows in both bags. Ask an officer if the wax looks soft or gel-like."
       }
     ]
   },

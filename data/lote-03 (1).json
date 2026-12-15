@@ -45,9 +45,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, diapers and baby wipes are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows disposable and cloth diapers as well as baby wipes in carry-on and checked luggage with no quantity limits.",
-    "packingTip": "Pack extra diapers and a travel wipe pack in your carry-on along with a zip bag for quick changes.",
+    "shortAnswer": "Yes. Diapers and baby wipes are allowed in carry-on and checked bags with no set limit. Diaper cream over 3.4 oz (100 ml) belongs in checked luggage.",
+    "tsaRuleDetail": "TSA's What Can I Bring list includes Baby Wipes and Wet Wipes, and both are Yes for carry-on and Yes for checked bags with no special instructions. Diapers have no entry of their own, and nothing on the list limits them, so pack what the trip needs. The liquid rules matter for the items that travel next to them. Diaper rash cream counts as a cream, which TSA allows in carry-on only in containers of 3.4 oz (100 ml) or less, inside your quart-size bag. Formula, breast milk, toddler drinks and baby or toddler food, including puree pouches, are different: TSA treats them as medically necessary liquids, so larger amounts are allowed in carry-on and do not have to fit in the quart bag. Tell the officer at the start of screening and remove them for separate screening. Strollers, car seats and baby carriers must be screened by X-ray.",
+    "packingTip": "Pack extra diapers for delays and a roll of small bags for used ones. Keep diaper cream in a small travel tube in your liquids bag.",
     "amazonKeyword": "portable diaper changing pad travel",
     "relatedSlugs": [
       "stroller",
@@ -56,12 +56,24 @@
     ],
     "faqs": [
       {
-        "question": "Are diapers and baby wipes allowed through TSA carry-on?",
-        "answer": "Yes, both diapers and baby wipes are permitted in carry-on bags."
+        "question": "Is there a limit on how many diapers I can bring on a plane?",
+        "answer": "TSA's list sets no limit on diapers. Your airline's rules on bag size and number still apply."
       },
       {
-        "question": "Can I put diapers and wipes in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Do baby wipes have to go in the quart-size liquids bag?",
+        "answer": "No. TSA lists Baby Wipes as allowed in carry-on and checked bags with no special instructions."
+      },
+      {
+        "question": "Can I bring a full tube of diaper rash cream in carry-on?",
+        "answer": "Only if it is 3.4 oz (100 ml) or less. TSA's Cream entry limits carry-on creams to that size, while checked bags have no such limit."
+      },
+      {
+        "question": "Does my baby food need to fit in the liquids bag?",
+        "answer": "No. TSA considers baby and toddler food, including puree pouches, medically necessary, so larger amounts can go in carry-on with separate screening."
+      },
+      {
+        "question": "Does a diaper bag get screened differently?",
+        "answer": "No, it goes through the X-ray like any carry-on. Take out formula, breast milk or baby food in larger amounts so officers can screen them separately."
       }
     ]
   },

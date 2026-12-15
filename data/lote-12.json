@@ -189,9 +189,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, GoPro mounts, chest harnesses, floating hand grips, and waterproof housings are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows action camera accessories, straps, and mounts in carry-on and checked luggage without restriction.",
-    "packingTip": "Organize thumbscrews, adhesive mounts, and housings in a small zippered hard case.",
+    "shortAnswer": "Yes. Action camera mounts, chest harnesses and floating grips can go in carry-on and checked bags. Spare lithium camera batteries must stay in your carry-on bag.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not name GoPro mounts or chest harnesses, but the closest entries all allow them. Digital Cameras, Selfie Stick and Tripods are each rated Carry On Bags: Yes and Checked Bags: Yes. A harness is webbing and buckles, and plastic mounts, thumbscrews and floating hand grips have no blade or battery, so they are likely screened like other camera accessories. The battery is where the rules tighten. The FAA says spare lithium batteries must be carried on and cannot be checked, and a camera with its battery installed should travel in carry-on; if checked, it must be completely powered off and protected from accidental activation. TSA lists power banks as carry-on Yes and checked No. For a long pole or extension arm, TSA's Digital Cameras entry suggests checking with the airline that carried-on gear will fit in the overhead bin or under the seat.",
+    "packingTip": "Keep the harness, mounts and thumbscrews together in a small zip case so nothing goes missing at the checkpoint. Carry the camera and every spare battery in your carry-on, with each battery in its own case.",
     "amazonKeyword": "gopro accessories travel organizer case",
     "relatedSlugs": [
       "selfie-stick",
@@ -200,12 +200,24 @@
     ],
     "faqs": [
       {
-        "question": "Are GoPro mounts and floating grips allowed in carry-on?",
-        "answer": "Yes, action camera mounts and grips are allowed in carry-on and checked bags."
+        "question": "Can I bring a GoPro chest mount in my carry-on?",
+        "answer": "Yes. TSA has no entry restricting camera mounts, and its Digital Cameras and Selfie Stick entries are rated Yes for carry-on and checked bags."
       },
       {
-        "question": "Can GoPro mounts go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Can I pack spare GoPro batteries in checked luggage?",
+        "answer": "No. The FAA says spare lithium batteries must be carried on and cannot be checked."
+      },
+      {
+        "question": "Is a GoPro extension pole allowed on a plane?",
+        "answer": "TSA lists selfie sticks and tripods as allowed in carry-on and checked bags. Check with your airline that a long pole fits its carry-on size limits."
+      },
+      {
+        "question": "Can I check my GoPro camera with the mounts?",
+        "answer": "Yes, but the FAA says devices with lithium batteries in checked bags must be completely powered off and protected from accidental activation."
+      },
+      {
+        "question": "Are power banks for charging a GoPro allowed in checked bags?",
+        "answer": "No. TSA lists power banks as carry-on Yes and checked No, and says lithium power banks must be packed in carry-on bags."
       }
     ]
   },
@@ -492,9 +504,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, large portable power stations over 160 Wh (like most Jackery or EcoFlow units) are strictly prohibited on passenger flights in both carry-on and checked bags.",
-    "tsaRuleDetail": "Under FAA lithium battery regulations, spare lithium-ion batteries over 160 Wh are forbidden on passenger aircraft. Since most portable power stations start at 200 Wh to 1,000+ Wh, they cannot be brought on planes. Only mini power stations under 100 Wh (or 100–160 Wh with airline approval) are allowed in carry-on.",
-    "packingTip": "Use a TSA-compliant 99 Wh (27,000 mAh) laptop power bank for flights instead of a large camping power station.",
+    "shortAnswer": "No. The FAA forbids lithium battery generators, such as stand-alone and solar backup units, in carry-on and checked bags because they exceed 160 Wh.",
+    "tsaRuleDetail": "The FAA's battery page lists lithium battery powered generators, with examples such as stand-alone generators, backup generators and units that are part of a solar power system, as not allowed in carry-on or checked bags. Its reason is simple: these exceed the 160 watt hour lithium battery limit and are forbidden on passenger aircraft. The look-alike that confuses people is the power bank. The FAA allows spare lithium batteries, including power banks and portable chargers, in carry-on only: 100 Wh or less with no approval, 101 to 160 Wh with approval from the airline, and no more than two spares in that larger range per person. A very small station rated at or under 160 Wh would likely be judged under those power bank rules, so confirm with your airline first.",
+    "packingTip": "Read the Wh rating on the label. If it only shows mAh, divide by 1,000 and multiply by the voltage. Anything above 160 Wh cannot travel in your bags on a passenger flight, so plan to leave it home.",
     "amazonKeyword": "99wh laptop power bank compact",
     "relatedSlugs": [
       "lithium-battery-over-160wh",
@@ -503,12 +515,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a Jackery 240 or 300 on an airplane?",
-        "answer": "No. Both exceed the 160 Wh FAA limit and are prohibited in both carry-on and checked luggage."
+        "question": "Can I check a portable power station in my suitcase?",
+        "answer": "No. The FAA says spare lithium batteries and power banks cannot be checked, and lithium generators over 160 Wh are forbidden in both bag types."
       },
       {
-        "question": "What is the largest portable charger allowed on a plane?",
-        "answer": "Up to 100 Wh is standard in carry-on without approval; 100–160 Wh requires airline approval (max 2)."
+        "question": "How do I find the watt-hours of my power station?",
+        "answer": "The FAA says to multiply volts by amp hours. For mAh, divide by 1,000 first, so a 12 V battery rated 8 Ah equals 96 Wh."
+      },
+      {
+        "question": "What is the biggest battery I can carry on without airline approval?",
+        "answer": "The FAA allows rechargeable lithium batteries up to 100 Wh without approval. Batteries from 101 to 160 Wh need approval from the airline."
+      },
+      {
+        "question": "How many 101 to 160 Wh batteries can I bring?",
+        "answer": "The FAA limits travelers to two spare batteries in that range per person, including power banks and portable chargers, and they must be in carry-on."
+      },
+      {
+        "question": "Can I bring a solar panel without the power station?",
+        "answer": "TSA's list has no entry for solar panels, and a folding panel with no battery likely falls outside the lithium battery limits. The storage unit is the part the FAA forbids above 160 Wh."
       }
     ]
   },
@@ -1014,9 +1038,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, business cards and metal or leather card holders are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows business cards and slim card cases in carry-on and checked luggage without restriction.",
-    "packingTip": "Keep a slim card holder in your personal item or jacket pocket for conferences and networking trips.",
+    "shortAnswer": "Yes. Business cards and slim metal or leather card cases can go in carry-on and checked bags. TSA lists no special limit for paper cards or a small card holder.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no separate entry for business cards or card cases, and nothing on the list restricts plain paper items or a small metal holder. Related entries point the same way: a Pen is allowed in both carry-on and checked bags, and Books are allowed in both, with TSA noting that books often require additional screening. A thick box of cards is mostly dense paper, so it may likewise draw a second look at the X-ray, though that is an inference rather than a stated rule. The real confusion comes from accessories. A card case with a built-in knife blade or sharp tool is a different item: TSA's Knives entry is a No for carry-on, allowing only rounded or blunt blades such as butter knives. TSA's own Perfume item page sums up the general principle that the final decision on what passes the checkpoint rests with the TSA officer.",
+    "packingTip": "Keep one holder in a pocket and the reserve box in your carry-on, so a delayed checked bag does not leave you empty-handed. Choose a case without any blade feature.",
     "amazonKeyword": "slim metal business card holder travel",
     "relatedSlugs": [
       "passport-photo-documents-folder",
@@ -1025,12 +1049,24 @@
     ],
     "faqs": [
       {
-        "question": "Are metal business card holders allowed in carry-on?",
-        "answer": "Yes, metal and leather business card cases are allowed in carry-on and checked bags."
+        "question": "Do I need to take a metal card case out of my bag at screening?",
+        "answer": "TSA gives no removal instruction for card cases. Its separate-bin notes apply to items such as laptops and full-size video game consoles."
       },
       {
-        "question": "Can I bring a box of 500 business cards in my carry-on?",
-        "answer": "Yes, though dense stacks of paper may get a quick X-ray check."
+        "question": "Are pens allowed with my business cards in carry-on?",
+        "answer": "Yes. TSA lists Pen as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Is a card holder with a hidden knife allowed in carry-on?",
+        "answer": "No. TSA's Knives entry is No for carry-on and Yes for checked bags, except rounded, blunt blades like butter knives."
+      },
+      {
+        "question": "Can I pack several boxes of cards in checked luggage for a trade show?",
+        "answer": "Yes. TSA's list sets no limit on paper goods in checked bags, though your airline's weight limits still apply to the suitcase."
+      },
+      {
+        "question": "Will printed brochures and cards slow down security?",
+        "answer": "Possibly. TSA notes that books often require additional screening, and stacks of dense paper can look similar on the X-ray."
       }
     ]
   }

@@ -1,36 +1,6 @@
 # Fila de enriquecimento do P01 (ordem: mais impressoes no Search Console 3 meses, export 15/12/2026)
 # Paginas com menos de 160 palavras. Feitas em 11/12 e 15/12: 70 paginas (ondas 0, 1 e 2); 15/12 ondas 3 e 4: mais 59; noite 15-16/12: blocos de 30.
 # Ao terminar cada onda, apague as linhas feitas deste arquivo no mesmo commit.
-syringes-needles-medical
-antibacterial-hand-wipes-travel
-zinc-lozenges-throat-drops
-maple-candy-sugar-treats
-luggage-strap-cinch-belt
-sewing-thimble-pins-buttons
-jewelry-rings-necklaces
-baby-bottle-brush-soap
-pool-cue-billiards
-tahini-sesame-paste-jar
-paracord-survival-cordage
-usb-c-card-reader-sd-microsd
-fishing-line-spool-monofilament
-knee-sleeve-elastic-support
-foldable-duffel-bag-packable
-box-cutter-utility-knife
-lens-cleaning-kit
-gopro-mounts-chest-strap
-tablet-stand-folding-desk
-multi-tool-pliers
-cologne-sample-vials
-portable-power-station-jackery
-business-cards-holder
-neti-pot-sinus-rinse
-candles-jar-scented
-golf-divot-tool-ball-marker
-travel-mirror-stand-folding
-rubiks-cube-puzzle
-diapers-wipes
-toothbrush
 lighter-fluid-fuel
 lint-brush-sweater-comb
 retractable-badge-reel-lanyard

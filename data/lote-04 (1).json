@@ -45,9 +45,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Manual and electric toothbrushes are allowed in carry-on and checked bags (keep spare loose lithium batteries in carry-on).",
-    "tsaRuleDetail": "TSA permits both manual and electric toothbrushes in carry-on and checked luggage. If an electric toothbrush uses spare lithium batteries outside the brush, pack those spare batteries in carry-on.",
-    "packingTip": "Use a ventilated toothbrush cap or case so the bristles stay clean and dry.",
+    "shortAnswer": "Yes. Manual and electric toothbrushes are allowed in carry-on and checked bags. Rechargeable lithium models are best in carry-on, and toothpaste is capped at 3.4 oz.",
+    "tsaRuleDetail": "TSA lists Toothbrush as Yes for carry-on and Yes for checked bags, with no special instructions. Electric Toothbrush has its own entry, marked Yes with special instructions for both bags. The instruction is about the battery: devices containing lithium metal or lithium ion batteries should be carried in carry-on baggage, while most other battery-powered consumer devices may go in either bag. If a rechargeable brush does go in checked luggage, the FAA says it must be powered off and protected from short circuit and unintentional activation. Spare lithium batteries cannot be checked at all. Brushes that run on AA or AAA cells are simpler, since TSA allows those batteries in both bags when protected from damage and sparks. The item people forget is the paste. Toothpaste is allowed in carry-on only in containers of 3.4 oz (100 ml) or less, packed in your quart-size liquids bag, and is allowed in checked bags.",
+    "packingTip": "Use the travel lock on an electric brush, or remove the head, so it cannot buzz in your bag. A vented cap keeps bristles clean while letting them dry between uses.",
     "amazonKeyword": "electric toothbrush travel case",
     "relatedSlugs": [
       "toothpaste",
@@ -56,12 +56,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring an electric toothbrush in my carry-on?",
-        "answer": "Yes, manual and electric toothbrushes are allowed in carry-on baggage."
+        "question": "Can I bring an electric toothbrush in carry-on?",
+        "answer": "Yes. TSA allows electric toothbrushes in carry-on and notes that devices with lithium batteries should be carried in carry-on baggage."
       },
       {
-        "question": "Can I put an electric toothbrush in checked luggage?",
-        "answer": "Yes, electric toothbrushes are allowed in checked bags; keep spare loose lithium batteries in carry-on."
+        "question": "Can I put a rechargeable toothbrush in checked luggage?",
+        "answer": "Yes, but the FAA says a lithium-powered device can only be checked when powered off and protected from unintentional activation."
+      },
+      {
+        "question": "Does toothpaste have to go in my liquids bag?",
+        "answer": "Yes. TSA allows toothpaste in carry-on only in containers of 3.4 oz (100 ml) or less, inside your quart-size bag."
+      },
+      {
+        "question": "Can I bring the toothbrush charging stand?",
+        "answer": "TSA lists phone chargers as allowed in both bags; a charging stand has no battery, so it is likely treated the same way."
+      },
+      {
+        "question": "Are spare toothbrush batteries allowed in checked bags?",
+        "answer": "AA and AAA batteries are allowed in both bags. Spare lithium batteries must be carried on and cannot be checked."
       }
     ]
   },
@@ -384,9 +396,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, box cutters and utility knives are NOT allowed in carry-on bags and must go in checked luggage.",
-    "tsaRuleDetail": "TSA prohibits box cutters, razor blades, and utility knives in carry-on baggage. They are permitted in checked luggage.",
-    "packingTip": "Retract the blade fully or pack replacement blades in a hard protective holder inside your checked bag.",
+    "shortAnswer": "No. TSA does not allow box cutters or utility knives in carry-on bags, with or without the blade. Pack them in checked luggage with the blade sheathed or wrapped.",
+    "tsaRuleDetail": "Box Cutters and Utility Knives/Knife each have an entry on TSA's What Can I Bring list, and both read Carry On Bags: No and Checked Bags: Yes. TSA says these items are required to be placed in checked bags with or without blades, so removing the blade does not make the handle fit for the cabin. Razor-Type Blades are also carry-on No, and TSA spells out that box cutters and razor blades not in a cartridge are prohibited in carry-on, which covers loose replacement blades. In checked bags, TSA asks that sharp objects be sheathed or securely wrapped to prevent injury to baggage handlers. Some look-alikes are allowed in the cabin. Scissors may go in carry-on if the blades are less than 4 inches from the pivot point, and the Knives entry makes an exception for rounded blades with blunt edges and no serration, such as butter knives. The officer at the checkpoint has the final say.",
+    "packingTip": "Retract and lock the blade, then wrap the cutter in cardboard and tape before it goes in your checked bag. Keep spare blades in their original dispenser so no edge is exposed.",
     "amazonKeyword": "utility blade storage case",
     "relatedSlugs": [
       "pocket-knife",
@@ -395,12 +407,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a box cutter in my carry-on?",
-        "answer": "No. Box cutters and utility knives are not allowed in carry-on luggage."
+        "question": "Can I bring a box cutter without the blade in my carry-on?",
+        "answer": "No. TSA says box cutters and utility knives must be placed in checked bags with or without blades."
       },
       {
-        "question": "Can I pack a utility knife in checked luggage?",
-        "answer": "Yes, box cutters and utility knives are allowed in checked bags."
+        "question": "Are replacement utility blades allowed in carry-on?",
+        "answer": "No. TSA lists razor-type blades as carry-on No and says razor blades not in a cartridge are prohibited in carry-on."
+      },
+      {
+        "question": "Can I pack a utility knife in my checked suitcase?",
+        "answer": "Yes. Box cutters and utility knives are rated Yes for checked bags, and TSA asks that sharp objects there be sheathed or securely wrapped."
+      },
+      {
+        "question": "Can I bring small scissors instead of a box cutter for opening packages?",
+        "answer": "Yes, if the blades are less than 4 inches from the pivot point. TSA allows such scissors in carry-on bags."
+      },
+      {
+        "question": "Is a multi-tool with a small blade allowed in carry-on?",
+        "answer": "No. TSA says multi-tools with knives of any length are prohibited in carry-on and should be packed in checked bags."
       }
     ]
   },

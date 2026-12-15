@@ -270,9 +270,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Tahini has a thick spreadable consistency and is treated like nut butters and dips under TSA liquid and gel rules.",
-    "tsaRuleDetail": "Containers over 3.4 oz (100 ml) must go in checked baggage rather than carry-on. Glass jars in checked bags should be padded to prevent breakage.",
-    "packingTip": "Opt for a squeeze pouch or travel-size container if traveling with carry-on only. Seal the lid tightly and place inside a zip-top bag in case of oil separation.",
+    "shortAnswer": "Yes, with limits. Tahini is a spread, so carry-on containers must be 3.4 oz (100 ml) or less, like peanut butter. Larger jars travel in checked bags.",
+    "tsaRuleDetail": "TSA's list has no row named tahini, but its nearest cousins are explicit. Peanut Butter, Hummus and Creamy Dips and Spreads are each rated Yes (Less than or equal to 3.4oz/100 ml allowed) for carry-on and Yes for checked bags. Tahini is a thick sesame paste that spreads and pours, so it is likely treated the same way. TSA's food guidance says liquid or gel food items larger than 3.4 ounces are not allowed in carry-on bags and should go in checked bags if possible. Under 3-1-1, small containers must fit in one quart-size bag per passenger. Whole sesame seeds are different: dry, solid foods can travel in either bag. All food goes through X-ray, and officers may ask you to separate foods from your carry-on for a clearer image. If you bring tahini home from abroad, CBP requires travelers to declare plant and animal products.",
+    "packingTip": "Buy single-serve tahini cups or a 3 oz squeeze pouch for carry-on. Pack a large glass jar in checked luggage, sealed in a zip-top bag and wrapped in clothing.",
     "amazonKeyword": "organic tahini squeeze pouch",
     "relatedSlugs": [
       "peanut-butter",
@@ -282,12 +282,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Tahini Sesame Paste in my carry-on bag?",
-        "answer": "Yes, with limits. Containers over 3.4 oz (100 ml) must go in checked baggage rather than carry-on. Glass jars in checked bags should be padded to prevent breakage."
+        "question": "Can I take a jar of tahini on a plane?",
+        "answer": "Yes. Checked bags are the easy option, since TSA rates spreads like peanut butter and hummus Yes for checked bags. In carry-on, the spread rule likely limits it to 3.4 oz (100 ml) or less."
       },
       {
-        "question": "Can I pack Tahini Sesame Paste in checked luggage?",
-        "answer": "Yes. Tahini has a thick spreadable consistency and is treated like nut butters and dips under TSA liquid and gel rules."
+        "question": "Does tahini count as a liquid for TSA?",
+        "answer": "TSA has no tahini entry, but it rates peanut butter and hummus at 3.4 oz in carry-on, so tahini is likely treated the same way."
+      },
+      {
+        "question": "Can I bring sesame seeds in my carry-on?",
+        "answer": "Dry seeds are a solid food, and TSA says solid foods can go in carry-on or checked bags."
+      },
+      {
+        "question": "Can I bring hummus through TSA?",
+        "answer": "Yes. TSA rates Hummus at 3.4 oz (100 ml) or less in carry-on and Yes in checked bags."
+      },
+      {
+        "question": "Do I have to declare tahini when entering the U.S.?",
+        "answer": "CBP requires travelers to declare plant and animal products. Undeclared prohibited items are confiscated, and civil penalties may range up to $1,000 for a first-time offense involving non-commercial quantities."
       }
     ]
   },
@@ -858,9 +870,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Braided nylon paracord is generally allowed in carry-on and checked bags, though long ropes may draw extra inspection.",
-    "tsaRuleDetail": "Short lengths of utility cord are typically allowed, while very long ropes or heavy rigging gear may be flagged for review. Sharp knives or hooks packed with cordage must follow blade/point rules.",
-    "packingTip": "Coil paracord neatly and keep it accessible in case security inspects it. Avoid tying complex nooses or heavy rigging loops that look unusual on X-ray.",
+    "shortAnswer": "Yes. TSA rates rope Yes for carry-on and checked bags, and 550 paracord is likely treated the same. A knife or bladed cutter packed with it goes in checked luggage.",
+    "tsaRuleDetail": "Paracord has no entry of its own on TSA's What Can I Bring list, but Rope does, rated Carry On Bags: Yes and Checked Bags: Yes. A hank of 550 cord, a spool or a woven paracord bracelet is likely screened the same way. Trouble usually comes from the extras packed with it. TSA's Knives entry is carry-on No and checked Yes, except knives with rounded blades and blunt edges without serration, and Razor-Type Blades are also carry-on No. Scissors for trimming cord may go in carry-on only if the blades are less than 4 inches from the pivot point. Sealing cut ends takes a flame, and the FAA limits butane and absorbed-liquid lighters to one per passenger in carry-on or on your person, while TSA lists torch lighters as not allowed in either bag.",
+    "packingTip": "Wind the cord into a tight hank or onto a flat winder and hold it with a rubber band so it does not tangle in your bag. Pack any cutter or knife in checked luggage, sheathed or wrapped.",
     "amazonKeyword": "550 paracord utility rope spool",
     "relatedSlugs": [
       "camping-hammock-straps",
@@ -870,12 +882,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Paracord Utility Rope (550 Cord) in my carry-on bag?",
-        "answer": "Yes. Short lengths of utility cord are typically allowed, while very long ropes or heavy rigging gear may be flagged for review. Sharp knives or hooks packed with cordage must follow blade/point rules."
+        "question": "Can I wear a paracord survival bracelet through airport security?",
+        "answer": "TSA has no bracelet entry, but rope is allowed in both bags. If the buckle holds a blade, TSA's knife rules likely make it a checked-bag item."
       },
       {
-        "question": "Can I pack Paracord Utility Rope (550 Cord) in checked luggage?",
-        "answer": "Yes. Braided nylon paracord is generally allowed in carry-on and checked bags, though long ropes may draw extra inspection."
+        "question": "How much paracord can I bring on a plane?",
+        "answer": "TSA's Rope entry sets no length or quantity limit for carry-on or checked bags. A very large spool still has to fit your airline's carry-on size rules."
+      },
+      {
+        "question": "Can I bring a lighter to melt paracord ends?",
+        "answer": "The FAA allows one butane or absorbed-liquid lighter per passenger in carry-on or on your person. TSA lists torch lighters as not allowed in carry-on or checked bags."
+      },
+      {
+        "question": "Are scissors for cutting paracord allowed in my carry-on?",
+        "answer": "Yes, if the blades are less than 4 inches from the pivot point. Longer scissors belong in checked luggage."
+      },
+      {
+        "question": "Can I bring paracord and tent stakes in my carry-on?",
+        "answer": "The cord is fine, but TSA lists tent spikes as carry-on No and checked Yes, so pack the stakes in a checked bag."
       }
     ]
   },
@@ -884,11 +908,11 @@
     "name": "Golf Divot Repair Tool & Marker",
     "category": "Sports, Tools & Outdoor",
     "categorySlug": "sports-tools-outdoor",
-    "carryOnStatus": "LIMITED",
+    "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Metal golf divot tools with pointed prongs are often treated like small sharp objects and are safest in checked baggage.",
-    "tsaRuleDetail": "Pointed metal prongs on divot tools can be restricted in carry-on bags at TSA checkpoints. Plastic markers or flat non-pointed tools have fewer issues, though checked bags are safest.",
-    "packingTip": "Pack divot tools, tees, and balls together in your checked golf bag or suitcase. Check local course rules before traveling with gear.",
+    "shortAnswer": "Yes. TSA lists Divot Tools as allowed in both carry-on and checked bags, and Golf Tees and Golf Balls are listed the same way. Only golf clubs must be checked.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has an entry for Divot Tools, and it reads Yes for carry-on and Yes for checked bags, with no special instructions. That covers the usual two-prong metal repair tool, and the flat ball marker that often clips into it is likely treated the same way. Golf Tees and Golf Balls are listed the same way, allowed in both bags. The item that does need to be checked is the club. TSA's Golf Clubs entry is No for carry-on and Yes for checked bags, and TSA's Baseball Bats entry explains the reasoning: sports equipment that can be used as a bludgeon is not allowed in the cabin. Travelers sometimes confuse a divot tool with a pocket knife, but a golf multi-tool with a blade is a different item; TSA's Knives entry is No for carry-on. In checked bags, sharp objects should be sheathed or securely wrapped to protect baggage handlers. The TSA officer still makes the final call on any single item.",
+    "packingTip": "Keep your divot tool and ball marker in a small pouch in your carry-on if you want them handy for the first round. Snap the prongs into their cover so they do not snag clothing.",
     "amazonKeyword": "golf divot tool magnetic ball marker",
     "relatedSlugs": [
       "golf-balls-tees-glove",
@@ -898,12 +922,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Golf Divot Repair Tool & Marker in my carry-on bag?",
-        "answer": "Yes, with limits. Pointed metal prongs on divot tools can be restricted in carry-on bags at TSA checkpoints. Plastic markers or flat non-pointed tools have fewer issues, though checked bags are safest."
+        "question": "Can I bring a divot repair tool in my carry-on?",
+        "answer": "Yes. TSA's Divot Tools entry lists the item as allowed in both carry-on and checked bags with no special instructions."
       },
       {
-        "question": "Can I pack Golf Divot Repair Tool & Marker in checked luggage?",
-        "answer": "Yes. Metal golf divot tools with pointed prongs are often treated like small sharp objects and are safest in checked baggage."
+        "question": "Are golf tees allowed in carry-on luggage?",
+        "answer": "Yes. TSA lists Golf Tees as allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Can I carry my golf clubs onto the plane?",
+        "answer": "No. TSA's Golf Clubs entry is No for carry-on and Yes for checked bags, so they travel in the hold."
+      },
+      {
+        "question": "Is a golf multi-tool with a knife allowed in carry-on?",
+        "answer": "No. TSA's Knives entry bars knives from carry-on except rounded, blunt blades, so pack that tool in checked luggage."
+      },
+      {
+        "question": "Can I keep golf balls in my backpack for the flight?",
+        "answer": "Yes. TSA lists Golf Balls as allowed in both carry-on and checked bags."
       }
     ]
   }

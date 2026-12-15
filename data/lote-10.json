@@ -607,11 +607,11 @@
     "name": "Medical Syringes & Needles (Unused)",
     "category": "Health & Medications",
     "categorySlug": "health-medications",
-    "carryOnStatus": "YES",
+    "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, unused medical syringes and needles are allowed in carry-on when accompanied by injectable medication (declare them to the TSA officer).",
-    "tsaRuleDetail": "TSA allows unused syringes in carry-on baggage when accompanied by injectable medication (such as insulin or hormone therapy). Declare them to the TSA officer before screening; injectable medications should have a professional pharmaceutical label.",
-    "packingTip": "Pack syringes, alcohol swabs, and medication together in a dedicated medical travel case in your carry-on.",
+    "shortAnswer": "Yes, with conditions. TSA allows unused syringes in carry-on only with injectable medication, and you must declare them. Used ones need a sharps container.",
+    "tsaRuleDetail": "TSA's complete list has two separate rows. Unused syringes are rated Yes (Special Instructions) for carry-on and Yes for checked bags: they are allowed when accompanied by injectable medication, and you must declare them to officers at the checkpoint for inspection. Used syringes get the same ratings, but TSA says they must travel in a sharps disposal container or a similar hard-surface container. Labels help but are optional; TSA recommends, without requiring, that medications be labeled to speed up the process. Insulin itself is rated Yes (Special Instructions) in carry-on, and TSA asks you to tell officers you have medically necessary liquids and place them in a separate bin for X-ray. Larger amounts of medically necessary liquids are allowed in reasonable quantities for your trip if declared. TSA Cares also notes that supplies tied to liquid medication, such as IV bags, pumps and syringes, go in the bin with that medication.",
+    "packingTip": "Keep the medication, unused syringes and a small hard sharps container together in one clear pouch in your carry-on. Tell the officer about them before your bag goes on the belt.",
     "amazonKeyword": "insulin syringe travel cooler case",
     "relatedSlugs": [
       "insulin",
@@ -620,12 +620,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring medical syringes in my carry-on bag?",
-        "answer": "Yes, unused syringes are allowed in carry-on when traveling with injectable medication. Declare them at screening."
+        "question": "Can I bring syringes on a plane without medication?",
+        "answer": "TSA allows unused syringes when they are accompanied by injectable medication. Without the medication, the condition on TSA's Unused Syringes entry is not met."
       },
       {
-        "question": "Can syringes go in checked luggage?",
-        "answer": "Yes, packed in a hard-sided container to protect baggage handlers, though keeping essential medical supplies in carry-on is safer."
+        "question": "How do I travel with used needles on a flight?",
+        "answer": "TSA allows used syringes in a sharps disposal container or other similar hard-surface container. They are rated Yes (Special Instructions) for carry-on and Yes for checked bags."
+      },
+      {
+        "question": "Does my injectable medication need a prescription label for TSA?",
+        "answer": "No. TSA recommends, but does not require, that medications be labeled to make screening easier."
+      },
+      {
+        "question": "Can I bring insulin pens and pen needles through security?",
+        "answer": "Yes. TSA rates insulin Yes (Special Instructions) for carry-on and asks you to tell officers you have medically necessary liquids. Pen needles likely follow the unused syringe rule, so declare them with the insulin."
+      },
+      {
+        "question": "Is an EpiPen allowed in carry-on?",
+        "answer": "Yes. TSA rates EpiPens Yes for carry-on and checked bags, and larger medically necessary liquids must be declared at the checkpoint."
       }
     ]
   },

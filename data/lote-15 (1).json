@@ -118,9 +118,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Compact memory card readers for SD and microSD cards are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "Card readers and memory cards have no TSA restrictions. Keep memory cards safely stored in a protective case.",
-    "packingTip": "Use a dual-slot USB-C / USB-A reader for flexibility across laptops and tablets. Back up travel photos nightly when you have reliable Wi-Fi.",
+    "shortAnswer": "Yes. TSA has no card reader entry, but computer parts are allowed in carry-on and checked bags, so a USB-C SD reader likely is too. Power banks must be carried on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not name memory card readers. A small USB-C adapter has no battery, liquid or blade, and TSA rates Disassembled computer/computer parts/external hard drives as Carry On Bags: Yes and Checked Bags: Yes, so a card reader is likely screened like those computer parts. The look-alikes are where the rules change. Some photo backup gadgets pair a card slot with a built-in battery, which makes them electronics with lithium batteries. The FAA says such devices should be carried in carry-on baggage and can be checked only if completely powered off and protected from accidental activation. TSA lists power banks as carry-on Yes and checked No, and the FAA says spare lithium batteries must be carried on and cannot be checked.",
+    "packingTip": "Keep the reader and your cards together in a small hard case in your personal item. Mark cards you have already backed up so you never format the wrong one.",
     "amazonKeyword": "usb c sd microsd card reader",
     "relatedSlugs": [
       "sd-memory-card",
@@ -130,12 +130,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring USB-C SD & MicroSD Card Reader in my carry-on bag?",
-        "answer": "Yes. Card readers and memory cards have no TSA restrictions. Keep memory cards safely stored in a protective case."
+        "question": "Can I bring SD cards in my carry-on?",
+        "answer": "Yes. TSA's list has no entry limiting memory cards, and computer parts and external hard drives are rated Yes for carry-on and checked bags."
       },
       {
-        "question": "Can I pack USB-C SD & MicroSD Card Reader in checked luggage?",
-        "answer": "Yes. Compact memory card readers for SD and microSD cards are allowed in both carry-on and checked bags."
+        "question": "Do I have to take a card reader out at the TSA checkpoint?",
+        "answer": "TSA lists no removal rule for card readers. Its separate-bin instruction in standard lanes applies to laptops."
+      },
+      {
+        "question": "Can I pack a card reader in checked luggage?",
+        "answer": "Yes. Computer parts and external hard drives are rated Yes for checked bags, though keeping data gear in your carry-on keeps it under your control."
+      },
+      {
+        "question": "Is a photo backup device with a battery allowed in checked bags?",
+        "answer": "The FAA says devices with lithium batteries can be checked only if completely powered off and protected from accidental activation, and it recommends carry-on."
+      },
+      {
+        "question": "Can I bring a power bank to run my card reader and phone?",
+        "answer": "Only in carry-on. TSA lists power banks as carry-on Yes and checked No, and the FAA requires spare lithium batteries to be carried on."
       }
     ]
   },
@@ -202,9 +214,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Pre-moistened hand wipes in sealed travel packs are allowed in both carry-on and checked baggage.",
-    "tsaRuleDetail": "Moistened towelettes and hand wipes are generally permitted in carry-on bags. Keep packs sealed so moisture does not evaporate during transit.",
-    "packingTip": "Keep a small travel pack in your seatback pocket or personal bag for tray tables. Check ingredient labels if you have sensitive skin.",
+    "shortAnswer": "Yes. TSA allows wet wipes and disinfecting wipes in carry-on and checked bags, with no 3.4 oz limit. Liquid hand sanitizer is held to 3.4 oz (100 ml) in carry-on.",
+    "tsaRuleDetail": "On TSA's What Can I Bring list, Wet Wipes, Baby Wipes and Disinfecting Wipes are each rated Yes for carry-on and Yes for checked bags, and none of those entries mentions the 3.4 ounce container size. The look-alike that does count is gel or liquid hand sanitizer. TSA rates Hand Sanitizers as Yes (Less than or equal to 3.4oz/100 ml allowed) in carry-on and says they fall under the 3-1-1 liquids rule, which means travel-size containers of 3.4 ounces (100 ml) or less inside one quart-size bag per passenger. Liquid soap gets the same 3.4 ounce carry-on rating, while bar soap is a plain Yes. Cleaning products are where travelers should slow down: TSA rates Liquid Bleach No for both carry-on and checked bags, so stick to ready-made wipes rather than decanting a cleaner.",
+    "packingTip": "Tuck a few individually wrapped wipes into a jacket pocket or seat-back bag for tray tables and armrests. Keep any gel sanitizer under 3.4 oz and in your quart bag so the wipes can stay loose.",
     "amazonKeyword": "individually wrapped hand wipes travel",
     "relatedSlugs": [
       "wet-wipes",
@@ -214,12 +226,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Individually Wrapped Hand Wipes in my carry-on bag?",
-        "answer": "Yes. Moistened towelettes and hand wipes are generally permitted in carry-on bags. Keep packs sealed so moisture does not evaporate during transit."
+        "question": "Do hand wipes have to go in the TSA liquids bag?",
+        "answer": "No. TSA rates wet wipes and disinfecting wipes Yes for carry-on with no 3.4 oz limit listed, so they can travel outside the quart bag."
       },
       {
-        "question": "Can I pack Individually Wrapped Hand Wipes in checked luggage?",
-        "answer": "Yes. Pre-moistened hand wipes in sealed travel packs are allowed in both carry-on and checked baggage."
+        "question": "Can I bring Clorox or Lysol disinfecting wipes on a plane?",
+        "answer": "TSA's Disinfecting Wipes entry is rated Yes for both carry-on and checked bags. The ruling covers the wipes, not a spray or liquid cleaner."
+      },
+      {
+        "question": "How much hand sanitizer can I bring in my carry-on?",
+        "answer": "Yes. TSA rates Hand Sanitizers Yes for checked bags."
+      },
+      {
+        "question": "Is there a limit on how many wipe packets I can carry?",
+        "answer": "TSA's wipe entries list no count limit. Each passenger is limited to one quart-size bag only for liquids, gels and aerosols."
+      },
+      {
+        "question": "Can I pack baby wipes and hand wipes in checked luggage?",
+        "answer": "Yes. Baby Wipes and Wet Wipes are both rated Yes for checked bags on TSA's list."
       }
     ]
   },
@@ -526,9 +550,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Zinc and herbal throat lozenges are solid drops allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Throat lozenges and drops are treated as solid items and do not count toward the liquid limit. Carry-on and checked bags are both fine.",
-    "packingTip": "Keep a pack handy in your pocket or carry-on for dry cabin air. Take with food if zinc lozenges tend to upset your stomach.",
+    "shortAnswer": "Yes. TSA has no lozenge entry, but solid candy and pills are allowed in carry-on and checked bags, so lozenges likely are too. Cough syrup follows 3-1-1.",
+    "tsaRuleDetail": "TSA has no row named for lozenges or throat drops, but several nearby entries line up. Candy is rated Yes for carry-on and Yes for checked bags, with TSA's note that solid food items (not liquids or gels) can go in either. Vitamins and Medications (Pills) are also rated Yes in both bags. A hard or chewable zinc lozenge is a solid tablet, so it is likely screened the same way and does not belong in the liquids bag. The confusing look-alikes are the liquid and gel forms. Cough syrup and liquid zinc drops count as liquids, and TSA rates Liquid Medications as Yes (Less than or equal to 3.4oz/100 ml allowed) in carry-on. TSA does allow larger amounts of medically necessary liquids in reasonable quantities for your trip, but you must declare them to officers at the checkpoint. TSA recommends that medication be clearly labeled to help screening.",
+    "packingTip": "Keep a roll or small tin of lozenges in a pocket for dry cabin air and takeoff. If you also carry cough syrup, pour a 3.4 oz portion into a labeled travel bottle for the quart bag.",
     "amazonKeyword": "zinc lozenges throat drops pack",
     "relatedSlugs": [
       "cough-drops-lozenges",
@@ -538,12 +562,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Zinc Throat Lozenges in my carry-on bag?",
-        "answer": "Yes. Throat lozenges and drops are treated as solid items and do not count toward the liquid limit. Carry-on and checked bags are both fine."
+        "question": "Do cough drops count as liquids at TSA?",
+        "answer": "Likely not. TSA has no cough drop entry, but its Candy entry says solid food items (not liquids or gels) can go in carry-on or checked bags, and a hard cough drop is solid."
       },
       {
-        "question": "Can I pack Zinc Throat Lozenges in checked luggage?",
-        "answer": "Yes. Zinc and herbal throat lozenges are solid drops allowed in carry-on and checked bags."
+        "question": "Can I bring a full bottle of cough syrup in my carry-on?",
+        "answer": "Only up to 3.4 oz (100 ml) unless it is medically necessary. TSA allows larger medically necessary liquids in reasonable quantities if you declare them at the checkpoint."
+      },
+      {
+        "question": "Can I bring zinc supplement tablets through security?",
+        "answer": "Yes. TSA rates Vitamins and Medications (Pills) Yes for both carry-on and checked bags."
+      },
+      {
+        "question": "Is throat spray allowed in carry-on?",
+        "answer": "Yes, in a container of 3.4 oz (100 ml) or less inside your quart-size bag. Each passenger is limited to one quart-size bag of liquids, gels and aerosols."
+      },
+      {
+        "question": "Do my lozenges need to be in their original packaging?",
+        "answer": "TSA has no packaging rule for lozenges. For medication, TSA recommends clear labeling to make screening easier."
       }
     ]
   },
@@ -890,9 +926,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Spools of monofilament or braided fishing line are generally allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Fishing line spools are typically allowed in carry-on bags, while sharp tackle like hooks, lures, and knives belongs in checked luggage. Final screening discretion always rests with TSA officers.",
-    "packingTip": "Pack fishing line, hooks, and lures together in checked baggage to avoid checkpoint delays. Check airline sporting-equipment rules if traveling with rods.",
+    "shortAnswer": "Yes. TSA has no fishing line entry, but rods and small lures are allowed in both bags, so spools likely are too. Large hooks should be wrapped and checked.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no Fishing Line entry. Fishing Pole is rated Carry On Bags: Yes and Checked Bags: Yes, and Small Fishing Lures are Yes in both. A spool of monofilament is likely screened like other tackle. TSA says sharp tackle that may be considered dangerous, such as large fish hooks, should be sheathed, securely wrapped and packed in checked luggage, while expensive reels or fragile tackle such as small flies may go in carry-on. Line clippers shaped like scissors are allowed in carry-on if the blades are less than 4 inches from the pivot point. Fillet knives fall under the Knives entry, carry-on No and checked Yes. Fishing pliers follow the Wrenches/Pliers entry, which bars tools longer than 7 inches, measured end to end when assembled, from carry-on. For rods, TSA says to check with the airline that the rod fits carry-on size limits.",
+    "packingTip": "Keep spools in a zip bag so loose line cannot snag other gear, and tape the tag end down. Carry the reel and spools on board, and send hooks and any knife in checked luggage.",
     "amazonKeyword": "braided fishing line spool",
     "relatedSlugs": [
       "fishing-lures-hooks",
@@ -902,12 +938,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Fishing Line Spool in my carry-on bag?",
-        "answer": "Yes. Fishing line spools are typically allowed in carry-on bags, while sharp tackle like hooks, lures, and knives belongs in checked luggage. Final screening discretion always rests with TSA officers."
+        "question": "Can I bring braided fishing line on a plane?",
+        "answer": "TSA has no entry limiting fishing line of any type. Its fishing entries rate rods and small lures as allowed in carry-on and checked bags."
       },
       {
-        "question": "Can I pack Fishing Line Spool in checked luggage?",
-        "answer": "Yes. Spools of monofilament or braided fishing line are generally allowed in carry-on and checked bags."
+        "question": "Are fishing line clippers allowed in carry-on?",
+        "answer": "Scissor-style clippers are allowed if the blades are less than 4 inches from the pivot point. A clipper with a knife blade likely falls under TSA's Knives entry, which is carry-on No."
+      },
+      {
+        "question": "Can I carry on fishing hooks?",
+        "answer": "Small lures are allowed, but TSA says large fish hooks should be sheathed, securely wrapped and packed in checked luggage."
+      },
+      {
+        "question": "Can I take my fishing reel in my carry-on?",
+        "answer": "Yes. TSA suggests packing expensive reels and fragile tackle that pose no security threat in your carry-on bag."
+      },
+      {
+        "question": "Are fishing pliers allowed in a carry-on bag?",
+        "answer": "Only if they are 7 inches or shorter end to end when assembled. TSA's Wrenches/Pliers entry says longer tools must go in checked bags."
       }
     ]
   }

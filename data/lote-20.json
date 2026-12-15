@@ -492,9 +492,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, standard and magnetic speed Rubik's Cubes are completely allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags with no TSA restrictions, and they make a great screen-free flight activity. Allowed in checked bags with no restrictions.",
-    "packingTip": "Pack your cube inside a small drawstring pouch so dust and pocket lint do not get into the internal mechanism. If you travel with silicone cube lube, keep the small dropper bottle (under 3.4 oz) inside your 3-1-1 liquids bag.",
+    "shortAnswer": "Yes. Classic and magnetic Rubik's Cubes are fine in carry-on and checked bags. Smart cubes with lithium batteries and cube lube follow their own simple rules.",
+    "tsaRuleDetail": "TSA's list has no entry for a Rubik's Cube or twisty puzzle, but the parts it is made of are covered. Plastic toys such as Small Toy Cars are allowed in both carry-on and checked bags, and Magnets are listed as Yes for both, so the small magnets inside a speedcube are not an issue. The two variations to watch are electronics and lubricants. A smart or Bluetooth cube has a small rechargeable battery. TSA allows lithium batteries of 100 watt hours or less in a device in carry-on, and in checked bags with special instructions; the FAA says such devices can only be checked when powered off and protected from unintentional activation. Silicone cube lube is a liquid or gel, so in carry-on it follows the 3-1-1 rule: containers of 3.4 oz (100 ml) or less, inside one quart-size bag per passenger. A cube with a tiny screwdriver for tensioning is usually fine, since TSA allows screwdrivers shorter than 7 inches in carry-on.",
+    "packingTip": "Carry the cube in a small pouch so lint stays out of the mechanism, and keep any lube bottle in your liquids bag. Charge a smart cube before the trip and keep it in your carry-on.",
     "amazonKeyword": "protective hard travel case speedcube rubiks cube",
     "relatedSlugs": [
       "playing-cards-board-games",
@@ -503,12 +503,24 @@
     ],
     "faqs": [
       {
-        "question": "Are magnetic speedcubes allowed in carry-on luggage?",
-        "answer": "Yes, small neodymium magnets inside speedcubes are completely permitted by TSA."
+        "question": "Are magnetic speedcubes allowed through TSA?",
+        "answer": "Yes. TSA lists Magnets as allowed in both carry-on and checked bags, so the small magnets in a speedcube are fine."
       },
       {
-        "question": "Will a smart Bluetooth Rubik's Cube pass through TSA?",
-        "answer": "Yes, smart cubes with tiny internal batteries are allowed in carry-on bags."
+        "question": "Can I fly with a Bluetooth smart cube?",
+        "answer": "Yes. TSA allows devices with lithium batteries of 100 Wh or less in carry-on, and the FAA says they can be checked only when powered off."
+      },
+      {
+        "question": "Is silicone cube lube allowed in carry-on?",
+        "answer": "Yes, in containers of 3.4 oz (100 ml) or less that fit in your quart-size liquids bag under TSA's 3-1-1 rule."
+      },
+      {
+        "question": "Can I bring a cube tensioning screwdriver on a plane?",
+        "answer": "Yes. TSA allows screwdrivers shorter than 7 inches in carry-on, and longer ones must go in checked bags."
+      },
+      {
+        "question": "Do I have to take a Rubik's Cube out of my bag at security?",
+        "answer": "TSA gives no removal instruction for toys or puzzles. Its separate-bin notes cover items such as laptops and large game consoles."
       }
     ]
   },

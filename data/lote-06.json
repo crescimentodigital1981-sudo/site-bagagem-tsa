@@ -123,9 +123,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, multi-tools containing a knife blade or saw blade are NOT allowed in carry-on bags and must go in checked luggage.",
-    "tsaRuleDetail": "TSA prohibits multi-tools that include knife blades, box-cutter blades, or saw blades in carry-on baggage. They must be packed in checked luggage.",
-    "packingTip": "Keep any multi-tool with a blade inside your checked luggage inside a closed pouch.",
+    "shortAnswer": "No. TSA bars multi-tools with a knife blade of any length from carry-on bags. Pack them in checked luggage; tools with only scissors under 4 inches may be carried on.",
+    "tsaRuleDetail": "TSA's Multi-tools entry is rated Carry On Bags: Yes (Special Instructions) and Checked Bags: Yes, and the special instructions are the key. TSA says multi-tools with knives of any length are prohibited and asks travelers to pack them in checked bags. A tool whose only cutting edge is a pair of scissors is treated differently: TSA allows multi-tools with scissors less than 4 inches in carry-on. Knife-free tools may still be judged against TSA's specific tool entries. TSA allows screwdrivers 7 inches or shorter, measured end to end when assembled, in carry-on, and its Wrenches/Pliers entry bars tools longer than 7 inches from the cabin. In checked luggage, TSA asks that sharp objects be sheathed or securely wrapped to prevent injury to baggage handlers. TSA notes that the final decision rests with the TSA officer on whether an item is allowed through the checkpoint.",
+    "packingTip": "Close every blade, slip the tool into its sheath and pack it in your checked bag. If you need pliers or a screwdriver in the cabin, pick a knife-free tool no longer than 7 inches, the figure TSA's Screwdrivers and Wrenches/Pliers entries use.",
     "amazonKeyword": "multi tool sheath pouch belt case",
     "relatedSlugs": [
       "pocket-knife",
@@ -134,12 +134,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I take a Leatherman or multi-tool with a knife blade in my carry-on?",
-        "answer": "No. Multi-tools with knife or saw blades are not allowed in carry-on and must go in checked bags."
+        "question": "Can I bring a Leatherman on a plane?",
+        "answer": "Only in checked luggage if it has a knife. TSA says multi-tools with knives of any length are prohibited in carry-on."
       },
       {
-        "question": "Can a multi-tool go in checked luggage?",
-        "answer": "Yes, multi-tools are permitted in checked luggage."
+        "question": "Is a multi-tool without a knife allowed in carry-on?",
+        "answer": "It can be. TSA allows multi-tools with scissors under 4 inches, and its tool entries allow screwdrivers and pliers of 7 inches or shorter."
+      },
+      {
+        "question": "Does a tiny keychain multi-tool blade still count?",
+        "answer": "Yes. TSA's wording is knives of any length, so even a small blade makes a multi-tool a checked-bag item."
+      },
+      {
+        "question": "How should I pack a multi-tool in checked baggage?",
+        "answer": "TSA asks that sharp objects in checked bags be sheathed or securely wrapped to prevent injury to baggage handlers."
+      },
+      {
+        "question": "Who decides if my multi-tool can go through security?",
+        "answer": "TSA states that the final decision rests with the TSA officer on whether an item is allowed through the checkpoint."
       }
     ]
   },
@@ -255,9 +267,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, jewelry is allowed in carry-on and checked bags—always keep valuable or sentimental jewelry in your carry-on.",
-    "tsaRuleDetail": "TSA allows jewelry in carry-on and checked luggage. Because valuable jewelry can be lost or targeted in checked baggage, travelers almost always keep rings, necklaces, and fine jewelry in carry-on.",
-    "packingTip": "Use a zippered jewelry organizer case inside your carry-on and avoid wearing bulky metal pieces that might trigger extra screening.",
+    "shortAnswer": "Yes. TSA allows jewelry in carry-on and checked bags, but advises keeping valuable pieces with you rather than in checked luggage. You can ask for private screening.",
+    "tsaRuleDetail": "TSA rates Jewelry as Yes for carry-on and Yes for checked bags, so there is no rule against packing it anywhere. The entry adds a clear piece of advice: if you are traveling with valuable items such as jewelry, keep them with you at all times and do not put them in checked baggage. You can also ask a TSA officer to screen you and your valuables in private. At the checkpoint, TSA's FAQ says to avoid wearing clothes, shoes and jewelry with a high metal content, and to empty your pockets before screening, which lowers the chance of an alarm and a pat-down. Smartwatches and fitness trackers are different because they run on rechargeable lithium batteries. The FAA lists watches among portable electronic devices with batteries, which should be carried in the cabin; if packed in a checked bag, a device must be completely powered off and protected from accidental activation.",
+    "packingTip": "Carry rings, chains and watches in a small zippered case inside your personal item, and take off heavy metal pieces before the checkpoint. Put them in the case rather than loose in a bin.",
     "amazonKeyword": "travel jewelry organizer case small",
     "relatedSlugs": [
       "sunglasses-case",
@@ -266,12 +278,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I wear or carry on jewelry through TSA?",
-        "answer": "Yes, jewelry is allowed on your person and in carry-on bags."
+        "question": "Should I put jewelry in checked luggage?",
+        "answer": "TSA allows it but advises against it, saying to keep valuable items such as jewelry with you at all times."
       },
       {
-        "question": "Should I put valuable jewelry in checked luggage?",
-        "answer": "It is much safer to keep valuable or sentimental jewelry in your carry-on bag."
+        "question": "Do I have to take off my jewelry at TSA?",
+        "answer": "TSA does not require it, but its FAQ says to avoid wearing jewelry with a high metal content to reduce alarms."
+      },
+      {
+        "question": "Can I ask for private screening of my jewelry?",
+        "answer": "Yes. TSA's Jewelry entry says you can ask the officer to screen you and your valuables in private."
+      },
+      {
+        "question": "Can I pack a smartwatch in checked baggage?",
+        "answer": "The FAA says devices with lithium batteries should be in carry-on. If one is checked, it must be completely powered off and protected."
+      },
+      {
+        "question": "Can I wear my wedding ring through the body scanner?",
+        "answer": "TSA has no rule against it. Its FAQ advises avoiding jewelry with a high metal content, since an alarm can lead to a pat-down."
       }
     ]
   },
@@ -348,9 +372,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Air blowers, microfiber cloths, and lens pens are allowed anywhere; any liquid lens cleaner in carry-on must be 3.4 oz (100 ml) or less.",
-    "tsaRuleDetail": "TSA permits air blowers, lens brushes, microfiber cloths, and dry lens pens in carry-on and checked luggage. Any liquid lens cleaning spray or solution in carry-on must be 3.4 oz (100 ml) or less and fit in your quart-sized liquids bag.",
-    "packingTip": "Use a rocket air blower and microfiber cloth rather than large liquid cleaners when traveling light.",
+    "shortAnswer": "Yes, with limits. Lens blowers, brushes and cloths are fine in carry-on and checked bags, but liquid lens cleaner in carry-on must be 3.4 oz (100 ml) or less.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for lens cleaning kits, so each part follows the rule for what it is. A rubber bulb blower, a soft brush, a lens pen and a microfiber cloth have no liquid, blade or battery, and they are likely screened like the camera gear they come with; TSA lists Digital Cameras as Carry On Bags: Yes and Checked Bags: Yes. The cleaning fluid is the part with a limit. In carry-on, TSA's 3-1-1 rule allows liquids in travel-size containers of 3.4 ounces or 100 milliliters, all in one quart-size bag per passenger, and TSA tells travelers to put larger liquids in checked bags. The look-alike to avoid is canned air. The FAA says canisters of compressed air for cleaning electronics do not qualify as an aerosol and cannot use the aerosol exception, so a can of duster spray likely cannot fly in either bag.",
+    "packingTip": "Pour lens fluid into a small spray bottle of 3.4 oz or less and put it in your liquids bag. Keep the blower and cloth in your camera bag.",
     "amazonKeyword": "camera lens cleaning kit air blower",
     "relatedSlugs": [
       "camera-lens",
@@ -359,12 +383,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a camera air blower and lens cloth in my carry-on?",
-        "answer": "Yes, air blowers, brushes, and microfiber cloths are allowed in carry-on bags."
+        "question": "Can I bring a rocket air blower on a plane?",
+        "answer": "Yes. A hand-squeezed bulb blower holds no compressed gas, so the FAA rule on compressed air canisters does not apply, and TSA has no entry restricting it."
       },
       {
-        "question": "Does liquid lens cleaner count toward the 3.4 oz limit?",
-        "answer": "Yes, liquid lens cleaning solution in carry-on must be 3.4 oz (100 ml) or less in your liquids bag."
+        "question": "Is canned air for cleaning cameras allowed on planes?",
+        "answer": "The FAA says compressed air canisters for cleaning electronics do not qualify for the aerosol exception, so pack a manual blower instead."
+      },
+      {
+        "question": "Does lens cleaning spray go in my quart-size bag?",
+        "answer": "Yes. In carry-on it must be in a container of 3.4 oz (100 ml) or less inside your one quart-size liquids bag."
+      },
+      {
+        "question": "Can I pack a full bottle of lens cleaner in checked luggage?",
+        "answer": "TSA's 3.4 oz limit applies to carry-on, and its 3-1-1 guidance tells travelers to pack liquids over that size in checked bags."
+      },
+      {
+        "question": "Are lens cleaning wipes allowed in carry-on?",
+        "answer": "Pre-moistened wipes are likely treated like TSA's Wet Wipes entry, which allows them in carry-on and checked bags."
       }
     ]
   },

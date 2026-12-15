@@ -729,9 +729,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Bottle brushes are allowed anywhere; liquid dish soap in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag.",
-    "tsaRuleDetail": "TSA permits bottle brushes and drying racks in carry-on and checked luggage. Liquid bottle wash or dish soap in carry-on must comply with the 3-1-1 rule (3.4 oz or less in your quart-sized bag).",
-    "packingTip": "Pack a compact travel bottle brush kit with a 2 oz bottle of unscented dish soap.",
+    "shortAnswer": "Yes, with limits. A bottle brush can go in either bag, but liquid dish soap in carry-on must be 3.4 oz (100 ml) or less in your quart bag. Checked soap is fine.",
+    "tsaRuleDetail": "TSA has no entry for bottle brushes or drying racks. They are solid cleaning tools with no blade or liquid, so they are likely allowed in carry-on and checked bags. The soap is what sets the limit. TSA rates Soap (Liquid) as Yes (Less than or equal to 3.4oz/100 ml allowed) in carry-on and Yes in checked bags, and Detergent (liquid) carries the same rating. Under the 3-1-1 rule, each passenger may bring liquids in travel-size containers of 3.4 ounces (100 ml) or less, all in one quart-size bag. Dry options avoid the limit: Soap (Bar) is a plain Yes, and powdered detergent is allowed too, though powders over 12 ounces (350 ml) must go in a separate bin for X-ray. Parents often confuse this with the baby exemption. TSA allows formula and breast milk in quantities over 3.4 ounces in carry-on, outside the quart bag, but that exemption covers feeding liquids, not cleaning products. Tell the officer about them at the start of screening.",
+    "packingTip": "Fill a leak-proof 3 oz bottle with dish soap for the quart bag and pack the brush in a ventilated pouch so it dries. Bigger soap refills belong in checked luggage.",
     "amazonKeyword": "travel baby bottle brush drying rack kit",
     "relatedSlugs": [
       "baby-formula",
@@ -740,12 +740,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a baby bottle brush in my carry-on?",
-        "answer": "Yes, bottle brushes and travel drying racks are allowed in carry-on bags."
+        "question": "Can I bring dish soap in my carry-on for baby bottles?",
+        "answer": "Yes, in a container of 3.4 oz (100 ml) or less inside your quart-size bag. TSA rates liquid soap that way for carry-on."
       },
       {
-        "question": "Does baby bottle dish soap count toward the 3.4 oz liquid limit?",
-        "answer": "Yes, liquid dish soap in carry-on must be 3.4 oz (100 ml) or less and fit in your quart-sized liquids bag."
+        "question": "Is a baby bottle brush allowed through TSA?",
+        "answer": "TSA has no bottle brush entry, but it is a plain solid cleaning tool and is likely allowed in both bags."
+      },
+      {
+        "question": "Does the formula exemption cover bottle-washing soap?",
+        "answer": "No. TSA's exemption for formula and breast milk over 3.4 oz covers those feeding liquids, while liquid soap stays at 3.4 oz in carry-on."
+      },
+      {
+        "question": "Can I bring powdered dish detergent instead?",
+        "answer": "Yes. TSA allows powder detergent, but powders over 12 oz (350 ml) must go in a separate bin for X-ray screening."
+      },
+      {
+        "question": "Can I pack a full bottle of dish soap in checked luggage?",
+        "answer": "Yes. TSA rates Soap (Liquid) and Detergent (liquid) Yes for checked bags."
       }
     ]
   },
