@@ -177,9 +177,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, sunglasses, eyeglasses, and cases are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits sunglasses, prescription glasses, and protective cases in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Use a hard case if packing glasses in a bag so frames do not bend and lenses do not scratch.",
+    "shortAnswer": "Yes. Sunglasses, prescription glasses and their cases can go in carry-on or checked bags. Only lens cleaning spray faces a 3.4 oz (100 ml) limit in carry-on.",
+    "tsaRuleDetail": "Eyewear does not appear as a separate item on TSA's What Can I Bring list, and no TSA rule limits sunglasses, reading glasses, prescription frames or the hard and soft cases that protect them. You can wear them through the checkpoint or pack them in either bag. The add-ons are where travelers get tripped up. Lens cleaning spray is a liquid, so in a carry-on each bottle must be 3.4 oz (100 ml) or less and fit in one quart-size bag per person. Contact lens solution is listed as allowed, but TSA recommends packing bottles larger than 3.4 oz in checked luggage, and larger medically necessary amounts must be declared to an officer. A tiny eyeglass repair kit is also fine in most cases, because screwdrivers shorter than 7 inches, measured end to end, are allowed in carry-on. TSA lists wet wipes as allowed in both bags, so pre-moistened lens wipes are likely treated the same way.",
+    "packingTip": "Pack glasses in a hard case so frames are not crushed in an overhead bin. Keep your prescription pair or a spare in your personal item in case a checked bag is delayed.",
     "amazonKeyword": "hard sunglasses case travel",
     "relatedSlugs": [
       "passport-documents",
@@ -188,12 +188,24 @@
     ],
     "faqs": [
       {
-        "question": "Are sunglasses allowed through TSA carry-on?",
-        "answer": "Yes, sunglasses and eyeglasses are allowed in carry-on bags."
+        "question": "Can I bring prescription glasses in my carry-on?",
+        "answer": "Yes. TSA places no limit on eyeglasses or sunglasses, so you can wear them or carry them in a case in your carry-on."
       },
       {
-        "question": "Can I pack glasses in checked luggage?",
-        "answer": "Yes, ideally inside a sturdy hard case to prevent damage."
+        "question": "Is eyeglass cleaning spray allowed in carry-on?",
+        "answer": "Yes, in a bottle of 3.4 oz (100 ml) or less that fits in your quart-size liquids bag. Larger bottles belong in checked luggage."
+      },
+      {
+        "question": "Can I bring a mini screwdriver for glasses repair on a plane?",
+        "answer": "Yes. TSA allows screwdrivers shorter than 7 inches, measured end to end when assembled, in carry-on bags."
+      },
+      {
+        "question": "How much contact lens solution can I carry on?",
+        "answer": "TSA lists contact lens solution as allowed in carry-on and recommends packing bottles over 3.4 oz in checked bags. Larger medically necessary amounts must be declared at the checkpoint."
+      },
+      {
+        "question": "Do lens wipes have to go in my liquids bag?",
+        "answer": "Likely not. TSA lists wet wipes as allowed in both carry-on and checked bags with no liquids limit, and lens wipes are a similar product."
       }
     ]
   },

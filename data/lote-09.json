@@ -180,9 +180,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, empty protein shaker bottles and metal blender balls are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows empty shaker bottles and wire whisk balls in carry-on and checked luggage. You can carry dry protein powder separately and add water after passing security.",
-    "packingTip": "Store your dry protein powder packets inside the empty shaker bottle to save bag space.",
+    "shortAnswer": "Yes. An empty protein shaker bottle is allowed in carry-on and checked bags. A mixed shake in carry-on must be 3.4 oz (100 ml) or less, so fill it after security.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates empty water bottles and empty beverage containers as allowed in both carry-on and checked bags, and a shaker bottle with nothing in it fits that description. The bottle has to be truly empty. Bottled water and other drinks are allowed in carry-on only at 3.4 oz (100 ml) or less, so a premixed shake will be stopped at the checkpoint unless it meets that limit. Larger drinks can go in checked bags. Dry protein powder is a separate item. TSA lists protein and energy powders as allowed in both bags, but powder-like substances over 12 oz (350 ml) must go in a separate bin for X-ray, may need extra screening and could be opened. TSA recommends packing non-essential powders over 12 oz in checked bags. The wire whisk ball inside a shaker has no blade, which sets it apart from blenders; TSA allows a blender in carry-on only if the blade has been removed.",
+    "packingTip": "Measure dry powder into the empty shaker or a small container at home, then add water from a fountain or cafe after you clear security. Rinse and dry the bottle before packing so it does not smell.",
     "amazonKeyword": "protein shaker bottle travel storage",
     "relatedSlugs": [
       "protein-powder",
@@ -191,12 +191,24 @@
     ],
     "faqs": [
       {
-        "question": "Are metal whisk balls inside shaker bottles allowed in carry-on?",
-        "answer": "Yes, shaker bottles and metal blender balls are allowed in carry-on luggage as long as the bottle is empty of liquid."
+        "question": "Can I bring protein powder in my carry-on?",
+        "answer": "Yes. TSA allows protein and energy powders in carry-on, but amounts over 12 oz (350 ml) must be screened in a separate bin."
       },
       {
-        "question": "Can I bring a pre-mixed protein shake through TSA?",
-        "answer": "No. Pre-mixed liquid shakes over 3.4 oz (100 ml) are not allowed through carry-on screening."
+        "question": "Can I bring a premixed protein shake through security?",
+        "answer": "Only if it is 3.4 oz (100 ml) or less, the same carry-on limit TSA sets for bottled water. Larger drinks belong in checked bags."
+      },
+      {
+        "question": "Can I bring a portable blender bottle on a plane?",
+        "answer": "Yes, but TSA allows blenders in carry-on bags only if the blade has been removed. They are allowed in checked bags."
+      },
+      {
+        "question": "Should I pack a big tub of protein powder in checked luggage?",
+        "answer": "TSA recommends putting non-essential powders over 12 oz (350 ml) in checked bags, since larger amounts in carry-on may be opened for screening."
+      },
+      {
+        "question": "Is an empty water bottle allowed through TSA?",
+        "answer": "Yes. TSA lists empty water bottles as allowed in both carry-on and checked bags."
       }
     ]
   },
@@ -486,9 +498,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, fresh eggs and hard-boiled eggs are allowed in carry-on and checked bags on domestic flights (international customs often prohibits eggs).",
-    "tsaRuleDetail": "TSA allows both fresh eggs in the shell and peeled or unpeeled hard-boiled eggs in carry-on and checked luggage. On international flights, agricultural customs rules frequently restrict or prohibit eggs.",
-    "packingTip": "Pack hard-boiled eggs in a sealed container with a frozen-solid ice pack to keep them fresh and odor-free.",
+    "shortAnswer": "Yes. TSA allows fresh eggs and hard-boiled eggs in carry-on and checked bags. Ice packs must be frozen solid, and eggs brought into the US may be refused.",
+    "tsaRuleDetail": "TSA lists fresh eggs as allowed in both carry-on and checked bags, and hard-boiled eggs fall under its general rule that solid food items can travel in either bag. Because they are solid, eggs in the shell or peeled do not count toward the 3-1-1 liquids limit. Egg salad is closer to a spread, and TSA limits creamy dips and spreads to 3.4 oz (100 ml) per container in carry-on. Officers may ask you to take food out of your bag so it does not clutter the X-ray image. To keep eggs cold, use freezer packs that are frozen solid at screening; TSA says packs that are slushy or partly melted must meet the liquids rule. International trips add customs rules. USDA does not allow travelers to bring most eggs or egg products into the US from countries with certain serious poultry diseases. Items that look thoroughly cooked throughout may be allowed after CBP inspection, and all agricultural products must be declared.",
+    "packingTip": "Pack hard-boiled eggs in a rigid container next to a frozen gel pack. Keep raw eggs in their carton inside a sealed bag so a cracked shell will not soak your clothes.",
     "amazonKeyword": "hard boiled egg travel container",
     "relatedSlugs": [
       "sandwiches-wraps",
@@ -497,12 +509,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring hard-boiled eggs in my carry-on bag?",
-        "answer": "Yes, hard-boiled eggs and fresh eggs are allowed through TSA carry-on on domestic flights."
+        "question": "Can I bring hard-boiled eggs in my carry-on?",
+        "answer": "Yes. TSA allows solid foods in carry-on and checked bags, and a hard-boiled egg is a solid food."
       },
       {
-        "question": "Can I bring eggs on an international flight?",
-        "answer": "Most international arrival customs agencies prohibit or restrict fresh eggs—always check destination rules."
+        "question": "Can I fly with raw eggs in my checked bag?",
+        "answer": "Yes. TSA's fresh eggs entry lists both carry-on and checked bags as allowed."
+      },
+      {
+        "question": "Can I bring egg salad through airport security?",
+        "answer": "Treat it like a spread. TSA limits creamy dips and spreads to 3.4 oz (100 ml) per container in carry-on, with checked bags allowed."
+      },
+      {
+        "question": "Can I bring eggs into the US from another country?",
+        "answer": "Often not. USDA bars most eggs and egg products from countries with certain poultry diseases, and all agricultural items must be declared to customs."
+      },
+      {
+        "question": "Can I use ice packs to keep eggs cold on a flight?",
+        "answer": "Yes, if the packs are frozen solid at screening; TSA says slushy or partly melted packs must meet the 3-1-1 rule."
       }
     ]
   },
@@ -552,9 +576,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, electric immersion water heaters are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows portable plug-in immersion water heaters in carry-on and checked luggage without restriction.",
-    "packingTip": "Make sure the metal coil is completely cool and dry before packing, and verify your destination's voltage.",
+    "shortAnswer": "Yes, most likely. TSA has no entry for immersion heaters, but similar plug-in items like tea kettles are allowed in both bags. Empty any water first.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not have a separate entry for immersion heaters or coil water heaters. The closest entries are small plug-in heating appliances, and TSA rules each of them as a Yes for both carry-on and checked bags: Tea Kettle, Hot Plate and Heating Pads (Electric). A corded immersion heater with no battery or fuel likely falls into the same group. Water is the usual sticking point. Any water left in a travel mug or kettle is a liquid, and TSA's 3-1-1 rule limits carry-on liquids to 3.4 oz (100 ml) per container in one quart-size bag, so empty everything before screening. Do not confuse an immersion coil with a gel heating pad, which TSA lists as not allowed in carry-on but allowed in checked bags, or with a butane-powered device, since TSA rules butane a No in both bags. Because the heater is not on the list by name, the officer at the checkpoint has the final say.",
+    "packingTip": "Let the coil cool and dry completely, then coil the cord and pack the heater inside the empty mug you will use it with. Bring a plug adapter that fits your destination outlets.",
     "amazonKeyword": "portable immersion water heater travel",
     "relatedSlugs": [
       "electric-kettle-travel",
@@ -563,12 +587,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring an immersion water heater in my carry-on?",
-        "answer": "Yes, electric immersion heaters are allowed in carry-on luggage."
+        "question": "Is an immersion heater on TSA's prohibited items list?",
+        "answer": "No. It is not listed by name. Similar plug-in appliances such as tea kettles and hot plates are ruled Yes for carry-on and checked bags."
       },
       {
-        "question": "Can an immersion heater go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Can I bring an electric travel kettle in my carry-on?",
+        "answer": "Yes. TSA's ruling for tea kettles is Yes in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I carry water in my travel mug with the heater?",
+        "answer": "Not over 3.4 oz (100 ml). Empty the mug before the checkpoint and fill it once you are through security."
+      },
+      {
+        "question": "Are gel heating pads allowed in carry-on?",
+        "answer": "No. TSA lists Heating Pad (Gel) as not allowed in carry-on but allowed in checked bags. Electric heating pads are allowed in both."
+      },
+      {
+        "question": "Can I use an immersion heater on the plane?",
+        "answer": "TSA rules cover only what you can bring through screening, not what you can use in flight. Ask your airline before you use any heating device on board."
       }
     ]
   },
@@ -714,9 +750,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "TSA allows inflatable toddler seat extenders in carry-on and checked bags, but many airlines restrict or prohibit their use in flight—check airline policy first.",
-    "tsaRuleDetail": "TSA permits deflated inflatable travel footrests and toddler seat extenders through security checkpoints. However, individual airlines set their own cabin safety rules and several major carriers prohibit inflatable seat extenders during flights.",
-    "packingTip": "Always check your airline's official policy on inflatable seat extenders before packing one for a long-haul flight.",
+    "shortAnswer": "Yes. A deflated toddler airplane bed or seat extender can go in carry-on or checked bags, but your airline decides whether your child may use it during the flight.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not have an entry for inflatable toddler beds, footrests or seat extenders. The closest item is an air mattress with a built-in pump, which TSA allows in carry-on and checked bags, with a reminder to check with your airline about size or weight limits. As with anything not named on the list, the TSA officer has the final word at screening. Using the bed on board is the bigger question, and TSA does not decide it. Airlines set their own policies on these devices, so check with your airline before you buy or pack one. FAA rules focus on child restraint systems. The FAA prohibits booster seats, backless child seats and baby carriers during taxi, takeoff and landing, and a car seat counts for aircraft use only if it carries the label 'This restraint is certified for use in motor vehicles and aircraft.' If the bed comes with a battery pump, spare lithium batteries must stay in your carry-on.",
+    "packingTip": "Deflate the bed fully and roll it tight so it fits under the seat in front of you. Save a screenshot of your airline's policy on your phone in case a crew member asks about it.",
     "amazonKeyword": "toddler airplane seat extender travel",
     "relatedSlugs": [
       "car-seat-booster",
@@ -725,12 +761,24 @@
     ],
     "faqs": [
       {
-        "question": "Does TSA allow inflatable airplane beds for toddlers?",
-        "answer": "Yes, TSA allows them in carry-on and checked bags, though your airline decides whether you can inflate and use them on board."
+        "question": "Can I bring an inflatable toddler bed through TSA?",
+        "answer": "TSA has no specific entry for these beds, but its closest listing, air mattresses with a built-in pump, is allowed in carry-on and checked bags."
       },
       {
-        "question": "Can an inflatable seat extender go in checked luggage?",
-        "answer": "Yes, it is allowed in checked bags."
+        "question": "Can my child use an inflatable seat extender during the flight?",
+        "answer": "That depends on your airline's policy, not TSA, so check with your airline before you fly."
+      },
+      {
+        "question": "Can a toddler use a booster seat on a plane?",
+        "answer": "Not during taxi, takeoff and landing. The FAA prohibits booster seats, backless child seats and baby carriers during those phases of flight."
+      },
+      {
+        "question": "What label should a car seat have for use on a plane?",
+        "answer": "The FAA says it should read 'This restraint is certified for use in motor vehicles and aircraft.'"
+      },
+      {
+        "question": "Can I pack an inflatable airplane bed in checked luggage?",
+        "answer": "Yes. The closest TSA entry, air mattresses with a built-in pump, lists checked bags as allowed."
       }
     ]
   },
@@ -741,9 +789,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Dry kibble and solid pet treats are allowed in carry-on and checked bags; wet canned or pouch pet food in carry-on must be 3.4 oz (100 ml) or less.",
-    "tsaRuleDetail": "TSA allows dry pet kibble and solid biscuits in carry-on and checked luggage. Wet canned or gravy pet food is treated as a liquid/gel under the 3-1-1 rule in carry-on (3.4 oz or less), while larger cans can go in checked bags. International flights have strict agricultural rules on pet food.",
-    "packingTip": "Portion dry kibble into zip bags for travel days and bring a collapsible silicone water bowl.",
+    "shortAnswer": "Yes, with limits. Dry and moist pet food and treats are allowed in carry-on and checked bags, but wet pet food in carry-on must be 3.4 oz (100 ml) or less.",
+    "tsaRuleDetail": "TSA splits pet food into two entries. Pet food (solid) is a Yes for carry-on and checked bags, and TSA notes that dry or moist pet food is considered solid food. Pet food (wet), such as canned food or gravy pouches, is limited in carry-on to containers of 3.4 oz (100 ml) or less, while checked bags have no listed limit. TSA states that there is no medical exemption for prescription pet food, even for service animals, so a large can of prescription diet food still goes in checked luggage. Bulky bags of kibble and powders can clutter the X-ray image, and TSA says officers may ask you to take foods and powders out of your bag for separate screening. Freeze-dried and dehydrated treats likely count as solids, while lickable purees and squeeze tubes likely count as wet food. For international trips, U.S. Customs and Border Protection says to declare all agriculture-related products when entering the United States, and civil penalties for failing to declare prohibited agricultural products can reach $1,000 for a first non-commercial offense.",
+    "packingTip": "Pack one or two days of kibble in a resealable bag near the top of your carry-on so it is easy to pull out for screening. Put larger cans and the rest of the supply in your checked suitcase.",
     "amazonKeyword": "collapsible dog travel bowl food bag",
     "relatedSlugs": [
       "pet-carrier",
@@ -752,12 +800,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring dry dog food in my carry-on bag?",
-        "answer": "Yes, dry kibble and solid pet treats are allowed in carry-on luggage."
+        "question": "Can I bring a full bag of dry dog food on a plane?",
+        "answer": "Yes. TSA lists solid pet food as allowed in carry-on and checked bags, with no size limit. A large bag may be pulled out for separate screening."
       },
       {
-        "question": "Can I bring wet canned cat or dog food in my carry-on?",
-        "answer": "Only if each can or pouch is 3.4 oz (100 ml) or less and fits inside your quart-sized liquids bag."
+        "question": "Is wet cat food allowed in my carry-on?",
+        "answer": "Only in containers of 3.4 oz (100 ml) or less that fit in your quart-size liquids bag. Larger cans should go in checked luggage."
+      },
+      {
+        "question": "Is prescription wet dog food exempt from the TSA liquids rule?",
+        "answer": "No. TSA says there is no medical exemption for prescription pet food, even for service animals."
+      },
+      {
+        "question": "Does moist or semi-moist dog food count as a liquid?",
+        "answer": "No. TSA's Pet food (solid) entry states that dry or moist pet food is considered solid food."
+      },
+      {
+        "question": "Do I need to declare dog treats when flying back into the U.S.?",
+        "answer": "Yes. CBP says to declare all agriculture-related products when entering the United States, and failing to declare prohibited products can bring a civil penalty of up to $1,000 for a first non-commercial offense."
       }
     ]
   },

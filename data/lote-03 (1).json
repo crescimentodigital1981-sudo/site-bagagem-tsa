@@ -6,9 +6,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, solid sandwiches and wraps are allowed in carry-on and checked bags (liquid/spread fillings may face limits and international rules apply).",
-    "tsaRuleDetail": "TSA allows solid sandwiches and wraps in carry-on and checked luggage. Heavy spreads, dips, or saucy fillings that are not solid could be treated as liquids/gels if excessive, and international arrivals may restrict meat or dairy.",
-    "packingTip": "Wrap sandwiches in foil or parchment inside a flat container so they stay intact during travel.",
+    "shortAnswer": "Yes. TSA allows sandwiches and wraps in carry-on and checked bags. Separate dips or spreads over 3.4 oz (100 ml) can't be carried on, and US customs limits meat.",
+    "tsaRuleDetail": "TSA lists sandwiches as allowed in both carry-on and checked bags, and wraps fit its general rule that solid food items can travel in either bag. The extras are what trip people up. TSA's sandwich entry sets no limit on fillings, but a separate tub of dip, dressing or spread follows the creamy dips and spreads entry, which caps carry-on containers at 3.4 oz (100 ml). Soup or a saucy side in a container works the same way under the liquids rule. Officers may ask you to take food out of your bag because it can clutter the X-ray image. On international trips, customs rules matter more than TSA. For flights into the United States, travelers must declare all agricultural products, and USDA does not allow most beef, pork, lamb or goat meat products from countries affected by certain animal diseases. Poultry from affected countries must appear thoroughly cooked throughout. Finishing the sandwich before landing is the simplest way to avoid trouble.",
+    "packingTip": "Wrap each sandwich in foil or parchment and pack it flat at the top of your bag so it is easy to pull out for screening. Bring condiments in small single-serve packets instead of jars.",
     "amazonKeyword": "reusable sandwich bag travel container",
     "relatedSlugs": [
       "peanut-butter",
@@ -17,12 +17,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a sandwich through TSA carry-on?",
-        "answer": "Yes, solid sandwiches are allowed in carry-on bags."
+        "question": "Can I bring a sandwich through TSA security?",
+        "answer": "Yes. TSA lists sandwiches as allowed in both carry-on and checked bags."
       },
       {
-        "question": "Can I take a sandwich on an international flight?",
-        "answer": "TSA allows it on departure, but many countries restrict bringing meat, cheese, or fresh produce across borders."
+        "question": "Can I bring a separate container of hummus or dip with my wrap?",
+        "answer": "In carry-on, only if the container is 3.4 oz (100 ml) or less, since TSA limits creamy dips and spreads to that size."
+      },
+      {
+        "question": "Can I take a sandwich on an international flight to the US?",
+        "answer": "If you still have it when you land, declare it. USDA requires travelers entering the US to declare all agricultural products, and most beef, pork, lamb and goat products from countries with certain animal diseases are not allowed."
+      },
+      {
+        "question": "Do I have to take sandwiches out of my bag at security?",
+        "answer": "Sometimes. TSA officers may ask you to separate foods from your carry-on because they can clutter the X-ray image."
+      },
+      {
+        "question": "Can I pack a sandwich in a cooler with ice packs?",
+        "answer": "Yes, if the ice packs are frozen solid at screening; TSA says partly melted or slushy packs must follow the 3-1-1 liquids rule."
       }
     ]
   },
@@ -85,11 +97,11 @@
     "name": "Camping Stoves & Fuel Canisters",
     "category": "Sports, Tools & Outdoor",
     "categorySlug": "sports-tools-outdoor",
-    "carryOnStatus": "NO",
-    "checkedStatus": "NO",
-    "shortAnswer": "No, flammable camping fuel canisters and used fuel stoves are NOT allowed in carry-on or checked bags (empty new stoves may face strict rules).",
-    "tsaRuleDetail": "FAA and TSA strictly prohibit flammable gases, liquid fuels, and fuel canisters (such as propane, butane, or white gas) in both carry-on and checked luggage. Used camping stoves that have contained fuel or fumes are generally prohibited as well; airlines may reject even clean stoves if fuel residue is detected.",
-    "packingTip": "Buy fuel canisters at your destination and plan to travel without used fuel stoves on flights.",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, with limits for the stove only. A camp stove is allowed if empty of all fuel and cleaned of vapors. Fuel canisters, liquid fuel and fuel tabs are never allowed.",
+    "tsaRuleDetail": "Two separate rules apply here, one for the stove and one for its fuel. TSA allows camp stoves in carry-on or checked bags only if they are empty of all fuel and cleaned so that no fuel vapors or residue remain. The fuel itself is never allowed. TSA lists butane, propane and flammable liquid fuels as prohibited in both carry-on and checked bags, and the FAA says all forms of camp stove fuel, including compressed canisters, liquid fuels and solid fuel tabs, are forbidden in all baggage. The FAA adds that containers and equipment holding residual fuel or vapors are forbidden as well, so a used canister that seems empty is still a problem. Even a fully purged stove can be refused at the counter, because the FAA notes that some airlines will not accept used camping equipment that has had fuel in it, however well it has been cleaned. Check your airline's policy before you pack it.",
+    "packingTip": "Plan to buy fuel at your destination. Before the trip, burn off any remaining fuel, let the stove air out until no smell remains, and pack it in checked luggage with its fuel line disconnected.",
     "amazonKeyword": "backpacking titanium pot mug",
     "relatedSlugs": [
       "pocket-knife",
@@ -98,12 +110,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I pack propane or butane fuel canisters in checked luggage?",
-        "answer": "No. Flammable camping fuel canisters are prohibited in both checked and carry-on baggage."
+        "question": "Can I bring a camping stove on a plane?",
+        "answer": "Yes, if it is empty of all fuel and cleaned so no vapors or residue remain; TSA allows it in carry-on or checked bags on that condition."
       },
       {
-        "question": "Can I bring a camping stove on a plane?",
-        "answer": "Fuel canisters are not allowed anywhere. Used fuel stoves are generally prohibited due to fuel vapors, and policies on clean stoves vary strictly by airline."
+        "question": "Can I pack butane or propane canisters in checked luggage?",
+        "answer": "No. TSA lists butane and propane as prohibited in both carry-on and checked bags."
+      },
+      {
+        "question": "Are solid fuel tablets allowed on flights?",
+        "answer": "No. The FAA's list of forbidden camp stove fuels includes solid fuel tabs, along with compressed canisters and liquid fuels."
+      },
+      {
+        "question": "Will my airline accept a used camping stove?",
+        "answer": "Not always. The FAA notes some airlines refuse used camping equipment that once held fuel, however well it has been purged."
+      },
+      {
+        "question": "Can I bring an empty fuel bottle for my stove?",
+        "answer": "Only if it is completely purged. The FAA allows stoves and fuel bottles that contain no residual fuel, vapors or other hazardous materials."
       }
     ]
   },
@@ -114,9 +138,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Solid lip balm/lipstick is allowed anywhere; liquid or gel lip gloss in carry-on must be 3.4 oz (100 ml) or less.",
-    "tsaRuleDetail": "TSA treats liquid and gel lip gloss as liquids/gels, requiring containers of 3.4 oz (100 ml) or less in your quart-sized bag when carried on. Solid lipsticks and solid lip balms are generally permitted without the liquid size restriction.",
-    "packingTip": "Keep lip glosses in your liquids pouch and tuck a lip balm in your pocket or personal item.",
+    "shortAnswer": "Yes, with limits. Lipstick and stick lip balm have no size cap, but liquid lip gloss in carry-on must be 3.4 oz (100 ml) or less and go in your quart-size bag.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates lipsticks as allowed in both carry-on and checked bags, and solid makeup gets the same rating. TSA also lists chapsticks as allowed in both bags, so a twist-up lipstick or stick balm can stay in your pocket or makeup bag. Lip gloss is not on the list by name, but gloss in a wand tube or squeeze tube is a liquid or gel, and liquids and gels in carry-on are limited to containers of 3.4 oz (100 ml) or less inside one quart-sized bag per passenger. Liquid lipstick works the same way. TSA does not list potted balms or lip masks separately, so packing a soft, spreadable balm in the quart bag is the cautious choice. Related cosmetics such as liquid eye liner, mascara and foundation carry the same 3.4 oz carry-on limit and are allowed in checked bags. TSA officers make the final decision on whether an item is allowed through the checkpoint, so a borderline product may get a closer look.",
+    "packingTip": "Put glosses and liquid lipsticks in the quart bag with your other liquids, and keep one stick balm in a pocket for the dry cabin air. Cap wand tubes tightly so they do not smear inside the bag.",
     "amazonKeyword": "lipstick organizer case travel",
     "relatedSlugs": [
       "mascara",
@@ -125,12 +149,24 @@
     ],
     "faqs": [
       {
-        "question": "Is lip gloss considered a liquid by TSA?",
-        "answer": "Yes. Liquid or gel lip gloss in carry-on must be 3.4 oz (100 ml) or less and fit in your quart-sized liquids bag."
+        "question": "Can I bring liquid lipstick in my carry-on?",
+        "answer": "Yes, in a container of 3.4 oz (100 ml) or less inside your quart-sized liquids bag."
       },
       {
-        "question": "Can I pack lip gloss and lipstick in checked bags?",
-        "answer": "Yes, both are allowed in checked luggage."
+        "question": "Does chapstick have to go in the liquids bag?",
+        "answer": "No. TSA lists chapsticks as allowed in carry-on and checked bags, without the 3.4 oz liquids limit."
+      },
+      {
+        "question": "Is lipstick allowed in carry-on?",
+        "answer": "Yes. TSA's What Can I Bring list rates lipsticks as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "How many lip glosses can I bring on a plane?",
+        "answer": "As many as fit in your one quart-sized bag, with each tube at 3.4 oz (100 ml) or less."
+      },
+      {
+        "question": "Can I pack full-size lip products in checked luggage?",
+        "answer": "Yes. Lipstick is allowed in checked bags, and the 3.4 oz liquids limit applies only to carry-on."
       }
     ]
   },

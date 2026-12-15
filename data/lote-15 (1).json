@@ -314,9 +314,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Solid bouillon cubes and dry soup base packets are permitted in carry-on and checked luggage.",
-    "tsaRuleDetail": "Dry cubes and powder packets are allowed in cabin and checked bags. Liquid broths and soups in containers over 3.4 oz must go in checked baggage.",
-    "packingTip": "Keep cubes in their foil wrappers inside a small zip bag so flavors stay fresh. Handy for making a warm savory drink in a hotel room.",
+    "shortAnswer": "Yes. Dry bouillon cubes and broth powder packets are solid food and can go in carry-on or checked bags. Liquid broth over 3.4 oz (100 ml) must be checked.",
+    "tsaRuleDetail": "TSA has no bouillon entry, but cubes, granules and dry soup base are solid food, and its What Can I Bring list says solid food items, not liquids or gels, can travel in either carry-on or checked bags, and dry spices get the same rating in both. Prepared liquid is where the rule changes. TSA lists soups and gravy as allowed in carry-on only at 3.4 oz (100 ml) or less, with no such limit in checked bags. Its food entries also state that liquid or gel food items larger than 3.4 oz are not allowed in carry-on bags, which matters for jarred bouillon paste and liquid stock concentrate. Large amounts of powder can slow screening: powder-like substances over 12 oz (350 ml) must be placed in a separate bin for X-ray, and officers may ask you to take foods and powders out of your bag. For flights into the United States, CBP says travelers must declare plant and animal products, including soup or soup products, and products made with meat from restricted countries, such as beef broth, are usually prohibited.",
+    "packingTip": "Keep cubes in their foil wrappers inside a small zip bag so the smell stays contained. Pack powder packets together near the top of your carry-on in case an officer wants to see them.",
     "amazonKeyword": "chicken bouillon cubes pack",
     "relatedSlugs": [
       "soup-broth",
@@ -326,12 +326,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Bouillon Cubes & Broth Mix in my carry-on bag?",
-        "answer": "Yes. Dry cubes and powder packets are allowed in cabin and checked bags. Liquid broths and soups in containers over 3.4 oz must go in checked baggage."
+        "question": "Can I bring a jar of bouillon paste in my carry-on?",
+        "answer": "Only if it is 3.4 oz (100 ml) or less. TSA says liquid or gel food items larger than that are not allowed in carry-on bags."
       },
       {
-        "question": "Can I pack Bouillon Cubes & Broth Mix in checked luggage?",
-        "answer": "Yes. Solid bouillon cubes and dry soup base packets are permitted in carry-on and checked luggage."
+        "question": "Can I bring a container of soup through TSA?",
+        "answer": "TSA allows soup in carry-on only at 3.4 oz (100 ml) or less, while larger amounts are allowed in checked bags."
+      },
+      {
+        "question": "Do I need to take broth powder out of my bag at security?",
+        "answer": "Only large amounts. Powder-like substances over 12 oz (350 ml) must be placed in a separate bin for X-ray screening."
+      },
+      {
+        "question": "Can I bring bouillon cubes back from another country?",
+        "answer": "Declare them on arrival. CBP lists soup products among the items travelers must declare, and APHIS says declared items bring no penalty even if an inspector decides they cannot enter."
+      },
+      {
+        "question": "Are dry soup mixes allowed in checked luggage?",
+        "answer": "Yes. TSA says solid food items can travel in either carry-on or checked bags."
       }
     ]
   },

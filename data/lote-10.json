@@ -234,9 +234,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, retractable metal tape measures and soft sewing measuring tapes are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows standard cloth measuring tapes and compact retractable metal tape measures in carry-on and checked luggage.",
-    "packingTip": "A mini keychain tape measure is handy for checking bag dimensions or shopping abroad.",
+    "shortAnswer": "Yes. TSA allows tape measures in carry-on and checked bags, from cloth sewing tapes to retractable metal ones. Tools over 7 inches, like wrenches, must be checked.",
+    "tsaRuleDetail": "Tape measures have their own entry on TSA's What Can I Bring list, marked yes for both carry-on and checked bags with no size limit stated. That covers soft cloth sewing tapes, keychain tapes and the retractable steel tapes carpenters use. Trouble starts when a tape measure travels inside a toolbox. TSA bans wrenches, pliers and other tools longer than 7 inches, measured end to end when assembled, from carry-on bags, while screwdrivers 7 inches or shorter are allowed. Box cutters, utility knives and razor-type blades cannot go in the cabin at all, and saws must be checked. Scissors are allowed in carry-on only if the blades are under 4 inches from the pivot point. A laser distance measurer is a different item, since it runs on batteries, and any spare lithium battery for it must stay in carry-on. Packing tools in neat layers helps officers get a clear view of your bag.",
+    "packingTip": "A small tape measure in your personal item is handy for checking bag sizes or furniture on a trip. Move any blades, long wrenches or pliers from a tool kit into your checked bag before you leave home.",
     "amazonKeyword": "mini retractable tape measure travel",
     "relatedSlugs": [
       "sewing-kit",
@@ -245,12 +245,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a metal tape measure in my carry-on bag?",
-        "answer": "Yes, standard retractable tape measures are allowed in carry-on luggage."
+        "question": "Can I bring a 25 ft metal tape measure in my carry-on?",
+        "answer": "Yes. TSA's list allows tape measures in carry-on bags and gives no length or size limit for them."
       },
       {
-        "question": "Can a tape measure go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Is a cloth sewing tape measure allowed on a plane?",
+        "answer": "Yes. Tape measures of any type are allowed in both bags, and TSA also allows knitting needles in carry-on and checked luggage."
+      },
+      {
+        "question": "Can I carry a tape measure and pliers together in my carry-on?",
+        "answer": "The tape measure is fine, but pliers and wrenches longer than 7 inches when assembled must be packed in checked bags."
+      },
+      {
+        "question": "Are utility knives allowed in a carry-on tool bag?",
+        "answer": "No. TSA prohibits utility knives, box cutters and loose razor-type blades in carry-on bags, though all three may travel in checked luggage."
+      },
+      {
+        "question": "Can I bring a laser measure on a plane?",
+        "answer": "TSA does not list laser measures separately, but devices with lithium batteries of 100 Wh or less are allowed in carry-on, and spare lithium batteries must never be checked."
       }
     ]
   },
@@ -261,9 +273,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, plastic zip ties and reusable velcro cable ties are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows plastic zip ties and cable organizers in carry-on and checked luggage without restriction.",
-    "packingTip": "Keep a few extra zip ties in your bag to secure zippers or broken straps in an emergency.",
+    "shortAnswer": "Yes. Plastic zip ties and reusable hook-and-loop cable ties can go in carry-on and checked bags. The tool you cut them with is what TSA limits, not the ties.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no separate entry for zip ties or cable ties, and nothing in its rules treats a plastic strap as a weapon, a liquid or a hazardous material. Travelers carry them to bundle chargers and cords, and TSA lists extension cords as allowed in both bags. Even metal handcuffs are listed as allowed in carry-on and checked luggage, so a plastic restraint strap is not singled out. The confusion usually comes from the cutting tool. Scissors are allowed in carry-on only if the blades are less than 4 inches from the pivot point, while box cutters, utility knives and loose razor-type blades are banned from the cabin and must go in checked luggage. If you use zip ties to close a checked suitcase, an officer who needs to inspect the bag would likely have to cut them, so pack a few spares inside the bag rather than only on the zipper.",
+    "packingTip": "Keep a few spare zip ties and small scissors with blades under 4 inches in your tech pouch. That way you can reseal a zipper or fix a broken strap after an inspection without packing a blade.",
     "amazonKeyword": "reusable velcro cable ties travel",
     "relatedSlugs": [
       "duct-tape-packing-tape",
@@ -272,12 +284,24 @@
     ],
     "faqs": [
       {
-        "question": "Are plastic zip ties allowed in carry-on bags?",
-        "answer": "Yes, zip ties and cable ties are allowed in carry-on and checked luggage."
+        "question": "Can I bring zip ties in my carry-on bag?",
+        "answer": "Yes. TSA has no restriction on plastic zip ties or reusable cable straps, so they can ride in your carry-on with your cords and chargers."
       },
       {
-        "question": "Can I lock my checked luggage with zip ties?",
-        "answer": "Yes, though if TSA inspects your bag they will cut the zip tie—TSA-approved locks can be relocked."
+        "question": "Can I bring scissors to cut zip ties on a plane?",
+        "answer": "Small scissors are allowed in carry-on if the blades measure less than 4 inches from the pivot point. Longer scissors must be packed in checked luggage."
+      },
+      {
+        "question": "Is a box cutter allowed in carry-on for cutting cable ties?",
+        "answer": "No. TSA bans box cutters and utility knives from carry-on bags, but both can travel in checked luggage."
+      },
+      {
+        "question": "Should I zip tie my checked suitcase shut?",
+        "answer": "You can, but if TSA needs to open the bag for inspection the tie will likely be cut. Packing a few spares inside lets you reseal it at baggage claim."
+      },
+      {
+        "question": "Can my cable organizer kit hold a power bank in checked luggage?",
+        "answer": "No. TSA and the FAA require power banks and portable chargers with lithium batteries to stay in carry-on bags, so move it out before checking the kit."
       }
     ]
   },
@@ -325,11 +349,11 @@
     "name": "Bicycle & Bike Tools",
     "category": "Sports, Tools & Outdoor",
     "categorySlug": "sports-tools-outdoor",
-    "carryOnStatus": "NO",
-    "checkedStatus": "YES",
-    "shortAnswer": "Bicycles must be checked in a bike box or travel case; bike tools over 7 inches and CO2 cartridges face carry-on restrictions.",
-    "tsaRuleDetail": "Bicycles cannot fit in carry-on and must be checked as sporting equipment according to airline rules (typically with handlebars turned, pedals removed, and tires partially deflated). Keep bike multi-tools over 7 inches in checked luggage, and check FAA limits on CO2 inflator cartridges.",
-    "packingTip": "Use a padded bike travel bag and verify your airline's bicycle baggage fee before flying.",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "It depends on your airline. TSA says check with your airline for bicycles; tools over 7 inches go in checked bags and CO2 cartridges are banned in both bags.",
+    "tsaRuleDetail": "TSA does not set its own carry-on or checked ruling for bicycles. The What Can I Bring list marks Bicycles as Check with Airline for both bags, so size limits, boxing rules and fees come from the carrier. Bike gear is a different story. Bicycle pumps and bicycle chains are both ruled Yes for carry-on and checked bags. TSA allows tools 7 inches or shorter, measured end to end when assembled, in carry-on, while power tools and tools longer than 7 inches must be packed in checked bags. TSA rules Multi-tools as Yes (Special Instructions) in carry-on, while a multi-tool without blades is a plain Yes. The common surprise is the CO2 inflator: TSA rules CO2 Cartridge as No in both carry-on and checked bags, so leave cartridges at home and buy them at your destination. For an e-bike battery, check its watt-hour rating: FAA rules forbid rechargeable lithium batteries over 160 watt-hours on passenger aircraft and require airline approval from 101 to 160 watt-hours.",
+    "packingTip": "Ask your airline about bike box dimensions and fees before you book. Pack a hand pump and a short multi-tool without blades in your carry-on, and leave CO2 inflator cartridges out of both bags.",
     "amazonKeyword": "padded bike travel bag case",
     "relatedSlugs": [
       "bike-computer-gps",
@@ -338,12 +362,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I check a bicycle on a plane?",
-        "answer": "Yes, non-electric bicycles are allowed as checked luggage in a bike box or case, subject to airline sporting-equipment policies."
+        "question": "Does TSA allow bicycles as checked baggage?",
+        "answer": "TSA lists bicycles as Check with Airline for both carry-on and checked bags, so your carrier's sporting equipment policy decides."
       },
       {
-        "question": "Can I bring CO2 bike tire cartridges on a plane?",
-        "answer": "Small CO2 cartridges are strictly limited under FAA rules (typically up to 4 small cartridges with airline approval)—check before packing."
+        "question": "Can I bring a bike pump in my carry-on?",
+        "answer": "Yes. TSA rules bicycle pumps as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Are CO2 cartridges for bike tires allowed on planes?",
+        "answer": "No. TSA lists CO2 Cartridge as not allowed in carry-on or checked bags. TSA keeps a separate entry for CO2 cartridges used in life vests."
+      },
+      {
+        "question": "Can I pack a bike multi-tool in my carry-on?",
+        "answer": "A multi-tool without blades is a plain Yes. TSA's general Multi-tools entry is Yes (Special Instructions) in carry-on and Yes in checked bags."
+      },
+      {
+        "question": "Can I fly with an e-bike battery?",
+        "answer": "Check its watt-hour rating first. FAA rules forbid rechargeable lithium batteries over 160 watt-hours on passenger aircraft, and batteries from 101 to 160 watt-hours need airline approval."
       }
     ]
   },
@@ -408,9 +444,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Small flies and tiny hooks may be allowed in carry-on, but large or sharp fishing hooks and treble lures should be packed in checked bags.",
-    "tsaRuleDetail": "TSA states that expensive reels or fragile tackle like small flies may be carried on, while sharp or large fishing hooks that could pose a safety hazard should be packed in checked luggage. Final discretion rests with the TSA officer.",
-    "packingTip": "Pack all treble hooks, jig heads, and sharp lures inside a latching tackle tray in your checked bag.",
+    "shortAnswer": "Yes, with limits. Small flies and lures can go in carry-on, but TSA says large or sharp fish hooks should be sheathed, wrapped and packed in checked bags.",
+    "tsaRuleDetail": "TSA allows small fishing lures in both carry-on and checked bags, but it draws a line at sharp tackle. Its guidance says sharp fishing tackle that may be considered dangerous, such as large fish hooks, should be sheathed, securely wrapped and packed in checked luggage. In the other direction, TSA suggests keeping expensive reels and fragile tackle that poses no security threat, such as small flies, in your carry-on, the way you would keep other valuables close. Fishing rods are permitted in both bags, though TSA tells anglers to confirm with the airline that a rod fits carry-on size limits. The gray zone is the mid-size lure with treble hooks. The rules give no hook size, so the TSA officer decides whether a given lure is too sharp for the cabin. A fillet knife from the tackle box is a separate issue: TSA does not allow knives in carry-on except rounded, blunt blades without serration, so it must be checked.",
+    "packingTip": "Put hooks and lures in a latching tackle box with the points covered by hook guards or pressed into foam. Keep only small flies, line and your reel in the carry-on.",
     "amazonKeyword": "waterproof fishing tackle box tray travel",
     "relatedSlugs": [
       "fishing-rod",
@@ -420,11 +456,23 @@
     "faqs": [
       {
         "question": "Can I bring fishing lures with hooks in my carry-on?",
-        "answer": "Small flies are often allowed, but sharp or large treble hooks can be confiscated—checked luggage is much safer."
+        "answer": "Small lures and flies are allowed, but TSA says large or sharp hooks that may be considered dangerous should go in checked luggage."
       },
       {
-        "question": "Can fishing hooks go in checked luggage?",
-        "answer": "Yes, all fishing hooks and lures are allowed in checked bags."
+        "question": "Can I bring a fishing rod as a carry-on?",
+        "answer": "Yes. TSA permits fishing rods in carry-on bags, but confirm with your airline that the rod fits its carry-on size limits."
+      },
+      {
+        "question": "How should fish hooks be packed in checked luggage?",
+        "answer": "TSA asks that sharp tackle be sheathed and securely wrapped before it goes into checked bags."
+      },
+      {
+        "question": "Can I bring an expensive fishing reel through TSA?",
+        "answer": "Yes. TSA suggests packing expensive reels in your carry-on, like other high-value items."
+      },
+      {
+        "question": "Is a fillet knife allowed in my carry-on tackle box?",
+        "answer": "No. TSA does not allow knives in carry-on bags except rounded, blunt blades without serration, so a fillet knife must be checked."
       }
     ]
   },
@@ -620,13 +668,13 @@
   {
     "slug": "cremation-ashes-urn",
     "name": "Cremated Remains (Ashes & Urn)",
-    "category": "Travel Comfort & Sleep",
-    "categorySlug": "travel-comfort-sleep",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, cremated remains are allowed in carry-on, but the urn MUST be made of a scannable material (wood, plastic, cardboard)—TSA will not open an urn.",
-    "tsaRuleDetail": "TSA allows cremated remains in carry-on baggage, provided the container can be clearly X-rayed (such as plastic, wood, or cardboard). Metal, stone, or thick ceramic urns that produce an opaque X-ray image will NOT be permitted through carry-on screening because TSA officers will never open an urn out of respect. Check airline rules for checked bags.",
-    "packingTip": "Transport ashes in a temporary plastic or wood travel urn for the flight, and carry the cremation certificate.",
+    "shortAnswer": "Yes, with conditions. TSA allows cremated remains in carry-on if the container clears X-ray, and officers will not open it. Some airlines refuse them in checked bags.",
+    "tsaRuleDetail": "TSA rules Cremated Remains as Yes (Special Instructions) in carry-on and Yes in checked bags. In the cabin, the container must go through the X-ray machine. If the operator cannot clear the image, officers may try other non-intrusive methods, and if they still cannot confirm the container holds nothing prohibited, the remains will not be permitted through the checkpoint. TSA officers will not open a container of cremated remains, even if the passenger asks them to. TSA's guidance names no required urn material, but a thick metal, stone or ceramic urn is likely harder to clear on X-ray, so a lighter temporary container is likely the safer choice for the flight. TSA also notes that some airlines do not allow cremated remains in checked baggage, so check with your airline before you pack them in a suitcase, and TSA recommends carrying them on. Keep the urn in a carry-on you can control rather than a bag that may be delayed or lost.",
+    "packingTip": "Ask the funeral home for a lightweight temporary travel container, which is likely easier to clear on X-ray, and move the remains to the permanent urn after you arrive. Keep the paperwork from the crematory with you in case you need to explain the container.",
     "amazonKeyword": "tsa approved temporary travel urn wood",
     "relatedSlugs": [
       "passport-holder-document-wallet",
@@ -635,12 +683,24 @@
     ],
     "faqs": [
       {
-        "question": "What kind of urn is TSA-approved for flying?",
-        "answer": "Use a lightweight plastic, wood, or cardboard container that X-ray machines can see through; metal or stone urns may be denied in carry-on."
+        "question": "Will TSA open an urn to inspect the ashes?",
+        "answer": "No. TSA states that officers will not open a container with cremated remains, even if the passenger requests it."
       },
       {
-        "question": "Will TSA open an urn of ashes?",
-        "answer": "No. TSA officers will not open a crematory container under any circumstances, even if requested."
+        "question": "What happens if the urn cannot be cleared by X-ray?",
+        "answer": "Officers may try other non-intrusive screening. If they still cannot clear it, TSA says the remains will not be permitted through the checkpoint."
+      },
+      {
+        "question": "Can I pack cremated remains in checked luggage?",
+        "answer": "TSA rules them as Yes in checked bags, but notes that some airlines do not allow cremated remains in checked baggage, so check with your airline first."
+      },
+      {
+        "question": "Does TSA recommend carry-on or checked for ashes?",
+        "answer": "TSA recommends traveling with cremated remains in a carry-on bag, although checked bags are allowed by TSA."
+      },
+      {
+        "question": "Do cremated remains need to go through the X-ray machine?",
+        "answer": "Yes. TSA says crematory remains in carry-on must pass through the X-ray machine to be screened."
       }
     ]
   },
@@ -690,9 +750,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Solid watercolor pans are allowed anywhere; liquid/tube acrylics in carry-on must be 3.4 oz or less, and flammable oil paint thinners/turpentine are prohibited.",
-    "tsaRuleDetail": "TSA allows dry watercolor pans and colored pencils in carry-on and checked bags. Liquid or tube acrylic and gouache paints in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag. Flammable oil paint solvents, turpentine, and mineral spirits are strictly prohibited in both carry-on and checked luggage.",
-    "packingTip": "Pack a solid half-pan watercolor travel set and water brushes for mess-free carry-on sketching.",
+    "shortAnswer": "Yes, with limits. Dry watercolor pans pack easily; liquid or tube paint must be 3.4 oz (100 ml) or less in carry-on. Flammable paint and thinner are banned.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not name acrylic or watercolor paint, so the answer depends on the form the paint is in and whether it is flammable. Tube acrylics, gouache and liquid watercolor fall under the liquids rule in a carry-on: each container must be 3.4 oz (100 ml) or less and fit in one quart-size bag per person. Larger tubes can go in checked luggage. Dry watercolor pans and cakes are solid, so they are likely not treated as liquids. The hard line is flammability. TSA bans flammable paints, spray paint and flammable liquid, gel or aerosol paint from both carry-on and checked bags, and turpentine and paint thinner are banned from both as well. If you work in oils, leave the solvent at home and buy it at your destination. Finished work is easy, since TSA lists paintings as allowed in both bags, and pencil sharpeners and printer ink are listed as allowed too.",
+    "packingTip": "A pocket watercolor set with water brushes is the easiest carry-on kit. Put any tubes of acrylic or gouache in your quart-size bag, and protect brush tips with caps so the bristles keep their shape.",
     "amazonKeyword": "travel watercolor paint set pocket",
     "relatedSlugs": [
       "art-supplies-markers-sketchbook",
@@ -701,12 +761,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring tubes of acrylic or watercolor paint in my carry-on?",
-        "answer": "Yes, non-flammable paint tubes of 3.4 oz (100 ml) or less are allowed in carry-on inside your quart-sized liquids bag."
+        "question": "Can I bring acrylic paint in my carry-on?",
+        "answer": "Yes, in tubes or bottles of 3.4 oz (100 ml) or less that fit in your quart-size liquids bag, as long as the paint is not flammable."
       },
       {
-        "question": "Are oil paint thinners or turpentine allowed in checked luggage?",
-        "answer": "No. Flammable paint thinners and solvents are prohibited in both carry-on and checked bags."
+        "question": "Can I take watercolor paints on a plane?",
+        "answer": "Dry watercolor pans are solid, so they should be fine in either bag, while liquid watercolors in carry-on follow the 3.4 oz (100 ml) liquids limit."
+      },
+      {
+        "question": "Is turpentine allowed in checked luggage?",
+        "answer": "No. TSA lists turpentine and paint thinner as prohibited in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring spray paint in a checked bag?",
+        "answer": "No. Spray paint and other flammable liquid, gel or aerosol paints are banned from both carry-on and checked luggage."
+      },
+      {
+        "question": "Can I fly with a finished painting?",
+        "answer": "Yes. TSA lists paintings as allowed in carry-on and checked bags, but check with your airline if a large canvas is over its size limits."
       }
     ]
   },
@@ -798,9 +870,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, stretchy suitcase covers and bright luggage straps are allowed on both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows fabric luggage covers and straps on carry-on and checked suitcases. Note that if TSA needs to inspect a checked bag, officers may remove a strap or cover to open the zipper.",
-    "packingTip": "Choose a luggage cover with bottom Velcro and zipper access so it stays put on baggage carousels.",
+    "shortAnswer": "Yes. Luggage covers and straps are allowed on carry-on and checked bags, but officers will open a cover if your bag needs extra screening, so make it easy to remove.",
+    "tsaRuleDetail": "Luggage protection covers are on TSA's What Can I Bring list as allowed for both carry-on and checked bags. The catch is inspection. TSA notes that if your bag requires additional screening, its officers will need to open the cover, and they try to repack items as they found them. Straps are not listed separately, and it is likely that a strap will have to come off if an officer needs to open the bag. Locks get the most questions. TSA worked with lock makers so that certain locks can be opened by officers with universal master keys, and the lock packaging shows whether TSA can open it. If a locked bag cannot be opened another way, the lock may have to be cut, and TSA is not liable for damage to locked bags opened for security reasons. When an officer opens a checked bag, a Notice of Baggage Inspection is left inside. Smart luggage with built-in batteries is a separate item with its own special instructions.",
+    "packingTip": "Choose a cover with an opening over the zipper and handles so an officer can reach the bag without pulling the whole cover off. Use a buckle strap that unclips quickly instead of one that has to be cut.",
     "amazonKeyword": "washable suitcase protector cover luggage",
     "relatedSlugs": [
       "luggage-tags-straps",
@@ -809,12 +881,24 @@
     ],
     "faqs": [
       {
-        "question": "Are suitcase covers allowed on checked luggage?",
-        "answer": "Yes, luggage covers and straps are allowed on checked and carry-on bags."
+        "question": "Will TSA remove my luggage cover?",
+        "answer": "Only if your bag needs additional screening. TSA says officers will need to open the cover in that case and will try to repack your items."
       },
       {
-        "question": "Will TSA cut off my luggage strap?",
-        "answer": "Use a buckle strap or TSA-approved locking strap so officers can unclip it without cutting if inspection is needed."
+        "question": "How do I know if TSA can open my luggage lock?",
+        "answer": "Check the packaging. TSA says lock packaging indicates whether the lock can be opened by TSA."
+      },
+      {
+        "question": "What happens if TSA cannot open my locked suitcase?",
+        "answer": "The lock may have to be cut, and TSA says it is not liable for damage to locked bags opened for security reasons."
+      },
+      {
+        "question": "How will I know if TSA searched my checked bag?",
+        "answer": "Officers leave a paper Notice of Baggage Inspection inside a bag they open."
+      },
+      {
+        "question": "Are luggage covers allowed on carry-on bags?",
+        "answer": "Yes. TSA rates luggage protection covers as allowed on carry-on as well as checked bags."
       }
     ]
   }

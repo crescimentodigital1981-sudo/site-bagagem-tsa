@@ -72,9 +72,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, saws and saw blades are NOT allowed in carry-on bags and must go in checked luggage.",
-    "tsaRuleDetail": "TSA prohibits saws and saw blades of any length in carry-on baggage. They must be placed in checked luggage.",
-    "packingTip": "Guard saw teeth and pack saws inside a tool case in your checked bag.",
+    "shortAnswer": "No. Saws and saw blades are banned from carry-on bags, including cordless power saws. They can go in checked luggage if the teeth are sheathed or wrapped.",
+    "tsaRuleDetail": "Saws are listed on TSA's What Can I Bring page as not allowed in carry-on bags and allowed in checked bags, and the entry specifically includes cordless portable power saws. That covers hand saws, hacksaws, folding camping saws and pruning saws, and loose replacement blades are likely treated the same way. TSA asks that sharp objects in checked luggage be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors. Related tools follow similar rules. Box cutters, utility knives and razor-type blades are not allowed in carry-on, and tools longer than 7 inches, measured end to end when assembled, also have to be checked. Cordless saws add a battery question. The FAA calls removing the battery and carrying it on while checking the tool the safest approach. A tool checked with its battery installed must be completely powered off and protected from accidental activation, for example in its hard case, and spare lithium-ion batteries must ride in carry-on with their terminals protected.",
+    "packingTip": "Cover the teeth with a blade guard or wrap them in cardboard and tape, then pack the saw flat in the middle of your checked bag. For a cordless saw, pull the battery and carry it on.",
     "amazonKeyword": "hand saw blade guard protector",
     "relatedSlugs": [
       "hammer-wrench",
@@ -83,12 +83,24 @@
     ],
     "faqs": [
       {
-        "question": "Are saws allowed in carry-on luggage?",
-        "answer": "No. TSA prohibits saws and saw blades in carry-on bags."
+        "question": "Can I bring a folding pruning saw in my carry-on?",
+        "answer": "No. TSA's saws entry has no size exception, so folding camping and pruning saws must be packed in checked luggage."
       },
       {
-        "question": "Can I pack a saw in checked luggage?",
-        "answer": "Yes, saws are permitted in checked luggage."
+        "question": "Can I pack a cordless circular saw in checked luggage?",
+        "answer": "Yes. TSA's saws entry includes cordless power saws, and the FAA says the tool must be completely powered off and protected from accidental activation."
+      },
+      {
+        "question": "Where do spare power tool batteries go when flying?",
+        "answer": "In your carry-on only. The FAA requires spare lithium-ion batteries to be carried on and protected from short circuits, for example with taped terminals."
+      },
+      {
+        "question": "Are hacksaw blades allowed in carry-on?",
+        "answer": "Likely not. TSA has no separate entry for loose saw blades, but its saws entry is not allowed in carry-on and loose razor-type blades are banned too, so pack them in checked luggage."
+      },
+      {
+        "question": "How should I pack a saw blade in a checked bag?",
+        "answer": "TSA asks that sharp objects in checked bags be sheathed or securely wrapped, so use a blade guard or thick cardboard taped around the teeth."
       }
     ]
   },
@@ -203,13 +215,13 @@
   {
     "slug": "iron-garment-steamer",
     "name": "Travel Garment Steamer & Mini Iron",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Garment steamers and mini irons are allowed in carry-on and checked bags—empty any water before carry-on screening and follow battery rules if cordless.",
-    "tsaRuleDetail": "TSA permits travel irons and garment steamers in carry-on and checked luggage. Any water in a steamer reservoir must be emptied prior to carry-on screening (unless within 3.4 oz liquid limits), and cordless lithium models follow battery/safety rules.",
-    "packingTip": "Empty all water from the tank and let the heating element cool completely before packing.",
+    "shortAnswer": "Yes, with limits. Corded steamers and mini irons can fly in carry-on and checked bags, but water in carry-on must be 3.4 oz (100 ml) or less. Empty is easiest.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not have its own entry for garment steamers or clothes irons, so the rules that apply come from what is inside them. The first is water. TSA allows bottled water in carry-on bags only at 3.4 oz (100 ml) or less, so a reservoir that still holds more than that will not clear the checkpoint. Draining the tank completely avoids the question. The second is power. Corded models plug into the wall and have no battery. For comparison, TSA describes corded curling irons and hair straighteners as not restricted unless they also include batteries. Cordless steamers are different. TSA lists cordless curling irons with lithium batteries as allowed only in carry-on bags, with a safety cover over the heating element and protection from accidental activation, so a cordless steamer likely belongs in carry-on too. The FAA says spare lithium batteries must be carried on, so keep a removable battery with you in the cabin.",
+    "packingTip": "Drain the reservoir and let the steamer dry with the cap open before you pack so no water leaks onto your clothes. Wrap the cord loosely, and keep cordless models switched off with the power button protected.",
     "amazonKeyword": "portable garment steamer travel handheld",
     "relatedSlugs": [
       "cardigan-jacket",
@@ -218,12 +230,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a handheld garment steamer in my carry-on?",
-        "answer": "Yes, garment steamers are allowed in carry-on bags—make sure the water tank is empty before screening."
+        "question": "Can I bring a cordless garment steamer in checked luggage?",
+        "answer": "Probably not. TSA has no steamer entry, but it lists cordless curling irons with lithium batteries as not allowed in checked bags, so carry-on is the likely safe choice for a cordless steamer."
       },
       {
-        "question": "Can I pack a travel iron or steamer in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Does water in a steamer tank count toward the liquids limit?",
+        "answer": "Yes. TSA allows bottled water in carry-on only at 3.4 oz (100 ml) or less, so empty a larger tank before screening."
+      },
+      {
+        "question": "Is a corded travel iron allowed in carry-on?",
+        "answer": "TSA's list has no separate clothes iron entry. The closest listed items, corded curling irons and straighteners, are described as not restricted unless they also include batteries."
+      },
+      {
+        "question": "What battery size is allowed for a cordless steamer?",
+        "answer": "The FAA allows rechargeable batteries of 0 to 100 Wh on passenger aircraft, while 101 to 160 Wh batteries need airline approval."
+      },
+      {
+        "question": "Can I pack a spare steamer battery in my suitcase?",
+        "answer": "No. The FAA says spare lithium batteries must be carried on and cannot be checked."
       }
     ]
   },
@@ -405,9 +429,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Electric nail drills are generally allowed in carry-on and checked bags, with lithium battery rules if cordless and extra screening on sharp bits.",
-    "tsaRuleDetail": "TSA generally permits manicure e-files/nail drills in carry-on and checked luggage, though sharp metal drill bits can draw extra inspection and cordless lithium-battery models must follow battery/safety rules (spare lithium batteries in carry-on).",
-    "packingTip": "Keep drill bits secured in a small bit holder and pack spare lithium batteries in carry-on.",
+    "shortAnswer": "Yes, with limits. Electric nail drills can go in carry-on and checked bags, but spare lithium batteries must stay in carry-on and checked cordless drills must be off.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no separate entry for electric nail drills. It does list drills and drill bits as not allowed in carry-on but allowed in checked bags, an entry aimed at tools, so it is unclear how an officer will view a nail e-file. Metal nail files and nail clippers are allowed in both carry-on and checked bags, and TSA asks that sharp objects in checked bags be sheathed or securely wrapped. Cordless models add battery rules. The FAA says rechargeable lithium devices can be checked only when completely powered off and protected from short circuits and accidental activation. Spare lithium batteries and power banks must ride in the cabin and can never be checked. Batteries up to 100 watt-hours are allowed, and 101 to 160 Wh needs airline approval. Because no TSA entry names this device, the officer at the checkpoint makes the final call on the drill and its bits.",
+    "packingTip": "Store the bits in a closed bit case and wrap the cord around the handpiece. For a cordless drill, switch it fully off before packing and keep the charging bank or spare battery in your carry-on.",
     "amazonKeyword": "electric nail drill bits travel case",
     "relatedSlugs": [
       "nail-file",
@@ -416,12 +440,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring an electric nail drill in my carry-on bag?",
-        "answer": "Generally yes, subject to TSA screening and lithium battery rules if cordless."
+        "question": "Can I bring a cordless nail drill in my carry-on?",
+        "answer": "Yes. FAA guidance allows lithium battery devices in carry-on bags; batteries up to 100 Wh are allowed and 101 to 160 Wh need airline approval."
       },
       {
-        "question": "Can I pack a nail e-file in checked luggage?",
-        "answer": "Yes, though keep any spare loose lithium batteries in your carry-on."
+        "question": "Can I pack an e-file in checked luggage?",
+        "answer": "Yes, but the FAA says a rechargeable device can be checked only when completely powered off and protected from accidental activation."
+      },
+      {
+        "question": "Where do spare batteries for a nail drill go?",
+        "answer": "In your carry-on. The FAA says spare lithium batteries, including power banks, must be carried on and cannot be checked."
+      },
+      {
+        "question": "Are nail drill bits allowed in carry-on?",
+        "answer": "TSA lists drills and drill bits as not allowed in carry-on but fine in checked bags. That entry is aimed at tools, so the officer decides about small nail bits; checking them avoids the question."
+      },
+      {
+        "question": "Can I bring a corded nail drill on a plane?",
+        "answer": "TSA has no entry for nail drills, but it allows grooming appliances such as hair dryers and electric razors in both bags. A corded model has no lithium battery rules, and the officer still decides."
       }
     ]
   },
@@ -432,9 +468,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Empty food jars are allowed anywhere; soups, sauces, or liquid foods inside in carry-on must follow the 3.4 oz rule (except declared infant/medical food).",
-    "tsaRuleDetail": "TSA allows empty insulated food jars in carry-on and checked luggage. Solid food inside is allowed, while soups, stews, or liquid/gel foods in carry-on are limited to 3.4 oz (100 ml) or less unless exempted for infant or medical needs.",
-    "packingTip": "Carry the food jar empty through security and fill it after passing the checkpoint.",
+    "shortAnswer": "Yes, with limits. An empty food jar is allowed in any bag, and solid food inside is fine, but soup, stew or sauce in carry-on must be 3.4 oz (100 ml) or less.",
+    "tsaRuleDetail": "An insulated food jar is screened in two parts: the container and what is inside it. TSA rules Coffee Thermos (empty) as Yes for carry-on and checked bags, so the jar itself is not a problem. Solid foods are also a Yes in both bags. Soups, stews, chili with broth and sauces are another matter. TSA rules Soups as allowed in carry-on only at 3.4 oz (100 ml) or less, and its food guidance says liquid and gel foods over 3.4 oz are not allowed in carry-on bags and should go in checked bags if possible. Yogurt is listed with the same 3.4 oz carry-on limit. Every food item has to go through X-ray screening, and officers may ask you to take food out of your bag for separate screening. Parents get some room: TSA lists baby food as Yes in carry-on and baby formula as Yes (Special Instructions). As a working rule, anything in the jar that pours or spreads is likely to be treated as a liquid or gel.",
+    "packingTip": "Pack solid meals such as rice, pasta or dry oatmeal in the jar for the flight, and carry soup only if it is under 3.4 oz. Otherwise bring the jar empty and fill it with hot water after security.",
     "amazonKeyword": "insulated food jar thermos leakproof",
     "relatedSlugs": [
       "sandwiches-wraps",
@@ -443,12 +479,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring an empty insulated food jar in my carry-on?",
-        "answer": "Yes, empty food jars are allowed in carry-on bags."
+        "question": "Can I bring soup in a thermos through TSA?",
+        "answer": "Only 3.4 oz (100 ml) or less in carry-on. TSA allows larger amounts of soup in checked bags."
       },
       {
-        "question": "Are soups or liquid foods inside a food jar allowed in carry-on?",
-        "answer": "Non-exempt liquids/gels over 3.4 oz (100 ml) are not allowed in carry-on and should go in checked luggage."
+        "question": "Is an empty insulated food jar allowed in carry-on?",
+        "answer": "Yes. TSA rules an empty coffee thermos as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack a homemade lunch in my food jar for the plane?",
+        "answer": "Yes, if it is solid. TSA lists solid foods as allowed in carry-on and checked bags, and all food goes through X-ray."
+      },
+      {
+        "question": "Can I bring baby food in a food jar on the plane?",
+        "answer": "TSA lists baby food as Yes in carry-on and checked bags, and baby formula as Yes (Special Instructions) in carry-on."
+      },
+      {
+        "question": "Does yogurt or hummus in a food jar count as a liquid?",
+        "answer": "Yes. TSA limits yogurt and hummus to 3.4 oz (100 ml) in carry-on, and it says foods in liquid or gel form must follow the 3-1-1 rule."
       }
     ]
   },

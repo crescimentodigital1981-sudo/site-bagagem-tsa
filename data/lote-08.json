@@ -6,9 +6,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Liquid or cream foundation and concealer in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; powder foundation has no liquid limit.",
-    "tsaRuleDetail": "TSA classifies liquid, cream, and serum foundations and concealers as liquids/gels under the 3-1-1 rule. Each bottle or tube in carry-on must be 3.4 oz (100 ml) or less and fit inside your single quart-sized clear bag, while larger sizes are allowed in checked luggage.",
-    "packingTip": "Most standard foundation bottles are 1 oz (30 ml), so they fit easily in your liquids bag—wrap glass bottles in a soft pouch.",
+    "shortAnswer": "Yes, with limits. Liquid foundation and concealer in carry-on must be 3.4 oz (100 ml) or less per container in your quart bag. Powder and solid makeup have no size cap.",
+    "tsaRuleDetail": "Foundation and concealer both appear on TSA's What Can I Bring list as allowed in carry-on bags at 3.4 oz (100 ml) or less, and allowed in checked bags. Liquid, cream and serum formulas count toward the liquids rule, so each bottle or tube must fit inside your one quart-sized bag. What surprises people is that TSA limits travel-sized containers to 3.4 oz (100 ml) or less per item, so the size of the bottle counts, and a half-empty 4 oz bottle likely will not pass. Powder and solid formats work differently. TSA rates powder makeup and solid makeup as allowed in both bags with no size cap, which covers pressed powder compacts, stick foundation and solid concealer. Powders do have their own screening rule: powder-like items over 12 oz (350 ml) must go in a separate bin for X-ray. Makeup wipes are also allowed in both bags, while liquid makeup remover has the same 3.4 oz carry-on limit as foundation.",
+    "packingTip": "Decant a week's worth of foundation into a small leak-proof bottle if your full bottle is over 3.4 oz. A stick or compact version can travel outside the liquids bag and frees room for skincare.",
     "amazonKeyword": "travel makeup bag leakproof tsa",
     "relatedSlugs": [
       "mascara",
@@ -17,12 +17,24 @@
     ],
     "faqs": [
       {
-        "question": "Does liquid foundation count as a liquid for TSA?",
-        "answer": "Yes. Liquid and cream foundation in carry-on must be 3.4 oz (100 ml) or less and fit in your quart-sized liquids bag."
+        "question": "Can I bring a 1 oz bottle of foundation in my carry-on?",
+        "answer": "Yes. A 1 oz bottle is under the 3.4 oz (100 ml) limit, so it can go in your quart-sized bag."
       },
       {
-        "question": "Does powder foundation count toward the 3-1-1 liquid limit?",
-        "answer": "No. Pressed or loose powder makeup is not a liquid and does not need to go in your liquids bag."
+        "question": "Is stick foundation considered a liquid by TSA?",
+        "answer": "No. TSA lists solid makeup as allowed in carry-on and checked bags without the liquids limit."
+      },
+      {
+        "question": "Can I bring a large container of setting powder on a plane?",
+        "answer": "Yes. Powder makeup is allowed in both bags, but powders over 12 oz (350 ml) in carry-on must be screened in a separate bin."
+      },
+      {
+        "question": "Are makeup wipes allowed in carry-on?",
+        "answer": "Yes. TSA rates makeup wipes as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack full-size concealer in checked luggage?",
+        "answer": "Yes. TSA allows concealer in checked bags, and the 3.4 oz limit applies only to carry-on."
       }
     ]
   },
@@ -138,9 +150,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Water flossers are allowed in carry-on and checked bags—empty the water tank before screening and keep spare lithium batteries in carry-on.",
-    "tsaRuleDetail": "TSA permits electric and cordless water flossers in carry-on and checked luggage. Make sure the water reservoir is completely empty before carry-on screening, and keep devices with rechargeable lithium batteries powered off or in carry-on.",
-    "packingTip": "Drain and air-dry the reservoir before packing and store the tips in a clean plastic bag.",
+    "shortAnswer": "Yes. Water flossers are allowed in carry-on and checked bags; empty the reservoir first, and pack lithium-battery models switched off if you check them.",
+    "tsaRuleDetail": "TSA does not list water flossers by name, but its Electronic Toothbrush entry is the closest match and is ruled Yes (Special Instructions) for both carry-on and checked bags. TSA says devices containing lithium metal or lithium-ion batteries should be carried in carry-on baggage. FAA rules allow a lithium-ion device of 100 watt-hours or less in checked bags only when it is powered off and protected from short circuit and unintentional activation, which is why checked travel comes with conditions. Spare lithium batteries must stay in carry-on. The water tank is the second issue. Water left in the reservoir is a liquid, and TSA's 3-1-1 rule allows only containers of 3.4 oz (100 ml) or less in carry-on, so drain it before screening. A full-size plug-in countertop unit has no battery and likely screens like any small appliance, while the plastic flossing tips likely raise no issue. A cordless flosser that runs on AA batteries is simpler still, since FAA allows dry AA batteries in both bags.",
+    "packingTip": "Empty the reservoir and leave the cap open overnight so it dries before you pack. Turn on the travel lock if your model has one, and keep a cordless flosser in your carry-on with its charging cable.",
     "amazonKeyword": "cordless travel water flosser case",
     "relatedSlugs": [
       "electric-toothbrush",
@@ -149,12 +161,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a Waterpik in my carry-on bag?",
-        "answer": "Yes, water flossers are allowed in carry-on bags as long as the water tank is empty."
+        "question": "Do I have to empty my Waterpik before going through TSA?",
+        "answer": "Yes, unless the water is 3.4 oz (100 ml) or less. Any water in the reservoir counts toward TSA's carry-on liquids limit."
       },
       {
-        "question": "Can I pack a cordless water flosser in checked luggage?",
-        "answer": "Yes, ensure it is switched off and protected from accidental activation, and keep any spare loose lithium batteries in carry-on."
+        "question": "Can a cordless water flosser go in checked luggage?",
+        "answer": "FAA allows lithium-ion devices of 100 watt-hours or less in checked bags only when powered off and protected from short circuit and accidental activation."
+      },
+      {
+        "question": "Where does TSA recommend packing devices with lithium batteries?",
+        "answer": "TSA says devices containing lithium metal or lithium-ion batteries should be carried in carry-on baggage."
+      },
+      {
+        "question": "Can I bring spare batteries for my water flosser?",
+        "answer": "Spare lithium batteries must be in carry-on only under FAA rules. Dry AA and AAA batteries are allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Is a water flosser treated like an electric toothbrush at TSA?",
+        "answer": "It has no entry of its own. TSA's closest entry, Electronic Toothbrush, is ruled Yes (Special Instructions) for both bags."
       }
     ]
   },
@@ -243,9 +267,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, foam, velcro, silk heatless curlers, and plug-in hot rollers are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits standard hair rollers, heatless curling ribbons, and corded electric hot rollers in carry-on and checked luggage without restriction.",
-    "packingTip": "Pack heatless silk curlers or velcro rollers in a mesh pouch so they do not snag sweaters or delicate fabrics.",
+    "shortAnswer": "Yes. Foam, velcro and heatless curlers are allowed in carry-on and checked bags, and corded hot rollers are fine too; cordless gas curling tools are another story.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not include hair rollers by name. Foam, velcro, flexi-rod and satin heatless curlers are made of plastic or fabric with nothing restricted, so they travel in either bag. Corded hot roller sets are best compared with TSA's corded styling tools. TSA rules Curling Iron (with cord) and Hair Straightener (with cord) as Yes (Special Instructions) for both bags and states that electric curling irons and straighteners with cords are not restricted. A plug-in hot roller set likely screens the same way. The cordless versions are where travelers get caught out. TSA lists cordless curling irons, cordless flat irons and butane curling irons as Yes (Special Instructions) in carry-on and No in checked bags. These tools run on a gas cartridge or a battery rather than a cord. Setting lotion, mousse and hair spray used with rollers are liquids or aerosols, limited in carry-on to 3.4 oz (100 ml) per container, and TSA lists hair spray with special instructions for checked bags as well.",
+    "packingTip": "Pack heatless curlers flat in a mesh pouch so they keep their shape. If you use a cordless or butane styling tool, keep it in your carry-on with the safety cover on, and pack setting spray in your liquids bag.",
     "amazonKeyword": "heatless hair curler travel set",
     "relatedSlugs": [
       "curling-iron",
@@ -254,12 +278,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring hot hair rollers in my carry-on bag?",
-        "answer": "Yes, corded hot rollers and standard hair rollers are allowed in carry-on luggage."
+        "question": "Can I bring a hot roller set in my checked bag?",
+        "answer": "Likely yes. A corded set has no battery or fuel, TSA says corded curling irons and straighteners are not restricted, and a plug-in roller set likely screens the same way."
       },
       {
-        "question": "Can hair rollers go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Are cordless curling irons allowed in checked luggage?",
+        "answer": "No. TSA lists cordless curling irons as allowed in carry-on with special instructions but not allowed in checked bags."
+      },
+      {
+        "question": "Can I bring a butane curling iron on a plane?",
+        "answer": "Only in carry-on. TSA rules butane curling irons as Yes (Special Instructions) in carry-on and No in checked bags."
+      },
+      {
+        "question": "Do I need to take heatless curlers out at security?",
+        "answer": "No rule requires it. Foam, velcro and fabric curlers are not on TSA's list of restricted items."
+      },
+      {
+        "question": "How much hair spray can I bring with my rollers?",
+        "answer": "In carry-on, 3.4 oz (100 ml) or less per container. TSA allows hair spray in checked bags with special instructions."
       }
     ]
   },
@@ -297,9 +333,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Solid eyeliner pencils are allowed anywhere; liquid or gel eyeliner in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag.",
-    "tsaRuleDetail": "TSA allows solid wooden or retractable eyeliner pencils in carry-on and checked bags without liquid restrictions. Liquid and gel eyeliners are subject to the 3-1-1 liquids rule in carry-on luggage.",
-    "packingTip": "Keep liquid eyeliner pens inside your quart-sized liquids bag and cap pencil liners tightly.",
+    "shortAnswer": "Yes, with limits. Eyeliner pencils have no size cap, but liquid or gel eyeliner in carry-on must be 3.4 oz (100 ml) or less and fit in your quart-size bag.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates liquid eye liners as allowed in carry-on bags only at 3.4 oz (100 ml) or less per container, and allowed in checked bags without that cap. Liquid pens and gel pots fall under the liquids rule, which covers liquids, gels, creams and pastes, so each one goes in your single quart-sized bag with your other travel-size liquids. Pencil liners are a different story. TSA lists solid makeup as allowed in both bags, and a wooden or twist-up pencil is a solid, so it can ride loose in your makeup pouch. Travelers often worry about the little sharpener that comes with a pencil set. TSA lists pencil sharpeners as allowed in carry-on and checked bags too. Mascara has the same 3.4 oz carry-on limit as liquid liner, which matters when you count what fits in one quart bag. Full-size liquid products you will not need during the flight can simply go in your checked suitcase.",
+    "packingTip": "Put liquid and gel liners in the quart bag first, since they share space with mascara and foundation. Pencils can stay in your regular makeup case, and a cap on each tip keeps the color off everything else.",
     "amazonKeyword": "waterproof eyeliner travel makeup pouch",
     "relatedSlugs": [
       "mascara",
@@ -308,12 +344,24 @@
     ],
     "faqs": [
       {
-        "question": "Does liquid eyeliner count as a liquid for TSA?",
-        "answer": "Yes. Liquid and gel eyeliners should go inside your quart-sized liquids bag in carry-on."
+        "question": "Can I bring gel eyeliner in a pot in my carry-on?",
+        "answer": "Yes, as long as the pot holds 3.4 oz (100 ml) or less and goes in your quart-sized liquids bag. Gels follow the same carry-on rule as liquids."
       },
       {
-        "question": "Do eyeliner pencils count toward the 3-1-1 liquid limit?",
-        "answer": "No, solid eyeliner pencils do not count as liquids."
+        "question": "Do eyeliner pencils need to go in the liquids bag?",
+        "answer": "No. TSA lists solid makeup as allowed in carry-on and checked bags, and a pencil liner is a solid."
+      },
+      {
+        "question": "Is a makeup pencil sharpener allowed through TSA?",
+        "answer": "Yes. Pencil sharpeners appear on TSA's list as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "How many liquid eyeliners can I bring in my carry-on?",
+        "answer": "As many as fit in one quart-sized bag, with each container at 3.4 oz (100 ml) or less. TSA allows one quart-sized bag of liquids per passenger."
+      },
+      {
+        "question": "Can I pack a full-size liquid eyeliner in checked luggage?",
+        "answer": "Yes. TSA rates liquid eye liners as allowed in checked bags, where the 3.4 oz limit does not apply."
       }
     ]
   },
@@ -324,9 +372,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, tampons, pads, panty liners, and silicone menstrual cups are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows all standard feminine hygiene products—including tampons, pads, period underwear, and reusable menstrual cups—in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Keep a discreet zippered pouch in your personal item with extra supplies for travel days.",
+    "shortAnswer": "Yes. Tampons, pads, liners, period underwear and menstrual cups are fine in carry-on and checked bags. Only liquid cup washes face the 3.4 oz (100 ml) limit.",
+    "tsaRuleDetail": "Tampons are listed on TSA's What Can I Bring page as allowed in both carry-on and checked bags, and pads, panty liners and reusable menstrual cups or discs face no special rule either. Period underwear is simply clothing, which TSA also allows in both bags. What does count is anything liquid. A menstrual cup wash, intimate cleanser or liquid soap is limited to containers of 3.4 oz (100 ml) or less in your carry-on, all inside one quart-size bag per person. Bar soap and wet wipes are allowed in both bags with no size limit, so they make easy swaps. Liquid medications over 3.4 oz can still come through the checkpoint in reasonable quantities for your trip if they are medically necessary and you declare them to the officer. Heat for cramps is the other look-alike case: electric heating pads are allowed in both bags, but TSA does not allow gel heating pads in carry-on, though they can be checked.",
+    "packingTip": "Keep a small zippered pouch in your personal item with a day's supply, a spare pair of underwear and a few wet wipes. You are then covered if your checked bag is delayed or a flight runs long.",
     "amazonKeyword": "menstrual cup travel storage case",
     "relatedSlugs": [
       "feminine-care-pads",
@@ -335,12 +383,24 @@
     ],
     "faqs": [
       {
-        "question": "Are tampons and menstrual cups allowed in carry-on bags?",
-        "answer": "Yes, all feminine care items are allowed in carry-on and checked luggage."
+        "question": "Can I bring a menstrual cup on a plane?",
+        "answer": "Yes. A silicone menstrual cup or disc has no TSA restriction and can travel in carry-on or checked bags."
+      },
+      {
+        "question": "Do I need to put tampons in my liquids bag?",
+        "answer": "No. Tampons are listed as allowed in carry-on and checked bags, and only liquids, gels and aerosols go in the quart-size bag."
       },
       {
         "question": "Can I bring menstrual cup wash in my carry-on?",
-        "answer": "Liquid washes must follow the 3.4 oz (100 ml) liquids rule in carry-on bags."
+        "answer": "Yes, if the bottle holds 3.4 oz (100 ml) or less and fits in your one quart-size liquids bag. Bar soap has no size limit."
+      },
+      {
+        "question": "Is a heating pad for cramps allowed in carry-on?",
+        "answer": "Electric heating pads are allowed in both carry-on and checked bags. Gel heating pads are not allowed in carry-on but can be checked."
+      },
+      {
+        "question": "Can I bring liquid pain medicine larger than 3.4 oz?",
+        "answer": "Yes, medically necessary liquids over 3.4 oz are allowed in carry-on in reasonable quantities for your trip, but you must declare them to the officer at the checkpoint."
       }
     ]
   },
@@ -351,9 +411,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, belts are allowed in carry-on, checked bags, or worn through security (standard screening lanes usually ask you to remove metal belts).",
-    "tsaRuleDetail": "TSA permits standard belts in carry-on, checked luggage, and worn on your person. In standard security lanes, officers typically ask passengers to remove belts with metal buckles before walking through the scanner (TSA PreCheck lanes often allow keeping lightweight belts on unless they alarm).",
-    "packingTip": "Wear a travel-friendly nylon or plastic-buckle belt if you want to breeze through security without unbuckling.",
+    "shortAnswer": "Yes. Belts, including leather ones with metal buckles, are allowed in carry-on and checked bags. TSA PreCheck travelers do not need to remove belts at screening.",
+    "tsaRuleDetail": "TSA groups belts with clothes and shoes on its What Can I Bring list, and the answer is yes for both carry-on and checked bags. A leather belt, a woven travel belt or one with a heavy metal buckle can be packed or worn. Whether you take it off is a screening question, not a packing rule. TSA PreCheck travelers are not required to remove shoes, belts, light jackets, laptops or their 3-1-1 bag. In standard lanes, TSA advises travelers to avoid wearing clothes, shoes and jewelry with high metal content and to remove all items from their pockets before screening, so a large metal buckle is worth putting in your bin. A belt with a hidden blade or a buckle knife is a different item. Knives are not allowed in carry-on bags, apart from plastic or round-bladed butter knives, so a concealed blade has to be checked. Packing belts in neat layers also helps officers get a clear view of your bag.",
+    "packingTip": "Roll a spare belt and tuck it inside a shoe to save space. On travel days in a standard lane, wear a belt with a small or non-metal buckle, or slip a heavy buckle into your bin before the scanner.",
     "amazonKeyword": "tsa friendly non metal travel belt",
     "relatedSlugs": [
       "cardigan-jacket",
@@ -362,12 +422,24 @@
     ],
     "faqs": [
       {
-        "question": "Do I have to take off my belt at TSA security?",
-        "answer": "In standard lanes, yes—you usually remove belts before screening. Non-metal travel belts can help avoid alarms."
+        "question": "Do I have to take off my belt at TSA?",
+        "answer": "TSA PreCheck travelers do not have to remove belts. In standard lanes, TSA advises avoiding clothing with high metal content, so removing a metal-buckle belt can save time."
       },
       {
-        "question": "Can I pack belts in carry-on or checked bags?",
-        "answer": "Yes, belts are allowed in both carry-on and checked luggage."
+        "question": "Can I pack belts in my carry-on bag?",
+        "answer": "Yes. TSA lists belts, clothes and shoes as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Is a belt buckle knife allowed through TSA?",
+        "answer": "No. Knives are not allowed in carry-on bags, except plastic or round-bladed butter knives, so a buckle with a hidden blade must be checked."
+      },
+      {
+        "question": "Can I wear a belt with a big metal buckle on a plane?",
+        "answer": "Yes, belts have no TSA restriction, but TSA advises travelers to avoid wearing clothes and jewelry with high metal content through screening."
+      },
+      {
+        "question": "Should I empty my pockets as well as remove my belt?",
+        "answer": "Yes. TSA tells travelers to remove all items from their pockets before going through screening."
       }
     ]
   },
@@ -483,9 +555,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Liquid detergent and liquid laundry pods in carry-on must follow the 3-1-1 liquids rule (3.4 oz or less); dry detergent sheets have no liquid limit.",
-    "tsaRuleDetail": "TSA treats liquid laundry detergent and liquid-filled detergent pods as liquids/gels in carry-on baggage—they must fit inside your quart-sized clear liquids bag (and liquid bottles must be 3.4 oz or less). Dry laundry detergent sheets or powder packets do not count as liquids.",
-    "packingTip": "Switch to dry laundry detergent sheets for carry-on trips so they never burst or take up liquid bag space.",
+    "shortAnswer": "Yes, with limits. Liquid detergent must be 3.4 oz (100 ml) or less in carry-on, while powder and pellets have no size cap. Checked bags have no TSA limit.",
+    "tsaRuleDetail": "TSA splits laundry detergent into two entries. Liquid detergent is allowed in carry-on only in containers of 3.4 oz (100 ml) or less that fit in one quart-size bag per person, and it is allowed in checked bags. Powder or pellet detergent is allowed in both bags, but powders over 12 oz (350 ml) in a carry-on must be placed in a separate bin for X-ray screening, and officers may open the container. TSA suggests packing non-essential powders over 12 oz in checked luggage. Pods sit in between. TSA does not list them separately, and since the film holds liquid detergent, they will likely be screened as a liquid, so keeping them in your quart-size bag or checked bag avoids a delay. Dry detergent sheets hold no liquid, so the liquids limit likely does not apply. Liquid bleach is a different matter, since TSA bans it from both carry-on and checked bags. Bar soap is listed as allowed in both bags and makes a simple hand-wash option.",
+    "packingTip": "For carry-on trips, bring a few detergent sheets or a small bar of laundry soap instead of liquid. If you prefer pods, seal them in a hard container inside your checked bag so a crushed pod cannot leak onto clothes.",
     "amazonKeyword": "travel laundry detergent sheets pack",
     "relatedSlugs": [
       "laundry-detergent-sheets",
@@ -494,12 +566,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Tide Pods in my carry-on bag?",
-        "answer": "Liquid detergent pods are treated as liquids/gels and should be placed in your quart-sized liquids bag; dry sheets are much easier."
+        "question": "Can I bring Tide Pods in my carry-on?",
+        "answer": "TSA has no separate entry for pods, but liquid detergent is limited to 3.4 oz (100 ml) containers in carry-on, so pods are safest in your quart-size bag or checked luggage."
       },
       {
         "question": "Can I pack laundry pods in checked luggage?",
-        "answer": "Yes, laundry pods and liquid detergent are allowed in checked bags—seal them in a rigid container so they don't burst."
+        "answer": "Yes. TSA allows liquid detergent in checked bags, and a sealed hard container keeps pods from bursting under the weight of other items."
+      },
+      {
+        "question": "Is powdered laundry detergent allowed in carry-on?",
+        "answer": "Yes, but powders over 12 oz (350 ml) must go in a separate bin for X-ray screening, and an officer may open the container."
+      },
+      {
+        "question": "Can I bring laundry detergent sheets on a plane?",
+        "answer": "TSA has no entry for detergent sheets, but they are dry, so the 3.4 oz liquids limit likely does not apply to them."
+      },
+      {
+        "question": "Can I bring bleach for laundry when traveling?",
+        "answer": "No. TSA lists liquid bleach as prohibited in both carry-on and checked bags."
       }
     ]
   },
@@ -537,9 +621,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, personal safety siren alarms and emergency whistles are allowed in both carry-on and checked bags (unlike pepper spray).",
-    "tsaRuleDetail": "TSA allows battery-powered personal safety alarms and whistles in carry-on and checked luggage. Avoid keychain self-defense weapons with pointed metal spikes or knuckles, which are prohibited in carry-on.",
-    "packingTip": "Clip a simple pull-pin siren alarm to your backpack strap for peace of mind without violating TSA rules.",
+    "shortAnswer": "Yes. Safety alarm keychains and whistles can go in carry-on or checked bags. Pepper spray is banned from carry-on; one 4 fl oz canister may go in checked bags.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for personal safety alarms or whistles, and nothing in its rules treats a battery siren or a plastic whistle as a weapon. Some alarms use replaceable cells, and TSA allows dry batteries such as AA and AAA in both bags, while spare lithium batteries must stay in carry-on. The confusion comes from what often hangs on the same key ring. Pepper spray and mace are not allowed in carry-on. In checked bags, one container of up to 4 fl oz is allowed if it has a safety mechanism to prevent accidental discharge, and sprays with more than 2 percent tear gas are banned. TSA also tells travelers to check with their airline first. Bear spray is banned from both bags. Brass knuckles, black jacks, martial arts weapons and stun guns cannot go in the cabin, and brass knuckles are illegal in some states even when checked. Take those items off your keys before you reach the checkpoint.",
+    "packingTip": "Strip every self-defense tool off your key ring before packing and keep only the alarm, whistle and keys. Secure the alarm pin so it cannot be pulled loose in a crowded bag and start blaring in the overhead bin.",
     "amazonKeyword": "personal safety alarm keychain tsa approved",
     "relatedSlugs": [
       "pepper-spray",
@@ -548,12 +632,24 @@
     ],
     "faqs": [
       {
-        "question": "Are personal safety alarms allowed in carry-on bags?",
-        "answer": "Yes, siren alarms and emergency whistles are allowed in carry-on and checked luggage."
+        "question": "Can I bring a personal safety alarm in my carry-on?",
+        "answer": "TSA has no rule against siren alarms or whistles, and dry batteries are allowed in both bags, so a keychain alarm can ride in your carry-on."
       },
       {
-        "question": "Are pointed self-defense keychains (kubotans) allowed in carry-on?",
-        "answer": "No. Pointed metal self-defense keychains and brass-knuckle style items are prohibited in carry-on bags."
+        "question": "Can I fly with pepper spray on my keychain?",
+        "answer": "Not in carry-on. One pepper spray or mace container up to 4 fl oz is allowed in checked bags if it has a safety mechanism, and TSA says to check with your airline first."
+      },
+      {
+        "question": "Are keychain self-defense weapons allowed through TSA?",
+        "answer": "No. Brass knuckles, black jacks and martial arts weapons are banned from carry-on bags. TSA allows them in checked bags, but notes that brass knuckles are still illegal in some states."
+      },
+      {
+        "question": "Is a stun gun keychain allowed on a plane?",
+        "answer": "Not in carry-on. Stun guns may go in checked bags only if packed so the device cannot discharge accidentally."
+      },
+      {
+        "question": "Is bear spray allowed in checked luggage?",
+        "answer": "No. TSA lists bear spray as prohibited in both carry-on and checked bags."
       }
     ]
   },

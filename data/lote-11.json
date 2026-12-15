@@ -302,13 +302,13 @@
   {
     "slug": "whipped-cream-aerosol",
     "name": "Whipped Cream Can (Aerosol)",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "NO",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
+    "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Standard aerosol whipped cream cans over 3.4 oz are NOT allowed in carry-on; non-flammable food aerosols may be checked, though pressure changes can cause leaks.",
-    "tsaRuleDetail": "TSA prohibits liquid/aerosol food containers over 3.4 oz (100 ml) in carry-on baggage. While non-flammable food aerosols are generally permitted in checked bags, pressurized cans can leak or discharge if the nozzle is bumped.",
-    "packingTip": "Buy whipped cream at your destination rather than risking a messy leak inside your checked suitcase.",
+    "shortAnswer": "Yes, with limits. Whipped cream cans must be 3.4 oz (100 ml) or less in carry-on. In checked bags the FAA allows cans up to 18 oz (0.5 kg) each with a capped nozzle.",
+    "tsaRuleDetail": "Aerosol whipped cream sits where two sets of rules meet. At the checkpoint, TSA's liquids rule applies, and its entry for cream allows it in carry-on only in containers of 3.4 oz (100 ml) or less, so a can larger than that belongs in checked luggage. The FAA's hazmat rules set the other limits. Its PackSafe aerosol page names whipped cream as an example of a nonflammable aerosol, a group allowed in carry-on and checked baggage. Each container can hold no more than 18 oz (0.5 kg) or 17 fl oz (500 ml), the total per person is capped at 70 oz (2 kg) or 68 fl oz (2 L), and that total is shared with medicinal and toiletry aerosols rather than added to them. The button or nozzle must be protected by a cap or other means so it cannot spray by accident. Cooking spray is the look-alike that trips people up: the FAA classes it as a flammable aerosol, forbidden in both carry-on and checked bags.",
+    "packingTip": "Keep the original cap on the nozzle and slip the can into a sealed plastic bag in your checked suitcase. Check the label for any flammable warning before you pack it.",
     "amazonKeyword": "aerosol cap lock travel protector",
     "relatedSlugs": [
       "aerosol-spray",
@@ -318,11 +318,23 @@
     "faqs": [
       {
         "question": "Can I bring a can of whipped cream in my carry-on?",
-        "answer": "No. Standard whipped cream cans exceed the 3.4 oz (100 ml) carry-on limit."
+        "answer": "Only if the can holds 3.4 oz (100 ml) or less and fits in your quart-size liquids bag; larger cans must be checked."
       },
       {
-        "question": "Are aerosol food cans allowed in checked luggage?",
-        "answer": "Non-flammable food aerosols are generally allowed in checked bags, though leaking is a risk."
+        "question": "Is whipped cream allowed in checked luggage?",
+        "answer": "Yes. The FAA lists whipped cream as a nonflammable aerosol, allowed in checked bags when each can is 18 oz (0.5 kg) or 17 fl oz (500 ml) or less and the nozzle is capped."
+      },
+      {
+        "question": "How much aerosol whipped cream can I pack in total?",
+        "answer": "The FAA caps nonflammable, medicinal and toiletry aerosols together at 70 oz (2 kg) or 68 fl oz (2 L) per person, so whipped cream shares that limit with items like shaving cream."
+      },
+      {
+        "question": "Is cooking spray allowed like whipped cream?",
+        "answer": "No. The FAA lists cooking spray as a flammable aerosol, which is forbidden in both carry-on and checked baggage."
+      },
+      {
+        "question": "Do I need to cover the nozzle on a whipped cream can?",
+        "answer": "Yes. The FAA requires an aerosol's release button or nozzle to be protected with a cap or other means to prevent accidental release."
       }
     ]
   },
@@ -438,9 +450,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Coconut oil in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag (even if solid at cool temperatures, it melts easily); larger jars go in checked bags.",
-    "tsaRuleDetail": "TSA treats coconut oil as a liquid/gel/cream under the 3-1-1 rule because it melts at around 76°F (24°C). Containers over 3.4 oz (100 ml) are not allowed in carry-on and must be packed in checked luggage.",
-    "packingTip": "Use single-serve coconut oil packets or a 2 oz leakproof silicone jar for carry-on trips.",
+    "shortAnswer": "Yes, with limits. Coconut oil in carry-on must be in containers of 3.4 oz (100 ml) or less inside your quart-size bag. Larger jars are fine in checked bags.",
+    "tsaRuleDetail": "TSA does not list coconut oil by name, but its entry for oils and vinegars allows them in carry-on only in containers of 3.4 oz (100 ml) or less, with checked bags listed as allowed. Creamy dips and spreads carry the same carry-on limit. That matters here because coconut oil can be a soft solid in a cool kitchen and a clear liquid on a warm day, so it makes sense to pack it as if a screener will treat it as a liquid or spread. Small containers go inside the single quart-size bag allowed under the 3-1-1 rule. A large tub, even one that looks completely solid, belongs in your checked suitcase. Coconut oil bought for skin or hair care is handled the same way, since TSA's carry-on limit depends on the container size, not on whether the product is food or a cosmetic. When an item is not clearly solid, the TSA officer decides how it is screened.",
+    "packingTip": "Spoon a few days' worth into a 3 oz leakproof jar for your liquids bag. For a big tub in checked luggage, tape the lid shut and seal the jar in a zip bag in case it melts in transit.",
     "amazonKeyword": "coconut oil travel packets single serve",
     "relatedSlugs": [
       "lotion",
@@ -449,25 +461,37 @@
     ],
     "faqs": [
       {
-        "question": "Does solid coconut oil count as a liquid for TSA?",
-        "answer": "Yes. TSA treats coconut oil as a liquid/gel, so carry-on containers must be 3.4 oz (100 ml) or less."
+        "question": "Does solid coconut oil count as a liquid at TSA?",
+        "answer": "Plan for it to. TSA limits oils and creamy spreads to 3.4 oz (100 ml) per container in carry-on, and coconut oil can turn liquid at room temperature."
       },
       {
-        "question": "Can I pack a large jar of coconut oil in checked luggage?",
-        "answer": "Yes, just seal the jar in a zip bag in case warm temperatures melt it."
+        "question": "Can I bring a full jar of coconut oil in checked luggage?",
+        "answer": "Yes. TSA's oils entry lists checked bags as allowed, without the 3.4 oz container limit that applies in carry-on."
+      },
+      {
+        "question": "How many small containers of coconut oil can I carry on?",
+        "answer": "As many as fit in your one quart-size liquids bag, with each container holding 3.4 oz (100 ml) or less."
+      },
+      {
+        "question": "Can I fly with single-serve coconut oil packets?",
+        "answer": "Yes. Packets of 3.4 oz or less can go in your quart-size bag alongside your other small liquids."
+      },
+      {
+        "question": "Is coconut oil for hair or skin treated differently than cooking oil?",
+        "answer": "No. The carry-on limit is about container size, so cosmetic coconut oil follows the same 3.4 oz (100 ml) rule as the kitchen kind."
       }
     ]
   },
   {
     "slug": "apple-cider-vinegar",
     "name": "Apple Cider Vinegar & Balsamic Vinegar",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Vinegar in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; full-size bottles must go in checked bags.",
-    "tsaRuleDetail": "TSA classifies all liquid vinegars (apple cider, balsamic, wine vinegar) under the 3-1-1 liquids rule in carry-on baggage. Larger bottles are permitted in checked luggage.",
-    "packingTip": "Pack apple cider vinegar gummies instead of liquid bottles for carry-on travel, or pad glass bottles in checked bags.",
+    "shortAnswer": "Yes, with limits. Apple cider and balsamic vinegar must be 3.4 oz (100 ml) or less per container in carry-on; full-size bottles are allowed in checked bags.",
+    "tsaRuleDetail": "TSA lists vinegar under the entry Oils and Vinegars, with a carry-on ruling of 3.4 oz (100 ml) or less and a plain Yes for checked bags. Vinegar is a liquid food, so in the cabin it falls under the 3-1-1 rule: each container holds no more than 3.4 ounces, and all of your small liquids share one quart-size bag. TSA's food guidance adds that liquid and gel foods over 3.4 oz are not allowed in carry-on bags and suggests packing them in checked luggage instead. Travelers often confuse liquid vinegar with apple cider vinegar gummies or capsules. Those are solid, and TSA lists both solid foods and vitamins as allowed in carry-on and checked bags. Thick balsamic glaze or reduction is still a liquid or gel for screening purposes, so the same 3.4 oz limit applies. Every food item, liquid or solid, must also pass through the X-ray.",
+    "packingTip": "Decant vinegar into a leakproof 3.4 oz travel bottle for the cabin. For a gift bottle of aged balsamic, seal the cap with tape, bag it, and wrap it in clothing in the middle of your checked suitcase.",
     "amazonKeyword": "apple cider vinegar gummies travel",
     "relatedSlugs": [
       "olive-oil-vinegar",
@@ -476,12 +500,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a bottle of balsamic vinegar in my carry-on?",
-        "answer": "Only if the bottle is 3.4 oz (100 ml) or less and fits inside your quart-sized liquids bag."
+        "question": "Can I take a small bottle of balsamic vinegar through airport security?",
+        "answer": "Yes, if the container holds 3.4 oz (100 ml) or less and fits in your single quart-size liquids bag. TSA's Oils and Vinegars entry sets that carry-on limit."
       },
       {
-        "question": "Can vinegar go in checked luggage?",
-        "answer": "Yes, full-size bottles of vinegar are allowed in checked bags."
+        "question": "Can I pack a full bottle of apple cider vinegar in my checked suitcase?",
+        "answer": "Yes. TSA's ruling for oils and vinegars in checked bags is a plain Yes, with no size limit listed."
+      },
+      {
+        "question": "Are apple cider vinegar gummies allowed in my carry-on?",
+        "answer": "Yes. Gummies and capsules are solids, and TSA lists solid foods and vitamins as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Does balsamic glaze count as a liquid at TSA?",
+        "answer": "Yes. Glazes and reductions are liquids or gels, and TSA says foods in that form must follow the 3-1-1 liquids rule in carry-on bags."
+      },
+      {
+        "question": "Can small vinegar bottles share my quart-size bag with toiletries?",
+        "answer": "Yes. TSA allows each passenger one quart-size bag for all travel-size liquids, so a 3.4 oz vinegar bottle sits alongside shampoo and toothpaste."
       }
     ]
   },
@@ -558,9 +594,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, solid cheese, cracker, and meat snack trays are allowed in carry-on and checked bags (remove any drink pouch over 3.4 oz).",
-    "tsaRuleDetail": "TSA allows solid snack packs containing sliced cheese, crackers, and deli meat in carry-on luggage. If a Lunchables pack includes a juice pouch (like Capri Sun) over 3.4 oz, that drink cannot go through carry-on screening.",
-    "packingTip": "Pack a frozen-solid mini ice pack with refrigerated snack trays if your travel day is long.",
+    "shortAnswer": "Yes. Solid cheese, crackers and deli meat snack trays are allowed in carry-on and checked bags. Drinks, dips or spreads over 3.4 oz (100 ml) must be checked.",
+    "tsaRuleDetail": "TSA lists solid cheese, crackers, snacks and other solid foods as allowed in both carry-on and checked bags, so a sealed snack tray or a homemade cheese and cracker box can come through the checkpoint. The catch is what sits beside the solids. Creamy cheese, dips, spreads, peanut butter, jam and juice are treated as liquids or gels, so in a carry-on each container must be 3.4 oz (100 ml) or less and fit in one quart-size bag per person. That matters for kits that include a juice pouch, a sauce cup or a cheese dip. TSA's own shortcut is easy to remember: if you can spill it, spread it, spray it, pump it or pour it, it belongs in a checked bag unless it meets the liquids limit. Officers may also ask you to take food out of your bag so it does not clutter the X-ray image. A freezer pack is allowed in carry-on as long as it is frozen solid when screened.",
+    "packingTip": "Keep snack trays in a small insulated pouch with a freezer pack that is frozen solid at screening. Put small dip cups in your quart-size bag and finish any larger juice pouch before you reach security.",
     "amazonKeyword": "insulated kids snack pouch travel",
     "relatedSlugs": [
       "cheese",
@@ -569,12 +605,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Lunchables in my carry-on bag?",
-        "answer": "Yes, the solid food items are allowed, just remove any juice box or drink over 3.4 oz."
+        "question": "Can I bring Lunchables through TSA security?",
+        "answer": "Yes. The crackers, cheese and meat are solid foods allowed in carry-on, while a drink pouch or dip larger than 3.4 oz (100 ml) has to be removed or checked."
       },
       {
-        "question": "Can I pack cheese and cracker packs in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Is cream cheese allowed in a carry-on bag?",
+        "answer": "Only in containers of 3.4 oz (100 ml) or less. TSA lists creamy cheese under the liquids limit, while solid cheese has no size limit."
+      },
+      {
+        "question": "Can I bring an ice pack for my snacks in my carry-on?",
+        "answer": "Yes, as long as the freezer pack is frozen solid when it goes through screening. Medically necessary gel ice packs are allowed in reasonable quantities whatever their state."
+      },
+      {
+        "question": "Why did TSA ask me to take my snacks out of my bag?",
+        "answer": "Officers may ask travelers to separate food from other items because packed snacks can clutter the X-ray image and hide what is underneath."
+      },
+      {
+        "question": "Can I bring cheese and crackers on an international flight into the US?",
+        "answer": "You can fly with them, but CBP requires travelers to declare agricultural items on arrival. Many meat products are prohibited, so a tray with deli meat may be refused."
       }
     ]
   },

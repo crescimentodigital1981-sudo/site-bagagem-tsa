@@ -126,9 +126,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, cotton rounds and makeup pads are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits dry cotton pads and makeup remover rounds in carry-on and checked baggage. Note that pads pre-soaked with liquid toner or remover count as liquids if carried on.",
-    "packingTip": "Keep dry cotton pads in a sealed pouch away from liquids so they stay ready for use.",
+    "shortAnswer": "Yes. Dry cotton pads and rounds are allowed in carry-on and checked bags. Liquid toner or makeup remover you pack with them must follow the 3.4 oz (100 ml) rule.",
+    "tsaRuleDetail": "Cotton pads and rounds do not have their own entry on TSA's What Can I Bring list, but they are a dry, solid item, so the 3-1-1 liquids rule does not apply to them and they do not need to go in your quart-size bag. Related items show how TSA handles this category. Makeup wipes and baby wipes are listed as allowed in carry-on and checked bags without the 3.4 oz limit, even though they are moist. Powder makeup is allowed in both bags as well, though powders over 12 oz (350 ml) in carry-on need a separate bin at X-ray. The liquids you use with the pads are what need attention. Toner and micellar water in carry-on must be in containers of 3.4 oz (100 ml) or less inside your single quart-size bag, and larger bottles go in checked luggage. Pre-soaked pads sitting in liquid will likely be treated as a liquid, so keep that jar at 3.4 oz or less in your quart bag.",
+    "packingTip": "Flatten a stack of pads into a small zip pouch and tuck it into a side pocket. Carry a travel-size bottle of toner in your quart bag so you can freshen up on a long flight.",
     "amazonKeyword": "cotton pads travel pouch",
     "relatedSlugs": [
       "cotton-swabs",
@@ -138,11 +138,23 @@
     "faqs": [
       {
         "question": "Can I bring cotton pads in my carry-on?",
-        "answer": "Yes, dry cotton pads are allowed in carry-on baggage."
+        "answer": "Yes. Dry cotton pads are not liquids, so they do not go in your quart-size bag and can be packed loose."
       },
       {
-        "question": "Can cotton pads go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Do makeup wipes count as liquids at TSA?",
+        "answer": "No. TSA lists makeup wipes and baby wipes as allowed in carry-on and checked bags, with no 3.4 oz limit."
+      },
+      {
+        "question": "How much makeup remover can I bring with my cotton pads?",
+        "answer": "TSA's makeup remover entry allows containers of 3.4 oz (100 ml) or less in carry-on, inside your one quart-size liquids bag; larger bottles go in checked luggage."
+      },
+      {
+        "question": "Can I bring cotton balls on a plane?",
+        "answer": "Yes. Like cotton pads, cotton balls are dry solids, so the liquids rule does not apply to them in either bag."
+      },
+      {
+        "question": "Is powder makeup allowed with my cotton pads?",
+        "answer": "Yes. TSA allows powder makeup in carry-on and checked bags, though powders over 12 oz (350 ml) in carry-on need a separate bin for X-ray."
       }
     ]
   },
@@ -153,9 +165,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Denture adhesive pastes/gels in carry-on must follow the 3.4 oz (100 ml) limit unless declared as medically necessary; powder/strips are easier.",
-    "tsaRuleDetail": "TSA classifies denture adhesive creams and gels as liquids/gels/pastes, meaning carry-on tubes are generally limited to 3.4 oz (100 ml) or less unless declared to a TSA officer as a medically necessary item. Checked baggage has no liquid size cap for standard personal quantities.",
-    "packingTip": "If you need a larger tube for a trip, declare it at the security checkpoint before screening starts.",
+    "shortAnswer": "Yes, with limits. Denture adhesive cream must be in tubes of 3.4 oz (100 ml) or less in your carry-on liquids bag. Larger tubes, powders and strips can be checked.",
+    "tsaRuleDetail": "TSA does not list denture adhesive by name, so paste and cream versions are screened like other creams. TSA's entry for cream allows it in carry-on only in containers of 3.4 oz (100 ml) or less, and those containers belong in your single quart-size liquids bag. Larger tubes can travel in checked luggage. Powder adhesive follows a different TSA rule: powder-like substances larger than 12 oz (350 ml) must go in a separate bin for X-ray screening and may need extra checks, so a small shaker is the easier carry-on choice. Adhesive strips and pads are dry solids, so the liquids limit does not apply to them. TSA also lets travelers bring larger amounts of medically necessary liquids, gels and aerosols in reasonable quantities if they declare them to officers at the checkpoint. Whether a denture paste qualifies is up to the officer, so do not count on that exception for a full-size tube.",
+    "packingTip": "Bring a travel-size tube for the flight and pack the full-size tube in your checked bag. Keep a few adhesive strips in your carry-on as a backup in case your checked bag is delayed.",
     "amazonKeyword": "denture adhesive travel size",
     "relatedSlugs": [
       "toothpaste",
@@ -164,12 +176,24 @@
     ],
     "faqs": [
       {
-        "question": "Does denture cream count as a liquid in carry-on?",
-        "answer": "Yes. Paste and gel denture adhesives fall under TSA's liquids/gels rules, though medically necessary items can be declared at screening."
+        "question": "Does denture cream count as a liquid for TSA?",
+        "answer": "Yes. Creams and pastes fall under TSA's 3.4 oz (100 ml) carry-on limit and go in your quart-size bag."
       },
       {
-        "question": "Can I pack denture adhesive in checked bags?",
-        "answer": "Yes, denture adhesive is allowed in checked luggage."
+        "question": "Can I bring a full-size tube of denture adhesive in checked luggage?",
+        "answer": "Yes. TSA lists cream as allowed in checked bags; the 3.4 oz container cap applies only to carry-on."
+      },
+      {
+        "question": "Is denture adhesive powder allowed in carry-on?",
+        "answer": "Yes, but TSA says powders over 12 oz (350 ml) must go in a separate bin for X-ray and may get extra screening."
+      },
+      {
+        "question": "Can I bring more than 3.4 oz of denture adhesive if I need it?",
+        "answer": "TSA allows larger amounts of medically necessary liquids and gels in reasonable quantities if declared at the checkpoint, but the officer decides whether your item qualifies."
+      },
+      {
+        "question": "Do denture adhesive strips go in the liquids bag?",
+        "answer": "No. Dry strips are not liquids, gels or aerosols, so they can be packed anywhere in your carry-on."
       }
     ]
   },
@@ -205,11 +229,11 @@
     "name": "Selfie Stick & Handheld Monopod",
     "category": "Electronics",
     "categorySlug": "electronics",
-    "carryOnStatus": "LIMITED",
+    "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Selfie sticks are generally allowed in carry-on and checked bags, subject to size rules and battery limits on Bluetooth remotes.",
-    "tsaRuleDetail": "TSA generally permits selfie sticks in carry-on and checked luggage, though very long poles or metal shafts may undergo extra screening and airline cabin size rules. If the stick includes a built-in power bank or removable lithium battery, battery rules apply.",
-    "packingTip": "Collapse it fully and pack it diagonally or inside a side compartment of your bag.",
+    "shortAnswer": "Yes. TSA lists selfie sticks as allowed in carry-on and checked bags. A built-in power bank or any spare lithium battery must stay in your carry-on, not checked.",
+    "tsaRuleDetail": "Selfie sticks have their own line on TSA's What Can I Bring list, marked yes for both carry-on and checked bags with no special instructions. Camera monopods and tripods are listed the same way, so a stick that unfolds into a small tripod is also allowed. TSA does advise checking with your airline that a carry-on camera item fits in the overhead bin or under the seat, since cabin size limits are set by the airline. Batteries are the part that can change the answer. Many sticks pair with a small Bluetooth remote, and a model with a built-in power bank for charging your phone counts as a portable charger, which TSA and the FAA allow in carry-on bags only. Spare lithium batteries follow the same rule. A gimbal stabilizer with an installed battery can be checked only if it is completely powered off and protected from accidental activation, and the FAA recommends keeping lithium-ion batteries in the cabin.",
+    "packingTip": "Collapse the stick fully and slide it along the side of your bag or into a laptop sleeve. If the handle or remote charges by cable, top it up before the trip and switch it off before packing.",
     "amazonKeyword": "compact travel selfie stick tripod",
     "relatedSlugs": [
       "tripod",
@@ -218,12 +242,24 @@
     ],
     "faqs": [
       {
-        "question": "Are selfie sticks allowed through TSA carry-on?",
-        "answer": "Yes, standard selfie sticks are generally allowed in carry-on bags, subject to checkpoint inspection and airline size limits."
+        "question": "Can I take a selfie stick in my carry-on?",
+        "answer": "Yes. TSA lists selfie sticks as allowed in carry-on bags, and camera monopods and tripods are listed as allowed too."
       },
       {
-        "question": "Can I pack a selfie stick in checked luggage?",
-        "answer": "Yes, selfie sticks are allowed in checked bags."
+        "question": "Can a selfie stick go in checked luggage?",
+        "answer": "Yes, a plain selfie stick can be checked. If it has a built-in power bank, that part counts as a portable charger and must stay in your carry-on."
+      },
+      {
+        "question": "Is a selfie stick tripod allowed on a plane?",
+        "answer": "Yes. Tripods appear on TSA's list as allowed in both carry-on and checked bags, but check with your airline that it fits cabin size limits."
+      },
+      {
+        "question": "Can I bring a phone gimbal stabilizer in carry-on?",
+        "answer": "Yes. Electronics with lithium batteries of 100 Wh or less are allowed in carry-on, and TSA says lithium battery devices should be carried there."
+      },
+      {
+        "question": "Do Bluetooth selfie remotes have battery rules?",
+        "answer": "A remote with its battery installed follows the device rules, while spare lithium batteries must be carried in carry-on bags only and cannot be checked."
       }
     ]
   },
@@ -300,9 +336,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, standard office staplers and staples are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows standard staplers, staple removers, paper clips, and office supplies in carry-on and checked luggage. Unusually large or heavy metal office tools may receive extra inspection.",
-    "packingTip": "Use a compact mini stapler if traveling light and keep loose staples inside their box.",
+    "shortAnswer": "Yes. TSA allows staplers and staples in carry-on and checked bags. Scissors are limited in carry-on, and box cutters must go in checked luggage.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rules Staplers as a Yes for both carry-on and checked bags, so a desk stapler or a box of staples can ride in your backpack. Several other office supplies are also listed as allowed in both bags, including pencil sharpeners, duct tape and tape measures. The items that trip people up are the sharp or heavy ones packed alongside them. TSA rules scissors as Yes (Special Instructions) in carry-on, where the blades must be less than 4 inches from the pivot point, and checked bags as a plain Yes. Box cutters are a No in carry-on and a Yes in checked bags. A heavy-duty staple gun is a tool rather than an office stapler; TSA says tools 7 inches or shorter may be allowed in carry-on and prohibits power tools and longer tools there, so an electric or long manual staple gun likely belongs in your suitcase. TSA notes that the final decision on any item rests with the officer.",
+    "packingTip": "Keep a small stapler and loose staples in a zip pouch with your pens so the X-ray image stays clear. Leave the box cutter at home or pack it in your checked bag.",
     "amazonKeyword": "mini travel stapler with staples",
     "relatedSlugs": [
       "pen-pencil",
@@ -311,12 +347,24 @@
     ],
     "faqs": [
       {
-        "question": "Are staplers allowed in carry-on luggage?",
-        "answer": "Yes, standard staplers are allowed in carry-on bags."
+        "question": "Can I bring a heavy desk stapler in my carry-on?",
+        "answer": "Yes. TSA's ruling for staplers is Yes in carry-on and checked bags, with no size limit listed."
       },
       {
-        "question": "Can I pack a stapler in checked baggage?",
-        "answer": "Yes, staplers are permitted in checked bags."
+        "question": "Are box cutters allowed in carry-on luggage?",
+        "answer": "No. TSA lists box cutters as not allowed in carry-on bags, but they may be packed in checked bags."
+      },
+      {
+        "question": "Can I bring scissors with my office supplies?",
+        "answer": "TSA rules scissors as Yes (Special Instructions) in carry-on, and the blades must be less than 4 inches from the pivot point. They are a plain Yes in checked bags."
+      },
+      {
+        "question": "Is a staple gun treated like a stapler at TSA?",
+        "answer": "Likely not. TSA has no staple gun entry, but a staple gun is likely treated as a tool. TSA says tools 7 inches or shorter may be allowed in carry-on and prohibits power tools there."
+      },
+      {
+        "question": "Can I pack tape and a tape measure in my carry-on?",
+        "answer": "Yes. TSA lists duct tape and tape measures as allowed in both carry-on and checked bags."
       }
     ]
   }

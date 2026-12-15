@@ -2626,9 +2626,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, foam, silicone, and acoustic earplugs are allowed in both carry-on and checked luggage with no restrictions.",
-    "tsaRuleDetail": "TSA allows disposable foam earplugs, reusable silicone earplugs, and filtered travel earplugs in both carry-on and checked bags on domestic and international flights. Earplugs are exempt from liquid rules and pose no security issues at airport checkpoints. Many travelers use filtered earplugs during takeoff and landing to help equalize ear pressure.",
-    "packingTip": "Keep a small case of earplugs in your personal item or jacket pocket so you can block engine noise or crying infants right away.",
+    "shortAnswer": "Yes. Foam, silicone and filtered earplugs are allowed in carry-on and checked bags. They are solid, so they do not go in your 3.4 oz (100 ml) liquids bag.",
+    "tsaRuleDetail": "Earplugs do not have their own entry on TSA's What Can I Bring list, and nothing on the list restricts them. Foam, silicone and filtered plugs are small solid items with no battery, liquid or blade. Headphones, the closest listed item, are rated as allowed in both carry-on and checked bags. The look-alikes that do bring rules are electronic, such as noise-canceling earbuds and sleep buds that run on lithium batteries. TSA allows lithium batteries of 100 Wh or less installed in a device in carry-on, and in checked bags with special instructions; the FAA says such devices can be checked only when completely powered off and protected from accidental activation. Spare lithium batteries and power banks must stay in carry-on. If your headphones or earbuds run on AA or AAA cells instead, TSA allows dry batteries in both bags as long as they are protected from damage and from creating sparks.",
+    "packingTip": "Keep a pair in a small case in your jacket pocket so they are within reach at takeoff. Pack a spare set in your carry-on, since foam plugs are easy to lose on a long trip.",
     "amazonKeyword": "noise reducing earplugs travel case sleep",
     "relatedSlugs": [
       "blackout-sleep-mask",
@@ -2638,16 +2638,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring earplugs in my carry-on bag?",
-        "answer": "Yes, foam, silicone, and acoustic earplugs are allowed in carry-on and checked bags."
+        "question": "Can I bring wireless sleep earbuds in checked luggage?",
+        "answer": "Only if they are completely powered off and protected from accidental activation, which the FAA requires for lithium battery-powered devices in checked bags."
       },
       {
-        "question": "Do silicone earplugs count as liquids at TSA?",
-        "answer": "No, solid earplugs are not restricted by the 3-1-1 liquids limit."
+        "question": "Are headphones allowed in carry-on bags?",
+        "answer": "Yes. TSA rates headphones as allowed in both carry-on and checked bags."
       },
       {
-        "question": "Can earplugs help with ear pressure on flights?",
-        "answer": "Filtered earplugs can slow pressure changes, while yawning or swallowing also helps equalize ears."
+        "question": "Can I pack AA batteries for my headphones in checked luggage?",
+        "answer": "Yes. TSA lists dry AA, AAA, C and D batteries as allowed in carry-on and checked bags, as long as they are protected from damage and from creating sparks."
+      },
+      {
+        "question": "Can I pack spare lithium batteries for my earbuds in checked luggage?",
+        "answer": "No. The FAA says spare lithium batteries, including power banks and portable chargers, must be carried on and cannot be checked."
+      },
+      {
+        "question": "Can I bring a power bank for my noise-canceling earbuds?",
+        "answer": "Yes, in carry-on only. TSA lists power banks as allowed in carry-on bags and not allowed in checked bags."
       }
     ]
   },
@@ -2826,9 +2834,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "NO",
-    "shortAnswer": "Yes, one book of safety matches is allowed in your carry-on bag, but all matches are banned in checked luggage.",
-    "tsaRuleDetail": "TSA and FAA regulations allow passengers to carry one book of safety (non-strike anywhere) matches in their carry-on bag or on their person. Strike-anywhere matches are strictly prohibited in both carry-on and checked luggage due to fire hazards.",
-    "packingTip": "Keep your single book of safety matches in an easily accessible pocket of your personal item, and leave strike-anywhere camping matches at home.",
+    "shortAnswer": "Yes, with limits. You may carry one book of safety matches in your carry-on or pocket. Strike-anywhere matches are banned, and no matches can go in checked bags.",
+    "tsaRuleDetail": "TSA allows one book of safety matches, meaning the non-strike-anywhere kind, as a carry-on item, but all matches are prohibited in checked baggage. The FAA's PackSafe rules add detail: one book or packet of matches may travel in your carry-on or on your person, and strike-anywhere matches are forbidden in both carry-on and checked bags. The split comes down to how they light. Safety matches need the striker strip on their book or box, while strike-anywhere matches can ignite from friction against almost any rough surface. The FAA groups waterproof matches with safety matches, so one packet of those is fine in the cabin, but strike-anywhere survival matches are not. There is also a catch many travelers miss. If your carry-on gets checked at the gate or planeside, the FAA says any matches in it must be removed from the bag and kept with you in the cabin.",
+    "packingTip": "Keep your one matchbook in a jacket pocket or the front pouch of your personal item so you can grab it if your bag is gate-checked. Buy any extra matches after you land.",
     "amazonKeyword": "waterproof travel match case camping",
     "relatedSlugs": [
       "lighters",
@@ -2838,16 +2846,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I pack matches in my checked suitcase?",
-        "answer": "No, all types of matches are strictly prohibited in checked baggage."
+        "question": "Can I pack matches in checked luggage?",
+        "answer": "No. TSA prohibits all matches in checked baggage, including safety matches."
       },
       {
-        "question": "Are strike-anywhere matches allowed on flights?",
-        "answer": "No, strike-anywhere matches are banned from both carry-on and checked luggage."
+        "question": "Are strike-anywhere matches allowed on a plane?",
+        "answer": "No. The FAA forbids strike-anywhere matches in both carry-on and checked baggage."
       },
       {
-        "question": "How many books of safety matches can I bring in my carry-on?",
-        "answer": "TSA limits passengers to one book of safety matches in carry-on luggage."
+        "question": "How many books of matches can I bring in my carry-on?",
+        "answer": "One. TSA and the FAA allow a single book or packet of safety matches per traveler, in carry-on or on your person."
+      },
+      {
+        "question": "Are waterproof matches allowed in carry-on?",
+        "answer": "The FAA groups waterproof matches with safety matches, so one packet is allowed in carry-on or on your person, but not in checked bags."
+      },
+      {
+        "question": "What happens to my matches if my carry-on is gate-checked?",
+        "answer": "The FAA says matches must be taken out of the bag and kept with you in the aircraft cabin."
       }
     ]
   },
@@ -3578,9 +3594,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, adhesive bandages, moleskin, and blister cushions are allowed in both carry-on and checked luggage with no limits.",
-    "tsaRuleDetail": "TSA allows adhesive bandages, moleskin padding, blister plasters, and wound dressings in both carry-on and checked bags on all flights. Because these supplies are dry solids, they are completely exempt from the 3-1-1 liquids rule and do not require placement inside a quart-sized bag.",
-    "packingTip": "Cut a couple of moleskin strips to size before your trip and slip them into your daypack for fast relief on long walking days.",
+    "shortAnswer": "Yes. Adhesive bandages, moleskin and blister pads are allowed in carry-on and checked bags. Tell the officer at screening if you are wearing a bandage or dressing.",
+    "tsaRuleDetail": "Dry wound care supplies such as adhesive bandages, moleskin, blister cushions and gauze are not liquids, so the 3.4 oz (100 ml) carry-on limit does not apply to them, and TSA's What Can I Bring list does not name them as a restricted item. Bandages do come up in TSA's guidance for travelers with medical conditions: it asks you to inform the officer if you have a bandage, compression sleeve or dressing. In standard lanes, these items may get additional screening, and in TSA PreCheck lanes only if they alarm. The rest of a first aid kit is where travelers get caught. Scissors are allowed in carry-on only if the blades are less than 4 inches from the pivot point, and razor blades not in a cartridge are prohibited in carry-on. Antibiotic ointment, liquid bandage and other creams or gels count toward the liquids rule. TSA does allow larger amounts of medically necessary liquids, gels and aerosols in reasonable quantities, as long as you declare them at the checkpoint.",
+    "packingTip": "Cut moleskin to size at home and stick a few pieces to wax paper so they are ready on a long walking day. Keep ointments in your liquids bag and the dry supplies in a separate pouch.",
     "amazonKeyword": "moleskin padding blister prevention strips travel",
     "relatedSlugs": [
       "bandages-gauze",
@@ -3590,16 +3606,24 @@
     ],
     "faqs": [
       {
-        "question": "Are moleskin and blister bandages allowed in carry-on?",
-        "answer": "Yes, moleskin, adhesive bandages, and blister pads are allowed in carry-on and checked bags."
+        "question": "Can I bring a first aid kit with scissors on a plane?",
+        "answer": "Yes, if the scissor blades are less than 4 inches from the pivot point. Longer scissors are allowed only in checked bags."
       },
       {
-        "question": "Does moleskin count as a liquid at TSA?",
-        "answer": "No, dry adhesive padding and bandages are solid items with no liquid restrictions."
+        "question": "Does antibiotic ointment have to go in the liquids bag?",
+        "answer": "Travel tubes of 3.4 oz (100 ml) or less go in your quart bag. Larger amounts of medically necessary gels are allowed if you declare them at the checkpoint."
       },
       {
-        "question": "Is there a limit on how many bandages I can pack?",
-        "answer": "No, TSA places no limit on personal bandages or blister care items."
+        "question": "Do I need to tell TSA I am wearing a bandage?",
+        "answer": "Yes. TSA's guidance for travelers with medical conditions asks you to inform the officer about a bandage, compression sleeve or dressing."
+      },
+      {
+        "question": "Can I pack a razor blade for trimming calluses?",
+        "answer": "Not loose in carry-on. TSA prohibits razor blades not in a cartridge in carry-on bags, but they are allowed in checked bags."
+      },
+      {
+        "question": "Will a bandage set off extra screening?",
+        "answer": "It may in a standard lane, where TSA says these items get additional screening. In TSA PreCheck lanes, extra screening happens only if something alarms."
       }
     ]
   },
@@ -7173,9 +7197,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, digital voice recorders and pocket audio recorders are allowed in both carry-on and checked bags, with carry-on preferred.",
-    "tsaRuleDetail": "TSA permits handheld digital voice recorders, interview recorders, and microSD audio recorders in both carry-on and checked luggage. Whether powered by AAA batteries or an internal rechargeable lithium-ion battery, standard pocket recorders comply easily with aviation safety guidelines. Carrying the recorder in your cabin bag protects your recordings and delicate microphones.",
-    "packingTip": "Enable the hold/lock switch on your voice recorder and store it in a small padded pouch in your carry-on bag alongside spare memory cards.",
+    "shortAnswer": "Yes. Voice recorders are allowed in carry-on and checked bags. A rechargeable one must be fully powered off if checked, and spare lithium batteries stay in carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not name voice recorders, but the parts inside one are covered. Recorders that run on AA or AAA cells use dry batteries, which TSA allows in both carry-on and checked bags as long as they are protected from damage and short circuits. Models with a built-in rechargeable battery fall under TSA's entry for lithium batteries of 100 watt hours or less in a device: allowed in carry-on, and allowed in checked bags with special instructions. The FAA explains those instructions. A lithium-powered device can be checked only when completely powered off and protected from accidental activation. Spare lithium batteries and power banks are a separate case, since the FAA says they must be carried on and cannot be checked. Similar handheld electronics, such as cell phones and digital cameras, are listed as allowed in both bags. Keeping a recorder in your carry-on also keeps your recordings and memory cards with you if a checked bag is delayed.",
+    "packingTip": "Slide the hold switch on before packing so the recorder cannot start recording in your bag. Carry spare AAA batteries in their package and keep memory cards in a small hard case.",
     "amazonKeyword": "digital voice recorder travel carrying case pouch",
     "relatedSlugs": [
       "microphone-podcast",
@@ -7185,16 +7209,24 @@
     ],
     "faqs": [
       {
-        "question": "Are digital voice recorders allowed through TSA?",
-        "answer": "Yes, voice recorders are allowed in both carry-on and checked luggage."
+        "question": "Can I put a rechargeable voice recorder in checked luggage?",
+        "answer": "Yes, if it is completely powered off and protected from accidental activation. That is the FAA's rule for lithium battery-powered devices in checked bags."
       },
       {
-        "question": "Do I need to remove a voice recorder at security?",
-        "answer": "No, pocket recorders can remain inside your bag during X-ray screening."
+        "question": "Can I pack spare batteries for a dictaphone?",
+        "answer": "Yes. Alkaline AA and AAA batteries are allowed in both bags, while spare lithium batteries must stay in carry-on."
       },
       {
-        "question": "Will airport X-ray machines erase voice recordings?",
-        "answer": "No, standard X-ray scanners do not erase internal flash memory or microSD cards."
+        "question": "What is the battery limit for electronics on a plane?",
+        "answer": "The FAA allows rechargeable lithium batteries up to 100 Wh on passenger aircraft, and 101 to 160 Wh batteries need airline approval."
+      },
+      {
+        "question": "Can I bring the USB charger for my voice recorder?",
+        "answer": "Yes. TSA lists phone chargers as allowed in both bags, and only chargers with a lithium battery inside, such as power banks, must stay in carry-on."
+      },
+      {
+        "question": "Can I bring a power bank to recharge my recorder?",
+        "answer": "Yes, in carry-on only. TSA lists power banks as allowed in carry-on bags and not allowed in checked bags."
       }
     ]
   },
@@ -8765,9 +8797,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, arthritis compression gloves, lymphedema sleeves, and athletic arm sleeves are allowed worn or packed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits compression gloves, wrist/hand sleeves, and arm sleeves in both carry-on and checked luggage with no restrictions. You can wear them through airport security checkpoints or pack them in your bag. Medically necessary compression garments are also exempt from airline carry-on limits.",
-    "packingTip": "Keep arthritis or circulation compression gloves in an easy-to-reach pocket of your personal item so your hands stay comfortable during long flights or cold terminals.",
+    "shortAnswer": "Yes. Compression gloves and arm sleeves are allowed worn or packed in carry-on and checked bags. Tell the officer if you are wearing a compression sleeve.",
+    "tsaRuleDetail": "TSA does not list compression gloves or sleeves as a separate item, and nothing on its What Can I Bring list limits them. The closest listed items, support braces for the knee, ankle, wrist or back, are allowed in both carry-on and checked bags. Compression garments come up instead in TSA's guidance for travelers with disabilities and medical conditions. It asks you to inform the TSA officer if you have a bandage, compression sleeve or dressing. In standard lanes, these items get additional screening, while in TSA PreCheck lanes extra screening happens only if something alarms. You can disclose a condition by telling the officer, by showing a TSA Notification Card or by providing medical documentation. Heated gloves and sleeves are a different product because they carry lithium batteries. TSA has no entry for them, and the FAA says devices with lithium batteries should be carried in carry-on bags, while spare lithium batteries are never allowed in checked bags.",
+    "packingTip": "Wear your sleeve or gloves through screening if you need them on the flight, and mention them to the officer before you step into the scanner. Pack spare pairs flat in a carry-on pocket.",
     "amazonKeyword": "arthritis compression gloves fingerless travel relief",
     "relatedSlugs": [
       "compression-socks",
@@ -8777,16 +8809,24 @@
     ],
     "faqs": [
       {
-        "question": "Are compression gloves allowed through TSA security?",
-        "answer": "Yes, compression gloves and arm sleeves are allowed worn or packed in carry-on and checked bags."
+        "question": "Do I have to take off a compression sleeve at airport security?",
+        "answer": "TSA asks you to tell the officer you are wearing one, and in a standard lane it may get additional screening. In TSA PreCheck lanes, extra screening happens only if it alarms."
       },
       {
-        "question": "Do I have to take off compression gloves at TSA?",
-        "answer": "Usually no, though officers may inspect them if an alarm or anomaly occurs during screening."
+        "question": "Are wrist braces allowed in carry-on bags?",
+        "answer": "Yes. TSA lists support braces for the knee, ankle, wrist and back as allowed in carry-on and checked bags."
       },
       {
-        "question": "Can I bring multiple pairs of compression sleeves?",
-        "answer": "Yes, TSA places no limit on personal compression garments."
+        "question": "Can I use a TSA Notification Card for a lymphedema sleeve?",
+        "answer": "Yes. TSA says you can disclose a condition with the card, with medical documentation, or by telling the officer."
+      },
+      {
+        "question": "Can I bring heated compression gloves on a plane?",
+        "answer": "Likely yes, in carry-on. TSA has no heated glove entry, and the FAA says devices with lithium batteries should be carried in carry-on bags, with spare batteries in carry-on only."
+      },
+      {
+        "question": "Can I pack extra compression sleeves in checked luggage?",
+        "answer": "Yes. Nothing on TSA's What Can I Bring list restricts compression garments, and support braces are listed as allowed in checked bags."
       }
     ]
   },
@@ -8925,9 +8965,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, dirty laundry bags, mesh wash bags, and odor-resistant laundry pouches are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "TSA allows fabric, nylon, and mesh laundry bags, drawstring dirty-clothes sacks, and zippered wash bags in both carry-on and checked bags. Because they are simple fabric organizers, there are no security or liquid restrictions.",
-    "packingTip": "Pack a lightweight drawstring or zippered dirty-laundry bag in your suitcase so worn clothes and workout gear stay separated from clean outfits throughout your trip.",
+    "shortAnswer": "Yes. Fabric, mesh and odor-blocking laundry bags are allowed in carry-on and checked bags, but liquid detergent you pack with them is capped at 3.4 oz in carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no separate entry for laundry bags or hampers. They are simple fabric containers with nothing that falls under a prohibited category, so they travel like any other piece of clothing or bag organizer. The items you pack with them are where the rules apply. TSA lists Detergent (liquid) as allowed in carry-on only in containers of 3.4 oz (100 ml) or less, and as allowed in checked bags. Detergent in powder or pellet form is listed as a Yes for both bags. Compression laundry bags that you squeeze flat are a look-alike case: TSA rules Vacuum-sealed bags as Yes (Special Instructions) for both carry-on and checked bags, so a compression bag likely gets extra attention at screening. A dense bag of worn clothes can also hide items on the X-ray image, and TSA notes that officers may ask travelers to separate items that clutter a bag. The officer at the checkpoint makes the final call on any item.",
+    "packingTip": "Keep the dirty laundry bag zipped and on top of your carry-on so you can lift it out if an officer asks. Bring detergent sheets or a small 3.4 oz bottle rather than a full jug.",
     "amazonKeyword": "travel dirty laundry bag zippered drawstring lightweight",
     "relatedSlugs": [
       "packing-cubes",
@@ -8937,16 +8977,24 @@
     ],
     "faqs": [
       {
-        "question": "Are travel laundry bags allowed in carry-on luggage?",
-        "answer": "Yes, dirty laundry bags and mesh wash bags are allowed in carry-on and checked bags."
+        "question": "Can I bring laundry detergent pods in my carry-on bag?",
+        "answer": "TSA lists Detergent (powder or pellet) as allowed in carry-on and checked bags. Liquid detergent in carry-on is limited to containers of 3.4 oz (100 ml) or less."
       },
       {
-        "question": "Do I need to empty a dirty laundry bag at TSA?",
-        "answer": "Usually no, though officers can open any bag or pouch if a closer inspection is required."
+        "question": "Are compression or vacuum laundry bags allowed on a plane?",
+        "answer": "Yes. TSA rules Vacuum-sealed bags as Yes (Special Instructions) in both carry-on and checked bags."
       },
       {
-        "question": "Can I use a laundry bag as a carry-on item?",
-        "answer": "Your total carry-on items must still meet your airline's bag count and size limits."
+        "question": "Do I have to take my dirty laundry bag out at security?",
+        "answer": "Not by default, but TSA says officers may ask travelers to separate items that clutter a bag and block a clear X-ray image."
+      },
+      {
+        "question": "Can I pack a pop-up laundry hamper in my suitcase?",
+        "answer": "Yes. TSA has no entry for laundry hampers, and a collapsible fabric hamper likely raises no issue in a checked suitcase."
+      },
+      {
+        "question": "Can I pack a full bottle of liquid laundry detergent in my checked bag?",
+        "answer": "Yes. TSA rules Detergent (liquid) as Yes in checked bags. In carry-on, liquid detergent is limited to containers of 3.4 oz (100 ml) or less."
       }
     ]
   },
@@ -9285,9 +9333,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, key organizers, key fobs, and small combination key lockboxes are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "TSA permits standard house/car keys, key organizers, and small travel lockboxes in both carry-on and checked bags. Just make sure any key organizer you bring in your carry-on does not contain a sharp knife blade or box-cutter blade—blades of any size are banned from carry-on luggage.",
-    "packingTip": "Double-check that your key organizer holds keys only (no hidden mini blades), and keep spare rental or house keys in a secure pocket inside your carry-on.",
+    "shortAnswer": "Yes. Key organizers and small key lockboxes are allowed in carry-on and checked bags, as long as nothing on them is a knife blade, box cutter or loose razor blade.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no separate entry for keys, key organizers or travel key safes, and nothing on it restricts ordinary keys. What matters is what else is clipped to the ring. Multi-tools with knives of any length are prohibited in carry-on bags, and box cutters and razor blades not in a cartridge must go in checked bags. That rule catches compact key organizers that hide a small blade or box opener next to the keys. Small scissors are allowed in carry-on only if the blades are less than 4 inches from the pivot point, and tools such as screwdrivers are allowed in carry-on when they measure 7 inches or less from end to end. A basic combination lockbox has no liquid, battery or blade, so it likely raises no issue in either bag. Car key fobs hold small batteries, and TSA lists lithium batteries installed in a device as allowed in carry-on bags.",
+    "packingTip": "Check your key organizer for any hidden blade or box opener before you pack. Keep the lockbox code written somewhere other than the box itself so you can open it quickly if an officer asks.",
     "amazonKeyword": "compact key organizer holder travel lockbox pouch",
     "relatedSlugs": [
       "pocket-knife",
@@ -9297,16 +9345,24 @@
     ],
     "faqs": [
       {
-        "question": "Are key organizers allowed in carry-on bags?",
-        "answer": "Yes, as long as the key organizer does not include a knife or cutting blade."
+        "question": "Can I bring a key organizer with a built-in multi-tool on a plane?",
+        "answer": "In carry-on, only if the tool has no knife. TSA prohibits multi-tools with knives of any length in carry-on bags, though they are allowed in checked bags."
       },
       {
-        "question": "Can I bring a combination key safe lockbox on a plane?",
-        "answer": "Yes, small travel lockboxes are allowed in carry-on and checked bags."
+        "question": "Are keychain scissors allowed in carry-on?",
+        "answer": "Yes, if the blades are less than 4 inches from the pivot point. Longer scissors belong in checked luggage."
       },
       {
-        "question": "Do car key fobs with batteries cause issues at TSA?",
-        "answer": "No, standard key fob batteries are tiny and completely allowed on flights."
+        "question": "Can I keep my car key fob in my pocket at security?",
+        "answer": "Yes. TSA allows lithium batteries installed in a device in carry-on bags, and a fob is a small battery-powered device."
+      },
+      {
+        "question": "Can I bring lock picks along with my keys?",
+        "answer": "TSA lists lock picks as allowed in carry-on and checked bags, with tools 7 inches or less allowed in carry-on. TSA also asks travelers to check with local law enforcement about traveling with them."
+      },
+      {
+        "question": "What happens if TSA cannot open a locked checked bag?",
+        "answer": "TSA says the lock may have to be cut, and the lock's packaging shows whether TSA can open it with its master keys."
       }
     ]
   },
@@ -9317,9 +9373,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, braided travel clotheslines, suction-cup lines, and clothespins are allowed in both carry-on and checked luggage with no restrictions.",
-    "tsaRuleDetail": "TSA permits braided elastic travel clotheslines, suction-cup drying lines, and plastic or wooden clothespins in both carry-on and checked bags on all flights. These compact accessories contain no liquids or sharp blades and take up almost no space.",
-    "packingTip": "Pack a braided elastic travel clothesline with built-in clips or clothespins inside your laundry pouch so swimsuits and washed socks dry easily in hotels or rentals.",
+    "shortAnswer": "Yes. Braided travel clotheslines, suction-cup lines and clothespins can go in carry-on or checked bags. Rope, the closest item on TSA's list, is allowed in both.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for travel clotheslines or clothespins, but rope, the closest listed item, is rated as allowed in carry-on and checked bags. A braided elastic line with hooks or suction cups contains no liquid, battery or blade, so it likely raises no checkpoint issue. The items people pack with a clothesline are what need a second look. Laundry detergent in powder or pellet form is allowed in both bags, though powders over 12 oz (350 ml) must be screened in a separate bin. Liquid detergent counts as a liquid, so a carry-on bottle must be 3.4 oz (100 ml) or less and fit in your quart-sized bag. Scissors for trimming the line are allowed in carry-on only if the blades are less than 4 inches from the pivot point, and a utility knife must go in checked bags. Duct tape, handy for anchoring a line to a wall or door frame, is allowed in both bags.",
+    "packingTip": "Roll the line around its hooks and keep it in your laundry pouch with a few clothespins. Suction cups grip best on smooth tile, glass or mirrors, so plan to hang it in the bathroom.",
     "amazonKeyword": "braided travel clothesline suction clips portable drying line",
     "relatedSlugs": [
       "laundry-detergent-sheets",
@@ -9329,16 +9385,24 @@
     ],
     "faqs": [
       {
-        "question": "Are travel clotheslines and clothespins allowed in carry-on?",
-        "answer": "Yes, clotheslines and clips are allowed in both carry-on and checked luggage."
+        "question": "Can I bring powder laundry detergent in my carry-on?",
+        "answer": "Yes. TSA allows powder or pellet detergent in both bags, and powders over 12 oz (350 ml) need their own bin at screening."
       },
       {
-        "question": "Do I need to remove a clothesline at TSA?",
-        "answer": "No, it can stay inside your bag during X-ray screening."
+        "question": "Are small scissors for cutting a clothesline allowed in carry-on?",
+        "answer": "Yes, if the blades are less than 4 inches from the pivot point. Longer scissors must go in checked bags."
       },
       {
-        "question": "Are suction-cup clotheslines allowed on airplanes?",
-        "answer": "Yes, suction-cup drying lines are permitted in carry-on and checked bags."
+        "question": "Is rope allowed on a plane?",
+        "answer": "Yes. TSA rates rope as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring duct tape in my carry-on?",
+        "answer": "Yes. Duct tape is listed as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack a utility knife with my travel laundry kit?",
+        "answer": "Only in checked bags. TSA lists utility knives as not allowed in carry-on and allowed in checked luggage."
       }
     ]
   },

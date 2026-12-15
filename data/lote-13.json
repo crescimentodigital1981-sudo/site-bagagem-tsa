@@ -60,9 +60,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, surfboard fins, leashes, and solid surf wax bars are allowed in both carry-on and checked bags (surfboards themselves must be checked).",
-    "tsaRuleDetail": "TSA allows solid surf wax, leashes, and removable surfboard fins in carry-on and checked luggage (though sharp metal fin keys or unusually sharp carbon fins may draw extra screening). Full surfboards must be checked per airline rules.",
-    "packingTip": "Remove surfboard fins before checking your board bag and store them in a padded fin wallet.",
+    "shortAnswer": "Yes, in most cases. Fins, leashes and solid surf wax are not on TSA's prohibited list, but ask your airline about the board, and liquid board care is 3.4 oz max.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entries for surfboard fins, leashes or surf wax, so none of them is singled out as prohibited. A bar of surf wax is a solid, much like a solid candle, which TSA rules Yes for carry-on and checked bags. The 3-1-1 liquids rule applies only to liquids, gels and aerosols, so liquid wax remover, board cleaner or a gel-type product is limited to 3.4 oz (100 ml) per container in carry-on. Fins and leashes contain no batteries, fuel or blades. Fin keys and small screwdrivers fall under TSA's tools rule, which allows tools 7 inches or shorter in carry-on. The surfboard itself is not on TSA's list either, so ask your airline about board bags, size limits and fees. Skateboards do have a TSA entry, ruled Yes (Special Instructions) in carry-on and Yes in checked bags, but that ruling is for skateboards, not surfboards. Paddles for canoes and kayaks are a No in carry-on. Because these surf items are not listed by name, the officer at the checkpoint makes the final call.",
+    "packingTip": "Unscrew the fins and pack them with the leash in a padded wallet inside your carry-on so they are not lost if the board bag is delayed. Seal the wax bar in a zip bag so it does not melt onto clothes.",
     "amazonKeyword": "surfboard fin wallet travel case",
     "relatedSlugs": [
       "swimsuit-goggles-fins",
@@ -71,12 +71,24 @@
     ],
     "faqs": [
       {
-        "question": "Does solid surf wax count as a liquid for TSA?",
-        "answer": "No. Solid bar surf wax is not a liquid and is allowed in carry-on bags."
+        "question": "Is surf wax considered a liquid by TSA?",
+        "answer": "Solid bar wax is not a liquid, gel or aerosol, so the 3-1-1 rule does not apply to it. TSA rules solid candles, also made of wax, as Yes in both bags."
       },
       {
-        "question": "Can I bring surfboard fins in my carry-on?",
-        "answer": "Yes, removable surfboard fins are generally allowed in carry-on and checked luggage."
+        "question": "Can I bring my surfboard fins in a carry-on?",
+        "answer": "Fins are not on TSA's prohibited list. Small fin keys count as tools, and TSA allows tools 7 inches or shorter in carry-on."
+      },
+      {
+        "question": "Can I check a surfboard on a flight?",
+        "answer": "TSA does not list surfboards, so ask your airline about board bag size, packing and fees before you book."
+      },
+      {
+        "question": "Are canoe or kayak paddles allowed in carry-on?",
+        "answer": "No. TSA rules canoe and kayak paddles as not allowed in carry-on and allowed in checked bags."
+      },
+      {
+        "question": "Can I pack liquid board cleaner in my carry-on?",
+        "answer": "Only in containers of 3.4 oz (100 ml) or less inside your quart-size liquids bag. Larger bottles belong in checked luggage."
       }
     ]
   },
@@ -246,9 +258,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, percussion massage guns are allowed in carry-on bags (keep built-in lithium battery massage guns in carry-on; spare batteries cannot be checked).",
-    "tsaRuleDetail": "TSA allows percussion massage guns like Theragun and Hypervolt in carry-on luggage. Because they contain rechargeable lithium-ion batteries, carry-on is strongly recommended—if checked, the device must be completely turned off and protected from accidental activation, and spare lithium batteries must stay in carry-on.",
-    "packingTip": "Pack your massage gun in its hard travel case in your carry-on with the power switch locked.",
+    "shortAnswer": "Yes. TSA lists massagers as allowed in carry-on and checked bags. A checked massage gun must be fully off and protected from turning on. Spare batteries stay in carry-on.",
+    "tsaRuleDetail": "Massagers are listed on TSA's What Can I Bring page as allowed in both carry-on and checked bags. TSA has no separate line for massage guns, so percussion devices like Theragun and Hypervolt fall under that entry. Because most massage guns run on rechargeable lithium-ion batteries, the battery rules add a condition for checked luggage. TSA allows devices with batteries of 100 watt-hours or less in checked bags with special instructions, and the FAA says such a device must be completely powered off and protected from accidental activation. The FAA also recommends carrying lithium-ion batteries in the cabin, since they can overheat without warning. Spare battery packs and portable chargers are never allowed in checked bags. Batteries rated 101 to 160 watt-hours need airline approval, and larger ones are forbidden. Related recovery gear is simpler: TSA lists TENS units and electric heating pads as allowed in both bags.",
+    "packingTip": "Pack the massage gun in its case in your carry-on with the attachments in the same pouch. Turn on the power lock if your model has one, so the motor cannot start while the bag is moved around.",
     "amazonKeyword": "mini massage gun travel case compact",
     "relatedSlugs": [
       "stretching-strap-foam-roller",
@@ -257,12 +269,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a Theragun or massage gun in my carry-on?",
-        "answer": "Yes, percussion massage guns are allowed in carry-on bags."
+        "question": "Can I bring a Theragun on a plane?",
+        "answer": "Yes. TSA lists massagers as allowed in carry-on and checked bags, and TSA says devices with lithium batteries should be carried in carry-on."
       },
       {
         "question": "Can I put a massage gun in checked luggage?",
-        "answer": "Carry-on is recommended for lithium batteries; if checked, ensure it is locked off and has no loose spare lithium batteries."
+        "answer": "Yes, if the battery is 100 Wh or less and the device is completely powered off and protected from accidental activation, as the FAA requires."
+      },
+      {
+        "question": "Can I pack a spare massage gun battery in my checked bag?",
+        "answer": "No. Spare lithium batteries, including power banks and portable chargers, must be carried on and cannot be checked."
+      },
+      {
+        "question": "Is a mini massage gun treated differently from a full-size one?",
+        "answer": "No. TSA has a single massagers entry, so size does not change the answer, and the same lithium battery rules apply to both."
+      },
+      {
+        "question": "Can I bring a TENS unit along with my massage gun?",
+        "answer": "Yes. TSA lists TENS units and electric heating pads as allowed in both carry-on and checked bags."
       }
     ]
   },
@@ -486,9 +510,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, empty USB or battery essential oil diffusers are allowed in carry-on and checked bags (drain water before screening; keep oil bottles under 3.4 oz in carry-on).",
-    "tsaRuleDetail": "TSA allows portable aromatherapy diffusers in carry-on and checked luggage. Make sure the water tank is completely empty before carry-on screening, and place any liquid essential oil bottles (3.4 oz or less) in your quart-sized liquids bag.",
-    "packingTip": "Dry the diffuser reservoir completely before packing and keep rechargeable battery diffusers in carry-on.",
+    "shortAnswer": "Yes. An empty portable diffuser is allowed in carry-on and checked bags. Oil bottles must be 3.4 oz (100 ml) or less in carry-on, and checked battery models must be off.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for aromatherapy diffusers, so the device and what goes in it fall under separate rules. The diffuser itself is a small electronic device. If it has a built-in rechargeable lithium battery, the FAA allows it in carry-on, and in checked bags only when completely powered off and protected from short circuits and accidental activation. Spare batteries and power banks must stay in the cabin. The liquids are where travelers slip up. Essential oil bottles are liquids, so in carry-on each one must be 3.4 oz (100 ml) or less and fit in your single quart-size bag, while bigger bottles can go in checked luggage. Water left in the reservoir is a liquid too, so empty and dry the tank before you reach security. Running a diffuser during the flight is a separate question that your airline answers, not TSA, so check with your airline first.",
+    "packingTip": "Empty the water tank and let it air-dry the night before you fly. Pack the oil bottles in your quart bag and wrap the diffuser in a soft layer so the misting plate does not get scratched.",
     "amazonKeyword": "waterless portable essential oil diffuser travel",
     "relatedSlugs": [
       "essential-oils-aromatherapy",
@@ -497,12 +521,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a travel essential oil diffuser in my carry-on?",
-        "answer": "Yes, as long as the water tank is empty during security screening."
+        "question": "Can I bring a portable diffuser in my carry-on?",
+        "answer": "Yes. FAA rules allow devices with built-in lithium batteries in carry-on; empty the water tank first, since leftover water counts as a liquid at screening."
       },
       {
-        "question": "Can I use an essential oil diffuser on an airplane?",
-        "answer": "No—avoid diffusing scents in the cabin out of consideration for passengers with allergies or asthma."
+        "question": "How much essential oil can I bring on a plane?",
+        "answer": "In carry-on, each bottle must be 3.4 oz (100 ml) or less and fit in your one quart-size liquids bag; larger bottles go in checked bags."
+      },
+      {
+        "question": "Can a rechargeable diffuser go in checked luggage?",
+        "answer": "Yes, if it is completely powered off and protected from accidental activation, according to FAA guidance on lithium battery devices."
+      },
+      {
+        "question": "Can I use an essential oil diffuser during a flight?",
+        "answer": "TSA rules cover screening only. Whether you can run a device on board is up to your airline, so check with them before you fly."
+      },
+      {
+        "question": "Where do spare batteries for a diffuser go?",
+        "answer": "In your carry-on. The FAA says spare lithium batteries and power banks must be carried on and cannot be checked."
       }
     ]
   },
@@ -645,9 +681,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, baseball gloves, softballs, baseballs, and cleats are allowed in both carry-on and checked bags (bats must go in checked luggage).",
-    "tsaRuleDetail": "TSA allows baseball mitts, balls, helmets, and cleats (including metal cleats) in carry-on and checked luggage. Baseball and softball bats are prohibited in carry-on.",
-    "packingTip": "Keep your broken-in game glove and cleats in your carry-on so you are ready to play even if checked gear is delayed.",
+    "shortAnswer": "Yes. Baseball gloves, balls and sports cleats are allowed in carry-on and checked bags, but TSA rules baseball bats as not allowed in carry-on.",
+    "tsaRuleDetail": "TSA does not list baseball gloves by name, but a leather mitt has nothing in it that TSA restricts, and the nearby gear is all on the list as allowed. TSA rules Sports Cleats as Yes for carry-on and checked bags, and the entry does not set a separate rule for metal spikes. Basketballs, baseballs, footballs and soccer balls share one entry that is also Yes in both bags, and softballs likely fall under it too. Helmets are allowed in both bags too. The item that cannot ride in the cabin is the bat. TSA rules Baseball Bats as No in carry-on and Yes in checked bags, and the same applies to cricket bats, hockey sticks and golf clubs. A look-alike that confuses travelers is snow cleats, the traction spikes worn over boots, which TSA lists as No in carry-on and Yes in checked bags even though sports cleats are allowed. Batting gloves, wristbands and uniforms likely raise no issue.",
+    "packingTip": "Carry your broken-in glove, cleats and a ball in your carry-on so you can still play if checked gear is delayed. Pack bats in a padded bat bag and check it with your airline.",
     "amazonKeyword": "baseball glove travel wrap case",
     "relatedSlugs": [
       "baseball-bat",
@@ -656,12 +692,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring metal baseball cleats in my carry-on?",
-        "answer": "Yes, TSA allows cleats and baseball gloves in carry-on bags."
+        "question": "Are metal cleats allowed in carry-on luggage?",
+        "answer": "Yes. TSA rules sports cleats as allowed in both carry-on and checked bags, and the list sets no separate rule for metal spikes."
       },
       {
-        "question": "Can I bring a baseball or softball in my carry-on?",
-        "answer": "Yes, baseballs and softballs are allowed in carry-on luggage."
+        "question": "Can I bring a baseball bat in my carry-on?",
+        "answer": "No. TSA lists baseball bats as not allowed in carry-on, but they can go in checked bags."
+      },
+      {
+        "question": "Can I bring a softball or baseball on a plane?",
+        "answer": "Yes. TSA's entry for basketballs, baseballs, footballs and soccer balls is Yes in carry-on and checked bags, and a softball likely falls under it too."
+      },
+      {
+        "question": "Are batting helmets allowed in carry-on?",
+        "answer": "Yes. TSA rules helmets as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Are snow cleats treated like baseball cleats at TSA?",
+        "answer": "No. TSA lists snow cleats as not allowed in carry-on and allowed in checked bags, while sports cleats are allowed in both."
       }
     ]
   },
@@ -753,9 +801,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, Clorox, Lysol, and travel disinfectant wipes are allowed in both carry-on and checked bags without counting toward your liquid limit.",
-    "tsaRuleDetail": "TSA allows pre-moistened disinfecting wipes (such as Clorox or Lysol travel packs) in carry-on and checked luggage, provided there is no free-standing liquid pooling inside the package. Liquid bleach bottles are prohibited.",
-    "packingTip": "Keep a flat travel pack of disinfecting wipes in your personal item to wipe down airplane tray tables and armrests.",
+    "shortAnswer": "Yes. Disinfecting wipes such as Clorox or Lysol packs are allowed in carry-on and checked bags, but liquid bleach is banned from both bags.",
+    "tsaRuleDetail": "TSA rules Disinfecting Wipes as a Yes for both carry-on and checked bags, and it gives Wet Wipes the same ruling. Wipes are not listed with a 3.4 oz limit, so a travel pack or a canister can go in your carry-on without taking space in your liquids bag. The liquid version of the same cleaning products is a different case. TSA lists Liquid Bleach as No in both carry-on and checked bags, so a bottle of bleach cannot fly at all. Spray cleaners are a gray area that travelers often mix up with wipes. A liquid cleaner falls under the 3-1-1 rule in carry-on, which means containers of 3.4 oz (100 ml) or less in one quart-size bag, and a bleach-based spray likely falls under the bleach ban regardless of size. Hand sanitizer is another look-alike: TSA lists Hand Sanitizers as allowed in carry-on only at 3.4 oz or less, while sanitizing wipes have no such limit. The final decision on any item rests with the TSA officer.",
+    "packingTip": "Bring a flat pack of disinfecting wipes in your personal item for the tray table and armrests, and leave spray bottles of cleaner at home. Seal the pack well so the wipes do not dry out.",
     "amazonKeyword": "clorox travel disinfecting wipes flat pack",
     "relatedSlugs": [
       "wet-wipes",
@@ -764,25 +812,37 @@
     ],
     "faqs": [
       {
-        "question": "Do Clorox or Lysol wipes count as liquids for TSA?",
-        "answer": "No. Pre-moistened disinfecting wipes do not count toward the 3.4 oz liquid limit."
+        "question": "Do disinfecting wipes count toward the TSA liquids limit?",
+        "answer": "No. TSA rules disinfecting wipes as Yes in carry-on and checked bags, with no 3.4 oz limit listed."
       },
       {
-        "question": "Can I bring liquid bleach on a plane?",
-        "answer": "No. Liquid bleach is prohibited in both carry-on and checked luggage."
+        "question": "Can I bring liquid bleach in my checked bag?",
+        "answer": "No. TSA lists liquid bleach as not allowed in carry-on or checked bags."
+      },
+      {
+        "question": "Can I bring a full canister of Clorox wipes in my carry-on?",
+        "answer": "Yes. TSA does not list a size limit for disinfecting wipes in either bag."
+      },
+      {
+        "question": "Is hand sanitizer treated the same as sanitizing wipes?",
+        "answer": "No. Hand sanitizer is limited to 3.4 oz (100 ml) in carry-on, while TSA allows wipes without a liquids limit."
+      },
+      {
+        "question": "Are baby wipes allowed through airport security?",
+        "answer": "Yes. TSA lists wet wipes as allowed in carry-on and checked bags, with no liquids limit."
       }
     ]
   },
   {
     "slug": "lighter-zippo-empty",
     "name": "Zippo Lighter (Empty vs. Fueled)",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "One standard Zippo lighter is allowed in carry-on/pocket; in checked luggage, it is ONLY allowed if completely empty of fuel OR inside a DOT-approved protective case.",
-    "tsaRuleDetail": "TSA allows one standard absorbed-liquid lighter (like a Zippo) in carry-on baggage. In checked luggage, fueled lighters are prohibited unless enclosed in a DOT-approved case (limit 2), while a brand-new or completely dry, fuel-free Zippo is allowed. Torch/arc/plasma lighters are restricted or banned.",
-    "packingTip": "Keep your Zippo in your carry-on bag rather than checked luggage, and never pack lighter fluid refills.",
+    "shortAnswer": "Yes, with limits. One Zippo can travel in carry-on or your pocket. In checked bags it must be empty of fuel, or fueled inside a DOT approved case (up to two).",
+    "tsaRuleDetail": "The FAA groups Zippo-type lighters with absorbed-liquid and butane lighters, and it limits those to one per passenger in carry-on or on your person. If your carry-on is checked at the gate, the FAA says the lighter must come out and stay with you in the cabin. Checked bags follow a different rule. TSA says disposable and Zippo lighters without fuel are allowed in checked bags, while lighters with fuel are prohibited there unless they meet a Department of Transportation exemption that allows up to two fueled lighters, each properly enclosed in a DOT approved case. Look-alikes cause most of the confusion. Torch lighters, the blue-flame or jet-flame type, are banned from both the cabin and checked bags under FAA rules. Lighters that use liquid fuel but have no absorbent lining are forbidden too. Lithium battery lighters are carry-on only. Lighter fluid is never allowed, since TSA lists it as prohibited in carry-on and checked bags.",
+    "packingTip": "Carry your Zippo in a pocket or personal item so it stays with you if a bag is gate-checked. If you want it in checked luggage, pack only a lighter with no fuel in it or use a DOT approved lighter case.",
     "amazonKeyword": "dot approved lighter travel case",
     "relatedSlugs": [
       "lighters",
@@ -792,11 +852,23 @@
     "faqs": [
       {
         "question": "Can I bring a Zippo lighter in my carry-on bag?",
-        "answer": "Yes, one standard Zippo lighter is allowed in carry-on baggage."
+        "answer": "Yes, one. TSA allows Zippo lighters in carry-on, and the FAA limits Zippo-type lighters to one per passenger in carry-on or on your person."
       },
       {
-        "question": "Can I pack a Zippo lighter in checked luggage?",
-        "answer": "Only if it is completely empty of fuel or sealed inside a DOT-approved lighter case."
+        "question": "Can I put an empty Zippo in checked luggage?",
+        "answer": "Yes. TSA says Zippo lighters without fuel are allowed in checked bags."
+      },
+      {
+        "question": "Can I check a Zippo that still has fuel in it?",
+        "answer": "Only inside a DOT approved case. The Department of Transportation exemption allows up to two fueled lighters packed that way."
+      },
+      {
+        "question": "Are torch lighters allowed on planes?",
+        "answer": "No. The FAA bans torch lighters, including blue-flame and jet-flame types, from both the cabin and checked baggage."
+      },
+      {
+        "question": "Can I bring Zippo lighter fluid on a plane?",
+        "answer": "No. TSA lists lighter fluid as prohibited in both carry-on and checked bags."
       }
     ]
   },
