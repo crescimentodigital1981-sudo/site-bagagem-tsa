@@ -46,17 +46,29 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Small USB-C to USB-A female adapters and OTG dongles are permitted in carry-on and checked baggage.",
-    "packingTip": "Keep a couple of small USB-C to USB-A adapters in your tech pouch so you can connect older flash drives or accessories.",
+    "shortAnswer": "Yes. USB-C to USB-A adapters and OTG dongles can go in carry-on and checked bags. Only adapters or hubs with a built-in battery bring extra battery rules.",
+    "tsaRuleDetail": "TSA has no entry for USB adapters or OTG dongles. Close matches such as Phone Chargers, Extension Cord, and Disassembled computer parts and external hard drives are all allowed in both bags, so a passive adapter is very likely treated the same way. The confusion comes from look-alike gear. A USB hub or charging brick that contains a lithium battery and works as a power bank is a different item: TSA says portable chargers or power banks containing a lithium ion battery must be packed in carry-on bags. Other battery-powered devices fall under the FAA rule that they should be carried in carry-on, and may be checked only if completely powered off and protected from accidental activation. TSA also asks you to pack electronics carefully, with all cords wrapped.",
+    "packingTip": "Keep adapters in a small zip pouch with your cables so they do not scatter in the bin. Pack the pouch in your carry-on if you will need to charge devices or move files during the trip.",
     "faqs": [
       {
-        "question": "Can I bring USB-C to USB-A adapters in my carry-on?",
-        "answer": "Yes, small USB adapters are allowed in carry-on and checked bags without restrictions."
+        "question": "Do I need to take USB adapters out of my bag at airport security?",
+        "answer": "TSA has no rule requiring it. Its separate-bin instruction names laptops, which must be removed and placed in a separate bin for X-ray screening."
       },
       {
-        "question": "Is there a quantity limit on small adapters?",
-        "answer": "TSA does not set a special limit on standard passive USB adapters."
+        "question": "Can I pack a USB hub with a built-in battery in checked luggage?",
+        "answer": "Not if it works as a power bank. TSA says portable chargers or power banks containing a lithium ion battery must be packed in carry-on bags."
+      },
+      {
+        "question": "Are phone chargers and charging cables allowed in carry-on bags?",
+        "answer": "Yes. TSA rates phone chargers as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring a flash drive or external hard drive with my adapter?",
+        "answer": "Yes. TSA lists disassembled computer parts and external hard drives as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "How should I pack cords and adapters for TSA screening?",
+        "answer": "TSA asks travelers to pack electronics carefully, making sure all cords are wrapped, which keeps adapters and cables tidy on the X-ray image."
       }
     ],
     "relatedSlugs": [
@@ -74,17 +86,29 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Woven, leather, or paracord camera wrist straps and neck straps are allowed in cabin and checked luggage.",
-    "packingTip": "Use a quick-release camera strap so you can easily switch between a wrist strap and a tripod or gimbal.",
+    "shortAnswer": "Yes. Camera wrist straps, including paracord and leather styles, are allowed in carry-on and checked bags. Spare lithium camera batteries must stay in carry-on.",
+    "tsaRuleDetail": "TSA has no camera strap entry, but it rates Rope as allowed in both bags, and a paracord or leather strap is very likely handled the same way. Digital Cameras are also allowed in both bags; for carry-on, TSA suggests checking with your airline that the item will fit in the overhead bin or under the seat. Power is the part with real rules. TSA says spare lithium ion and lithium metal batteries must be carried in carry-on baggage only, and the FAA says a camera with a lithium battery should go in carry-on, or be completely powered off and protected from accidental activation if checked. Film shooters get one more note: TSA recommends carrying undeveloped film, and cameras holding it, in carry-on bags or asking for a hand inspection. A strap with a hidden blade would be a different item, since TSA does not allow most knives in carry-on bags.",
+    "packingTip": "Leave the strap attached so the camera is easy to lift out of the bin, and wind extra paracord neatly. Keep spare batteries in a separate case in your carry-on.",
     "faqs": [
       {
-        "question": "Are camera straps allowed in carry-on bags?",
-        "answer": "Yes, camera wrist and neck straps are permitted in carry-on and checked bags."
+        "question": "Can I bring paracord on a plane?",
+        "answer": "TSA lists rope as allowed in carry-on and checked bags, and paracord very likely falls under the same entry when it has no blade or tool attached."
       },
       {
-        "question": "Can I pack my camera body in the same bag?",
-        "answer": "Yes, keep cameras and lenses padded in your carry-on bag."
+        "question": "Can I keep the strap on my camera through security?",
+        "answer": "Very likely yes. TSA has no strap entry and rates digital cameras as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I put spare camera batteries in checked luggage?",
+        "answer": "No. TSA says spare lithium ion and lithium metal batteries must be carried in carry-on baggage only."
+      },
+      {
+        "question": "Is a camera tripod allowed in a carry-on bag?",
+        "answer": "Yes. TSA rates tripods as allowed in carry-on and checked bags. The TSA FAQ notes that carry-on size limits vary by airline, so check that a long tripod fits."
+      },
+      {
+        "question": "Should I pack film for my camera in my carry-on?",
+        "answer": "TSA recommends putting undeveloped film and cameras containing it in carry-on bags, or asking for a hand inspection at the checkpoint."
       }
     ],
     "relatedSlugs": [
@@ -222,17 +246,29 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "3.4 oz (100 ml) carry-on limit applies to liquid/oil serums.",
-    "tsaRuleDetail": "Liquid hair serums and smoothing oils follow TSA carry-on liquid restrictions, while larger bottles can travel in checked baggage.",
-    "packingTip": "Keep travel serums in a bottle of 3.4 oz (100 ml) or less inside your quart carry-on liquids bag.",
+    "shortAnswer": "Yes, with limits. Hair serum in carry-on must be 3.4 oz (100 ml) or less per bottle and fit in your quart-sized liquids bag. Larger bottles can go in checked bags.",
+    "tsaRuleDetail": "TSA has no serum entry, but a serum or hair oil pours like a liquid, so 3-1-1 applies in carry-on. That rule allows liquids, gels, aerosols, creams and pastes in containers of 3.4 ounces (100 ml) or less, all fitting in one quart-sized, clear, plastic, zip-top bag per passenger. Hair Gel, Lotion and Cream are each rated allowed up to 3.4 oz in carry-on and allowed in checked bags. The limit is set per container, so a large bottle that is only half full likely will not pass in carry-on. The look-alike that causes trouble is hair spray. TSA allows it in carry-on only up to 3.4 oz, and in checked bags the FAA caps toiletry aerosols at 18 oz (0.5 kg) or 17 fl oz (500 ml) per container and 70 oz (2 kg) or 68 fl oz (2 L) per person. TSA PreCheck travelers can leave their liquids bag in the carry-on, but the size limit still applies.",
+    "packingTip": "Choose a bottle marked 3.4 oz (100 ml) or smaller, twist the dropper cap tight, and bag it with your other liquids. Seal full-size bottles for checked bags in a zip bag.",
     "faqs": [
       {
-        "question": "Can I bring hair serum in my carry-on bag?",
-        "answer": "Yes, if the bottle is 3.4 oz (100 ml) or smaller and fits inside your carry-on liquids bag; larger sizes belong in checked luggage."
+        "question": "Is hair oil considered a liquid by TSA?",
+        "answer": "Yes. TSA's 3-1-1 rule covers liquids, gels, aerosols, creams and pastes, so serums and oils in carry-on must be in containers of 3.4 ounces or less."
       },
       {
-        "question": "How do I prevent serum bottles from leaking?",
-        "answer": "Tighten the cap or pump lock and place the bottle inside a sealed zip bag."
+        "question": "Can I bring a full-size hair serum in checked luggage?",
+        "answer": "Yes. TSA's entries for similar products such as lotion and hair gel allow them in checked bags with no 3.4 ounce cap."
+      },
+      {
+        "question": "How many travel-size toiletries can I bring in my carry-on?",
+        "answer": "As many 3.4 ounce (100 ml) containers as fit in one quart-size bag, and TSA allows one such bag per passenger."
+      },
+      {
+        "question": "Do TSA PreCheck travelers have to take out hair serum?",
+        "answer": "No. TSA says PreCheck travelers do not need to remove 3-1-1 liquids from their bags, though each container must still be 3.4 ounces or less."
+      },
+      {
+        "question": "Can I pack hair spray with my serum?",
+        "answer": "Yes, up to 3.4 ounces in carry-on. In checked bags the FAA limits toiletry aerosols to 18 ounces (0.5 kg) or 17 fluid ounces (500 ml) each, and 70 ounces (2 kg) or 68 fluid ounces (2 L) per person."
       }
     ],
     "relatedSlugs": [
@@ -289,17 +325,29 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags without the 3.4 oz liquid cap.",
-    "tsaRuleDetail": "Solid shaving soap pucks and shave bars are solid grooming items permitted in both carry-on and checked baggage.",
-    "packingTip": "Let wet shaving soap dry before packing and keep safety razor blades safely checked rather than loose in carry-on bags.",
+    "shortAnswer": "Yes. A solid shaving soap puck and its bowl can go in carry-on and checked bags with no 3.4 oz limit. Shaving cream and loose razor blades have separate rules.",
+    "tsaRuleDetail": "TSA rates Soap (Bar) as allowed in both carry-on and checked bags, and a hard shaving puck is very likely treated the same way because it is a solid. The bowl is ordinary toiletry gear. Softer products are where travelers slip up. A whipped cream soap or a tub of shaving cream behaves like a cream, and TSA's 3-1-1 rule limits creams and pastes in carry-on to 3.4 ounces (100 ml) per container. Aerosol shaving cream is listed separately: up to 3.4 oz in carry-on, and allowed in checked bags within the FAA's toiletry aerosol limits. Razors are the bigger catch. TSA says a safety razor is allowed through the checkpoint without the blade, while razor blades not in a cartridge are prohibited in carry-on but allowed in checked baggage. Disposable razors are allowed in both bags.",
+    "packingTip": "Let the puck dry completely before closing its bowl or tin, then slip it into a zip bag. If your safety razor rides in carry-on, take the blade out and pack the blades in checked luggage.",
     "faqs": [
       {
-        "question": "Does a shaving soap puck count as a liquid at TSA?",
-        "answer": "No, solid shaving soap is a solid item rather than a liquid or aerosol foam."
+        "question": "Is shaving soap considered a liquid by TSA?",
+        "answer": "A hard puck is not. TSA rates bar soap as allowed in carry-on and checked bags, while soft cream soaps likely fall under the 3.4 ounce cream limit."
       },
       {
-        "question": "Can I pack a shaving soap puck in my carry-on?",
-        "answer": "Yes, solid shaving soap is allowed in carry-on and checked bags."
+        "question": "Can I bring a safety razor in my carry-on bag?",
+        "answer": "Only without the blade. TSA says a safety razor is allowed through the checkpoint without the blade, and loose blades are allowed only in checked bags."
+      },
+      {
+        "question": "Are disposable razors allowed in a carry-on?",
+        "answer": "Yes. TSA rates disposable razors as allowed in carry-on and checked bags and asks that sharp objects in checked bags be sheathed or securely wrapped."
+      },
+      {
+        "question": "Can I take a can of shaving cream on a plane?",
+        "answer": "Up to 3.4 ounces in carry-on. In checked bags the FAA allows toiletry aerosols up to 18 ounces (0.5 kg) or 17 fluid ounces (500 ml) each, and 70 ounces (2 kg) or 68 fluid ounces (2 L) per person."
+      },
+      {
+        "question": "Can I bring aftershave in my carry-on?",
+        "answer": "Yes, as a liquid under 3-1-1: containers of 3.4 ounces (100 ml) or less, packed in your one quart-sized liquids bag."
       }
     ],
     "relatedSlugs": [
@@ -757,17 +805,29 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Fitted silicone or leather covers for car key fobs are permitted in both carry-on and checked luggage.",
-    "packingTip": "A protective cover helps prevent accidental button presses inside a pocket or bag during travel.",
+    "shortAnswer": "Yes. Silicone and leather key fob covers are allowed in carry-on and checked bags. An installed coin battery is fine, but spare lithium coin cells stay in carry-on.",
+    "tsaRuleDetail": "TSA has no entry for keys, fobs or fob covers, and a silicone or leather sleeve is very likely screened like any small personal item. The fob inside usually runs on a small coin cell. The FAA lists most button cell batteries as allowed in carry-on and checked bags when protected from damage and short circuit, and spare lithium batteries must be carried on and cannot be checked. Lithium metal cells are capped at 2 grams of lithium each. The items people hang next to their fob are the real issue. TSA lists kubatons and brass knuckles as not allowed in carry-on, though both may go in checked bags. Pepper spray is barred from carry-on, and one 4 fl. oz. (118 ml) container with a safety mechanism is permitted in checked baggage. Bottle openers and wallet chains are allowed in both bags.",
+    "packingTip": "Keep the covered fob on your key ring in a zipped pocket of your carry-on so it does not get lost in a bin. Take any pepper spray or self-defense keychain off the ring before you pack.",
     "faqs": [
       {
-        "question": "Can I pack a key fob cover in my carry-on?",
-        "answer": "Yes, key fob covers and key cases are allowed in carry-on and checked bags."
+        "question": "Can I bring a pepper spray keychain in my carry-on?",
+        "answer": "No. TSA bans pepper spray from carry-on, but one 4 fl. oz. (118 ml) container with a safety mechanism is permitted in checked baggage."
       },
       {
-        "question": "Should I keep my car key in my carry-on?",
-        "answer": "Keeping keys in your carry-on or personal bag ensures you have access even if checked luggage is delayed."
+        "question": "Are kubaton or self-defense keychains allowed on a plane?",
+        "answer": "Not in the cabin. TSA lists kubatons as not allowed in carry-on bags, though they may be packed in checked baggage."
+      },
+      {
+        "question": "Can I keep a bottle opener on my keychain?",
+        "answer": "Yes. TSA rates bottle openers as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack spare key fob batteries in checked luggage?",
+        "answer": "Alkaline button cells, yes, if protected from short circuit. Spare lithium coin cells must be carried on, since the FAA bars spare lithium batteries from checked bags."
+      },
+      {
+        "question": "Can I bring a keychain with a small pocketknife?",
+        "answer": "Not in carry-on. TSA prohibits knives in carry-on bags except plastic or round-bladed butter knives, but knives are allowed in checked bags."
       }
     ],
     "relatedSlugs": [

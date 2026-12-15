@@ -886,9 +886,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Molded or cushioned 3D sleep masks that leave eye space are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Fabric and foam sleep masks have no TSA restrictions. Can be packed in a carry-on pouch or worn during flights.",
-    "packingTip": "Check that the adjustable strap lies flat and does not press on your temples. Great for daytime naps or bright cabin lighting.",
+    "shortAnswer": "Yes. A contoured 3D sleep mask made of foam and fabric has no liquid, battery or blade, so it can go in both carry-on and checked bags without any TSA limit.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for sleep masks, so a molded foam eye mask is not singled out for any limit. It is soft goods, much like the pillows and blankets TSA rates Yes for both carry-on and checked bags. The questions come from the variations. A cooling mask with a gel insert likely gets screened like a gel ice pack: TSA allows those through the checkpoint if frozen solid at screening, and a partially melted pack must meet the 3-1-1 liquids rule. A heated or Bluetooth mask runs on a battery, and if that battery is a rechargeable lithium type, the FAA says the device should travel in carry-on baggage and, if checked, must be completely powered off and protected from accidental activation. Eye drops you bring for dry cabin air are limited to 3.4 oz (100 ml) per container in a carry-on.",
+    "packingTip": "Pack the mask in a small pouch inside your personal item so the molded cups keep their shape and stay clean. Keep it next to your earplugs so both are within reach once the cabin lights dim.",
     "amazonKeyword": "3d contoured sleep mask blackout",
     "relatedSlugs": [
       "blackout-sleep-mask",
@@ -898,12 +898,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Contoured 3D Sleep Mask in my carry-on bag?",
-        "answer": "Yes. Fabric and foam sleep masks have no TSA restrictions. Can be packed in a carry-on pouch or worn during flights."
+        "question": "Is a 3D sleep mask allowed through TSA security?",
+        "answer": "Yes. TSA has no sleep mask entry, and a foam and fabric mask falls under none of its liquid, battery or sharp object rules."
       },
       {
-        "question": "Can I pack Contoured 3D Sleep Mask in checked luggage?",
-        "answer": "Yes. Molded or cushioned 3D sleep masks that leave eye space are allowed in carry-on and checked bags."
+        "question": "Can I bring a gel cooling eye mask on a plane?",
+        "answer": "It likely screens like a gel ice pack, which TSA allows through the checkpoint if frozen solid at screening. A partially melted pack must meet the 3-1-1 liquids rule."
+      },
+      {
+        "question": "Are Bluetooth sleep masks with built-in headphones allowed?",
+        "answer": "Yes. TSA rates headphones Yes in both bags, and the FAA says a lithium-powered device in checked baggage must be completely powered off."
+      },
+      {
+        "question": "Can I pack the power bank for a heated eye mask in checked luggage?",
+        "answer": "No. TSA says portable chargers or power banks containing a lithium ion battery must be packed in carry-on bags."
+      },
+      {
+        "question": "Do eye drops for a long flight go in my liquids bag?",
+        "answer": "Yes. TSA allows eye drops in carry-on bags in containers of 3.4 oz (100 ml) or less, and rates them Yes for checked bags."
       }
     ]
   },
@@ -914,9 +926,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Reusable silicone or flanged earplugs are permitted in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Earplugs are allowed in carry-on and checked bags without restrictions. Keep them in their storage case so they stay clean.",
-    "packingTip": "Helpful for cabin engine noise and loud hotel corridors. Clean reusable earplugs gently with mild soap and water.",
+    "shortAnswer": "Yes. Reusable silicone earplugs carry no liquid, blade or battery, so they can go in carry-on and checked bags. Electronic sleep earbuds follow lithium battery rules.",
+    "tsaRuleDetail": "Earplugs do not appear on TSA's What Can I Bring list, and a silicone or foam plug matches none of the restricted groups such as liquids, sharp objects or lithium batteries. One practical point: TSA's FAQ says you will be asked to remove all items from your pockets, including non-metallic items, before the imaging portal, so plugs tucked in a pocket go in the bin too. Confusion usually comes from related gear. Electronic sleep earbuds and noise-masking buds usually contain rechargeable lithium batteries, so the FAA says they should ride in carry-on baggage and, if checked, must be completely powered off and protected from accidental activation. A separate power bank for charging them is carry-on only. Headphones are rated Yes for both bags. Ear drops have no entry of their own, but as a liquid they would fall under the 3-1-1 rule of 3.4 oz (100 ml) containers in one quart-size bag.",
+    "packingTip": "Keep the plugs in their hard case inside your personal item rather than loose in a pocket, since pockets get emptied at screening. Wash them with mild soap and let them dry fully before packing.",
     "amazonKeyword": "reusable silicone earplugs with case",
     "relatedSlugs": [
       "earplugs-noise",
@@ -926,12 +938,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Reusable Silicone Earplugs in my carry-on bag?",
-        "answer": "Yes. Earplugs are allowed in carry-on and checked bags without restrictions. Keep them in their storage case so they stay clean."
+        "question": "Do I have to take earplugs out of my pocket at airport security?",
+        "answer": "Yes. TSA's FAQ says travelers will be asked to remove all items from their pockets, including non-metallic items, before walking into the imaging portal."
       },
       {
-        "question": "Can I pack Reusable Silicone Earplugs in checked luggage?",
-        "answer": "Yes. Reusable silicone or flanged earplugs are permitted in both carry-on and checked luggage."
+        "question": "Are wireless sleep earbuds allowed in checked luggage?",
+        "answer": "They can be checked, but the FAA says lithium-powered devices in checked baggage must be completely powered off and protected, and recommends carrying them on."
+      },
+      {
+        "question": "Can I bring ear drops in my carry-on?",
+        "answer": "TSA has no ear drop entry, but its liquids rule limits carry-on liquids to containers of 3.4 oz (100 ml) or less in one quart-size bag."
+      },
+      {
+        "question": "Are headphones allowed in carry-on and checked bags?",
+        "answer": "Yes. TSA's What Can I Bring list rates headphones Yes for both carry-on and checked bags, with no special instructions."
+      },
+      {
+        "question": "Can I pack a power bank for my sleep earbuds in checked luggage?",
+        "answer": "No. TSA rates power banks No for checked bags, and the FAA says spare lithium batteries, including power banks, must be carried on."
       }
     ]
   },
@@ -982,9 +1006,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Fabric, silicone, or beaded pacifier straps are allowed in carry-on and checked baggage.",
-    "tsaRuleDetail": "Pacifier clips are permitted in cabin and checked bags. Keep small parts intact and secure.",
-    "packingTip": "Clip the strap to your baby's outfit so pacifiers do not fall onto the airplane floor. Pack a spare clip in your diaper bag.",
+    "shortAnswer": "Yes. Pacifier clips and straps made of fabric, silicone or beads are allowed in carry-on and checked bags, and TSA also allows liquid-filled teethers in carry-ons.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for pacifier clips, and a fabric or silicone strap with a plastic or metal clasp falls into no restricted group. Like your child's toys and blankets, it is screened on the X-ray belt, because TSA's family guidance says the carry-on property of all passengers, regardless of age, must be screened. The gear around the clip is where questions come up. TSA's page for families says liquid-filled teethers are allowed in carry-ons, and that ice packs and other cooling accessories for baby liquids are allowed too. Formula, breast milk, toddler drinks and baby food in quantities over 3.4 oz (100 ml) are also allowed in carry-on bags; tell the TSA officer at the beginning of screening. Bigger gear has its own step: strollers, umbrella strollers, baby carriers, and car and booster seats must be screened by X-ray. Children 12 and under can keep their shoes, light jackets and headwear on during screening.",
+    "packingTip": "Clip the strap to your baby's outfit before you reach the airport so the pacifier never touches the terminal floor. Pack a spare clip and a clean pacifier in a zip bag inside the diaper bag.",
     "amazonKeyword": "silicone pacifier clip strap baby",
     "relatedSlugs": [
       "baby-pacifier-teether",
@@ -994,12 +1018,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Pacifier Clip & Strap in my carry-on bag?",
-        "answer": "Yes. Pacifier clips are permitted in cabin and checked bags. Keep small parts intact and secure."
+        "question": "Do baby items in my diaper bag have to be screened?",
+        "answer": "Yes. TSA says carry-on property of all passengers, regardless of age, must be screened, and children's toys, bags and blankets go on the X-ray belt."
       },
       {
-        "question": "Can I pack Pacifier Clip & Strap in checked luggage?",
-        "answer": "Yes. Fabric, silicone, or beaded pacifier straps are allowed in carry-on and checked baggage."
+        "question": "Can I bring a liquid-filled teether in my carry-on?",
+        "answer": "Yes. TSA's guidance for families says liquid-filled teethers are allowed in carry-ons, along with ice packs and other cooling accessories."
+      },
+      {
+        "question": "Can I bring more than 3.4 oz of formula or breast milk for my baby?",
+        "answer": "Yes. TSA allows formula, breast milk, toddler drinks and baby food over 3.4 oz (100 ml) in carry-on bags; inform the officer at the start of screening."
+      },
+      {
+        "question": "Can I bring wipes to clean a dropped pacifier?",
+        "answer": "Yes. TSA rates both Baby Wipes and Disinfecting Wipes Yes for carry-on and checked bags."
+      },
+      {
+        "question": "Does the stroller go through the X-ray machine too?",
+        "answer": "Yes. TSA says strollers, umbrella strollers, baby carriers, and car and booster seats must be screened by X-ray."
       }
     ]
   },
@@ -1010,9 +1046,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Foldable waterproof or quilted diaper changing mats are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Changing mats have no TSA restrictions. Any wipes, creams, or liquids packed with the mat follow their respective rules.",
-    "packingTip": "Keep a compact changing mat at the top of your diaper bag for quick airport restroom stops. Wipe down vinyl or coated pads after each use.",
+    "shortAnswer": "Yes. A foldable diaper changing pad is allowed in carry-on and checked bags. Diaper cream packed with it is limited to 3.4 oz (100 ml) per container in carry-on.",
+    "tsaRuleDetail": "Changing pads are not listed on TSA's What Can I Bring list, and a vinyl, quilted or foam mat contains nothing TSA restricts. It is screened on the X-ray belt with the rest of your diaper bag, since TSA says the carry-on property of all passengers, regardless of age, must be screened. Baby Wipes and Disinfecting Wipes are rated Yes for both carry-on and checked bags. Diaper rash cream has no entry of its own, but creams are part of the liquids rule, which limits carry-on containers to 3.4 ounces (100 milliliters) each in a quart-size bag. Baby Powder is rated Yes in both bags, though TSA says powder-like substances over 12 oz (350 ml) must go in a separate bin for X-ray screening. Formula, breast milk and baby food above 3.4 oz are allowed in carry-on bags; tell the officer at the start of screening.",
+    "packingTip": "Store the folded pad flat against the back panel of the diaper bag so the clutch slides out easily in a cramped restroom. Move travel-size cream and sanitizer into your quart bag before you leave home.",
     "amazonKeyword": "portable foldable baby changing pad",
     "relatedSlugs": [
       "diapers-wipes",
@@ -1022,12 +1058,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Portable Diaper Changing Pad in my carry-on bag?",
-        "answer": "Yes. Changing mats have no TSA restrictions. Any wipes, creams, or liquids packed with the mat follow their respective rules."
+        "question": "Can I bring diaper rash cream in my carry-on?",
+        "answer": "Yes, in containers of 3.4 oz (100 ml) or less inside your quart-size bag, since TSA's liquids rule covers creams."
       },
       {
-        "question": "Can I pack Portable Diaper Changing Pad in checked luggage?",
-        "answer": "Yes. Foldable waterproof or quilted diaper changing mats are allowed in carry-on and checked bags."
+        "question": "Do baby wipes count toward the TSA liquids limit?",
+        "answer": "No size condition applies to them. TSA rates Baby Wipes Yes for both carry-on and checked bags with no special instructions."
+      },
+      {
+        "question": "Can I bring baby powder for diaper changes?",
+        "answer": "Yes. TSA rates Baby Powder Yes in both bags, but powder over 12 oz (350 ml) must go in a separate bin for X-ray screening."
+      },
+      {
+        "question": "Can I carry a full-size bottle of hand sanitizer in my diaper bag?",
+        "answer": "Not in carry-on. TSA allows hand sanitizer under the 3-1-1 liquids rule, so each container must be 3.4 oz (100 ml) or less."
+      },
+      {
+        "question": "Can I pack a big tube of diaper cream in checked luggage?",
+        "answer": "Yes. TSA rates Cream Yes for checked bags, and its liquids rule says containers larger than 3.4 oz (100 ml) go in checked baggage."
       }
     ]
   },
@@ -1078,9 +1126,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Standard liquid-filled hiking and orienteering compasses are permitted in carry-on and checked bags.",
-    "tsaRuleDetail": "Magnetic baseplate compasses are allowed in cabin and checked baggage. No special TSA restriction applies to standard hiking compasses.",
-    "packingTip": "Keep compasses away from large speakers or strong magnets that could affect needle calibration. Pack alongside maps or trail gear in your daypack.",
+    "shortAnswer": "Yes. A hiking baseplate compass is allowed in carry-on and checked bags. TSA has no compass entry, but a compass with a built-in blade falls under the Knives rule.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no compass entry, so a standard baseplate or orienteering compass is not singled out for any limit. The list does rate Magnets Yes for both carry-on and checked bags, and Navigation GPS units are also Yes in both. Look-alike survival gear causes most of the trouble. Some compasses come built into a multi-tool or a survival kit with a blade, and TSA's Knives entry is No for carry-on and Yes for checked, except knives with rounded blades or blunt edges without serration, such as butter knives. Digital compasses and GPS units with lithium batteries are a different case: the FAA says such devices should be carried in carry-on baggage and, if checked, must be completely powered off, while spare lithium batteries must stay in carry-on. Units that run on AA or AAA cells are simpler, since TSA's Dry batteries entry allows them in both bags. TSA officers make the final decision on whether an item is permitted.",
+    "packingTip": "Slip the compass into its sleeve or a map pocket of your daypack, and keep it away from phone mounts and speaker magnets that can disturb the needle. Move any survival blade into checked luggage.",
     "amazonKeyword": "hiking baseplate compass outdoor",
     "relatedSlugs": [
       "compass-map-gps",
@@ -1090,12 +1138,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Hiking Baseplate Compass in my carry-on bag?",
-        "answer": "Yes. Magnetic baseplate compasses are allowed in cabin and checked baggage. No special TSA restriction applies to standard hiking compasses."
+        "question": "Can I bring a compass in my carry-on?",
+        "answer": "Yes. TSA's list has no compass entry, and it rates both Magnets and Navigation GPS Yes for carry-on and checked bags."
       },
       {
-        "question": "Can I pack Hiking Baseplate Compass in checked luggage?",
-        "answer": "Yes. Standard liquid-filled hiking and orienteering compasses are permitted in carry-on and checked bags."
+        "question": "Is a survival compass with a knife allowed in carry-on?",
+        "answer": "Not with the blade. TSA's Knives entry is No for carry-on and Yes for checked bags, except rounded or blunt blades like butter knives."
+      },
+      {
+        "question": "Can I bring a handheld GPS with lithium batteries?",
+        "answer": "Yes. The FAA says lithium-powered devices should be carried in carry-on baggage and, if checked, must be completely powered off and protected."
+      },
+      {
+        "question": "Can I pack spare AA batteries for my hiking GPS?",
+        "answer": "Yes. TSA's Dry batteries entry rates AA, AAA, C and D cells Yes in both bags, and they must be protected from damage and sparks."
+      },
+      {
+        "question": "Can I bring binoculars along with my compass?",
+        "answer": "Yes. TSA rates Binoculars Yes for both carry-on and checked bags, with no special instructions."
       }
     ]
   },

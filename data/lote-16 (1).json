@@ -6,9 +6,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Compact HDMI-to-VGA video dongles are allowed in both carry-on and checked baggage.",
-    "tsaRuleDetail": "Video adapters and dongles have no TSA restrictions. No special quantity limit applies.",
-    "packingTip": "Handy backup adapter for older conference room projectors. Keep it in a small accessory pouch with your cables.",
+    "shortAnswer": "Yes. A passive HDMI to VGA adapter has no battery, liquid or blade, so it is allowed in carry-on and checked bags. Keep its short cord wrapped in your tech pouch.",
+    "tsaRuleDetail": "There is no adapter or cable entry on TSA's What Can I Bring list, so a small HDMI to VGA dongle is not restricted. The closest entry is Disassembled computer/computer parts/external hard drives, rated Yes for both carry-on and checked bags. TSA's notes for consoles and virtual reality units ask travelers to carefully pack electronics and make sure all cords are wrapped, which also suits a pouch of adapters. The gear you plug it into has more to say. TSA rates Laptops Yes in both bags but asks you to remove the laptop from your bag and place it in a separate bin for X-ray screening. Projectors are rated Yes too, also with a request for a separate bin. If your adapter kit includes a power bank, that item stays in your carry-on: TSA says portable chargers or power banks containing a lithium ion battery must be packed in carry-on bags. Plain phone chargers are rated Yes in both bags.",
+    "packingTip": "Coil the dongle's short cable and keep it in a zip pouch with your HDMI cord and USB-C hub, so the whole kit lifts out in one piece at screening.",
     "amazonKeyword": "hdmi to vga adapter compact",
     "relatedSlugs": [
       "hdmi-cables",
@@ -18,12 +18,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring HDMI to VGA Display Adapter in my carry-on bag?",
-        "answer": "Yes. Video adapters and dongles have no TSA restrictions. No special quantity limit applies."
+        "question": "Do I need to take cables and adapters out of my bag at TSA?",
+        "answer": "TSA has no cable rule, but its entries for game consoles and VR units ask travelers to pack electronics carefully and make sure all cords are wrapped."
       },
       {
-        "question": "Can I pack HDMI to VGA Display Adapter in checked luggage?",
-        "answer": "Yes. Compact HDMI-to-VGA video dongles are allowed in both carry-on and checked baggage."
+        "question": "Can I bring a projector with my video adapters?",
+        "answer": "Yes. TSA rates Projectors Yes for carry-on and checked bags and asks that they be placed in a separate bin for X-ray screening."
+      },
+      {
+        "question": "Do I have to take my laptop out at airport security?",
+        "answer": "TSA's Laptops entry asks you to remove the laptop from your bag and place it in a separate bin for X-ray screening."
+      },
+      {
+        "question": "Can I put a power bank in checked luggage with my adapters?",
+        "answer": "No. TSA says portable chargers or power banks containing a lithium ion battery must be packed in carry-on bags."
+      },
+      {
+        "question": "Are phone chargers allowed in checked bags?",
+        "answer": "Yes. TSA rates Phone Chargers Yes for both carry-on and checked bags."
       }
     ]
   },
@@ -74,9 +86,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Stick-on or magnetic phone grips and kickstands are permitted in carry-on and checked bags.",
-    "tsaRuleDetail": "Phone grips and stands have no TSA restrictions. No battery rules apply to passive grips.",
-    "packingTip": "A kickstand grip makes watching shows on a tray table much easier. Bring a spare grip if you like swapping cases on trips.",
+    "shortAnswer": "Yes. Stick-on, ring or magnetic phone grips and kickstands are allowed in carry-on and checked bags. TSA rates both magnets and cell phones Yes for each bag.",
+    "tsaRuleDetail": "TSA has no entry for phone grips or kickstands, but the parts they are made of are not restricted. Cell Phones are rated Yes for carry-on and checked bags, and so are Magnets, which covers magnetic grips and the metal plates that pair with them. A grip stuck to your phone simply travels with the phone. A few related items do carry conditions. A grip with a built-in battery likely works like a charging case, and TSA says spare lithium batteries, including power banks and cell phone battery charging cases, must be carried in carry-on baggage only. Selfie sticks are rated Yes in both bags. Phones themselves are lithium devices, and the FAA says such devices should be carried in carry-on baggage and, if checked, must be completely powered off and protected from accidental activation. At the checkpoint, TSA asks travelers to remove all items from their pockets, including non-metallic items, so the phone and grip go in the bin.",
+    "packingTip": "Leave the grip attached and put the phone in the bin with your other pocket items at screening. Once seated, a kickstand grip props the phone on a tray table for movies without a separate stand.",
     "amazonKeyword": "magnetic phone grip kickstand",
     "relatedSlugs": [
       "smartphone",
@@ -86,12 +98,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Phone Grip & Kickstand in my carry-on bag?",
-        "answer": "Yes. Phone grips and stands have no TSA restrictions. No battery rules apply to passive grips."
+        "question": "Are magnetic phone grips allowed on planes?",
+        "answer": "Yes. TSA rates Magnets Yes for both carry-on and checked bags, with no description or special instructions."
       },
       {
-        "question": "Can I pack Phone Grip & Kickstand in checked luggage?",
-        "answer": "Yes. Stick-on or magnetic phone grips and kickstands are permitted in carry-on and checked bags."
+        "question": "Can I pack my phone in checked luggage?",
+        "answer": "TSA allows cell phones in checked bags, but the FAA says lithium devices should be carried on and, if checked, must be completely powered off."
+      },
+      {
+        "question": "Is a battery charging phone case allowed in checked bags?",
+        "answer": "Not as a spare. TSA says spare lithium batteries, including cell phone battery charging cases, must be carried in carry-on baggage only."
+      },
+      {
+        "question": "Can I bring a selfie stick in my carry-on?",
+        "answer": "Yes. TSA's What Can I Bring list rates Selfie Stick Yes for both carry-on and checked bags."
+      },
+      {
+        "question": "Do I have to take my phone out of my pocket at security?",
+        "answer": "Yes. TSA's FAQ says travelers will be asked to remove all items from their pockets, including non-metallic items, before the imaging portal."
       }
     ]
   },
@@ -102,9 +126,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Front/rear lens caps and elastic lens-cap keeper cords are allowed in carry-on and checked luggage.",
-    "tsaRuleDetail": "Lens caps and camera accessories have no TSA restrictions. Keep camera bodies and lenses padded in your carry-on bag.",
-    "packingTip": "Attach a keeper strap so lens caps do not get misplaced outdoors. Pack extra rear caps if carrying multiple lenses.",
+    "shortAnswer": "Yes. Lens caps and elastic lens cap keepers are allowed in carry-on and checked bags. TSA rates digital cameras, tripods and camera monopods Yes in both bags too.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for lens caps or cap keepers, and a plastic cap on an elastic cord contains nothing TSA restricts. The camera gear around it is listed. Digital Cameras are rated Yes for carry-on and checked bags, and TSA adds that for items you carry on, you should check with your airline that they fit in the overhead bin or under the seat. Tripods, Camera Monopods and Selfie Sticks are rated Yes in both bags. Batteries bring the real conditions. Spare lithium ion and lithium metal camera batteries must be carried in carry-on baggage only, and the FAA says they must be protected from damage and short circuit. A lithium-powered camera can go in a checked bag only if it is completely powered off and protected from accidental activation. Undeveloped film is another case: TSA recommends carrying it on or asking for a hand inspection at the checkpoint.",
+    "packingTip": "Loop a keeper onto each lens so caps stay attached while you shoot outdoors. Put a rear cap on every spare lens and keep spare camera batteries in a small case in your carry-on.",
     "amazonKeyword": "camera lens cap with keeper strap",
     "relatedSlugs": [
       "camera-lens",
@@ -114,12 +138,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Camera Lens Cap & Keeper Strap in my carry-on bag?",
-        "answer": "Yes. Lens caps and camera accessories have no TSA restrictions. Keep camera bodies and lenses padded in your carry-on bag."
+        "question": "Can I put my camera in checked luggage?",
+        "answer": "TSA rates Digital Cameras Yes for checked bags, but the FAA says a lithium-powered camera in checked baggage must be completely powered off and protected."
       },
       {
-        "question": "Can I pack Camera Lens Cap & Keeper Strap in checked luggage?",
-        "answer": "Yes. Front/rear lens caps and elastic lens-cap keeper cords are allowed in carry-on and checked luggage."
+        "question": "Where do spare camera batteries go when flying?",
+        "answer": "In carry-on only. TSA says spare lithium ion and lithium metal batteries must be carried in carry-on baggage."
+      },
+      {
+        "question": "Can I bring a tripod in my carry-on?",
+        "answer": "Yes. TSA rates Tripods and Camera Monopods Yes for both carry-on and checked bags."
+      },
+      {
+        "question": "Should camera film go through the X-ray machine?",
+        "answer": "TSA recommends packing undeveloped film in carry-on bags or taking it to the checkpoint and asking for a hand inspection."
+      },
+      {
+        "question": "Is there a size limit for camera gear in a carry-on?",
+        "answer": "TSA sets none for cameras, but says to check with your airline that carry-on items fit in the overhead bin or under the seat."
       }
     ]
   },
@@ -290,9 +326,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Aloe vera cooling gels are treated as gels under TSA carry-on rules.",
-    "tsaRuleDetail": "Tubes or bottles over 3.4 oz (100 ml) must go in checked luggage. Carry-on gel containers must be 3.4 oz or smaller and fit in your quart liquids bag.",
-    "packingTip": "Pack a travel-size aloe gel tube if heading to a sunny or beach destination. Keep a bottle in checked baggage for longer stays.",
+    "shortAnswer": "Yes, with limits. Aloe vera after-sun gel counts as a gel, so carry-on tubes must be 3.4 oz (100 ml) or less in a quart-size bag. Larger sizes go in checked bags.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no aloe entry, but its liquids rule covers liquids, aerosols, gels, creams and pastes, and an aloe gel falls squarely in that group. In a carry-on, each container must be 3.4 ounces (100 milliliters) or less and fit in your quart-size bag, and TSA's FAQ limits each passenger to one such bag. Containers larger than 3.4 ounces should be packed in checked baggage. Sunscreen, Lotion and Cream are each rated Yes for carry-on up to 3.4 oz and Yes for checked bags. The Sunscreen entry adds that the FAA limits the total amount of restricted medicinal and toiletry articles, including aerosols, in checked baggage, so a large aloe bottle or spray likely counts toward that total. The FAA medicinal and toiletry articles row caps each container at 0.5 kg (18 oz) or 500 ml (17 fl oz) and the total per person at 2 kg (70 oz) or 2 L (68 fl oz). TSA adds that aerosol release buttons must be protected by caps.",
+    "packingTip": "Squeeze some aloe gel into a leak-proof travel tube of 3.4 oz or less for the flight and keep it in your quart bag. Seal a full-size bottle in a zip bag inside checked luggage for a beach trip.",
     "amazonKeyword": "aloe vera gel travel size",
     "relatedSlugs": [
       "sunscreen",
@@ -302,12 +338,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Aloe Vera After-Sun Gel in my carry-on bag?",
-        "answer": "Yes, with limits. Tubes or bottles over 3.4 oz (100 ml) must go in checked luggage. Carry-on gel containers must be 3.4 oz or smaller and fit in your quart liquids bag."
+        "question": "Can I bring aloe vera gel on a plane?",
+        "answer": "Yes. TSA's liquids rule covers gels, so carry-on containers must be 3.4 oz (100 ml) or less and fit in one quart-size bag."
       },
       {
-        "question": "Can I pack Aloe Vera After-Sun Gel in checked luggage?",
-        "answer": "Yes. Aloe vera cooling gels are treated as gels under TSA carry-on rules."
+        "question": "Can I pack a large bottle of aloe in checked luggage?",
+        "answer": "Yes. TSA's liquids rule says containers larger than 3.4 oz (100 ml) should be packed in checked baggage."
+      },
+      {
+        "question": "Is aloe spray allowed in a carry-on?",
+        "answer": "Only in travel size. TSA's quart-bag rule covers aerosols too, and TSA says aerosol release buttons must be protected by caps."
+      },
+      {
+        "question": "Does after-sun lotion follow the same rule?",
+        "answer": "Yes. TSA rates Lotion Yes for carry-on in containers of 3.4 oz (100 ml) or less and Yes for checked bags."
+      },
+      {
+        "question": "What happens if my aloe gel alarms at screening?",
+        "answer": "TSA says any liquid, aerosol, gel, cream or paste that alarms during screening will require additional screening."
       }
     ]
   },
@@ -438,9 +486,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Replacement travel mug lids and silicone sealing rings are permitted in carry-on and checked bags.",
-    "tsaRuleDetail": "Empty mug lids and gaskets have no TSA restrictions. Any liquid inside a mug at a TSA checkpoint must follow liquid rules (empty bottles/mugs are fine).",
-    "packingTip": "Carry a spare silicone gasket if your travel mug has seen heavy use. Make sure the lid is empty before going through security.",
+    "shortAnswer": "Yes. Spare travel mug lids and silicone gaskets are allowed in carry-on and checked bags. A mug with drink still inside is limited to 3.4 oz (100 ml) in carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for mug lids or sealing rings, and an empty plastic lid or silicone gasket contains nothing TSA restricts. The container rules are what matter. TSA's Coffee Thermos (empty) entry is rated Yes for both bags and says you may take empty drink containers through the checkpoint and fill them afterward. Empty Water Bottles are rated Yes in both bags as well. Leftover drink is the usual snag. Coffee (Liquid) is limited to 3.4 oz (100 ml) in carry-on bags and is Yes for checked bags, so a mug or lid still holding coffee counts as a liquid, and TSA says any liquid that alarms during screening needs additional screening. Ice is allowed through the checkpoint if frozen solid at screening; partially melted ice must meet the 3-1-1 rule. Ground coffee packed alongside the mug is a food item: TSA rates Coffee (Beans or Ground) Yes in both bags, though officers may ask you to separate foods and powders.",
+    "packingTip": "Dry the gasket fully before packing so it does not trap odors, and store it inside the lid in a small zip bag. Empty and rinse your mug before the checkpoint, then refill it at a water station airside.",
     "amazonKeyword": "insulated travel mug replacement lid",
     "relatedSlugs": [
       "coffee-mug-travel",
@@ -450,12 +498,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Replacement Mug Lid & Gasket in my carry-on bag?",
-        "answer": "Yes. Empty mug lids and gaskets have no TSA restrictions. Any liquid inside a mug at a TSA checkpoint must follow liquid rules (empty bottles/mugs are fine)."
+        "question": "Can I bring an empty travel mug through TSA?",
+        "answer": "Yes. TSA says you may take empty drink containers through the checkpoint and fill them afterward."
       },
       {
-        "question": "Can I pack Replacement Mug Lid & Gasket in checked luggage?",
-        "answer": "Yes. Replacement travel mug lids and silicone sealing rings are permitted in carry-on and checked bags."
+        "question": "Can I bring coffee in my travel mug through security?",
+        "answer": "Only 3.4 oz (100 ml) or less. TSA rates Coffee (Liquid) Yes for carry-on within that size and Yes for checked bags."
+      },
+      {
+        "question": "Can I bring ice in my travel mug?",
+        "answer": "Yes, if it is frozen solid. TSA's Ice entry says frozen liquid items are allowed when frozen solid at screening; partially melted ice must meet 3-1-1."
+      },
+      {
+        "question": "Can I bring ground coffee to brew on my trip?",
+        "answer": "Yes. TSA rates Coffee (Beans or Ground) Yes in both bags, though officers may ask you to separate foods and powders."
+      },
+      {
+        "question": "Is an empty water bottle allowed in checked luggage?",
+        "answer": "Yes. TSA rates Empty Water Bottle Yes for both carry-on and checked bags."
       }
     ]
   },
@@ -466,9 +526,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "CPAP tubing, masks, headgear, and cushions are medical supplies and are generally permitted in carry-on and checked baggage.",
-    "tsaRuleDetail": "Medical devices and accessories are exempt from standard carry-on bag limits when declared. Keep parts clean and protected in a dedicated medical pouch.",
-    "packingTip": "Pack CPAP supplies in your carry-on rather than checked bags in case luggage is delayed. Bring travel-size cleaning wipes for mask cushions.",
+    "shortAnswer": "Yes. CPAP masks, cushions, headgear and tubing can go in carry-on and checked bags, and TSA lets them stay in their carrying case for X-ray screening.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Nebulizers, CPAPs, BiPAPs, and APAPs as allowed in both carry-on and checked bags with special instructions, and its disabilities and medical conditions page names facemasks and tubing too. In standard lanes those parts may remain in their carrying case for X-ray screening but may be required to be removed from the carry-on, while in TSA PreCheck lanes they may stay in the case and in the carry-on. Extras are where travelers get confused. Liquids associated with a nebulizer are exempt from the 3-1-1 liquids rule in reasonable quantities, but a mask cleaning spray is not named in that exemption, so it likely has to meet the 3.4 oz (100 ml) container limit in carry-on. TSA also says devices containing lithium batteries should be carried in carry-on baggage.",
+    "packingTip": "Keep the mask, tubing and cushions in a clean zip bag inside the CPAP case so the whole set goes through X-ray together. Packing the kit in your carry-on means you still have it if a checked bag is delayed.",
     "amazonKeyword": "cpap hose mask travel case",
     "relatedSlugs": [
       "cpap-machine",
@@ -478,12 +538,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring CPAP Hose, Mask & Cushion Kit in my carry-on bag?",
-        "answer": "Yes. Medical devices and accessories are exempt from standard carry-on bag limits when declared. Keep parts clean and protected in a dedicated medical pouch."
+        "question": "Do I have to take my CPAP mask and hose out of the case at airport security?",
+        "answer": "Usually not. TSA says facemasks and tubing may remain in their carrying case for X-ray screening, though you may be asked to remove them from the carry-on."
       },
       {
-        "question": "Can I pack CPAP Hose, Mask & Cushion Kit in checked luggage?",
-        "answer": "Yes. CPAP tubing, masks, headgear, and cushions are medical supplies and are generally permitted in carry-on and checked baggage."
+        "question": "Can I pack spare CPAP tubing and cushions in checked luggage?",
+        "answer": "Yes. TSA rates CPAP equipment as allowed in checked bags, and tubing and cushions hold no batteries or liquids."
+      },
+      {
+        "question": "Is CPAP mask cleaning spray allowed in a carry-on bag?",
+        "answer": "Only nebulizer liquids are named as exempt, so a cleaning spray likely must meet 3-1-1: 3.4 ounces (100 ml) or less per container."
+      },
+      {
+        "question": "Can a spare CPAP battery go in my checked bag?",
+        "answer": "No. The FAA says spare lithium batteries must be carried on and cannot be checked, and lithium-ion batteries rated 101 to 160 Wh need airline approval."
+      },
+      {
+        "question": "Should I tell the TSA officer I am carrying CPAP supplies?",
+        "answer": "You can. TSA says you may inform the officer of a medical condition verbally, with the TSA Notification Card or with medical documentation."
       }
     ]
   },
@@ -614,9 +686,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Keychain loops, luggage straps, and holders for Bluetooth trackers are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Tracker holders and straps have no TSA restrictions. Coin-cell batteries inside trackers follow standard small-battery guidelines.",
-    "packingTip": "Attach a tracker loop inside your carry-on or checked bag rather than on the outside where it can snag. Test that your tracker connects to your phone before leaving home.",
+    "shortAnswer": "Yes. A tracker holder loop is fine in carry-on and checked bags. The FAA allows a tracker in checked bags only up to 0.3 g lithium metal or 2.7 Wh lithium-ion.",
+    "tsaRuleDetail": "TSA's list has no entry for tracker holders or keychain loops. A leather, silicone or fabric loop is not a liquid, battery or sharp object, so it is very likely screened like any small accessory. The rule that matters is for the tracker inside. The FAA PackSafe battery page allows Bluetooth location trackers in carry-on bags, and in checked bags only when the lithium metal content is no more than 0.3 grams or a lithium-ion battery is rated no more than 2.7 Wh. Spare coin cells are the other trap. TSA says spare lithium metal batteries must be carried in carry-on baggage only and are limited to 2 grams of lithium per battery, while the FAA wants every spare protected from damage and short circuit. Holders that double as gadgets are a separate story: TSA prohibits multi-tools with knives of any length in carry-on bags.",
+    "packingTip": "Clip the holder to an inside loop of your bag so it does not slide around in the bin. Keep spare coin batteries in their original pack or with the terminals covered.",
     "amazonKeyword": "luggage tracker holder loop leather",
     "relatedSlugs": [
       "airtag-tracker",
@@ -626,12 +698,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Tracker Tag Holder Loop in my carry-on bag?",
-        "answer": "Yes. Tracker holders and straps have no TSA restrictions. Coin-cell batteries inside trackers follow standard small-battery guidelines."
+        "question": "Can I leave a Bluetooth tracker in my checked suitcase?",
+        "answer": "The FAA allows trackers in checked bags when lithium metal content is 0.3 grams or less, or a lithium-ion battery is 2.7 Wh or less. If unsure, keep it in carry-on."
       },
       {
-        "question": "Can I pack Tracker Tag Holder Loop in checked luggage?",
-        "answer": "Yes. Keychain loops, luggage straps, and holders for Bluetooth trackers are allowed in carry-on and checked bags."
+        "question": "Can I pack spare tracker coin batteries in checked luggage?",
+        "answer": "Not lithium ones. The FAA says spare lithium batteries must be carried on and cannot be checked, and lithium metal cells are capped at 2 grams of lithium each."
+      },
+      {
+        "question": "Do I have to remove a tracker from its holder at security?",
+        "answer": "Likely not. TSA has no tracker or holder entry and no removal rule for them, though all carry-on property must still be screened."
+      },
+      {
+        "question": "Is a keychain tracker holder with a built-in multi-tool allowed in carry-on?",
+        "answer": "Only without a blade. TSA prohibits multi-tools with knives of any length in carry-on bags."
+      },
+      {
+        "question": "Do rechargeable trackers have different rules from coin-cell trackers?",
+        "answer": "For checked bags, yes. The FAA limits a rechargeable lithium-ion tracker in checked baggage to 2.7 Wh, while trackers of either kind are allowed in carry-on bags."
       }
     ]
   },
@@ -922,9 +1006,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Solid silicone or water-filled teething rings are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Solid teething toys are permitted in carry-on and checked baggage. Any cooling gel or liquid inside a teether is small, though solid silicone avoids leak concerns.",
-    "packingTip": "Solid food-grade silicone teethers are easy to sanitize and do not leak. Keep one in a clip-on pouch for soothing during takeoff and landing.",
+    "shortAnswer": "Yes. Solid and liquid-filled teething rings are allowed in carry-on and checked bags, and TSA names liquid-filled teethers among baby items allowed in carry-on.",
+    "tsaRuleDetail": "TSA does not list solid teething rings, but a silicone ring is not a liquid or sharp item, so it very likely travels like any baby toy. Liquid-filled teethers are covered directly: TSA's guidance for formula, breast milk and baby food says cooling accessories are allowed in carry-ons, along with liquid-filled teethers. Keeping it cold is where parents get confused. Ice packs, freezer packs and frozen gel packs used to cool formula, breast milk, toddler drinks or baby food are allowed in carry-ons, and if they are partially frozen or slushy they go through the same extra screening as those liquids. Any other gel ice pack must be frozen solid at screening, or meet the 3-1-1 rule if partially melted. The teether still goes on the X-ray belt, since carry-on property of all passengers must be screened.",
+    "packingTip": "Chill the teether at home and carry it in a small insulated pouch with a frozen gel pack, near the top of your bag so it is easy to hand over for a closer look.",
     "amazonKeyword": "silicone baby teething ring toy",
     "relatedSlugs": [
       "baby-pacifier-teether",
@@ -934,12 +1018,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Baby Teething Ring in my carry-on bag?",
-        "answer": "Yes. Solid teething toys are permitted in carry-on and checked baggage. Any cooling gel or liquid inside a teether is small, though solid silicone avoids leak concerns."
+        "question": "Can I bring a water-filled teether through TSA?",
+        "answer": "Yes. TSA's breast milk and formula guidance says liquid-filled teethers are allowed in carry-on bags along with cooling accessories."
       },
       {
-        "question": "Can I pack Baby Teething Ring in checked luggage?",
-        "answer": "Yes. Solid silicone or water-filled teething rings are allowed in carry-on and checked bags."
+        "question": "Can I bring an ice pack to keep a teething ring cold?",
+        "answer": "TSA allows ice packs and frozen gel packs that cool formula, breast milk, toddler drinks or baby food in carry-ons. Other gel packs must be frozen solid, or meet 3-1-1 if partially melted."
+      },
+      {
+        "question": "Does a teething toy have to go through the X-ray machine?",
+        "answer": "Yes. TSA asks travelers to place carry-on items such as children's toys, bags and blankets on the X-ray belt for screening."
+      },
+      {
+        "question": "Can I bring baby food pouches along with the teether?",
+        "answer": "Yes. Baby and toddler food, including puree pouches, is allowed in carry-on over 3.4 ounces (100 ml); tell the officer at the start of screening."
+      },
+      {
+        "question": "Can a frozen teether go through the security checkpoint?",
+        "answer": "Yes. TSA allows frozen liquid items through when frozen solid, and liquid-filled teethers are allowed in carry-on under its baby item guidance."
       }
     ]
   },
@@ -950,9 +1046,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Soft-flap spill-proof toddler snack cups are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Empty or solid-snack-filled cups are allowed through TSA. Liquids inside cups follow standard or infant liquid rules.",
-    "packingTip": "Fill with dry puffs, cereal, or crackers rather than messy liquids. Flexible silicone flaps are gentle on little hands.",
+    "shortAnswer": "Yes. A spill-proof snack cup, empty or filled with dry snacks, is allowed in carry-on and checked bags. Any juice or milk in it follows TSA's liquids rules.",
+    "tsaRuleDetail": "TSA has no snack cup entry, but it allows an Empty Water Bottle in both bags, and an empty cup is very likely treated the same way. The contents decide the rest. TSA rates Snacks as allowed in both bags and says solid food items, not liquids or gels, can travel in either your carry-on or checked baggage. Drinks are different. Formula, breast milk, toddler drinks and baby or toddler food, including puree pouches, may exceed 3.4 ounces (100 ml) in carry-on and do not need to fit in the quart bag, but you should tell the officer at the start of screening and remove them to be screened separately. Officers may also ask you to separate foods that clutter a bag. On flights arriving in the US, CBP requires travelers to declare fruits, vegetables, meats and plant products.",
+    "packingTip": "Fill the cup with dry snacks such as crackers or cereal and keep it near the top of your carry-on. Rinse and dry it before packing it in a checked bag.",
     "amazonKeyword": "spill proof toddler snack cup silicone",
     "relatedSlugs": [
       "baby-snacks-puffs",
@@ -962,12 +1058,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Spill-Proof Kids Snack Cup in my carry-on bag?",
-        "answer": "Yes. Empty or solid-snack-filled cups are allowed through TSA. Liquids inside cups follow standard or infant liquid rules."
+        "question": "Can I bring crackers or cereal for my toddler through airport security?",
+        "answer": "Yes. TSA rates snacks as allowed in carry-on and checked bags, and solid foods are not held to the 3.4 ounce liquids rule."
       },
       {
-        "question": "Can I pack Spill-Proof Kids Snack Cup in checked luggage?",
-        "answer": "Yes. Soft-flap spill-proof toddler snack cups are allowed in carry-on and checked bags."
+        "question": "Can I bring juice or milk for my toddler in a carry-on?",
+        "answer": "Yes. TSA allows toddler drinks, formula and breast milk over 3.4 ounces in carry-on; tell the officer at the start of screening."
+      },
+      {
+        "question": "Do I have to empty my child's snack cup at TSA?",
+        "answer": "Not for dry snacks. TSA says solid food items, not liquids or gels, can be transported in either your carry-on or checked baggage."
+      },
+      {
+        "question": "Can I bring applesauce or yogurt pouches for my child?",
+        "answer": "Yes for children. TSA lists baby and toddler food, including puree pouches, among items allowed in carry-on in quantities greater than 3.4 ounces."
+      },
+      {
+        "question": "Can I take fresh fruit in a snack cup on an international flight to the US?",
+        "answer": "You must declare it. CBP requires travelers entering the US to declare fruits and vegetables, and undeclared prohibited items are confiscated."
       }
     ]
   },

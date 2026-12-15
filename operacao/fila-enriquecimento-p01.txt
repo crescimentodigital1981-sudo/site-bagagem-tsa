@@ -1,36 +1,6 @@
 # Fila de enriquecimento do P01 (ordem: mais impressoes no Search Console 3 meses, export 15/12/2026)
 # Paginas com menos de 160 palavras. Feitas em 11/12 e 15/12: 70 paginas (ondas 0, 1 e 2); 15/12 ondas 3 e 4: mais 59; noite 15-16/12: blocos de 30.
 # Ao terminar cada onda, apague as linhas feitas deste arquivo no mesmo commit.
-contoured-3d-eye-mask
-silicone-earplugs-reusable
-baby-pacifier-clip-strap
-travel-changing-pad-portable
-compass-hiking-baseplate
-hdmi-to-vga-adapter-dongle
-phone-ring-holder-grip-stand
-camera-lens-cap-keeper
-after-sun-aloe-gel-tube
-travel-mug-lid-seal-gasket
-cpap-tubing-mask-kit
-air-tag-holder-keychain-loop
-baby-teething-ring-chilled
-kids-snack-cup-spill-proof
-usb-c-to-usb-a-otg-adapter
-camera-wrist-strap-paracord
-hair-serum-silicone-dropper
-shaving-soap-puck-bowl
-key-fob-silicone-cover
-portable-label-maker
-usb-audio-interface
-electric-fabric-shaver
-cold-wax-strips
-dry-body-brush
-pregnancy-test-strips
-orthodontic-braces-wax
-nasal-strips-snoring
-nicotine-gum-patches
-tarot-cards-deck
-travel-chess-set
 pocket-ashtray
 airplane-seat-back-organizer
 sleep-mouth-tape

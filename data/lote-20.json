@@ -33,9 +33,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, a handheld or Bluetooth portable label maker is allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags. If it has a built-in rechargeable lithium battery (like Niimbot or Phomemo thermal makers), keep it in your carry-on. Allowed in checked bags if it runs on standard AA/AAA batteries—remove loose lithium batteries first.",
-    "packingTip": "Lock or power off the label maker so it does not accidentally feed and waste a full roll of tape inside your bag. The tiny enclosed tape cutter blade inside standard label makers is completely allowed by TSA.",
+    "shortAnswer": "Yes. Label makers are allowed in carry-on and checked bags. If yours has a built-in lithium battery, the FAA says it must be fully powered off and protected if checked.",
+    "tsaRuleDetail": "TSA has no label maker entry, but it allows handheld electronics such as Tablets and Cell Phones in both bags. The power source sets the details. If your model runs on a built-in rechargeable lithium battery, it falls under TSA's rule for lithium batteries in a device, rated allowed in carry-on and allowed in checked bags with special instructions. The FAA says such devices should be carried in carry-on baggage, and if checked they must be completely powered off and protected to prevent unintentional activation or damage. Models that take AA or AAA cells are simpler: TSA rates dry batteries as allowed in both bags, and they must be protected from damage and short circuit. Spare lithium batteries, including power banks, must stay in carry-on. TSA also asks travelers to pack electronics carefully, with all cords wrapped.",
+    "packingTip": "Pack the label maker in its hard case in your carry-on with the charging cable wrapped. If it must go in a checked bag, switch it fully off and pad it so the power button cannot be pressed in transit.",
     "amazonKeyword": "hard travel case bluetooth portable label maker",
     "relatedSlugs": [
       "portable-printer-thermal",
@@ -44,12 +44,24 @@
     ],
     "faqs": [
       {
-        "question": "Will TSA confiscate a label maker because of the internal tape cutter?",
-        "answer": "No. The tiny recessed cutter blade is fully enclosed inside the plastic housing and poses no safety risk."
+        "question": "Can I bring a Bluetooth label maker in my carry-on?",
+        "answer": "Yes. The FAA says portable electronic devices with lithium batteries should be carried in carry-on baggage."
       },
       {
-        "question": "Can I bring extra thermal label rolls in my carry-on?",
-        "answer": "Yes, adhesive paper and thermal label rolls are completely allowed in both carry-on and checked bags."
+        "question": "Can I pack a label maker that uses AA batteries in checked luggage?",
+        "answer": "Yes. TSA rates dry batteries such as AA and AAA as allowed in both bags, and the FAA says they must be protected from damage and short circuit."
+      },
+      {
+        "question": "Can spare label maker batteries go in checked bags?",
+        "answer": "Alkaline spares can. Spare lithium batteries cannot, since the FAA says they must be carried on and cannot be checked."
+      },
+      {
+        "question": "Do I need to take a label maker out of my bag at TSA?",
+        "answer": "TSA has no label maker entry. Its list asks for laptops and full-sized game consoles in a separate bin, and TSA travel tips advise de-cluttering carry-on bags to make screening easier."
+      },
+      {
+        "question": "Is there a battery size limit for a rechargeable label maker on a plane?",
+        "answer": "Yes. The FAA limits lithium-ion batteries to 100 Wh each without approval, and batteries of 101 to 160 Wh need airline approval."
       }
     ]
   },
@@ -60,9 +72,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, a portable USB audio interface (such as Focusrite Scarlett or Universal Audio Volt) is allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags. Because it is a dense metal electronic box, TSA officers may ask you to place it in a separate bin for X-ray screening. Allowed in checked bags, though keeping it in your carry-on protects the gain knobs and XLR jacks from impact damage.",
-    "packingTip": "Disconnect all XLR and USB cables before packing so the ports are not bent inside your backpack. Use a fitted EVA hard-shell case to protect the protruding volume knobs from pressure.",
+    "shortAnswer": "Yes. A USB audio interface can go in carry-on and checked bags. TSA lists no item rule for it; only interfaces with a built-in lithium battery get extra rules.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for audio interfaces, so the closest guidance comes from similar gear. Speakers and Headphones are both rated Yes for carry-on and Yes for checked bags, and Laptops are allowed in both. In a standard lane, laptops must go in a separate bin for X-ray screening, and full-sized video game consoles get the same instruction. The list gives no such instruction for audio interfaces, though TSA says all passenger items must undergo security screening. Most desktop interfaces run on USB power with no battery. If yours has a built-in rechargeable battery, FAA PackSafe says lithium devices should travel in the cabin, and in checked bags they must be completely powered off and protected from accidental activation. TSA PreCheck travelers do not need to remove laptops.",
+    "packingTip": "Unplug every USB and XLR cable and coil them in a separate pouch. A padded case protects the gain knobs and jacks if the bag is gate-checked.",
     "amazonKeyword": "focusrite scarlett audio interface case",
     "relatedSlugs": [
       "microphone-podcast",
@@ -71,12 +83,24 @@
     ],
     "faqs": [
       {
-        "question": "Do I need to take my audio interface out at TSA?",
-        "answer": "If you are in a standard screening lane, removing medium-sized electronics like an audio interface helps prevent a secondary bag check."
+        "question": "Do I need to take a USB audio interface out of my bag at TSA?",
+        "answer": "TSA's list asks for laptops and full-sized game consoles in a separate bin in standard lanes, but does not name audio interfaces."
       },
       {
-        "question": "Can I bring XLR microphone cables in my carry-on?",
-        "answer": "Yes, coiled XLR and 1/4-inch audio cables are completely allowed in carry-on luggage."
+        "question": "Can I bring XLR and USB cables in my carry-on?",
+        "answer": "Yes. TSA rates Extension Cords Yes for both carry-on and checked bags and asks travelers to pack electronics carefully with all cords wrapped."
+      },
+      {
+        "question": "Is an audio interface with a built-in battery allowed in checked luggage?",
+        "answer": "FAA PackSafe says lithium battery devices should be carried in the cabin, and any packed in checked bags must be completely powered off and protected from accidental activation."
+      },
+      {
+        "question": "Can I pack a power bank for my recording rig in checked baggage?",
+        "answer": "No. TSA rates Power Banks No for checked bags, and FAA rules say spare lithium batteries and power banks must be carried on."
+      },
+      {
+        "question": "Can I bring studio headphones and a small monitor speaker on a plane?",
+        "answer": "Yes. TSA rates Headphones and Speakers Yes in both bags and suggests checking that speakers fit in the overhead bin or under the seat."
       }
     ]
   },
@@ -87,9 +111,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, an electric fabric shaver or sweater pill remover is allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags because the rotary blades are safely covered by a perforated metal foil guard. Rechargeable models with lithium batteries must go in carry-on. Allowed in checked bags if powered by standard AA alkaline batteries.",
-    "packingTip": "Snap the clear plastic safety cap over the metal foil head so it does not dent inside your suitcase. Empty the lint catcher compartment before packing so fuzz does not spill into your bag.",
+    "shortAnswer": "Yes. Electric fabric shavers are allowed in carry-on and checked bags. A rechargeable one with a lithium battery must be fully powered off if checked.",
+    "tsaRuleDetail": "A fabric shaver, sometimes sold as a lint remover or sweater shaver, has no entry of its own on TSA's What Can I Bring list. The nearest matches are Electric Razors and Hair Clippers, both rated Yes for carry-on and Yes for checked bags. Because the blade sits behind a guard, the shaver is likely screened as a grooming appliance, not a loose blade. Loose blades are different: TSA lists Razor-Type Blades as No in carry-on, saying razor blades not in a cartridge are prohibited there, so spare blade discs may be safer in checked luggage. Power source matters too. AA or AAA models fall under TSA's Dry batteries entry, rated Yes in both bags. For USB rechargeable models, FAA PackSafe says lithium battery devices should ride in the cabin, and in checked bags they must be completely powered off and protected from accidental activation.",
+    "packingTip": "Empty the lint chamber, snap on the blade cover and switch it off. For AA models, pull one battery so the shaver cannot run inside your suitcase.",
     "amazonKeyword": "rechargeable travel electric fabric shaver hard case",
     "relatedSlugs": [
       "lint-roller",
@@ -99,11 +123,23 @@
     "faqs": [
       {
         "question": "Will TSA take away a battery-powered sweater shaver?",
-        "answer": "No. Like electric foil razors, electric fabric shavers have enclosed blades and are permitted in carry-on luggage."
+        "answer": "It is unlikely, since TSA rates the closest items, Electric Razors and Hair Clippers, Yes in both bags. Officers make the final decision at the checkpoint."
       },
       {
-        "question": "Can I bring replacement blades for a fabric shaver in carry-on?",
-        "answer": "Loose replacement rotary blades are better placed in checked luggage so they are not flagged as loose razor blades."
+        "question": "Can I bring replacement blades for a fabric shaver in my carry-on?",
+        "answer": "TSA lists Razor-Type Blades as No for carry-on and Yes for checked bags, so loose spare blades are safer in your checked suitcase."
+      },
+      {
+        "question": "Can I pack a rechargeable lint remover in checked luggage?",
+        "answer": "Yes, but FAA PackSafe says a lithium battery device in checked baggage must be completely powered off and protected to prevent accidental activation."
+      },
+      {
+        "question": "Are AA batteries for a fabric shaver allowed on a plane?",
+        "answer": "Yes. TSA rates Dry batteries (AA, AAA, C, and D) Yes in carry-on and checked bags and says they must be protected from damage and from creating sparks."
+      },
+      {
+        "question": "Do I need to take a fabric shaver out of my bag at screening?",
+        "answer": "No TSA entry asks for it; the Electric Razors entry carries no special instructions, unlike laptops, which go in a separate bin in standard lanes."
       }
     ]
   },
@@ -141,9 +177,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, pre-coated cold wax hair removal strips are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags. Because the wax is a thin solid layer pressed between paper strips, they do not count toward your 3-1-1 liquids bag. Allowed in checked bags with no restrictions.",
-    "packingTip": "Keep the box away from direct heat so the wax does not soften and ooze out of the paper backing. Note that jarred sugar wax or microwaveable wax tubs are treated as gels and must be 3.4 oz (100 ml) or less in carry-on.",
+    "shortAnswer": "Yes. Cold wax strips are allowed in carry-on and checked bags. Soft wax in a tub likely counts as a gel or paste: 3.4 oz (100 ml) or less in carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for wax strips. Pre-coated cold strips are likely treated like solid toiletries such as Chapsticks and Lipsticks, which TSA rates Yes for both bags. The confusion comes from other wax products. Soft wax or sugaring paste in a jar or tube likely counts as a gel or paste under the 3-1-1 rule, so in carry-on it needs a container of 3.4 ounces or less inside your one quart-size bag. The small finishing wipes found in many strip boxes are close to TSA's Makeup Wipes and Baby Wipes entries, which are rated Yes for carry-on and checked bags. Tools follow their own rules: Tweezers are Yes in both bags, while scissors are allowed in carry-on only if they are less than 4 inches from the pivot point.",
+    "packingTip": "Keep the strips flat in their original sleeve between cardboard so they do not bend. Pack any soft wax tub in your liquids bag.",
     "amazonKeyword": "travel size cold wax strips kit",
     "relatedSlugs": [
       "epilator",
@@ -152,12 +188,24 @@
     ],
     "faqs": [
       {
-        "question": "Are wax warmers and hard wax beads allowed in carry-on?",
-        "answer": "Yes! Solid hard wax beads and small electric wax warmers are allowed in both carry-on and checked luggage."
+        "question": "Do cold wax strips have to go in my quart-size liquids bag?",
+        "answer": "TSA has no wax strip entry, and pre-coated strips are likely screened as solids. Soft wax, sugaring paste or cream sold in a jar or tube likely falls under the 3.4 oz (100 ml) carry-on rule."
       },
       {
-        "question": "Do the tiny oil finishing wipes in wax strip boxes count as liquids?",
-        "answer": "No, individual damp post-wax wipes are allowed outside your liquids bag."
+        "question": "Do the oil finishing wipes in a wax strip box count as liquids?",
+        "answer": "TSA rates Makeup Wipes and Baby Wipes Yes for carry-on and checked bags with no size condition, so sealed finishing wipes are likely fine outside the liquids bag."
+      },
+      {
+        "question": "Can I bring tweezers with my waxing kit in carry-on?",
+        "answer": "Yes. TSA rates Tweezers Yes in both bags and asks that sharp objects in checked bags be sheathed or securely wrapped."
+      },
+      {
+        "question": "Are small scissors for trimming wax strips allowed in carry-on?",
+        "answer": "TSA allows scissors in carry-on only if the blades are less than 4 inches from the pivot point. Longer scissors must go in checked bags."
+      },
+      {
+        "question": "Can I bring numbing cream or after-wax lotion on a plane?",
+        "answer": "Yes. TSA rates Cream and Lotion Yes in carry-on up to 3.4 oz (100 ml) and Yes in checked bags."
       }
     ]
   },
@@ -195,9 +243,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, wooden or bamboo dry exfoliating body brushes are completely allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "Allowed in carry-on luggage with no TSA restrictions. Allowed in checked bags with no restrictions.",
-    "packingTip": "Choose a compact palm-sized brush with a canvas hand strap rather than a long-handled shower brush to save space in your toiletry bag. Store it inside a breathable cotton drawstring pouch so the stiff bristles do not snag delicate clothing.",
+    "shortAnswer": "Yes. A dry body brush is allowed in both carry-on and checked bags. TSA has no brush entry; only a body oil or lotion packed with it must be 3.4 oz or less.",
+    "tsaRuleDetail": "Dry brushes have no entry on TSA's What Can I Bring list. A brush has no liquid, battery or blade, so it is likely screened like any personal item, and a Toothbrush is rated Yes for both bags. Problems usually come from what travels with the brush. Body oil, lotion or a cream scrub is a liquid, cream or paste under the 3-1-1 rule, so carry-on containers must be 3.4 ounces (100 milliliters) or less and fit in one quart-size bag. TSA rates Lotion this way. A battery-powered or sonic body brush is a different item: FAA PackSafe says lithium battery devices should be carried in the cabin and must be completely powered off and protected if checked.",
+    "packingTip": "Let the bristles dry fully, then slip the brush into a breathable cotton pouch. Pack body oil separately in a travel bottle inside your liquids bag.",
     "amazonKeyword": "compact travel dry body brush cotton pouch",
     "relatedSlugs": [
       "body-scrub-exfoliant",
@@ -206,12 +254,24 @@
     ],
     "faqs": [
       {
-        "question": "Are natural boar-bristle dry brushes allowed on international flights?",
-        "answer": "Yes, commercially manufactured wooden and boar-bristle bath brushes are permitted on both domestic and international flights."
+        "question": "Can I bring a long-handled back brush in my carry-on?",
+        "answer": "TSA's list has no brush entry and sets no size limit for brushes. The TSA FAQ notes that officers make the final decision at the checkpoint."
       },
       {
-        "question": "Can I bring a long-handled back brush in my carry-on?",
-        "answer": "Yes, wooden or plastic bath brushes are allowed in carry-on bags as long as they fit inside your luggage."
+        "question": "Can I bring body oil for dry brushing in my carry-on?",
+        "answer": "Yes, in containers of 3.4 ounces (100 milliliters) or less inside one quart-size bag. Larger bottles can go in checked luggage."
+      },
+      {
+        "question": "Is a sugar or salt body scrub allowed in carry-on?",
+        "answer": "TSA has no scrub entry, but a wet scrub is likely treated as a paste under the 3.4 oz (100 ml) carry-on rule, like Cream and Lotion."
+      },
+      {
+        "question": "Can I pack an electric or sonic body brush in checked luggage?",
+        "answer": "FAA PackSafe says lithium battery devices should go in the cabin, and in checked bags they must be completely powered off and protected from accidental activation."
+      },
+      {
+        "question": "Does a dry brush need to come out of my bag at screening?",
+        "answer": "No TSA list entry asks for it, but TSA travel tips advise de-cluttering and organizing carry-on bags to make screening easier."
       }
     ]
   },
@@ -342,9 +402,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, digital and paper-strip home pregnancy tests are completely allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags with no TSA restrictions. They contain no liquids and do not need to be removed during screening. Allowed in checked bags with no restrictions.",
-    "packingTip": "Keep tests sealed inside their individual foil wrappers until ready to use so moisture does not ruin the test strip. Carry them in a small opaque toiletry pouch for privacy if you prefer.",
+    "shortAnswer": "Yes. Pregnancy tests and test strips are allowed in carry-on and checked bags. TSA has no entry for them; digital tests with a small battery can also go in either bag.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not include pregnancy or ovulation tests. The closest entry is the Blood Sugar Test Kit, rated Yes for carry-on and Yes for checked bags, and dry paper strips or cassette tests contain no liquid, blade or loose battery. Digital tests hold a small built-in battery, and TSA rates lithium batteries installed in a device Yes for carry-on; a tiny button cell is likely well under TSA's 2 gram limit for lithium metal batteries. The confusing cases are the items packed alongside. Fertility medicines in liquid or injectable form fall under TSA's Medications (Liquid) entry, which allows medically necessary amounts above 3.4 ounces when you tell the officer at the start of screening. Pills and other solid medications are allowed but must be screened.",
+    "packingTip": "Keep tests in their sealed foil wrappers inside a small opaque pouch, so the box is not crushed and stays private if a bag is opened. Keeping them in your carry-on means they stay with you if a checked bag is delayed.",
     "amazonKeyword": "discreet opaque zippered travel pouch personal items",
     "relatedSlugs": [
       "feminine-care-pads",
@@ -353,12 +413,24 @@
     ],
     "faqs": [
       {
-        "question": "Will airport X-ray scanners ruin a digital pregnancy test?",
-        "answer": "No. Standard airport X-ray machines do not affect the chemical strips or digital sensors inside pregnancy tests."
+        "question": "Are ovulation test strips allowed in carry-on luggage?",
+        "answer": "TSA has no entry for ovulation strips, but dry test strips contain no liquid or battery, and the similar Blood Sugar Test Kit is rated Yes for carry-on and checked bags."
       },
       {
-        "question": "Are ovulation test strips allowed in carry-on luggage?",
-        "answer": "Yes, ovulation (LH) test strips and kits are completely allowed in both carry-on and checked bags."
+        "question": "Can I bring a digital pregnancy test through airport security?",
+        "answer": "Yes. TSA rates lithium batteries installed in a device Yes for carry-on, and a digital test's button cell is likely far below the limits."
+      },
+      {
+        "question": "Can I fly with fertility injections and syringes?",
+        "answer": "Yes. TSA allows medically necessary liquid medications above 3.4 ounces in carry-on if you declare them, and TSA Cares says syringes and similar supplies must be screened."
+      },
+      {
+        "question": "Do I need a prescription label for fertility pills at TSA?",
+        "answer": "TSA does not require one, but its FAQ recommends that medication be clearly labeled to make screening easier."
+      },
+      {
+        "question": "Can a TSA officer open the bag holding my pregnancy tests?",
+        "answer": "Yes. TSA says all passenger items must undergo security screening, which can include a hand inspection."
       }
     ]
   },
@@ -369,9 +441,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, solid orthodontic wax for braces is completely allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags. Because it is a firm solid wax inside a tiny plastic case, it does not count toward your 3-1-1 liquids bag. Allowed in checked bags with no restrictions.",
-    "packingTip": "Keep a small case of orthodontic wax, interdental brushes, and pain relievers in your personal item in case a wire rubs during a long flight. Keep it away from hot laptops or direct sunlight so the wax strips do not melt together.",
+    "shortAnswer": "Yes. Orthodontic wax for braces is allowed in carry-on and checked bags; TSA has no entry for it. Only gels, mouthwash or rinses must meet the 3.4 oz (100 ml) rule.",
+    "tsaRuleDetail": "Braces wax has no entry on TSA's What Can I Bring list. It is a solid stick or strip sold in a small case, so it is likely screened like other solid personal care items, including Chapsticks and Lipsticks, both rated Yes for carry-on and Yes for checked bags. Other kit items differ. Toothpaste is rated Yes in carry-on only in containers of 3.4 ounces or less, and the same 3-1-1 limit covers mouthwash, oral numbing gel and liquid rinses: each must be 3.4 ounces (100 milliliters) or less and fit in one quart-size bag. A Toothbrush is Yes in both bags. If a dentist has prescribed a liquid or gel that is medically necessary, TSA's Medications (Liquid) entry allows larger amounts in reasonable quantities once you tell the officer at the start of screening.",
+    "packingTip": "Pack wax, floss picks, a travel toothbrush and spare elastics in one zippered pouch in your personal item. Put any oral gel or mini mouthwash in your quart-size liquids bag.",
     "amazonKeyword": "compact orthodontic braces travel care kit pouch",
     "relatedSlugs": [
       "retainer-mouthguard",
@@ -380,12 +452,24 @@
     ],
     "faqs": [
       {
-        "question": "Will my metal braces set off the airport metal detector?",
-        "answer": "No. Orthodontic brackets and wires are far too small to trigger airport walk-through metal detectors."
+        "question": "Does orthodontic wax have to go in my liquids bag?",
+        "answer": "TSA has no braces wax entry, and solid sticks like Chapsticks and Lipsticks are rated Yes with no size condition, so solid wax likely does not need to go in the quart-size bag."
       },
       {
-        "question": "Can I bring orthodontic rubber bands and a retainer case in carry-on?",
-        "answer": "Yes, elastics, wax, and retainer cases are all allowed in carry-on bags."
+        "question": "Can I bring mouthwash for braces care in my carry-on?",
+        "answer": "Yes, if the bottle holds 3.4 ounces (100 milliliters) or less and fits in your one quart-size liquids bag. Larger bottles belong in checked luggage."
+      },
+      {
+        "question": "Is oral numbing gel for braces pain allowed through security?",
+        "answer": "Yes. A gel follows the 3.4 oz (100 ml) carry-on rule unless it is a medically necessary medication you declare to the officer."
+      },
+      {
+        "question": "Can I bring orthodontic rubber bands and a retainer case on a plane?",
+        "answer": "TSA has no entry for elastics or retainer cases; neither contains a liquid, battery or blade, so they are likely fine in either bag."
+      },
+      {
+        "question": "Can I bring a water flosser for braces on a flight?",
+        "answer": "TSA rates the Electronic Toothbrush Yes (Special Instructions), saying lithium battery devices should go in carry-on; a cordless flosser likely follows the same rule. Empty its tank."
       }
     ]
   },
@@ -396,9 +480,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, adhesive nasal strips (like Breathe Right) are completely dry and allowed in unlimited quantities in both carry-on and checked bags.",
-    "tsaRuleDetail": "Allowed in carry-on luggage with no restrictions. They do not go in your 3-1-1 liquids bag. Allowed in checked bags with no restrictions.",
-    "packingTip": "Tuck 4 or 5 strips flat inside your passport pouch or sleep-kit bag for easy access on overnight flights. Wipe your nose with an alcohol prep pad or face wipe before applying so the adhesive sticks through dry cabin air.",
+    "shortAnswer": "Yes. Nasal strips such as Breathe Right are allowed in carry-on and checked bags, and TSA has no entry for them. Nasal sprays follow the 3.4 oz (100 ml) rule.",
+    "tsaRuleDetail": "Adhesive nasal strips are not listed on TSA's What Can I Bring page. They have no liquid, battery or blade, so they are likely screened as ordinary personal items, and similar over-the-counter items such as Medications (Pills) and Vitamins are rated Yes for both bags. The look-alike products are what cause questions. A nasal spray or saline mist is a liquid, so it must be in a container of 3.4 ounces (100 milliliters) or less inside your quart-size bag, unless it is a medically necessary medication. TSA's Medications (Liquid) entry allows larger amounts in reasonable quantities when you declare them at the start of screening. Snoring devices that use machines have separate rules: TSA lists Nebulizers, CPAPs, BiPAPs and APAPs as Yes (Special Instructions) in both bags, and liquids for nebulizers are exempt from the 3-1-1 rule in reasonable quantities.",
+    "packingTip": "Keep a few strips in their individual wrappers in a seat-back pocket bag or sleep kit so you can apply one on a clean, dry nose before an overnight flight. Wash off moisturizer first so the adhesive grips.",
     "amazonKeyword": "compact travel sleep kit organizer pouch",
     "relatedSlugs": [
       "chin-strap-sleep-support",
@@ -408,11 +492,23 @@
     "faqs": [
       {
         "question": "Can I wear a nasal strip through TSA security?",
-        "answer": "Yes, adhesive nasal strips contain no metal and do not need to be removed at security."
+        "answer": "TSA lists no rule against it. If anything alarms, the TSA FAQ says officers make the final decision."
       },
       {
-        "question": "Are magnetic nasal dilator clips allowed on planes?",
-        "answer": "Yes, silicone and magnetic nasal dilator clips are allowed in both carry-on and checked luggage."
+        "question": "Is saline nasal spray allowed in carry-on?",
+        "answer": "Yes, in containers of 3.4 ounces (100 milliliters) or less in your quart-size bag. Medically necessary sprays in larger amounts are allowed if you tell the officer."
+      },
+      {
+        "question": "Can I bring a CPAP machine for snoring on a plane?",
+        "answer": "Yes. TSA lists CPAPs as Yes (Special Instructions) in carry-on and checked bags. Check with your airline about using one in flight."
+      },
+      {
+        "question": "Do I need to take nasal strips out of my bag at the checkpoint?",
+        "answer": "No TSA list entry asks for it, since the strips are solid and not a liquid. Medically necessary liquids, by contrast, go in a separate bin per TSA Cares."
+      },
+      {
+        "question": "Can I pack mouth tape and nasal strips together?",
+        "answer": "TSA has no entry for mouth tape; as a dry adhesive product it is likely treated like nasal strips and allowed in either bag."
       }
     ]
   },
@@ -423,9 +519,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, over-the-counter nicotine gum, lozenges, and transdermal nicotine patches are completely allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags with no TSA quantity limits for personal use, and they can be used legally during the flight. Allowed in checked bags with no restrictions.",
-    "packingTip": "Keep nicotine gum blister packs and patches in your personal item so you can manage cravings smoothly on long-haul flights. Leave them in their original pharmacy box if traveling internationally so customs officers can easily identify them.",
+    "shortAnswer": "Yes. Nicotine gum, lozenges and patches are allowed in carry-on and checked bags. TSA rates Gum Yes in both; e-cigarettes, by contrast, are banned from checked bags.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Gum as Yes for carry-on and Yes for checked bags with no listed limit. Nicotine patches have no separate entry, but they are solid over-the-counter stop-smoking products, so they are likely screened like Medications (Pills), which TSA also rates Yes in both bags. TSA Cares says medications in pill or other solid forms must undergo screening and that clear labeling helps. The common mix-up is with other nicotine products. Electronic cigarettes and vaping devices may only be carried in the cabin: the FAA prohibits them in checked bags, and TSA asks travelers to remove them from bags checked at the gate. Cigars are rated Yes in both bags, while lighters carry their own restrictions, such as fuel lighters being barred from checked bags.",
+    "packingTip": "Keep a few patches and a sleeve of gum in your personal item so you can replace a patch on a long trip without opening the overhead bin. Leave products in their labeled packs.",
     "amazonKeyword": "slim pocket pill gum travel organizer case",
     "relatedSlugs": [
       "chewing-tobacco-nicotine-pouches",
@@ -434,12 +530,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I chew nicotine gum on an airplane?",
-        "answer": "Yes! Unlike smoking or vaping, nicotine gum, lozenges, and patches are completely legal to use during flights."
+        "question": "Can I wear a nicotine patch through airport security?",
+        "answer": "TSA lists no rule against it, and TSA Cares says you may inform the officer that you have a medical condition."
       },
       {
-        "question": "Do nicotine patches set off airport security scanners?",
-        "answer": "No, though patches with a metallic foil backing may occasionally show up on a millimeter-wave body scanner—just mention it to the officer if asked."
+        "question": "Is nicotine gum allowed in checked luggage?",
+        "answer": "Yes. TSA rates Gum Yes for both carry-on and checked bags and lists no quantity limit."
+      },
+      {
+        "question": "Can I bring a vape in my checked bag?",
+        "answer": "No. TSA says the FAA prohibits e-cigarettes and vaping devices in checked bags; they may only be carried in the cabin, in carry-on or on your person."
+      },
+      {
+        "question": "Do nicotine lozenges need to be in their original packaging?",
+        "answer": "TSA does not require original packaging, but its FAQ recommends that medication be clearly labeled to make screening easier."
+      },
+      {
+        "question": "Can I bring a lighter with my cigarettes on a plane?",
+        "answer": "TSA allows disposable and Zippo lighters in carry-on, but lighters with fuel are prohibited in checked bags unless they meet a DOT exemption."
       }
     ]
   },
@@ -450,9 +558,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, tarot card decks and oracle cards are completely allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags. Because a thick stack of 78 cardstock cards looks like a solid dense brick on an X-ray screen, TSA occasionally opens the bag for a quick look. Allowed in checked bags with no restrictions.",
-    "packingTip": "Store your deck inside a rigid tin or padded velvet zipper pouch so the cardboard box corners do not get crushed. Pack dense decks near the top of your backpack so security can verify them in seconds if flagged.",
+    "shortAnswer": "Yes. Tarot and oracle card decks are allowed in carry-on and checked bags with no limit. A thick stack of cards may get a second look on the X-ray, much like books.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not name tarot or playing cards. The closest match is Books, rated Yes for carry-on and checked bags, with TSA's note that books often require additional screening. A dense block of cards likely looks similar on the X-ray image, so an officer may pull your deck for a quick look. Cards alone raise no rule, but reading kits often include other items that do. TSA rates Gel-Type Candles No for carry-on and Yes for checked bags. Disposable and Zippo lighters are allowed in carry-on, but lighters with fuel are banned from checked bags unless they meet a DOT exemption. Crystals and stones have no TSA entry and are likely treated as ordinary solid objects. The TSA FAQ notes that officers make the final decision on what goes through the checkpoint.",
+    "packingTip": "Keep the deck in a rigid box or a padded wrap inside your personal item so edges do not bend under heavier items. Pack candles, oils and lighters separately according to their own rules.",
     "amazonKeyword": "tarot card deck travel case",
     "relatedSlugs": [
       "playing-cards-board-games",
@@ -461,12 +569,24 @@
     ],
     "faqs": [
       {
-        "question": "Why does TSA sometimes check tarot cards?",
-        "answer": "Thick paper blocks (like tarot decks, books, and playing cards) have a similar density to organic materials on X-ray monitors, which sometimes triggers a routine visual check."
+        "question": "Why does TSA sometimes pull out my tarot cards?",
+        "answer": "TSA says books often require additional screening, and a tight stack of cards likely looks similar on X-ray."
       },
       {
         "question": "Can I bring crystals with my tarot cards in carry-on?",
-        "answer": "Small tumbled stones and crystals are allowed, though very large, heavy, or sharp-pointed crystal towers should go in checked luggage."
+        "answer": "TSA has no entry for crystals or stones, so they are likely treated as solid objects. The TSA FAQ notes that officers make the final decision."
+      },
+      {
+        "question": "Can I pack candles in my tarot travel kit?",
+        "answer": "TSA rates Gel-Type Candles No for carry-on and Yes for checked bags, so put gel candles in your checked suitcase."
+      },
+      {
+        "question": "Can I bring essential oil for card readings on a plane?",
+        "answer": "Yes. In carry-on, each container must be 3.4 ounces (100 milliliters) or less and fit in your one quart-size bag."
+      },
+      {
+        "question": "Are playing cards and oracle decks treated the same as tarot?",
+        "answer": "Yes, none has a separate TSA entry, so all paper card decks follow the same general screening as other personal items."
       }
     ]
   },
@@ -477,9 +597,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, folding magnetic, wooden, or roll-up silicone travel chess sets are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags. Very heavy solid metal or marble chess sets are better placed in checked luggage so they are not flagged as heavy blunt objects. Allowed in checked bags—wrap wooden or glass boards in soft clothing.",
-    "packingTip": "Choose a magnetic folding travel chess board so pieces stay put on a bumpy airplane tray table. Keep all pieces inside a small drawstring bag inside the folded board so nothing rattles loose.",
+    "shortAnswer": "Yes. A travel chess set, including magnetic and wooden folding sets, is allowed in carry-on and checked bags. TSA rates Magnets Yes and lists no limit for board games.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for chess or other board games. Magnetic travel sets are covered by the Magnets entry, which TSA rates Yes for carry-on and Yes for checked bags. The FAA's PackSafe chart limits only strongly magnetized material, with a field above 0.00525 gauss at 15 feet, and small game magnets are likely far below that. Related items have their own rules. A digital chess clock running on AA or AAA cells falls under TSA's Dry batteries entry, rated Yes in both bags, with batteries protected from damage and sparks. An electronic chess computer with a rechargeable lithium battery should travel in the cabin, and FAA PackSafe says it must be completely powered off and protected if checked. TSA officers make the final decision at the checkpoint.",
+    "packingTip": "Close the board with the pieces seated in their slots or a small bag and wrap a rubber band around the case so it does not pop open during screening. Keep it near the top of your bag for easy inspection.",
     "amazonKeyword": "compact folding magnetic wooden travel chess set",
     "relatedSlugs": [
       "playing-cards-board-games",
@@ -489,11 +609,23 @@
     "faqs": [
       {
         "question": "Are magnetic chess sets allowed on airplanes?",
-        "answer": "Yes. The weak magnets in travel chess sets are completely safe and allowed in carry-on bags."
+        "answer": "Yes. TSA rates Magnets Yes for carry-on and checked bags, and the FAA limits only strongly magnetized material that tests above 0.00525 gauss at 15 feet."
       },
       {
         "question": "Can I bring a chess clock in my carry-on?",
-        "answer": "Yes, digital battery-powered chess clocks are allowed in both carry-on and checked luggage."
+        "answer": "Yes. TSA rates Dry batteries (AA, AAA, C, and D) Yes in both bags, and asks that they be protected from damage and from creating sparks."
+      },
+      {
+        "question": "Can I pack an electronic chess board in checked luggage?",
+        "answer": "If it has a lithium battery, FAA PackSafe says it should travel in the cabin, and in checked bags it must be completely powered off and protected from accidental activation."
+      },
+      {
+        "question": "Will a wooden chess box fit in my carry-on?",
+        "answer": "The TSA FAQ says carry-on size limits vary by airline, so check your airline's dimensions for a large board."
+      },
+      {
+        "question": "Are card games and dice allowed in carry-on too?",
+        "answer": "TSA's list has no entry for card games or dice, and neither contains a liquid, blade or battery, so both likely pass screening as ordinary personal items."
       }
     ]
   },
