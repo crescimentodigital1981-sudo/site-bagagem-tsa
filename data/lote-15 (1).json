@@ -101,10 +101,10 @@
     "category": "Electronics",
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Silicone, nylon, leather, and metal watch straps are allowed in carry-on and checked bags without restrictions.",
-    "tsaRuleDetail": "Replacement watch bands and spring-bar tools can travel in cabin or checked luggage. Keep smartwatches with lithium batteries in your carry-on.",
-    "packingTip": "Bring a quick-release band so you can swap from workout silicone to leather or metal. Store small spring pins in a zip-top bag so they do not get lost.",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes. Smartwatches and spare watch bands are allowed in carry-on and checked bags. The FAA says a watch in checked luggage must be completely powered off and protected.",
+    "tsaRuleDetail": "Watch bands made of silicone, nylon, leather or metal are plain accessories, and Magnets, used in some clasps, are rated Yes for both bags on TSA's list. The smartwatch itself is a lithium battery device. The FAA PackSafe page on portable electronic devices names watches among its examples and says devices with lithium batteries should be carried in carry-on baggage. If one goes in a checked bag, it must be completely powered off and protected to prevent unintentional activation or damage. TSA lists lithium batteries of 100 watt hours or less in a device as Yes for carry-on and Yes with special instructions for checked bags. Spare lithium batteries are a different case: the FAA says they are always prohibited in checked baggage. At the checkpoint, TSA advises avoiding clothes, shoes and jewelry with a high metal content, which is worth remembering if you wear a heavy steel link band.",
+    "packingTip": "Keep the watch and its charger in your personal item, and slip spare bands into a flat pouch so pins and buckles do not scratch the screen.",
     "amazonKeyword": "quick release watch bands multipack",
     "relatedSlugs": [
       "smartwatch",
@@ -114,12 +114,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Smartwatch & Watch Straps in my carry-on bag?",
-        "answer": "Yes. Replacement watch bands and spring-bar tools can travel in cabin or checked luggage. Keep smartwatches with lithium batteries in your carry-on."
+        "question": "Do I have to take off my smartwatch at airport security?",
+        "answer": "TSA has no specific watch rule. Its FAQ advises avoiding jewelry with a high metal content, so putting a metal watch in the bin is likely simpler; follow the officer's instructions."
       },
       {
-        "question": "Can I pack Smartwatch & Watch Straps in checked luggage?",
-        "answer": "Yes. Silicone, nylon, leather, and metal watch straps are allowed in carry-on and checked bags without restrictions."
+        "question": "Can I pack a smartwatch in checked luggage?",
+        "answer": "Yes, but the FAA says it must be completely powered off and protected from unintentional activation or damage, and recommends keeping it in the cabin."
+      },
+      {
+        "question": "Are magnetic watch bands allowed on planes?",
+        "answer": "Yes. TSA rates magnets Yes for carry-on and checked bags, so a band with a magnetic clasp needs no special handling."
+      },
+      {
+        "question": "Can I bring my smartwatch charger in my carry-on?",
+        "answer": "Yes. TSA rates phone chargers Yes for both bags. A power bank used to top up the watch is different: TSA allows it in carry-on bags only."
+      },
+      {
+        "question": "Can I bring a spare battery for my watch?",
+        "answer": "Spare lithium batteries must travel in your carry-on, since the FAA always prohibits them in checked baggage. TSA's battery entries ask that batteries be protected from damage and from creating sparks."
       }
     ]
   },
@@ -426,9 +438,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Baked nut and seed bars are solid foods allowed in both carry-on and checked baggage.",
-    "tsaRuleDetail": "Solid snack bars do not count toward the carry-on liquid limit. Check destination customs rules if traveling internationally with seeds or nuts.",
-    "packingTip": "Stow a couple of bars in your personal bag in case of flight delays. Choose lower-mess bars without thick chocolate coating for warm climates.",
+    "shortAnswer": "Yes. Seed and nut snack bars are solid food, so TSA allows them in carry-on and checked bags. Declare them when you arrive in the US from another country.",
+    "tsaRuleDetail": "Seed and nut bars count as solid food in TSA's eyes. Its Snacks and Solid Foods entries say solid food items, not liquids or gels, can be transported in either your carry-on or checked baggage, and Nuts and Cereal are both listed as Yes in both bags. These entries set no quantity limit. All food must still go through X-ray screening, and TSA officers may ask you to separate foods, powders and other items that clutter a bag and block a clear X-ray image. The look-alikes are the spreads. Peanut butter and other creamy spreads are limited to 3.4 oz (100 ml) in carry-on, so a squeeze pack of nut butter goes in your quart-size bag. Liquid chocolate follows the same limit, while solid chocolate coatings are fine. International trips add a customs step. CBP requires travelers entering the United States to declare seeds, plant products and other agricultural items, and penalties for failing to declare prohibited agricultural products can reach $1,000 for a first-time offense.",
+    "packingTip": "Keep the bars together in an outer pocket so they are easy to pull out if an officer asks. Squeeze packs of nut butter go in your liquids bag.",
     "amazonKeyword": "seed and nut snack bars box",
     "relatedSlugs": [
       "protein-bars",
@@ -438,12 +450,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Seed & Nut Snack Bars in my carry-on bag?",
-        "answer": "Yes. Solid snack bars do not count toward the carry-on liquid limit. Check destination customs rules if traveling internationally with seeds or nuts."
+        "question": "Can I bring protein or granola bars through airport security?",
+        "answer": "Yes. TSA says solid food items can travel in carry-on or checked bags, and it lists snacks and cereal as allowed in both."
       },
       {
-        "question": "Can I pack Seed & Nut Snack Bars in checked luggage?",
-        "answer": "Yes. Baked nut and seed bars are solid foods allowed in both carry-on and checked baggage."
+        "question": "Do I need to take snack bars out of my bag at the checkpoint?",
+        "answer": "Sometimes. TSA officers may ask you to separate foods and other items that clutter your bag and block a clear X-ray image."
+      },
+      {
+        "question": "Are nut butter squeeze packs allowed in carry-on?",
+        "answer": "Only in containers of 3.4 oz (100 ml) or less in your quart-size bag. TSA lists peanut butter with that carry-on limit."
+      },
+      {
+        "question": "Do I have to declare seed bars when flying into the US?",
+        "answer": "Yes. CBP requires travelers entering the United States to declare seeds, plant products and other agricultural items."
+      },
+      {
+        "question": "What is the fine for not declaring food at US customs?",
+        "answer": "CBP says civil penalties may reach $1,000 for a first-time offense with non-commercial quantities of undeclared prohibited products."
       }
     ]
   },
@@ -454,9 +478,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Solid chewable electrolyte tablets are permitted in carry-on and checked luggage.",
-    "tsaRuleDetail": "Solid tablets are allowed in cabin baggage without liquid restrictions. Liquid electrolyte shots or ready-to-drink bottles over 3.4 oz belong in checked bags.",
-    "packingTip": "Use chewables if you prefer not to carry powder packets or liquid bottles. Stay hydrated throughout dry cabin flights.",
+    "shortAnswer": "Yes. Electrolyte chews and tablets are solids, so they can go in carry-on and checked bags. Premixed electrolyte drinks in a carry-on are capped at 3.4 oz (100 ml).",
+    "tsaRuleDetail": "TSA has no entry for electrolyte chews, but Vitamins, Medications (Pills) and Candy are each rated Yes for carry-on and Yes for checked bags, and TSA's Solid Foods entry says solid food items (not liquids or gels) can be transported in either bag. A chewable tablet or gummy is a solid, so the liquids rule does not apply to it. TSA Cares notes that medications in pill or other solid forms must undergo security screening and may be tested for traces of explosives, and that clearly labeling medication helps that screening, so keeping tablets in their original labeled tube is likely useful. Ready-to-drink electrolyte beverages and liquid vitamins are limited to 3.4 ounces (100 milliliters) per container in carry-on bags. Energy gels count as gels, and TSA's food FAQ says foods that are liquids, gels, or aerosols must comply with the 3-1-1 liquids rule. Drink-mix powders over 12 ounces (350 milliliters) must go in a separate bin for X-ray screening.",
+    "packingTip": "Keep the tablets in their labeled tube in your personal item, then take one with water bought after security. Stick packs beat a big tub of powder.",
     "amazonKeyword": "electrolyte chewable tablets travel",
     "relatedSlugs": [
       "electrolyte-packets",
@@ -466,12 +490,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Electrolyte Chewable Tablets in my carry-on bag?",
-        "answer": "Yes. Solid tablets are allowed in cabin baggage without liquid restrictions. Liquid electrolyte shots or ready-to-drink bottles over 3.4 oz belong in checked bags."
+        "question": "Can I bring electrolyte tablets through TSA?",
+        "answer": "Yes. TSA rates Vitamins and Medications (Pills) Yes for carry-on and checked bags, and solid tablets are not subject to the 3.4-ounce liquids limit."
       },
       {
-        "question": "Can I pack Electrolyte Chewable Tablets in checked luggage?",
-        "answer": "Yes. Solid chewable electrolyte tablets are permitted in carry-on and checked luggage."
+        "question": "Can I bring electrolyte powder packets on a plane?",
+        "answer": "Yes. Powders are allowed, but TSA says powder-like substances greater than 12 oz (350 ml) must be placed in a separate bin for X-ray screening."
+      },
+      {
+        "question": "Is there a limit on electrolyte drinks in a carry-on?",
+        "answer": "Yes. Carry-on drinks must be 3.4 ounces (100 milliliters) or less per container in one quart-size bag; larger bottles can be checked."
+      },
+      {
+        "question": "Do supplements need to be in the original bottle for TSA?",
+        "answer": "TSA Cares says clearly labeling medication makes screening easier, so the original labeled container is the simplest choice."
+      },
+      {
+        "question": "Can I pack electrolyte gummies in checked luggage?",
+        "answer": "Yes. TSA says solid food items can travel in carry-on or checked bags, and Candy is rated Yes for both."
       }
     ]
   },
@@ -658,9 +694,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Metal split key rings, small key clips, and swivel snaps are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Small key rings and clips are permitted in cabin and checked luggage. Avoid large heavy-duty climbing/rigging carabiners if you want smooth carry-on screening.",
-    "packingTip": "Attach house or car keys to a clip so they do not get buried at the bottom of a bag. Keep spare split rings in a small organizer pocket.",
+    "shortAnswer": "Yes. Split key rings, small clips and carabiner keychains are fine in carry-on and checked bags. Knife blades and pepper spray on a keychain cannot go in carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for keys, split rings or keychain clips, and nothing on the list restricts a plain metal ring or a small carabiner used to hold keys. The trouble comes from what hangs on the ring. TSA lists Multi-tools as Yes (Special Instructions) for carry-on: tools with knives of any length are prohibited in the cabin, while those with scissors under 4 inches are allowed. Knives are No for carry-on except rounded butter knives and plastic cutlery. Pepper spray and other self-defense sprays are No for carry-on and Yes for checked bags, limited to one 4 fl oz (118 ml) container with a safety mechanism to prevent accidental discharge. Kubatons and brass knuckles are also No for carry-on. A bottle opener on its own is Yes for both bags, and wallet chains are allowed as well. At the checkpoint, TSA asks you to remove all items from your pockets before walking into the imaging portal, so keys go in the bin.",
+    "packingTip": "Before a flight, unclip anything with a blade or spray and put it in your checked bag or leave it home. Drop your keys into a jacket pocket in the bin so they are easy to find afterward.",
     "amazonKeyword": "stainless steel split key rings clip",
     "relatedSlugs": [
       "carabiner-hero-clip",
@@ -670,12 +706,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Split Key Rings & Clips in my carry-on bag?",
-        "answer": "Yes. Small key rings and clips are permitted in cabin and checked luggage. Avoid large heavy-duty climbing/rigging carabiners if you want smooth carry-on screening."
+        "question": "Can I take a keychain multi-tool on a plane?",
+        "answer": "Only if it has no knife blade. TSA prohibits multi-tools with knives of any length in carry-on but allows ones with scissors less than 4 inches."
       },
       {
-        "question": "Can I pack Split Key Rings & Clips in checked luggage?",
-        "answer": "Yes. Metal split key rings, small key clips, and swivel snaps are allowed in carry-on and checked bags."
+        "question": "Is a keychain pepper spray allowed in carry-on?",
+        "answer": "No. TSA allows one 4 fl oz (118 ml) container of pepper spray only in checked bags, with a safety mechanism to prevent discharge, and suggests checking with your airline."
+      },
+      {
+        "question": "Can I bring a keychain bottle opener through security?",
+        "answer": "Yes. TSA lists Bottle Opener as allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Do I need to take my keys out at airport security?",
+        "answer": "Yes. TSA asks travelers to remove all items from their pockets, including non-metallic items, before walking into the imaging portal."
+      },
+      {
+        "question": "Are self-defense keychains like kubatons allowed on planes?",
+        "answer": "Not in the cabin. TSA lists Kubatons as No for carry-on and Yes for checked bags."
       }
     ]
   },
@@ -906,9 +954,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Soft or padded travel lap trays for kids' coloring and snacks are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Soft lap trays are permitted in cabin and checked luggage, subject to bag size limits. Follow crew instructions during takeoff, landing, and turbulence.",
-    "packingTip": "Use a soft-sided tray with raised edges so crayons and small toys do not roll away. Stow it in the overhead bin or seatback pocket during taxi and takeoff.",
+    "shortAnswer": "Yes. A kids lap activity tray is allowed in carry-on and checked bags. Kids' scissors packed in a carry-on must be less than 4 inches from the pivot point.",
+    "tsaRuleDetail": "TSA has no entry for lap trays. Its page on traveling with children says to place carry-on items such as children's toys, bags and blankets on the X-ray belt for screening, and that carry-on property of all passengers, regardless of age, must be screened. Play-Doh, pens and magnets are each rated Yes for carry-on and checked bags. Scissors are allowed in a carry-on only if they are less than 4 inches from the pivot point, and sharp objects in checked bags should be sheathed or securely wrapped. Snow globes fit in a carry-on only if the whole globe, base included, fits in your quart-size liquids bag. A tablet clipped to the tray is a lithium battery device that the FAA says should be carried in carry-on baggage. Whether a tray may attach to the seat or tray table during flight is up to each airline, so check with your airline first.",
+    "packingTip": "Fill the tray's pockets with crayons, stickers and a small notebook before you leave home, and send it through the X-ray as one bag. Pick blunt-tip kids' scissors well under the 4-inch limit.",
     "amazonKeyword": "kids travel lap tray car airplane",
     "relatedSlugs": [
       "kids-coloring-book-crayons",
@@ -918,12 +966,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Kids Travel Lap Activity Tray in my carry-on bag?",
-        "answer": "Yes. Soft lap trays are permitted in cabin and checked luggage, subject to bag size limits. Follow crew instructions during takeoff, landing, and turbulence."
+        "question": "Can kids bring a lap activity tray on a plane?",
+        "answer": "Yes. TSA does not list activity trays, and its children's travel page says toys and bags go on the X-ray belt for screening like other carry-ons."
       },
       {
-        "question": "Can I pack Kids Travel Lap Activity Tray in checked luggage?",
-        "answer": "Yes. Soft or padded travel lap trays for kids' coloring and snacks are allowed in carry-on and checked bags."
+        "question": "Is Play-Doh allowed in a carry-on?",
+        "answer": "Yes. TSA rates Play-doh Yes for carry-on and checked bags, and its entry gives no 3.4 oz liquids limit for it."
+      },
+      {
+        "question": "Can my child bring kids' scissors on the plane?",
+        "answer": "Scissors are allowed in carry-on bags only if they are less than 4 inches from the pivot point. Longer pairs belong in checked luggage, sheathed or wrapped."
+      },
+      {
+        "question": "Can a lap tray strap onto the airplane tray table?",
+        "answer": "TSA screening does not decide this. Seat attachments are up to each airline, so check your airline's rules before you fly."
+      },
+      {
+        "question": "Are snow globes allowed in a kids' carry-on?",
+        "answer": "Only if the whole snow globe, including the base, fits in your one quart-size liquids bag. Larger snow globes must be packed in checked baggage."
       }
     ]
   },

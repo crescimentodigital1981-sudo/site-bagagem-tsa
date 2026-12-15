@@ -362,9 +362,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Puffed corn/cheese snacks and pretzel bites are dry snacks allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Dry packaged snacks are allowed in both carry-on and checked luggage. Keep bags sealed until you are ready to eat.",
-    "packingTip": "Avoid overly crumbly or pungent snacks in tight cabin seating. Stow bags in a personal item for easy access during travel.",
+    "shortAnswer": "Yes. Pretzel bites, cheese puffs and other dry snacks are allowed in carry-on and checked bags. Dips packed with them follow the 3.4 oz (100 ml) carry-on limit.",
+    "tsaRuleDetail": "TSA rates Snacks Yes for carry-on and Yes for checked bags, and its Solid Foods entry says solid food items (not liquids or gels) can be transported in either bag. Pretzel bites and puffed snacks are solids, so the liquids limit does not apply. TSA's food FAQ adds that all food must undergo X-ray screening, and entries such as Crackers say officers may instruct travelers to separate foods, powders and other items that clutter bags and obstruct clear images on the X-ray. Creamy Dips and Spreads and Salsa and Sauces are each limited to 3.4 ounces (100 milliliters) per container in carry-on bags, and the food FAQ says foods that are liquids, gels, or aerosols must comply with the 3-1-1 liquids rule. Flying into the United States from abroad brings in CBP rules: travelers must declare meats, fruits, vegetables, plants, seeds and plant and animal products, and prohibited items that are not declared are confiscated, so declare any snack you are unsure about.",
+    "packingTip": "Pack single-serve bags near the top of your carry-on so you can pull them out quickly if an officer asks. Skip the dip cup to keep snacks out of your liquids bag.",
     "amazonKeyword": "pretzel bites snack bag",
     "relatedSlugs": [
       "chips-crackers-pretzels",
@@ -374,12 +374,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Puffed Snacks & Pretzel Bites in my carry-on bag?",
-        "answer": "Yes. Dry packaged snacks are allowed in both carry-on and checked luggage. Keep bags sealed until you are ready to eat."
+        "question": "Can I bring pretzels on a plane?",
+        "answer": "Yes. TSA lists Snacks as allowed in carry-on and checked bags, and solid foods are not subject to the 3.4-ounce liquids limit."
       },
       {
-        "question": "Can I pack Puffed Snacks & Pretzel Bites in checked luggage?",
-        "answer": "Yes. Puffed corn/cheese snacks and pretzel bites are dry snacks allowed in carry-on and checked bags."
+        "question": "Is cheese dip allowed in a carry-on?",
+        "answer": "Only in containers of 3.4 ounces (100 milliliters) or less inside your quart-size bag. Larger tubs can go in checked bags."
+      },
+      {
+        "question": "Do I have to take snacks out of my bag at TSA?",
+        "answer": "Sometimes. TSA says officers may instruct travelers to separate foods and other items that clutter bags and obstruct clear images on the X-ray machine."
+      },
+      {
+        "question": "Can I bring snacks on an international flight to the US?",
+        "answer": "Yes, but declare agricultural products to CBP. Penalties for undeclared prohibited items may range up to $1,000 for a first non-commercial offense."
+      },
+      {
+        "question": "Can I pack a big bag of pretzels in checked luggage?",
+        "answer": "Yes. TSA's food FAQ says you may pack food in your carry-on or checked bag."
       }
     ]
   },
@@ -918,9 +930,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Clear plastic or nylon rain covers for strollers are allowed in carry-on and checked luggage.",
-    "tsaRuleDetail": "Stroller rain covers are permitted in cabin and checked bags. Strollers themselves may be gate-checked or carried on depending on size and airline policy.",
-    "packingTip": "Fold the cover dry and tuck it into the stroller basket or carry-on. Useful for sudden rain showers when walking from terminals to rides.",
+    "shortAnswer": "Yes. A stroller rain cover can go in carry-on or checked bags, or stay with the stroller. TSA says strollers must be X-rayed, or inspected by officers if too big.",
+    "tsaRuleDetail": "A clear plastic or vinyl weather shield is not on TSA's What Can I Bring list, and it has none of the features that usually bring limits: no liquid, battery or blade. Fold it into any bag or keep it with the stroller. TSA's page on traveling with children says strollers, umbrella strollers, baby carriers, car and booster seats and backpacks must be screened by X-ray. Items can go in the stroller pockets or baskets, in a carry-on bag or on the X-ray belt, and equipment that does not fit through the X-ray machine undergoes a visual or physical inspection by TSA officers. Infants and children must be taken out of strollers and carried through the walk-through metal detector. Whether the stroller is gate-checked, carried on or checked at the counter is set by your airline, so read its stroller policy before you fly.",
+    "packingTip": "Fold the cover flat and tuck it into the stroller basket before the checkpoint so the stroller collapses easily for the X-ray. Dry it fully before packing.",
     "amazonKeyword": "universal stroller rain cover travel",
     "relatedSlugs": [
       "stroller",
@@ -930,12 +942,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Stroller Weather Rain Cover in my carry-on bag?",
-        "answer": "Yes. Stroller rain covers are permitted in cabin and checked bags. Strollers themselves may be gate-checked or carried on depending on size and airline policy."
+        "question": "Does a stroller have to go through the X-ray at airport security?",
+        "answer": "Yes. TSA says strollers must be screened by X-ray, and those too large for the machine are inspected by officers."
       },
       {
-        "question": "Can I pack Stroller Weather Rain Cover in checked luggage?",
-        "answer": "Yes. Clear plastic or nylon rain covers for strollers are allowed in carry-on and checked luggage."
+        "question": "Can I leave the rain cover on the stroller at TSA?",
+        "answer": "TSA does not address covers, but it says items can stay in stroller pockets or baskets for screening. Taking the cover off likely makes folding the stroller for the X-ray easier."
+      },
+      {
+        "question": "Do I have to take my baby out of the stroller at security?",
+        "answer": "Yes. TSA asks parents to remove infants and children from strollers and car seats and carry them in arms through the walk-through metal detector."
+      },
+      {
+        "question": "Can I gate-check a stroller with the rain cover on it?",
+        "answer": "Gate checking is an airline service, not a TSA rule, so ask your airline how to prepare the stroller."
+      },
+      {
+        "question": "Can I bring an umbrella instead of a stroller rain shield?",
+        "answer": "Yes. TSA allows umbrellas in carry-on and checked bags, and says to check with your airline for any size or weight restrictions."
       }
     ]
   },

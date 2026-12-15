@@ -852,9 +852,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, foldable fabric travel high chairs and compact hook-on table seats are allowed in carry-on and checked bags (subject to airline size limits).",
-    "tsaRuleDetail": "TSA allows portable fabric chair harnesses and folding travel booster seats in carry-on and checked luggage.",
-    "packingTip": "A washable fabric harness seat folds down to the size of a diaper and fits easily in any carry-on.",
+    "shortAnswer": "Yes. Fabric travel high chairs and folding booster seats are fine in carry-on and checked bags. Seats too big for the X-ray get a visual or physical inspection.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no row for travel high chairs, so the closest guide is its Child Car Seat entry: Yes for carry-on and Yes for checked bags, with a note to check with the airline that a carried-on item will fit in the overhead bin or under the seat. A fabric harness seat that folds to the size of a diaper likely raises no question at all. Clip-on table chairs and folding booster seats are bulkier. TSA's traveling with children guidance says strollers, baby carriers, car and booster seats and backpacks must be screened by X-ray, and equipment that does not fit through the X-ray machine will get a visual or physical inspection by TSA officers. The common confusion is between a feeding chair and a car seat used on the plane. TSA only screens them. The FAA prohibits booster seats and backless child seats during ground movement, takeoff and landing, so ask your airline about bag allowances before you travel.",
+    "packingTip": "Fold the high chair into its own carry bag and remove any loose straps before screening. If it barely fits in the bin, checking it saves time at the X-ray belt.",
     "amazonKeyword": "portable fabric travel high chair baby",
     "relatedSlugs": [
       "stroller",
@@ -863,12 +863,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a clip-on travel high chair in my carry-on?",
-        "answer": "Yes, as long as it fits within your airline's carry-on size dimensions."
+        "question": "Can I bring a clip-on high chair in my carry-on?",
+        "answer": "TSA's closest entry, Child Car Seat, is Yes for carry-on, with a note to make sure the item fits in the overhead bin or under the seat."
       },
       {
-        "question": "Can a portable high chair go in checked luggage?",
-        "answer": "Yes, it is allowed in checked bags."
+        "question": "Does a travel booster seat go through the X-ray machine?",
+        "answer": "Yes. TSA says car and booster seats must be screened by X-ray, and items that do not fit get a visual or physical inspection."
+      },
+      {
+        "question": "Can I check a portable high chair with my luggage?",
+        "answer": "Yes. TSA's Child Car Seat entry, the closest match, is Yes for checked bags."
+      },
+      {
+        "question": "Can my child sit in a booster seat during the flight?",
+        "answer": "Not during taxi, takeoff or landing. The FAA prohibits passengers from using booster seats or backless child seats during ground movement, takeoff and landing."
+      },
+      {
+        "question": "Does a fabric high chair harness count as a carry-on item?",
+        "answer": "TSA does not set bag counts; your airline decides whether it counts toward your carry-on or personal item allowance."
       }
     ]
   },

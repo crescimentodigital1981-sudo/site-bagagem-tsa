@@ -9045,9 +9045,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, lightweight packable beach blankets and picnic mats are allowed in both carry-on and checked luggage with no restrictions.",
-    "tsaRuleDetail": "TSA permits sand-free beach blankets, matador-style pocket blankets, and lightweight picnic mats in both carry-on and checked bags on all flights. These fabric mats contain no liquids or sharp parts and pack down very small.",
-    "packingTip": "Choose a pocket-sized water-resistant blanket that clips onto your backpack or packs flat inside a packing cube for beach days, parks, or outdoor concerts.",
+    "shortAnswer": "Yes. Sand-free beach blankets are fine in carry-on and checked bags, since TSA lists Blankets as Yes for both. Metal stakes are likely tent spikes: checked bags only.",
+    "tsaRuleDetail": "A packable beach blanket is a blanket as far as screening goes, and TSA's What Can I Bring list rates Blankets as Yes for carry-on and Yes for checked bags with no special instructions. TSA also lists Pillows and Yoga Mats as Yes for both bags, which likely covers the beach pillow or roll mat many people pack with them. The trouble usually comes from the accessories sold in the same kit. Many sand-free blankets ship with corner stakes or anchors. TSA lists Tent Spikes as No for carry-on and Yes for checked bags, and its Tent entry says tent stakes must be packed in checked bags, so metal stakes should go in your suitcase; plastic sand anchors are not listed. Tent Poles have special instructions for carry-on, and a full Tent is marked Check with Airline, which matters if you pack a beach shade.",
+    "packingTip": "Shake the blanket out and fold it into its own pouch before you leave the beach. Pack any metal corner stakes in your checked bag, not in the pocket of the blanket you carry on.",
     "amazonKeyword": "pocket waterproof sand free beach blanket travel compact",
     "relatedSlugs": [
       "umbrella",
@@ -9057,16 +9057,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a sand-free beach blanket in my carry-on?",
-        "answer": "Yes, packable beach and picnic blankets are allowed in carry-on and checked luggage."
+        "question": "Can I bring a beach blanket in my carry-on?",
+        "answer": "Yes. TSA's What Can I Bring list rates Blankets as Yes for carry-on bags, with no size limit stated."
       },
       {
-        "question": "Do beach blanket stakes count as prohibited items?",
-        "answer": "Avoid packing sharp metal stakes in carry-on bags—use corner sand pockets or pack any stakes in checked luggage."
+        "question": "Are tent stakes allowed in carry-on luggage?",
+        "answer": "No. TSA lists Tent Spikes as No for carry-on and Yes for checked bags, so pack metal blanket stakes in your suitcase."
       },
       {
-        "question": "Do pocket blankets take up much carry-on space?",
-        "answer": "Compact travel blankets fold down to roughly the size of a paperback book or small pouch."
+        "question": "Can I pack a beach tent or sun shelter with my blanket?",
+        "answer": "TSA marks Tent as Check with Airline for both bags, and Tent Poles carry special instructions for carry-on, so confirm with your airline."
+      },
+      {
+        "question": "Is a yoga or roll-up beach mat allowed on a plane?",
+        "answer": "Yes. TSA lists Yoga Mat as Yes for carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring a travel pillow along with my beach blanket?",
+        "answer": "Yes. TSA rates Pillows as Yes for carry-on and checked bags, so both can ride in your cabin bag if they fit the airline's size rules."
       }
     ]
   },

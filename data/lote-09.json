@@ -360,9 +360,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, breast pumps are allowed in carry-on bags (most airlines treat them as medical devices that don't count toward your carry-on limit).",
-    "tsaRuleDetail": "TSA allows manual and electric breast pumps, tubing, flanges, and cooler bags through carry-on screening. Most US airlines classify breast pumps as medical devices that do not count against your carry-on bag allowance, and expressed breast milk is exempt from the 3.4 oz liquid limit.",
-    "packingTip": "Keep your breast pump in its dedicated bag in your carry-on and inform the TSA officer if you are carrying expressed milk or gel ice packs.",
+    "shortAnswer": "Yes. Breast pumps are Yes in carry-on and checked bags, and breast milk is allowed over 3.4 oz (100 ml) in carry-on. A pump with a lithium battery has extra rules.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Breast Pump as Yes for carry-on and Yes for checked bags. TSA's FAQ says formula and breast milk in quantities greater than 3.4 ounces or 100 milliliters are allowed in carry-on and do not need to fit in a quart-size bag. It adds that breast milk and formula are considered medically necessary liquids, and that this also applies to breast milk pumping equipment, regardless of whether milk is present. Ice packs, freezer packs and frozen gel packs used to cool breast milk are allowed in carry-ons too, with or without milk. Tell the officer at the start of screening and take these items out so they can be screened separately. The checked bag rating here is Limited because of batteries. For a rechargeable pump, the FAA says devices with lithium batteries should be carried on and, if checked, must be completely powered off and protected, while spare batteries and power banks must stay in carry-on.",
+    "packingTip": "Pack pump parts, bottles and cooling packs together in one pouch you can lift out at the checkpoint. Keep the motor and any spare battery in your carry-on, fully charged.",
     "amazonKeyword": "breast pump backpack travel cooler bag",
     "relatedSlugs": [
       "breast-milk",
@@ -371,12 +371,24 @@
     ],
     "faqs": [
       {
-        "question": "Does a breast pump count as a carry-on bag?",
-        "answer": "Most airlines treat breast pumps as medical devices, meaning they do not count toward your standard carry-on allowance."
+        "question": "Does my baby need to be with me to bring breast milk through TSA?",
+        "answer": "No. TSA's FAQ says you do not need to travel with your child to bring breast milk."
       },
       {
-        "question": "Can I bring a wearable battery breast pump in carry-on?",
-        "answer": "Yes, wearable rechargeable breast pumps are allowed in carry-on luggage."
+        "question": "Can I bring ice packs for breast milk in my carry-on?",
+        "answer": "Yes. TSA allows ice packs, freezer packs and frozen gel packs needed to cool breast milk in carry-on, even when no milk is packed."
+      },
+      {
+        "question": "Can I pack a rechargeable breast pump in checked luggage?",
+        "answer": "The FAA says devices with lithium batteries should be carried on and must be completely powered off and protected if checked; spare batteries cannot be checked."
+      },
+      {
+        "question": "Will TSA X-ray my breast milk?",
+        "answer": "TSA says its X-ray machines do not adversely affect food or medicines; if you do not want milk X-rayed, tell the officer and additional screening steps will be used."
+      },
+      {
+        "question": "Does a breast pump bag count as my carry-on?",
+        "answer": "TSA does not set bag counts, so check with your airline about whether a pump bag is counted toward your allowance."
       }
     ]
   },
@@ -387,9 +399,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, diaper bags are allowed in carry-on (most airlines allow one diaper bag per child in addition to your carry-on allowance).",
-    "tsaRuleDetail": "TSA allows diaper bags through security screening. Any baby formula, breast milk, baby food, or liquid medication inside is exempt from the 3.4 oz limit in reasonable quantities when declared to an officer.",
-    "packingTip": "Organize formula, wipes, and spare clothes in clear pouches inside your diaper bag for fast checkpoint screening.",
+    "shortAnswer": "Yes. A diaper bag is fine in carry-on and checked bags. Formula and breast milk may exceed 3.4 oz (100 ml) in carry-on, but creams and lotions must fit 3-1-1.",
+    "tsaRuleDetail": "TSA has no row for diaper bags because the bag itself is just a backpack or tote; what gets judged is what you pack in it. TSA's traveling with children guidance says strollers, baby carriers, car and booster seats and backpacks must be screened by X-ray, so the bag goes on the belt like any other. Inside, TSA lists Baby Wipes as Yes for both bags. Formula, breast milk and juice in quantities over 3.4 ounces or 100 milliliters are allowed in carry-on and do not need to fit in a quart-size bag; tell the officer at the start of screening and take them out to be screened separately. Liquid-filled teethers and jarred baby food may also go in carry-on. The common mix-up is diaper cream, lotion and hand sanitizer. TSA's baby allowance names formula, breast milk, toddler drinks and baby food, not these, and its Cream and Hand Sanitizers entries allow 3.4 oz (100 ml) or less in carry-on.",
+    "packingTip": "Keep formula, milk and baby food in one clear pouch at the top of the bag so you can lift it out fast. Put diaper cream and sanitizer in your quart-size liquids bag.",
     "amazonKeyword": "travel diaper bag backpack organizer",
     "relatedSlugs": [
       "diapers-wipes",
@@ -398,12 +410,24 @@
     ],
     "faqs": [
       {
-        "question": "Does a diaper bag count as a personal item on a flight?",
-        "answer": "Most airlines allow a diaper bag for a traveling infant in addition to your standard carry-on and personal item."
+        "question": "Does a diaper bag count as a personal item on a plane?",
+        "answer": "TSA does not set bag counts; your airline decides whether a diaper bag is counted as your personal item or carry-on."
       },
       {
-        "question": "What should I take out of my diaper bag at TSA?",
-        "answer": "Declare any breast milk, formula, baby food pouches, or liquid medications over 3.4 oz before screening."
+        "question": "Can I bring baby food pouches in my diaper bag?",
+        "answer": "Yes. TSA allows baby food, including puree pouches, over 3.4 oz in carry-on; tell the officer and remove them for separate screening."
+      },
+      {
+        "question": "Do baby wipes have to go in the liquids bag?",
+        "answer": "No. TSA lists Baby Wipes as Yes for carry-on and checked bags with no special instructions."
+      },
+      {
+        "question": "Is diaper rash cream limited to 3.4 oz?",
+        "answer": "In carry-on, yes. Creams follow the 3-1-1 rule of containers 3.4 oz (100 ml) or less in one quart-size bag; larger tubes go in checked luggage."
+      },
+      {
+        "question": "Does the diaper bag go through the X-ray machine?",
+        "answer": "Yes. TSA says strollers, car and booster seats and backpacks must be screened by X-ray, and that carry-on property of all passengers must be screened."
       }
     ]
   },
@@ -780,9 +804,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, pacifier wipes and microwave steam sterilizer bags are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows pre-moistened pacifier wipes (without pooled liquid) and dry steam sterilizer bags in carry-on and checked luggage.",
-    "packingTip": "Keep a pack of pacifier wipes in an outer pocket of your diaper bag for quick airport drops.",
+    "shortAnswer": "Yes. Pacifier wipes and dry sterilizer bags are fine in carry-on and checked bags. Liquid pacifier cleaners over 3.4 oz (100 ml) belong in checked luggage.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Baby Wipes, Wet Wipes and Disinfecting Wipes as Yes for carry-on and checked bags, with no special instructions. Pre-moistened pacifier wipes are the same kind of product, so they likely pass the same way and do not go in your liquids bag. Microwave steam sterilizer bags have no TSA row; an empty, dry bag is likely treated like any other plastic pouch. The item that changes the answer is a liquid. Pump sprays, foams and sanitizer gels for pacifiers count as liquids, gels or aerosols, so in carry-on they must be in containers of 3.4 oz (100 ml) or less inside one quart-size bag. Larger bottles belong in checked luggage. Baby liquids are a separate allowance: formula, breast milk and juice over 3.4 oz are allowed in carry-on when you tell the officer, and TSA says liquid-filled teethers may come along in carry-ons as well. A cleaning spray is not part of that allowance.",
+    "packingTip": "Keep a small pack of pacifier wipes in an outside pocket for quick wipe-downs. If you prefer a spray, buy a travel size under 3.4 oz and pack it in your quart-size bag.",
     "amazonKeyword": "pacifier wipes travel pack baby",
     "relatedSlugs": [
       "baby-pacifier-teether",
@@ -791,12 +815,24 @@
     ],
     "faqs": [
       {
-        "question": "Do pacifier wipes count as liquids for TSA?",
-        "answer": "No, pre-moistened pacifier wipes do not count toward the 3.4 oz liquid bottle limit."
+        "question": "Do pacifier wipes count as a liquid at TSA?",
+        "answer": "TSA lists Baby Wipes and Wet Wipes as Yes for carry-on with no 3-1-1 limit, so pacifier wipes likely do not need to go in the liquids bag."
       },
       {
-        "question": "Can I pack microwave sterilizer bags in carry-on?",
-        "answer": "Yes, steam sterilizer bags are allowed in carry-on and checked luggage."
+        "question": "Can I bring a pacifier cleaning spray in my carry-on?",
+        "answer": "Yes, if it is 3.4 oz (100 ml) or less and fits in your quart-size bag; larger bottles go in checked luggage."
+      },
+      {
+        "question": "Are liquid-filled teethers allowed through security?",
+        "answer": "Yes. TSA says liquid-filled teethers are allowed in carry-ons along with the cooling packs used for breast milk and formula."
+      },
+      {
+        "question": "Can I bring hand sanitizer for cleaning pacifiers?",
+        "answer": "In carry-on, TSA allows hand sanitizer under the 3-1-1 rule in containers of 3.4 oz (100 ml) or less."
+      },
+      {
+        "question": "Can I pack microwave sterilizer bags in my checked bag?",
+        "answer": "TSA has no entry for them; dry, empty sterilizer bags are likely fine in either bag, and TSA officers make the final decision at screening."
       }
     ]
   },

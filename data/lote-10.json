@@ -254,10 +254,10 @@
     "category": "Electronics",
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
-    "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, undeveloped camera film is allowed in carry-on—NEVER put undeveloped film in checked bags, and ask TSA for a hand inspection at CT X-ray lanes.",
-    "tsaRuleDetail": "TSA allows undeveloped 35mm, medium-format, and instant film in carry-on and checked bags, but checked-baggage X-ray machines and newer carry-on CT scanners can fog or ruin undeveloped film. Always pack film in carry-on and politely request a manual hand inspection.",
-    "packingTip": "Put all undeveloped film rolls out of their canisters into a clear zip bag so TSA officers can hand-inspect them quickly.",
+    "checkedStatus": "YES",
+    "shortAnswer": "Yes. TSA allows camera film in carry-on and checked bags, but it recommends keeping undeveloped film in your carry-on or asking for a hand inspection.",
+    "tsaRuleDetail": "TSA's Film entry is Yes for carry-on and Yes for checked bags, with one recommendation attached: put undeveloped film, and cameras that contain undeveloped film, in your carry-on bags, or take the film to the checkpoint and ask for a hand inspection. The checked ruling is still a plain Yes, but the advice favors your carry-on. The entry does not separate 35mm rolls from instant packs, so Polaroid and other instant film likely falls under the same advice. Developed negatives and printed photos have already been processed, so the undeveloped film warning does not describe them. Cameras have rules of their own. TSA lists digital cameras as Yes in both bags and suggests checking with your airline that a large camera fits in the overhead bin or under the seat. The FAA names cameras among devices with lithium batteries that should ride in carry-on, and it bans spare lithium camera batteries from checked bags entirely.",
+    "packingTip": "Take film out of its boxes and put the canisters or packs in a clear zip bag, ready to hand to the officer. Ask for a hand inspection before your bag goes into the X-ray.",
     "amazonKeyword": "35mm film travel case clear bag",
     "relatedSlugs": [
       "film-camera",
@@ -266,12 +266,24 @@
     ],
     "faqs": [
       {
-        "question": "Will TSA X-ray machines ruin my 35mm or Polaroid film?",
-        "answer": "Checked-bag X-rays and modern carry-on CT scanners can damage undeveloped film. Always carry film on and request a hand check."
+        "question": "Can I ask TSA to hand check my film instead of X-raying it?",
+        "answer": "Yes. TSA's Film page suggests taking undeveloped film to the checkpoint and asking for a hand inspection."
       },
       {
-        "question": "Will TSA hand-inspect camera film if I ask?",
-        "answer": "Yes. TSA officers honor hand-inspection requests for undeveloped camera film at the checkpoint."
+        "question": "Is it safe to pack undeveloped film in checked luggage?",
+        "answer": "TSA allows it, but its Film entry recommends keeping undeveloped film and loaded cameras in your carry-on bags instead."
+      },
+      {
+        "question": "Can I bring a film camera with film loaded in it?",
+        "answer": "Yes. TSA's Film entry covers cameras containing undeveloped film and recommends carrying them on or requesting a hand inspection."
+      },
+      {
+        "question": "Can spare camera batteries go in my checked bag?",
+        "answer": "Not if they are lithium. The FAA says spare lithium batteries are always prohibited in checked baggage and must stay with you in the cabin."
+      },
+      {
+        "question": "Do I need to check my camera bag size with the airline?",
+        "answer": "TSA suggests it. The Digital Cameras entry asks travelers to confirm with the airline that the camera fits in the overhead bin or under the seat."
       }
     ]
   },
@@ -477,9 +489,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, TSA allows bowling balls and shoes in carry-on and checked bags, though airlines may enforce carry-on weight limits.",
-    "tsaRuleDetail": "TSA permits bowling balls in carry-on and checked luggage. Because a bowling ball is heavy (10–16 lbs), check your airline's carry-on weight limit and place it securely under the seat rather than risking injury from an overhead bin.",
-    "packingTip": "Use a padded single-ball tote if carrying on, or a wheeled hard-shell roller bag if checking multiple balls.",
+    "shortAnswer": "Yes. TSA allows bowling balls and bowling shoes in carry-on and checked bags. Bowling pins are different: they are banned from carry-on and must be checked.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Bowling Balls as Yes for carry-on and Yes for checked bags, so a ball can ride in the cabin. Shoes fall under the Belts, Clothes and Shoes entry, also Yes for both. The look-alike that catches bowlers out is the pin. TSA lists Bowling Pins as No for carry-on and Yes for checked bags, because sports equipment that can be used as a bludgeon, such as bats and clubs, is prohibited in the cabin and must go in checked baggage. Accessories need a second look too. Liquid ball cleaner or polish in carry-on must follow the 3-1-1 rule, meaning containers of 3.4 oz (100 ml) or less in your single quart-size bag. A ball is heavy and dense, so it will likely draw extra attention on the X-ray screen, but the Bowling Balls ruling itself is a plain Yes for both bags, even though the entry repeats TSA's general note on bludgeon-type sports gear. Weight and size limits for a ball bag are set by each airline, so check with your airline before you fly.",
+    "packingTip": "Carry a single ball in a padded one-ball tote so it cannot roll in the overhead bin. Pack shoes in a separate shoe bag and leave large bottles of ball cleaner at home.",
     "amazonKeyword": "single bowling ball tote bag padded",
     "relatedSlugs": [
       "shoes-boots-sneakers",
@@ -488,12 +500,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a bowling ball in my carry-on bag?",
-        "answer": "Yes, TSA allows bowling balls in carry-on bags, subject to your airline's weight and size limits."
+        "question": "Can I bring my bowling ball as a carry-on?",
+        "answer": "Yes. TSA lists Bowling Balls as allowed in both carry-on and checked bags."
       },
       {
-        "question": "Can bowling balls go in checked luggage?",
-        "answer": "Yes, bowling balls are allowed in checked bags."
+        "question": "Are bowling pins allowed in carry-on luggage?",
+        "answer": "No. TSA lists Bowling Pins as No for carry-on and Yes for checked bags, since items usable as a bludgeon are banned from the cabin."
+      },
+      {
+        "question": "Can I pack bowling shoes in my carry-on bag?",
+        "answer": "Yes. TSA's Belts, Clothes and Shoes entry allows shoes in carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring bowling ball cleaner through security?",
+        "answer": "Only in containers of 3.4 oz (100 ml) or less inside your quart-size bag, since TSA limits each passenger to one bag of travel-size liquids."
+      },
+      {
+        "question": "How many bowling balls can I take on a plane?",
+        "answer": "TSA's Bowling Balls entry sets no number. Your airline's weight and bag limits decide how many you can bring."
       }
     ]
   },

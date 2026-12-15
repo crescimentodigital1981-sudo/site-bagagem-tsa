@@ -501,9 +501,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, passengers with pacemakers, metal joints, or implants can fly—inform the TSA officer before screening to request a pat-down or appropriate scanner.",
-    "tsaRuleDetail": "TSA has dedicated screening procedures for travelers with pacemakers, defibrillators, insulin pumps, or metal joint replacements. Inform the officer before stepping into a metal detector or body scanner; you can present a TSA notification card and request a pat-down if needed.",
-    "packingTip": "Carry your medical device ID card in your wallet and let the TSA officer know quietly before screening starts.",
+    "shortAnswer": "Yes. Travelers with implants, joint replacements or a pacemaker can fly. Tell the TSA officer first; with a pacemaker, skip the walk-through metal detector.",
+    "tsaRuleDetail": "TSA's FAQ tells travelers to inform the officer about an artificial knee, hip or other metal implant, a pacemaker, a defibrillator or any other internal medical device. TSA says Advanced Imaging Technology can make screening easier and reduces the likelihood of a pat-down. Anyone with an internal medical device such as a pacemaker should not be screened by the walk-through metal detector, and TSA advises talking to your physician before flying. You can tell the officer out loud, show the TSA Notification Card, or provide medical documentation; TSA describes these as options, not requirements. None of these replaces screening. TSA says every traveler must be screened by technology or a pat-down, and pat-downs are done by an officer of the same gender. A common mix-up is with external devices. TSA treats items worn outside the body under its External Medical Devices entry, and says devices with lithium batteries must be carried in carry-on bags. Breast and other soft-tissue implants have no separate TSA rule; telling the officer is still the simplest path.",
+    "packingTip": "Keep your device ID card or a short doctor's letter with your boarding pass. Tell the officer about the implant before you step into the scanner, not after an alarm.",
     "amazonKeyword": "medical alert id card holder travel",
     "relatedSlugs": [
       "glucose-monitor-cgm-dexcom",
@@ -513,11 +513,23 @@
     "faqs": [
       {
         "question": "Can I go through the TSA body scanner with a pacemaker?",
-        "answer": "Inform the TSA officer—travelers with pacemakers or implanted defibrillators should NOT go through walk-through metal detectors and can request a pat-down or AIT screening per doctor advice."
+        "answer": "TSA says you should not be screened by the walk-through metal detector with a pacemaker, and that Advanced Imaging Technology can facilitate screening. Tell the officer, and consult your physician before flying."
       },
       {
-        "question": "Do I need a doctor's note for a metal hip or knee replacement?",
-        "answer": "No doctor's note is required, though informing the TSA officer before screening speeds up the process."
+        "question": "Do I need a doctor's note for a hip or knee replacement?",
+        "answer": "TSA lists a note as one option: you may tell the officer verbally, use the TSA Notification Card, or provide medical documentation."
+      },
+      {
+        "question": "Will a metal implant trigger a pat-down?",
+        "answer": "It can. TSA says Advanced Imaging Technology reduces the likelihood of a pat-down for travelers with metal implants."
+      },
+      {
+        "question": "Who performs the pat-down if I need one?",
+        "answer": "TSA says pat-downs are conducted by a TSA officer of the same gender as the traveler."
+      },
+      {
+        "question": "Can I remove an external breast prosthesis for screening?",
+        "answer": "TSA says you may voluntarily remove a prosthesis before screening and submit it for X-ray screening."
       }
     ]
   },
@@ -867,9 +879,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Foam life jackets are allowed anywhere; self-inflating life jackets with CO2 cartridges require airline approval (up to 2 small CO2 cylinders installed + 2 spares).",
-    "tsaRuleDetail": "TSA allows standard foam personal flotation devices (PFDs) in carry-on and checked luggage. Under FAA rules, self-inflating life jackets may contain up to two small carbon dioxide (CO2) cylinders installed plus up to two spare cylinders in carry-on or checked bags, ONLY with airline approval.",
-    "packingTip": "Contact your airline before flying with a CO2-inflatable life vest so they can note the approval on your reservation.",
+    "shortAnswer": "Yes, with limits. Life vests are allowed with up to two CO2 cartridges inside plus two spares, and the FAA requires airline approval for self-inflating vests.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Life Vest as Yes for carry-on and Yes for checked bags. It says you may bring a life vest with up to two CO2 cartridges inside, plus two spare cartridges, in your carry-on or checked bag. A separate entry for CO2 Cartridge for Life Vest has special instructions for both bags and says you may not transport CO2 cartridges without the associated life jacket. The FAA's outdoor equipment page adds the conditions that make this item Limited. Self-inflating personal safety devices, including inflatable life jackets, are limited to two devices, with no more than two small gas cartridges per device and two spare cartridges per device. Airline approval is required, and the vest must be packaged to prevent accidental activation. A plain foam life jacket has no gas cartridge, so it is simply a Life Vest under TSA's Yes rating. The same FAA entry also covers self-inflating safety vests, riding vests and avalanche backpacks, so those follow these limits too.",
+    "packingTip": "Ask your airline for approval before the trip and keep any confirmation handy. Pack the inflatable vest so the pull tab cannot be tugged, and keep spare cartridges with the vest.",
     "amazonKeyword": "compact foam travel life jacket pfd",
     "relatedSlugs": [
       "snorkel-scuba-gear",
@@ -878,12 +890,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a foam life jacket on an airplane?",
-        "answer": "Yes, foam life vests are allowed in carry-on and checked bags."
+        "question": "Can I bring a foam life jacket on a plane?",
+        "answer": "Yes. TSA rates Life Vest as Yes for carry-on and checked bags, and a foam vest has no gas cartridge to limit."
       },
       {
-        "question": "Can I fly with an inflatable CO2 life vest?",
-        "answer": "Yes, with airline approval—FAA allows up to 2 small CO2 cartridges in the vest plus 2 spares."
+        "question": "How many CO2 cartridges can I bring for my life vest?",
+        "answer": "TSA allows up to two CO2 cartridges inside the vest plus two spare cartridges, in carry-on or checked bags."
+      },
+      {
+        "question": "Can I pack spare CO2 cartridges without the vest?",
+        "answer": "No. TSA says you may not transport CO2 cartridges without the associated life jacket."
+      },
+      {
+        "question": "Do I need airline approval for an inflatable life jacket?",
+        "answer": "Yes. The FAA's PackSafe page for self-inflating safety devices says airline approval is required."
+      },
+      {
+        "question": "How many inflatable life vests can one person bring?",
+        "answer": "The FAA allows no more than two self-inflating personal safety devices, each fitted with no more than two small gas cartridges."
       }
     ]
   },

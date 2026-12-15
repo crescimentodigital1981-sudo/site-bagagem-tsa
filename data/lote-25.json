@@ -905,9 +905,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, vacuum-sealed clothes bags are allowed in carry-on and checked bags, but TSA does not encourage them because officers may need to open them.",
-    "tsaRuleDetail": "TSA lists vacuum-sealed bags with special instructions for carry-on and checked baggage. They are allowed but not encouraged: if they alarm, the TSA officer may need to open them for inspection.",
-    "packingTip": "Use roll-up compression bags that you can reseal by hand, so you can repack if TSA opens one.",
+    "shortAnswer": "Yes, with limits. Vacuum-sealed clothes bags are allowed in carry-on and checked bags, but TSA does not encourage them, since officers may need to open them.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates vacuum-sealed bags as Yes (Special Instructions) for both carry-on and checked luggage. The instruction is short: vacuum-sealed clothes bags are allowed but not encouraged, and if they alarm, the TSA officer may need to open them for inspection. Once opened, a bag that needed a pump to flatten likely will not compress again at the checkpoint, so your suitcase may be too full to zip. TSA's general advice is that packing clothes in neat layers helps officers get a clear look at your bag and reduce the need for additional screening. The look-alike that trips people up is what goes inside. Liquids, gels and aerosols in carry-on still follow the 3-1-1 rule, and your quart-size liquids bag has to come out for the screening bin, so it cannot stay sealed inside a compression bag.",
+    "packingTip": "Choose roll-up compression bags that push air out by hand and reseal without a pump. Keep your quart-size liquids bag and electronics outside them so you are not unpacking a sealed bag at the checkpoint.",
     "amazonKeyword": "roll up compression bags travel",
     "relatedSlugs": [
       "garment-bag-foldable",
@@ -916,16 +916,24 @@
     ],
     "faqs": [
       {
-        "question": "Will TSA reseal my vacuum bag?",
-        "answer": "No. Bring a hand-roll bag so you can reseal it yourself."
+        "question": "Are vacuum-sealed clothes bags allowed in a carry-on?",
+        "answer": "Yes. TSA lists vacuum-sealed bags as Yes (Special Instructions) for carry-on and checked bags, noting they are allowed but not encouraged."
       },
       {
-        "question": "Are packing cubes better?",
-        "answer": "Packing cubes avoid the issue because they open easily."
+        "question": "What happens if my vacuum bag alarms at security?",
+        "answer": "TSA says the officer may need to open it for inspection. The entry says nothing about resealing it, so plan on doing that yourself."
       },
       {
-        "question": "Can I vacuum seal food?",
-        "answer": "Sealed solid food is allowed. Liquids still follow the 3.4 oz rule."
+        "question": "Can I keep my toiletries inside a compression bag in my carry-on?",
+        "answer": "Not your liquids. TSA's 3-1-1 rule limits each passenger to one quart-size bag of travel-size containers of 3.4 oz (100 ml) or less, and that bag goes in a bin."
+      },
+      {
+        "question": "Can I vacuum seal food to take on a plane?",
+        "answer": "Solid food can travel in carry-on or checked bags, according to TSA. All food must still go through X-ray screening, and liquid or gel foods over 3.4 oz belong in checked bags."
+      },
+      {
+        "question": "Do TSA officers repack bags they open?",
+        "answer": "TSA's Luggage Protection Covers entry says officers make every attempt to repack items the way they were when presented. The vacuum bag entry does not say this."
       }
     ]
   }

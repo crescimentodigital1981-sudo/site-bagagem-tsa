@@ -6,9 +6,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, travel wipe warmers and moist wipe pouches are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows portable wipe warmers and baby wipes in carry-on and checked luggage without liquid bottle counting.",
-    "packingTip": "Keep extra wipes sealed in a zip bag in case a travel warmer's seal dries out.",
+    "shortAnswer": "Yes. A portable baby wipe warmer and the wipes inside can go in carry-on and checked bags. If it runs on a lithium battery, the FAA says to keep it in your carry-on.",
+    "tsaRuleDetail": "TSA has no entry for wipe warmers, but its rulings on the parts are clear. Baby Wipes and Wet Wipes are each listed as Yes for carry-on and Yes for checked bags, and neither entry gives a size limit, so a full pack inside the warmer likely does not count toward your liquids. The device side depends on the power source. TSA lists lithium batteries of 100 watt hours or less installed in a device as Yes for carry-on and Yes (Special Instructions) for checked bags. The FAA adds that devices with lithium batteries should be carried in carry-on baggage, and that any packed in checked bags must be completely powered off and protected to prevent unintentional activation or damage. Plug-in or AA models are simpler: dry AA, AAA, C and D batteries are allowed in both bags if protected from damage. Spare power is the catch: power banks and spare lithium batteries travel in carry-on only.",
+    "packingTip": "Charge the warmer before you leave and keep it in the diaper bag you carry on. If it must go in a suitcase, switch it off and tape over the power button.",
     "amazonKeyword": "travel baby wipe warmer pouch",
     "relatedSlugs": [
       "diapers-wipes",
@@ -17,12 +17,24 @@
     ],
     "faqs": [
       {
-        "question": "Are baby wipe warmers allowed through TSA carry-on?",
-        "answer": "Yes, travel wipe warmers and baby wipes are allowed in carry-on bags."
+        "question": "Do baby wipes count toward the 3-1-1 liquids limit?",
+        "answer": "Likely not. TSA lists Baby Wipes as Yes for carry-on and checked bags with no 3.4 oz limit or special instruction."
       },
       {
-        "question": "Can I pack a wipe warmer in checked luggage?",
-        "answer": "Yes, it is allowed in checked bags."
+        "question": "Can I put a rechargeable wipe warmer in my checked suitcase?",
+        "answer": "Yes, but the FAA says lithium battery devices in checked bags must be completely powered off and protected from accidental activation, and it recommends carry-on."
+      },
+      {
+        "question": "Can I bring a power bank to run the warmer during the trip?",
+        "answer": "Yes, in carry-on only. TSA lists Power Banks as Yes for carry-on and No for checked bags."
+      },
+      {
+        "question": "Can I bring water for the baby along with the warmer?",
+        "answer": "Yes. TSA allows water for babies in reasonable quantities in carry-on bags, screened separately."
+      },
+      {
+        "question": "Are AA batteries for a wipe warmer allowed on planes?",
+        "answer": "Yes. TSA allows dry AA, AAA, C and D batteries in both bags if they are protected from damage and from creating sparks or heat."
       }
     ]
   },
@@ -216,9 +228,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "Most e-bike batteries exceed FAA watt-hour limits and are prohibited on passenger flights; hoverboards with lithium batteries are also prohibited.",
-    "tsaRuleDetail": "Many electric bike batteries exceed the 160 Wh limit or face strict airline/FAA prohibitions on passenger aircraft, and hoverboards powered by lithium-ion batteries are prohibited in both carry-on and checked baggage.",
-    "packingTip": "Do not plan to fly with e-bike batteries or hoverboards—arrange ground shipping or rent gear at your destination.",
+    "shortAnswer": "No, in most cases. FAA rules forbid lithium batteries over 160 Wh in both bags, and spare batteries over 100 Wh need airline approval and can never be checked.",
+    "tsaRuleDetail": "E-bike batteries fall under FAA lithium battery limits, not a TSA item rule. The FAA says rechargeable batteries of 0 to 100 Wh are allowed on passenger aircraft, 101 to 160 Wh require approval from the air carrier, and batteries exceeding 160 Wh are forbidden. Spare lithium batteries must be carried on and cannot be checked, and TSA lists lithium batteries with more than 100 watt hours as No for checked bags. Neither agency lists e-bike batteries by name, but many e-bike packs likely exceed 160 Wh, and a pack over that limit cannot fly in either bag; that is why this page is marked No. Hoverboards are a separate case. TSA says hoverboards are allowed through the checkpoint and marks them Check with Airline, and the FAA lists them as recreational vehicles that need airline approval above 100 Wh and are prohibited above 160 Wh. TSA rates Bicycles as Check with Airline too.",
+    "packingTip": "Read the label on the battery pack before you book. If it shows more than 160 Wh, it cannot fly, so plan to rent an e-bike at your destination or look into other shipping options.",
     "amazonKeyword": "bike frame bag travel accessories",
     "relatedSlugs": [
       "lithium-battery-over-160wh",
@@ -227,12 +239,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring an e-bike battery on a plane?",
-        "answer": "Most e-bike batteries exceed passenger aircraft watt-hour limits or are prohibited—check with your airline, as many do not allow them."
+        "question": "How do I find the watt-hours of my e-bike battery?",
+        "answer": "The FAA says Wh should be marked on the battery; if not, multiply volts by amp hours, or divide mAh by 1,000 and then multiply by volts."
       },
       {
-        "question": "Are hoverboards allowed on flights?",
-        "answer": "No. Lithium-ion hoverboards are prohibited in carry-on and checked luggage."
+        "question": "Can I check an e-bike battery in my suitcase?",
+        "answer": "No. The FAA says spare lithium batteries must be carried on and cannot be checked, and TSA lists batteries over 100 Wh as No for checked bags."
+      },
+      {
+        "question": "Can I bring a 150 Wh spare battery on a plane?",
+        "answer": "Only in carry-on and with airline approval. TSA allows up to two spares of 101 to 160 Wh."
+      },
+      {
+        "question": "Are hoverboards banned on flights?",
+        "answer": "Not by TSA, which says hoverboards are allowed through the checkpoint but marks them Check with Airline. The FAA prohibits them above 160 Wh."
+      },
+      {
+        "question": "Can I fly with my bicycle if I remove the battery?",
+        "answer": "TSA lists Bicycles as Check with Airline for both bags, so the bike is up to your airline, while the removed battery follows FAA limits."
       }
     ]
   },

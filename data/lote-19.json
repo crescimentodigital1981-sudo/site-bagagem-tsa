@@ -142,17 +142,29 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Hard-shell or padded cases for portable SSDs and external drives are allowed in cabin and checked baggage.",
-    "packingTip": "Keep external drives and SSDs in your carry-on bag so your data stays protected and with you during travel.",
+    "shortAnswer": "Yes. A protective SSD case is fine in carry-on and checked bags, and TSA lists external hard drives as Yes for both. A case with a built-in power bank stays in carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no row for drive cases, but the case is just padding or a shell. What matters is the drive inside. The entry for disassembled computers, computer parts and external hard drives is Yes for carry-on and Yes for checked bags, with no special instructions. That covers SSDs and bare drives stored in a hard case. The confusion usually comes from batteries. A case with a built-in power bank is different. TSA lists power banks as Yes for carry-on and No for checked bags, and the FAA says spare lithium batteries, including power banks and portable chargers, must be carried on and cannot be checked. Laptops are another look-alike: in standard lanes TSA asks you to take a laptop out and put it in its own bin, while the external hard drive entry gives no removal instruction. TSA PreCheck travelers do not need to remove laptops, according to the same entry.",
+    "packingTip": "Keep the case in your personal item with its cable zipped inside, and label it with your name. If the drive holds the only copy of your files, make a second backup before the trip.",
     "faqs": [
       {
-        "question": "Are external SSD cases allowed through TSA?",
-        "answer": "Yes, protective cases and solid-state drives are allowed in carry-on and checked bags."
+        "question": "Can I put an SSD case in my checked bag?",
+        "answer": "Yes. TSA rates external hard drives and computer parts as Yes for checked bags, so a drive packed in its case can go in a suitcase."
       },
       {
-        "question": "Should I keep portable drives in my carry-on?",
-        "answer": "Carrying external drives in your cabin bag is a smart way to protect important files from lost or rough-handled luggage."
+        "question": "Do I need to take my portable SSD out of my bag at TSA?",
+        "answer": "TSA's removal instruction is written for laptops in standard lanes; the external hard drive entry gives no such instruction, though an officer may ask to look."
+      },
+      {
+        "question": "What if my drive case has a built-in power bank?",
+        "answer": "Then keep it in your carry-on, since TSA lists power banks as No for checked bags."
+      },
+      {
+        "question": "Is a bare NVMe drive allowed through airport security?",
+        "answer": "Yes. TSA's entry for disassembled computers, computer parts and external hard drives allows them in both carry-on and checked bags."
+      },
+      {
+        "question": "What happens to a drive left behind at the checkpoint?",
+        "answer": "TSA's FAQ says unclaimed electronics have their memory removed and destroyed, so check the bins before you walk away."
       }
     ],
     "relatedSlugs": [
@@ -238,17 +250,29 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Small wire-and-bristle interdental brushes and rubber interdental picks are permitted in carry-on and checked luggage.",
-    "packingTip": "Keep a small pack of interdental brushes in your toiletry pouch for quick cleaning after meals.",
+    "shortAnswer": "Yes. Interdental brushes and floss picks are fine in carry-on and checked bags. Only liquids like mouthwash must follow the 3.4 oz (100 ml) carry-on limit.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no separate row for interdental brushes or floss picks, but its Toothbrush entry is Yes for carry-on and Yes for checked bags, and Tweezers are Yes for both as well. Wire-core brushes, rubber picks and floss holders are dry tools of the same kind, so they likely pass the same way and stay out of the liquids bag. The items that do trip people up are the liquids and gels packed next to them. Toothpaste is listed as allowed in carry-on only in containers of 3.4 oz (100 ml) or less, and the same 3-1-1 rule applies to mouthwash and fluoride rinse: travel-size containers inside one quart-size bag per passenger. Powered tools are a second look-alike. TSA's Electronic Toothbrush entry has special instructions saying devices with lithium metal or lithium ion batteries should be carried in carry-on baggage, and a rechargeable water flosser likely falls under that same battery guidance.",
+    "packingTip": "Pack interdental brushes in a small vented case in your toiletry pouch, and put mouthwash or rinse in a travel bottle of 3.4 oz or less inside your quart-size liquids bag.",
     "faqs": [
       {
-        "question": "Are interdental brushes allowed in carry-on bags?",
-        "answer": "Yes, small dental interdental brushes are allowed in carry-on and checked bags."
+        "question": "Is dental floss allowed in carry-on bags?",
+        "answer": "TSA has no floss row, but its Toothbrush entry is Yes for carry-on and checked bags, and dry floss is not a liquid under the 3-1-1 rule."
       },
       {
-        "question": "Do they need to go in the liquids bag?",
-        "answer": "No, dry interdental brushes do not count toward the liquids limit."
+        "question": "Can I bring a full-size bottle of mouthwash in my carry-on?",
+        "answer": "Not in carry-on. TSA limits liquids to containers of 3.4 oz (100 ml) or less in one quart-size bag; a larger bottle can go in checked luggage."
+      },
+      {
+        "question": "Can I pack a rechargeable water flosser in checked luggage?",
+        "answer": "TSA's Electronic Toothbrush entry says devices with lithium batteries should be carried in carry-on baggage, so a cordless flosser with a lithium battery likely belongs in your cabin bag."
+      },
+      {
+        "question": "How much toothpaste can I bring through TSA?",
+        "answer": "TSA allows toothpaste in carry-on in tubes of 3.4 oz (100 ml) or less inside your quart-size bag, and lists it as Yes for checked bags."
+      },
+      {
+        "question": "Can I pack my toothbrush and picks in checked luggage?",
+        "answer": "Yes. TSA lists Toothbrush as Yes for checked bags, and dry dental tools need no special packing."
       }
     ],
     "relatedSlugs": [
@@ -869,17 +893,29 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Deflatable lower-back pillows for airplane, train, or office seats are allowed in carry-on and checked luggage.",
-    "packingTip": "Deflate the cushion before packing it away so it takes up minimal space in your bag.",
+    "shortAnswer": "Yes. An inflatable lumbar pillow is allowed in carry-on and checked bags, inflated or deflated. Gel heating pads differ: TSA allows them only in checked bags.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Pillows Yes for carry-on and Yes for checked bags, and an inflatable back cushion is a pillow made of fabric, vinyl and air. It has no liquid, blade or battery, and TSA's Pillows entry sets no size or quantity limit. Built-in battery pumps change things. TSA's closest entry, Air Mattress with Built-in Pump, is allowed in carry-on bags with special instructions to check with your airline for any size or weight restrictions. If the pump runs on a lithium-ion battery, the FAA says devices with lithium batteries should be carried in carry-on baggage and, if checked, must be completely powered off and protected to prevent unintentional activation or damage. TSA lists Heating Pad (Gel) as No for carry-on and Yes for checked bags, while electric heating pads are rated Yes for both. A cushion with a built-in gel heat pack likely follows the gel pad rule.",
+    "packingTip": "Let the air out and roll the pillow around a pair of socks so it takes almost no space. Inflate it after takeoff and set it at the small of your back.",
     "faqs": [
       {
-        "question": "Can I bring an inflatable back cushion through TSA?",
-        "answer": "Yes, inflatable lumbar pillows are permitted in carry-on and checked bags."
+        "question": "Can I bring an inflatable pillow through TSA?",
+        "answer": "Yes. TSA rates Pillows Yes for carry-on and checked bags, and its list gives no special instructions for them."
       },
       {
-        "question": "When should I inflate it?",
-        "answer": "Inflate after boarding once seated, and follow cabin crew instructions during takeoff and landing."
+        "question": "Do I need to deflate my travel pillow at airport security?",
+        "answer": "TSA's list has no deflation rule for pillows. Letting the air out is simply a way to save space in your bag."
+      },
+      {
+        "question": "Is a lumbar pillow with a battery pump allowed on a plane?",
+        "answer": "Likely yes in carry-on bags, since TSA allows air mattresses with built-in pumps there. A checked lithium battery pump must be powered off and protected."
+      },
+      {
+        "question": "Can I bring a gel lumbar heating pad in my carry-on?",
+        "answer": "No. TSA lists Heating Pad (Gel) as not allowed in carry-on bags, though it may go in checked luggage. Electric heating pads are allowed in both."
+      },
+      {
+        "question": "Can I pack a foam lumbar pillow in checked luggage?",
+        "answer": "Yes. TSA's Pillows entry is Yes for checked bags and lists no exception for foam or memory foam."
       }
     ],
     "relatedSlugs": [
@@ -965,17 +1001,29 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Zippered waterproof wet/dry bags for soiled clothes, wipes, or swim gear are allowed in carry-on and checked luggage.",
-    "packingTip": "Separate clean diapers from damp items using a two-pocket wet/dry bag inside your diaper backpack.",
+    "shortAnswer": "Yes. A wet/dry diaper pouch is allowed in carry-on and checked bags. Inside a carry-on, diaper creams and lotions are limited to 3.4 oz (100 ml) per item.",
+    "tsaRuleDetail": "TSA has no entry for wet bags or diaper pouches; an empty waterproof pouch is simply a fabric bag, so its contents are what matter. Wet Wipes are rated Yes for both carry-on and checked bags. Diaper creams, lotions and hand sanitizer fall under the 3-1-1 rule in carry-on bags, which allows 3.4 ounces (100 milliliters) or less per item in one quart-size bag; TSA's travel tips name creams and pastes in that rule. Baby Powder over 12 ounces (350 milliliters) must go in a separate bin. Formula, breast milk, toddler drinks and baby food are the big exception: they are allowed in carry-on bags in quantities greater than 3.4 ounces and do not need to fit in the quart bag. TSA asks you to inform the officer at the start of screening and remove them from your bag to be screened separately.",
+    "packingTip": "Use the dry side for spare diapers and a change of clothes, and keep travel-size creams in your quart bag so they come out fast at screening.",
     "faqs": [
       {
-        "question": "Are wet/dry bags allowed in carry-on baggage?",
-        "answer": "Yes, waterproof wet/dry pouches are allowed in carry-on and checked bags."
+        "question": "Are baby wipes allowed in a carry-on?",
+        "answer": "Yes. TSA rates Baby Wipes and Wet Wipes Yes for carry-on and checked bags, and neither entry gives a liquids limit."
       },
       {
-        "question": "Do liquids inside the pouch still follow TSA rules?",
-        "answer": "Yes, any liquids, gels, or baby milk/formula inside must follow applicable TSA rules."
+        "question": "Can I bring diaper cream on a plane?",
+        "answer": "Yes. In carry-on bags, each tube must be 3.4 ounces (100 milliliters) or less and fit in your quart-size bag, while larger tubes can go in checked luggage."
+      },
+      {
+        "question": "Can I bring baby formula over 3.4 oz in my diaper bag?",
+        "answer": "Yes. TSA allows formula, breast milk, toddler drinks and baby food in quantities over 3.4 ounces in carry-on bags. Tell the officer at the start of screening."
+      },
+      {
+        "question": "Does a diaper bag go through the X-ray?",
+        "answer": "Yes. TSA says carry-on property of all passengers, regardless of age, must be screened, and it lists children's bags among the items that go on the X-ray belt."
+      },
+      {
+        "question": "Can I bring ice packs for breast milk in a carry-on?",
+        "answer": "Yes. TSA allows ice packs and frozen gel packs needed to cool formula or breast milk in carry-ons, and partially frozen or slushy packs get the same screening as the milk or formula."
       }
     ],
     "relatedSlugs": [

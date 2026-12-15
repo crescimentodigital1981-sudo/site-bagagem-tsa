@@ -102,9 +102,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Portable stage and DJ DMX lighting consoles without large unapproved batteries can travel in carry-on or checked luggage.",
-    "tsaRuleDetail": "Subject to airline size and weight limits for carry-on or checked cases. Any internal lithium battery must comply with FAA/TSA watt-hour limits.",
-    "packingTip": "Protect faders and rotary encoders with a deck saver or padded foam insert. Coil XLR/DMX cables neatly with velcro straps to prevent strain on jacks.",
+    "shortAnswer": "Yes. A compact DMX lighting controller is fine in carry-on or checked bags. Battery models should ride in carry-on, and spare lithium batteries must stay with you.",
+    "tsaRuleDetail": "TSA has no entry for DMX controllers or lighting consoles, so the rules come from related entries and the FAA. A controller that runs on USB or wall power has no battery to worry about, and TSA lists Extension Cord and Surge Protector as Yes for both bags. For electronics like a virtual reality unit, TSA says you can pack expensive, fragile items in checked or carry-on bags but recommends carry-on, and asks you to make sure cords are wrapped. If your controller has a built-in lithium battery, TSA lists batteries of 100 watt hours or less installed in a device as Yes for carry-on and Yes (Special Instructions) for checked bags. The FAA says such devices should be carried in carry-on baggage, and in checked bags must be completely powered off and protected from unintentional activation. Spare lithium batteries and power banks are carry-on only.",
+    "packingTip": "Coil DMX and power cables with hook-and-loop ties and pack them beside the controller in a padded case. Keep the controller in your carry-on, since show gear is hard to replace.",
     "amazonKeyword": "portable dmx controller hard case",
     "relatedSlugs": [
       "microphone-podcast",
@@ -114,12 +114,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Compact DMX Lighting Controller in my carry-on bag?",
-        "answer": "Yes. Subject to airline size and weight limits for carry-on or checked cases. Any internal lithium battery must comply with FAA/TSA watt-hour limits."
+        "question": "Do I have to take a DMX controller out of my bag at security?",
+        "answer": "TSA's separate-bin instruction names laptops. TSA officers make the final decision on items at the checkpoint, so they may still ask you to unpack the controller."
       },
       {
-        "question": "Can I pack Compact DMX Lighting Controller in checked luggage?",
-        "answer": "Yes. Portable stage and DJ DMX lighting consoles without large unapproved batteries can travel in carry-on or checked luggage."
+        "question": "Can I pack a lighting console in checked luggage?",
+        "answer": "Yes. TSA allows expensive, fragile electronics in checked or carry-on bags but recommends carrying them on."
+      },
+      {
+        "question": "What if my DMX controller has a built-in battery?",
+        "answer": "The FAA says lithium battery devices should go in carry-on. In checked bags they must be completely powered off and protected from accidental activation."
+      },
+      {
+        "question": "Can I bring DMX cables and a power strip on a plane?",
+        "answer": "Yes. TSA lists Extension Cord and Surge Protector as Yes for carry-on and checked bags, and asks that cords be wrapped."
+      },
+      {
+        "question": "Will a large controller case fit as a carry-on?",
+        "answer": "TSA leaves that to airlines. Its electronics entries say to check with your airline that an item fits in the overhead bin or under the seat."
       }
     ]
   },
@@ -278,9 +290,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Abrasive pumice blocks and foot-smoothing sponges are permitted in carry-on and checked bags.",
-    "tsaRuleDetail": "Non-blade abrasive stones and sponges are allowed in cabin baggage. Keep dry before packing to avoid dampness in your toiletry bag.",
-    "packingTip": "Choose a lightweight synthetic pumice block if you are watching checked-bag weight. Store separately from delicate silk or knit garments.",
+    "shortAnswer": "Yes. A dry pumice block or foot sponge can go in carry-on and checked bags. Foot scrubs and creams over 3.4 oz (100 ml) must ride in checked luggage.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for pumice stones or foot sponges. Bar soap and metal nail files are both rated Yes for carry-on and checked bags, and a solid stone with no blade or liquid very likely gets the same treatment. Foot scrubs, creams and soaking gels fall under the 3-1-1 rule, which covers liquids, gels, creams and pastes, so each container in a carry-on must be 3.4 ounces (100 milliliters) or less and fit in one quart-size bag. Callus shavers with loose blades are the main look-alike: TSA prohibits razor blades not in a cartridge in carry-on bags. Metal foot files sit closer to the Nail File entry, allowed in both bags, and TSA asks that sharp objects in checked bags be sheathed or securely wrapped.",
+    "packingTip": "Let the pumice dry completely, then slip it into a mesh pouch so trapped moisture does not turn musty. Keep foot cream in travel sizes inside your quart bag.",
     "amazonKeyword": "pumice foot scrubber block",
     "relatedSlugs": [
       "pumice-stone-foot-file",
@@ -290,12 +302,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Pumice Foot Scrubber Block in my carry-on bag?",
-        "answer": "Yes. Non-blade abrasive stones and sponges are allowed in cabin baggage. Keep dry before packing to avoid dampness in your toiletry bag."
+        "question": "Can a pumice stone go through TSA airport security?",
+        "answer": "TSA does not list pumice by name, but similar items such as bar soap and metal nail files are allowed in both bags, so a dry stone is very likely fine."
       },
       {
-        "question": "Can I pack Pumice Foot Scrubber Block in checked luggage?",
-        "answer": "Yes. Abrasive pumice blocks and foot-smoothing sponges are permitted in carry-on and checked bags."
+        "question": "Is a callus remover with blades allowed in a carry-on?",
+        "answer": "Not if it uses loose razor blades, which TSA prohibits in carry-on bags. Pack that tool in checked luggage with the blades wrapped."
+      },
+      {
+        "question": "How much foot scrub can I bring on a plane?",
+        "answer": "In a carry-on, each foot scrub or cream must be 3.4 ounces (100 milliliters) or less and fit in your one quart-size bag. Larger tubes can go in checked luggage."
+      },
+      {
+        "question": "Can I bring an electric foot file in my carry-on?",
+        "answer": "TSA has no entry for them. If one runs on a lithium battery, the FAA says it should travel in carry-on baggage, or be fully powered off and protected if checked."
+      },
+      {
+        "question": "Can I pack a pumice stone in checked luggage?",
+        "answer": "Very likely. TSA rates similar solid items such as bar soap Yes for checked bags; just wrap any metal file or blade tool packed alongside it."
       }
     ]
   },
@@ -602,9 +626,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Padded handle wraps and bright grip covers for suitcases and duffels are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "Fabric and neoprene handle covers have no TSA restrictions. They do not replace official bag tags required by airlines.",
-    "packingTip": "Pick a high-visibility color so you can spot your bag quickly on the carousel. Make sure the wrap does not block telescoping handle release buttons.",
+    "shortAnswer": "Yes. A neoprene luggage handle wrap can stay on your carry-on or checked bag. TSA has no entry for handle wraps, and officers may need to move one to inspect a bag.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for handle wraps or grips, and nothing on the list restricts soft fabric covers like neoprene sleeves with hook-and-loop closures. The closest TSA entry is Luggage Protection Covers, which are Yes for carry-on and Yes for checked bags. TSA notes that if your bag requires additional screening, officers will need to open the covers, and that they make every attempt to repack items the way they were presented. A wrap will likely stay on the handle, though it may be moved during an inspection. TSA's lock guidance adds that TSA screens all checked and carry-on baggage, and officers must be able to inspect baggage and contents when the need arises. The look-alike to watch is a smart suitcase. TSA lists Smart Luggage as Yes (Special Instructions) for carry-on, and the wrap does nothing to change its battery rules.",
+    "packingTip": "Pick a wrap in a bright color or pattern so you can spot your bag on the carousel. Check that it does not cover the bag tag or any airline barcode sticker.",
     "amazonKeyword": "neoprene luggage handle wrap",
     "relatedSlugs": [
       "luggage-tags-straps",
@@ -614,12 +638,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Neoprene Luggage Handle Wrap in my carry-on bag?",
-        "answer": "Yes. Fabric and neoprene handle covers have no TSA restrictions. They do not replace official bag tags required by airlines."
+        "question": "Does TSA allow luggage handle covers on checked bags?",
+        "answer": "Yes. TSA has no entry restricting them, and its Luggage Protection Covers entry is Yes for both carry-on and checked bags."
       },
       {
-        "question": "Can I pack Neoprene Luggage Handle Wrap in checked luggage?",
-        "answer": "Yes. Padded handle wraps and bright grip covers for suitcases and duffels are allowed in both carry-on and checked bags."
+        "question": "Will TSA remove my handle wrap during screening?",
+        "answer": "Possibly. TSA says officers must be able to inspect baggage when the need arises, and they open luggage covers when a bag needs additional screening."
+      },
+      {
+        "question": "Can a handle wrap stay on a smart suitcase?",
+        "answer": "Yes. The wrap does not affect the battery, but the FAA says spare lithium batteries are always prohibited in checked baggage."
+      },
+      {
+        "question": "What happens if TSA opens my bag to look inside?",
+        "answer": "TSA's lock guidance says a Notice of Baggage Inspection is placed inside, and a locked checked bag TSA cannot open through other means may have its lock cut."
+      },
+      {
+        "question": "Does TSA screen every bag, even with a wrap or cover?",
+        "answer": "Yes. TSA says it screens all checked and carry-on baggage, and technology generally lets it screen bags electronically without opening them."
       }
     ]
   },
@@ -630,9 +666,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Foldable silicone food and water bowls for pets are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Empty collapsible bowls are solid travel gear with no TSA restrictions. Any pet food or treats packed alongside them must follow food and liquid rules.",
-    "packingTip": "Rinse and dry the bowl thoroughly after use so odors stay out of your bag. Clip a folded bowl to a backpack or pet carrier with a small clip.",
+    "shortAnswer": "Yes. An empty collapsible silicone pet bowl is fine in carry-on and checked bags. Water and wet pet food in carry-on must follow the 3.4 oz (100 ml) rule.",
+    "tsaRuleDetail": "TSA has no entry for pet bowls, and nothing on its list restricts an empty silicone bowl. The rules cover what goes in it. TSA treats dry or moist pet food as solid food, so kibble and soft treats are Yes for carry-on and checked bags. Wet pet food is different: it must follow the 3-1-1 liquids rule in carry-on, meaning 3.4 oz (100 ml) or less, and TSA says there is no medical exemption for prescription pet food, even for service animals. Water follows the same pattern. Bottled water is limited to 3.4 oz in carry-on, while an empty water bottle is allowed in both bags. If the pet flies with you, TSA lists Small Pets as Check with Airline. Small pets are allowed through the checkpoint, but you remove the pet from its carrier and send the carrier through the X-ray, and carriers undergo a visual or physical inspection.",
+    "packingTip": "Clip the folded bowl to the outside of the pet carrier so it is easy to reach. Carry an empty water bottle and fill it after security.",
     "amazonKeyword": "collapsible silicone travel pet bowl",
     "relatedSlugs": [
       "pet-carrier",
@@ -642,12 +678,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Collapsible Travel Pet Bowl in my carry-on bag?",
-        "answer": "Yes. Empty collapsible bowls are solid travel gear with no TSA restrictions. Any pet food or treats packed alongside them must follow food and liquid rules."
+        "question": "Can I bring dry dog food in my carry-on?",
+        "answer": "Yes. TSA says dry or moist pet food is considered solid food and lists it as allowed in carry-on and checked bags."
       },
       {
-        "question": "Can I pack Collapsible Travel Pet Bowl in checked luggage?",
-        "answer": "Yes. Foldable silicone food and water bowls for pets are allowed in both carry-on and checked luggage."
+        "question": "Is canned cat food allowed through airport security?",
+        "answer": "Only up to 3.4 oz (100 ml) in carry-on. TSA says wet pet food must follow the 3-1-1 liquids rule, with no medical exemption."
+      },
+      {
+        "question": "Can I bring water for my dog through TSA?",
+        "answer": "In carry-on, bottled water is limited to 3.4 oz (100 ml). An empty water bottle is allowed, so you can fill it after screening."
+      },
+      {
+        "question": "Does my pet go through the X-ray machine?",
+        "answer": "No. TSA asks you to remove your pet from its carrier and send only the carrier through the X-ray."
+      },
+      {
+        "question": "Do I need to check with my airline before flying with a small pet?",
+        "answer": "Yes. TSA's Small Pets entry says Check with Airline for both carry-on and checked, and asks you to follow the airline's policy."
       }
     ]
   },
@@ -818,9 +866,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Soft fabric sleep chin straps used to keep the mouth closed while resting are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Fabric sleep straps have no TSA restrictions. Can be kept in your personal item or worn while sleeping on the plane.",
-    "packingTip": "Pair with noise-reducing earplugs and a sleep mask for a complete rest kit. Hand-wash or spot-clean periodically on longer trips.",
+    "shortAnswer": "Yes. A fabric sleep chin strap can go in carry-on or checked bags. If you wear it with a CPAP, the machine follows TSA's special instructions for medical devices.",
+    "tsaRuleDetail": "There is no chin strap entry on TSA's What Can I Bring list. Soft sleep accessories that are listed, such as Pillows and Blankets, are rated Yes for both carry-on and checked bags, and a fabric strap with a hook-and-loop closure likely falls in the same group. It holds no liquid, battery or blade. If you wear it with a CPAP, BiPAP or APAP machine, note that TSA lists CPAPs and nebulizers as allowed in carry-on and checked bags with special instructions. TSA Cares says these machines, along with facemasks and tubing, may remain in their carrying case for X-ray screening, so a strap stored in that case likely goes through with the machine. Anti-snoring sprays and gels in a carry-on fall under the 3-1-1 rule.",
+    "packingTip": "Roll the strap and tuck it into your CPAP case or a small pouch in your personal item so it is easy to reach on a red-eye.",
     "amazonKeyword": "sleep chin strap anti snore travel",
     "relatedSlugs": [
       "earplugs-noise",
@@ -830,12 +878,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Sleep Chin Strap Support in my carry-on bag?",
-        "answer": "Yes. Fabric sleep straps have no TSA restrictions. Can be kept in your personal item or worn while sleeping on the plane."
+        "question": "Is a sleep chin strap allowed in my carry-on bag?",
+        "answer": "Yes. TSA has no specific entry for it, but comparable sleep items such as pillows and blankets are rated Yes for carry-on and checked bags."
       },
       {
-        "question": "Can I pack Sleep Chin Strap Support in checked luggage?",
-        "answer": "Yes. Soft fabric sleep chin straps used to keep the mouth closed while resting are allowed in carry-on and checked bags."
+        "question": "Can I bring my CPAP and chin strap through TSA?",
+        "answer": "Yes. TSA lists CPAP machines as allowed in carry-on and checked bags with special instructions."
+      },
+      {
+        "question": "Do I have to take the chin strap out of my CPAP case at security?",
+        "answer": "TSA lists no separate rule for accessories, and since the machine, mask and tubing may stay in the case, the strap can likely stay too."
+      },
+      {
+        "question": "Can I pack a chin strap in checked luggage?",
+        "answer": "Yes. TSA rates similar items like pillows Yes for checked bags, and a CPAP packed with it is also listed as allowed there."
+      },
+      {
+        "question": "Are anti-snoring sprays allowed in a carry-on?",
+        "answer": "Sprays and gels must be 3.4 ounces (100 milliliters) or less per container and fit in one quart-size bag. If the spray is a medication, TSA allows larger medically necessary liquids in reasonable quantities when you declare them."
       }
     ]
   },
@@ -874,9 +934,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Protective silicone bottle sleeves and grip bands are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Silicone bottle sleeves are solid accessories with no liquid limits. Any milk, formula, or juice inside the bottle follows infant liquid rules.",
-    "packingTip": "Slip the sleeve on before packing so glass or plastic bottles get extra bump protection. Bring extra grip bands if your toddler likes holding their own cup.",
+    "shortAnswer": "Yes. A silicone baby bottle sleeve is fine in carry-on and checked bags. Formula or breast milk over 3.4 oz is allowed in carry-on, but tell the officer first.",
+    "tsaRuleDetail": "TSA has no entry for bottle sleeves, and a silicone cover on its own is not a liquid or a restricted item. Glass is listed as Yes for both carry-on and checked bags, so a glass bottle in a sleeve can fly either way. The rules worth knowing are about what is in the bottle. TSA treats breast milk, formula, toddler drinks and baby food as medically necessary liquids. In quantities greater than 3.4 oz (100 ml) they are allowed in carry-on and do not need to fit in a quart-size bag. Tell the officer at the start of screening and remove them to be screened separately. TSA notes that its X-ray machines do not adversely affect food or medicines. If you do not want a bottle X-rayed or opened, tell the officer, and additional screening steps will be taken. Water for babies is also allowed in reasonable quantities in carry-on bags. Ice packs used to keep milk or formula cold are allowed too.",
+    "packingTip": "Keep filled bottles in their sleeves together in one outer pocket so you can lift them out in one move at the checkpoint. A sleeve also helps a glass bottle survive a bump in the bin.",
     "amazonKeyword": "silicone baby bottle sleeve",
     "relatedSlugs": [
       "baby-formula",
@@ -886,12 +946,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Silicone Baby Bottle Sleeve in my carry-on bag?",
-        "answer": "Yes. Silicone bottle sleeves are solid accessories with no liquid limits. Any milk, formula, or juice inside the bottle follows infant liquid rules."
+        "question": "Can I bring more than 3.4 oz of breast milk through security?",
+        "answer": "Yes. TSA allows breast milk, formula and toddler drinks in quantities over 3.4 oz (100 ml) in carry-on, outside the quart-size bag."
       },
       {
-        "question": "Can I pack Silicone Baby Bottle Sleeve in checked luggage?",
-        "answer": "Yes. Protective silicone bottle sleeves and grip bands are allowed in carry-on and checked bags."
+        "question": "Are glass baby bottles allowed on planes?",
+        "answer": "Yes. TSA lists Glass as allowed in carry-on and checked bags, and a silicone sleeve adds protection."
+      },
+      {
+        "question": "Can I refuse X-ray screening for my baby's bottle?",
+        "answer": "Yes. TSA says to inform the officer if you do not want baby liquids X-rayed or opened, and additional steps will be taken instead."
+      },
+      {
+        "question": "Can I bring an ice pack to keep formula cold?",
+        "answer": "Yes. TSA allows ice packs and other accessories needed to cool breast milk, formula and baby food in carry-on bags."
+      },
+      {
+        "question": "Can I bring water for mixing formula in my carry-on?",
+        "answer": "Yes. TSA allows water for babies in reasonable quantities in carry-on bags, screened separately from your other belongings."
       }
     ]
   },
@@ -902,9 +974,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Fitted sheets for portable cribs, pack-and-plays, and travel bassinets are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Bedding and fitted sheets are permitted in both cabin and checked luggage. Subject to standard baggage space allowances.",
-    "packingTip": "Pack a spare fitted sheet in your carry-on in case of spills during transit. Pre-wash new sheets before the trip for softness against baby skin.",
+    "shortAnswer": "Yes. Fitted sheets for travel cribs, playards and bassinets are allowed in carry-on and checked bags. Like kids' blankets, they ride through the X-ray in your bag.",
+    "tsaRuleDetail": "TSA does not list crib or bassinet sheets by name, but Blankets are rated Yes for carry-on and Yes for checked bags, and a fitted cotton or jersey sheet is the same kind of soft textile. TSA's page on traveling with children says to place carry-on items such as children's toys, bags and blankets on the X-ray belt for screening. A folding playard or travel crib has no TSA entry, and whether one fits in the cabin is a size question for your airline. TSA does say that strollers, baby carriers, car and booster seats and backpacks must be screened by X-ray, and equipment that does not fit through the machine gets a visual or physical inspection by officers. Onboard bassinets are an airline matter, not a TSA one, so ask your airline about availability and whether you may use your own sheet.",
+    "packingTip": "Pack one sheet in your carry-on in case the crib at your destination arrives bare or a diaper leaks mid-trip. Roll quilted sheets tightly to save space.",
     "amazonKeyword": "pack and play fitted sheet cotton",
     "relatedSlugs": [
       "portable-crib-travel-bed",
@@ -914,12 +986,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Travel Crib & Bassinet Sheet in my carry-on bag?",
-        "answer": "Yes. Bedding and fitted sheets are permitted in both cabin and checked luggage. Subject to standard baggage space allowances."
+        "question": "Can I bring a crib sheet in my carry-on?",
+        "answer": "Yes. TSA rates blankets Yes for carry-on bags, and its traveling with children page lists blankets among the items that go on the X-ray belt."
       },
       {
-        "question": "Can I pack Travel Crib & Bassinet Sheet in checked luggage?",
-        "answer": "Yes. Fitted sheets for portable cribs, pack-and-plays, and travel bassinets are allowed in carry-on and checked bags."
+        "question": "Can I take a travel crib or playard on a plane?",
+        "answer": "TSA has no entry for travel cribs, so the main limit is your airline's size and bag allowance. Check with your airline before you fly."
+      },
+      {
+        "question": "Does baby gear have to go through the X-ray at the airport?",
+        "answer": "Yes. TSA says strollers, baby carriers and car seats must be X-rayed, and gear too large for the machine is inspected by officers."
+      },
+      {
+        "question": "Can I use my own sheet in an airplane bassinet?",
+        "answer": "There is no TSA restriction on the sheet itself, but onboard bassinets are an airline matter. Ask your airline whether you can use your own bedding."
+      },
+      {
+        "question": "Do I need to take baby items out of my bag at TSA?",
+        "answer": "TSA asks you to remove formula, breast milk, toddler drinks and baby food over 3.4 ounces from your carry-on for separate screening."
       }
     ]
   },

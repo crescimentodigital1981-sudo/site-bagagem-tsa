@@ -1,36 +1,6 @@
 # Fila de enriquecimento do P01 (ordem: mais impressoes no Search Console 3 meses, export 15/12/2026)
 # Paginas com menos de 160 palavras. Feitas em 11/12 e 15/12: 70 paginas (ondas 0, 1 e 2); 15/12 ondas 3 e 4: mais 59; noite 15-16/12: blocos de 30.
 # Ao terminar cada onda, apague as linhas feitas deste arquivo no mesmo commit.
-portable-ssd-enclosure-case
-interdental-brushes-flossers
-beach-blanket-sand-free
-e-bike-battery
-breast-pump-supplies
-diaper-bag-backpack
-pacifier-wipes-sanitizing
-travel-high-chair-booster
-breast-implants-medical-card
-life-jacket-pfd-inflatable
-foot-pumice-sponge-block
-chin-strap-sleep-support
-crib-sheet-travel-bassinet
-smartwatch-extra-watch-bands
-electrolyte-chew-tablets
-kids-activity-tray-travel
-pretzel-bites-puffed-snacks
-stroller-rain-cover-shield
-travel-pillow-inflatable-lumbar
-diaper-bag-wet-dry-organizer
-vacuum-sealed-bags
-baby-wipes-warmer
-camera-film-rolls-35mm
-bowling-ball-shoes
-dmx-lighting-controller-stage
-luggage-handle-wrap-grip
-collapsible-silicone-bowl-pet
-silicone-bottle-sleeve-baby
-trail-bars-seed-nut-bars
-key-ring-carabiner-split-rings
 hooded-travel-pillow-neck
 lightning-to-usb-cable-iphone
 tablet-protective-sleeve-case
