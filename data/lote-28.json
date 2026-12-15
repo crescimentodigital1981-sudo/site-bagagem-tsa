@@ -123,9 +123,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, a rifle scope by itself is allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists rifle scopes (scope only) as permitted in carry-on and checked bags. Firearms themselves travel only in checked baggage, unloaded, locked in a hard-sided container and declared to the airline.",
-    "packingTip": "Carry the scope in your carry-on in a padded case so baggage handling doesn't knock it out of zero.",
+    "shortAnswer": "Yes. TSA lists a rifle scope on its own as allowed in carry-on and checked bags. Once it is mounted on a rifle, it travels with the firearm in checked bags only.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has a specific entry for Rifle Scope (Scope Only), rated Yes for carry-on bags and Yes for checked bags, the same rating it gives binoculars and night vision goggles. The confusion starts when the scope is still attached to a gun. A firearm never goes in the cabin: TSA says firearms in checked bags must be unloaded, packed in a locked hard-sided container and declared to the airline at check-in, so a mounted scope rides with the rifle in checked baggage. Firearm parts are a separate case, since TSA bars frames, receivers, magazines, clips, bolts and firing pins from carry-on bags. An illuminated scope adds a battery question: the FAA allows most AA, AAA and button cell batteries in either bag when protected from short circuit, while spare lithium batteries must be carried on.",
+    "packingTip": "Pack the scope in a padded case in your carry-on with the lens caps on. Keep spare lithium cells for an illuminated reticle in the carry-on with the terminals covered.",
     "amazonKeyword": "padded rifle scope case",
     "relatedSlugs": [
       "binoculars",
@@ -134,16 +134,24 @@
     ],
     "faqs": [
       {
-        "question": "Can my scope stay mounted on the rifle?",
-        "answer": "If mounted, it travels with the firearm in checked bags under firearm rules."
+        "question": "Can I bring a rifle scope in my carry-on bag?",
+        "answer": "Yes. TSA's entry for Rifle Scope (Scope Only) is rated Yes for carry-on bags, the same as for checked bags."
       },
       {
-        "question": "Does the scope need to be locked up?",
-        "answer": "TSA doesn't require a locked case for a scope by itself; a scope packed with a firearm follows the firearm rules."
+        "question": "Can I fly with a scope still mounted on my rifle?",
+        "answer": "Only in checked baggage, as part of the firearm. TSA requires firearms to be unloaded, locked in a hard-sided container and declared to the airline at check-in."
       },
       {
-        "question": "What about scope rings and mounts?",
-        "answer": "TSA doesn't list them separately; pack them in checked bags with the firearm to be safe. The officer has the final say."
+        "question": "Are scope rings and mounts allowed in carry-on?",
+        "answer": "TSA has no entry for scope rings or mounts. Its Parts of Guns and Firearms entry lists frames, receivers, magazines, clips, bolts and firing pins as checked-bag only."
+      },
+      {
+        "question": "Can I carry the batteries for an illuminated scope?",
+        "answer": "Yes. The FAA allows most AA, AAA and button cell batteries in either bag if protected from short circuit; spare lithium batteries must stay in the carry-on."
+      },
+      {
+        "question": "Are binoculars and night vision goggles treated like a scope?",
+        "answer": "Yes. TSA rates Binoculars and Night Vision Goggles Yes for both carry-on and checked bags, matching the rating for a scope on its own."
       }
     ]
   },
@@ -154,9 +162,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, rope is allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists rope as permitted in both carry-on and checked baggage. Climbing ropes, cord and clothesline are all covered.",
-    "packingTip": "Butterfly-coil a climbing rope and strap it to your pack, or stuff it in a rope bag to keep it clean.",
+    "shortAnswer": "Yes. TSA lists rope as allowed in both carry-on and checked bags with no length limit given. Gear packed with it, like knives or tent spikes, has its own rules.",
+    "tsaRuleDetail": "Rope appears on TSA's What Can I Bring list rated Yes for carry-on bags and Yes for checked bags, with no special instructions or length limit. Climbing rope, clothesline and paracord have no blade or point, so nothing in the entry restricts them. The trouble comes from gear that travels with rope. Knives are No for carry-on and Yes for checked, except rounded-blade, blunt-edged knives such as butter knives, so a rope cutter or bladed multi-tool belongs in the checked bag. Ice axes, ice picks and tent spikes get the same No and Yes split, and TSA asks that sharp objects in checked bags be sheathed or securely wrapped to protect baggage handlers and inspectors. Crampons are the surprise: TSA says they are generally permitted in carry-on bags, though officers can still prohibit an item they see as a threat.",
+    "packingTip": "Coil the rope loosely and secure it with a strap so it sits flat in the bag. If a knife, ice axe or rope cutter is part of your kit, wrap the blade and move it to your checked bag.",
     "amazonKeyword": "dynamic climbing rope bag",
     "relatedSlugs": [
       "paracord-survival-cordage",
@@ -165,16 +173,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a climbing rope on the plane?",
-        "answer": "Yes. Rope is allowed in carry-on and checked bags."
+        "question": "Can I bring climbing rope in my carry-on?",
+        "answer": "Yes. TSA's Rope entry is rated Yes for carry-on bags and lists no length or type limit."
       },
       {
-        "question": "Are carabiners allowed too?",
-        "answer": "Yes. Check the climbing gear page for details."
+        "question": "Is a paracord bracelet allowed through security?",
+        "answer": "TSA has no entry for paracord bracelets, but the cord itself falls under Rope, rated Yes in both bags. A bracelet with a built-in blade would likely fall under Knives, which is No for carry-on."
       },
       {
-        "question": "Is there a length limit?",
-        "answer": "TSA sets none; your bag's size and weight limits apply."
+        "question": "Can I pack an ice axe with my climbing rope?",
+        "answer": "Only in checked baggage. TSA rates Ice Axes and Ice Picks No for carry-on and Yes for checked, and asks that sharp objects be sheathed or securely wrapped."
+      },
+      {
+        "question": "Are crampons allowed in carry-on bags?",
+        "answer": "TSA rates Crampons Yes (Special Instructions) for carry-on and says they are generally permitted there."
+      },
+      {
+        "question": "Can I take tent stakes along with camping rope?",
+        "answer": "Not in the cabin. TSA rates Tent Spikes No for carry-on and Yes for checked bags, while the rope can go in either bag."
       }
     ]
   },
@@ -185,9 +201,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, sea shells are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists sea shells as permitted in both carry-on and checked baggage. Some beaches and countries ban collecting shells, and shells with live animals or from protected species may break wildlife laws.",
-    "packingTip": "Rinse the sand off, let shells dry fully and wrap delicate ones in socks inside a hard container.",
+    "shortAnswer": "Yes. TSA allows sea shells in carry-on and checked bags. From abroad, USDA says to declare all agricultural or wildlife products, and some shells are restricted.",
+    "tsaRuleDetail": "TSA rates Sea Shells Yes for carry-on bags and Yes for checked bags, with no size or quantity limit listed, and gives sand and rocks the same rating. Customs is the bigger hurdle. When you return to the United States from abroad, USDA APHIS says travelers must declare all agricultural or wildlife products. APHIS notes that many seashells from saltwater beaches can enter without restriction, but some countries limit the collection and export of shells, and species such as queen conch and nautilus are restricted under international agreements. USDA also regulates land snail shells and many freshwater snail shells, because many foreign snail species are considered invasive pests. Live coral differs at the checkpoint: TSA allows it in carry-on bags only, in water in a clear container after inspection, and rates it No for checked bags.",
+    "packingTip": "Rinse shells and let them dry fully before the trip, then wrap fragile ones in clothing or tissue inside a hard container. Keep shells collected abroad together and easy to reach in case a customs inspector asks to see them.",
     "amazonKeyword": "seashell display box",
     "relatedSlugs": [
       "rocks-sand-souvenirs",
@@ -196,16 +212,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I take shells home from Hawaii?",
-        "answer": "TSA allows them, but local rules on collecting and agriculture inspections may apply."
+        "question": "Can I bring sea shells home in my carry-on?",
+        "answer": "Yes. TSA's Sea Shells entry is rated Yes for both carry-on and checked bags."
       },
       {
-        "question": "Can I bring a conch shell?",
-        "answer": "Queen conch is protected; importing it can need permits."
+        "question": "Do I have to declare sea shells at US customs?",
+        "answer": "Likely yes when entering from abroad. APHIS souvenir guidance, which covers seashells, says travelers must declare all agricultural or wildlife products, and declaring them avoids penalties even if entry is refused."
       },
       {
-        "question": "Do shells need to be empty?",
-        "answer": "Yes. Shells with live animals raise wildlife and agriculture issues."
+        "question": "Which sea shells are restricted from entering the US?",
+        "answer": "APHIS names queen conch and nautilus as species restricted under international agreements when imported or exported from some countries."
+      },
+      {
+        "question": "Can I bring beach sand back with my shells?",
+        "answer": "TSA rates Sand Yes for both bags. From abroad, APHIS says beach sand must be declared and presented for inspection to confirm it is free of soil or other organic matter."
+      },
+      {
+        "question": "Is coral treated the same as sea shells?",
+        "answer": "No. TSA lists Live Coral as Yes for carry-on only in water in a clear transparent container after inspection, and No for checked bags."
       }
     ]
   },
@@ -216,9 +240,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Empty casings can go in carry-on only if the projectile is gone and the primer is removed or discharged.",
-    "tsaRuleDetail": "TSA allows empty shell casings in carry-on as long as the projectile is no longer intact, and only if the primer has been removed or has been discharged. TSA lists shell casings as allowed in checked bags. A casing with the projectile attached and the powder drilled out counts as a replica and is not allowed in carry-on.",
-    "packingTip": "Put spent brass in a clear zip bag so the officer can see the primers are fired.",
+    "shortAnswer": "Yes, with limits. Empty shell casings can go in carry-on bags only if the projectile is gone and the primer is removed or fired. Live rounds go in checked bags only.",
+    "tsaRuleDetail": "TSA rates Shell Casings Yes (Special Instructions) for carry-on bags and Yes for checked bags. The carry-on condition is specific: empty casings are allowed as long as the projectile is no longer intact, and only if the primer has been removed or has been discharged. So a case with an unfired primer does not qualify for carry-on, even with no bullet or powder in it. The common look-alike is the dummy round. TSA says that if the projectile is attached and the powder has been drilled out, the piece is considered a replica and is not allowed in carry-on bags. Live ammunition is a different item, rated No for carry-on and allowed in checked bags only if your airline permits it, packed in boxes made for small amounts of ammunition. Gun powder, including black powder and percussion caps, is banned from both bags.",
+    "packingTip": "Carry spent brass in a clear bag so an officer can see each case is empty and the primer is fired or removed. Dummy rounds, and likely bullet keychains with the tip attached, belong in your checked bag.",
     "amazonKeyword": "brass catcher range bag",
     "relatedSlugs": [
       "ammunition",
@@ -227,16 +251,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I carry on a bullet keychain?",
-        "answer": "Not if the bullet is still attached; TSA treats that as a replica in carry-on."
+        "question": "Can I bring spent brass casings in my carry-on?",
+        "answer": "Yes, if the projectile is gone and the primer has been removed or discharged. TSA rates Shell Casings Yes (Special Instructions) for carry-on bags."
       },
       {
-        "question": "Are fired casings okay?",
-        "answer": "Yes, if the projectile is gone and the primer has been discharged or removed."
+        "question": "Are dummy rounds allowed in carry-on bags?",
+        "answer": "No. TSA says a casing with the projectile attached and the powder drilled out counts as a replica and is not allowed in carry-on."
       },
       {
-        "question": "Can I check live rounds instead?",
-        "answer": "Live ammunition follows separate checked-bag rules; see the ammunition page."
+        "question": "Can I fly with live ammunition?",
+        "answer": "Only in checked bags, if your airline allows it. TSA requires small arms ammunition to be packed in fiber, wood or metal boxes or packaging made for small amounts of ammunition."
+      },
+      {
+        "question": "Is a bullet keychain or necklace allowed in carry-on?",
+        "answer": "If the bullet tip is still attached, it likely counts as a replica, which TSA bars from carry-on. A piece made only from an empty, fired case likely counts as an empty casing."
+      },
+      {
+        "question": "Can I pack black powder or percussion caps?",
+        "answer": "No. TSA rates Gun Powder, including black powder and percussion caps, No for both carry-on and checked bags."
       }
     ]
   },
@@ -247,9 +279,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, small toy cars are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists small toy cars as permitted in both carry-on and checked baggage. Die-cast metal cars may show up clearly on the X-ray, so a quick look is possible.",
-    "packingTip": "A small zip case of die-cast cars keeps toddlers busy on a tray table without much noise.",
+    "shortAnswer": "Yes. TSA allows small toy cars in carry-on and checked bags with no special limits. Remote control cars are allowed too, but their batteries follow FAA rules.",
+    "tsaRuleDetail": "Small Toy Cars have their own line on TSA's What Can I Bring list, rated Yes for carry-on bags and Yes for checked bags, with no special instructions. Die-cast metal cars, plastic racers and toy trucks likely all fit that entry. TSA's family guidance says to place children's toys, bags and blankets on the X-ray belt, since carry-on property of all passengers, regardless of age, must be screened. The look-alike that adds rules is the remote control car. TSA rates Remote Controlled Cars Yes in both bags and recommends packing expensive, fragile electronics in your carry-on. If the car runs on a rechargeable lithium battery, the FAA says it can be checked only if completely powered off and protected from accidental activation, and spare lithium batteries cannot be checked. Toy guns differ again: TSA generally permits them but recommends checked bags.",
+    "packingTip": "Pack a handful of cars in a zip pouch or small case so they go through the X-ray in one piece and do not roll under seats. Keep a remote control car in your carry-on, switched off, with spare batteries packed separately.",
     "amazonKeyword": "toy car carrying case kids",
     "relatedSlugs": [
       "remote-control-car",
@@ -258,16 +290,24 @@
     ],
     "faqs": [
       {
-        "question": "Are metal Hot Wheels okay in carry-on?",
-        "answer": "Yes. TSA lists small toy cars as allowed."
+        "question": "Can kids bring toy cars on a plane?",
+        "answer": "Yes. TSA rates Small Toy Cars Yes for both carry-on and checked bags."
       },
       {
-        "question": "What about remote control cars?",
-        "answer": "See the RC car page; batteries follow their own rules."
+        "question": "Do toy cars need to come out of the bag at security?",
+        "answer": "TSA's Small Toy Cars entry lists no special instructions. Its family guidance says children's toys go on the X-ray belt with other carry-on items."
       },
       {
-        "question": "Will toy cars slow down screening?",
-        "answer": "Pack them together in one pouch so they're easy to inspect."
+        "question": "Can I bring a remote control car in my carry-on?",
+        "answer": "Yes. TSA rates Remote Controlled Cars Yes for carry-on and checked bags and recommends carrying expensive, fragile electronics in the cabin."
+      },
+      {
+        "question": "Can a toy car with a lithium battery go in checked luggage?",
+        "answer": "Yes, under FAA rules, but only if it is completely powered off and protected from accidental activation. Spare lithium batteries must stay in the carry-on."
+      },
+      {
+        "question": "Do AA batteries for toy cars need special packing?",
+        "answer": "The FAA allows most AA, AAA, C, D and button cell batteries in either bag, as long as they are protected from damage and short circuit."
       }
     ]
   },
@@ -278,9 +318,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "No in carry-on; starter pistols must be unloaded, locked in a hard case and declared in checked bags.",
-    "tsaRuleDetail": "TSA prohibits starter pistols in carry-on. In checked bags they must be unloaded, packed in a locked hard-sided container and declared to the airline at check-in. TSA asks travelers to confirm the airline allows firearms, and modified starter pistols at the checkpoint can bring civil penalties.",
-    "packingTip": "Coaches should pack blanks per the ammunition rules and keep the pistol in a lockable case declared at the counter.",
+    "shortAnswer": "No in carry-on. Starter pistols may go in checked bags only if unloaded, locked in a hard-sided container and declared to the airline at check-in.",
+    "tsaRuleDetail": "TSA rates Starter Pistols No for carry-on bags and Yes (Special Instructions) for checked bags. The checked-bag conditions mirror the rules for real firearms: the pistol must be unloaded, packed in a locked hard-sided container and declared to the airline at check-in. TSA also tells travelers to check whether their airline allows firearms in checked bags and to follow firearm laws, which vary by local, state and international government. A starter pistol fires blanks rather than bullets, yet TSA gives it the same treatment as a firearm. Blank cartridges likely fall under the Ammunition entry, No for carry-on and checked only if your airline allows it. Look-alikes vary: cap guns and realistic replica firearms are No for carry-on and Yes for checked, while flare guns are banned from both bags. TSA adds that the final decision rests with the officer.",
+    "packingTip": "Use a hard-sided case that locks, and pack blanks in a box made for small amounts of ammunition. Call the airline before the trip to confirm it accepts starter pistols and to ask about any fees.",
     "amazonKeyword": "track meet starting whistle electronic",
     "relatedSlugs": [
       "cap-guns",
@@ -289,16 +329,24 @@
     ],
     "faqs": [
       {
-        "question": "Do I declare a starter pistol?",
-        "answer": "Yes. TSA says to declare it to the airline at check-in."
+        "question": "Can I bring a starter pistol in my carry-on?",
+        "answer": "No. TSA rates Starter Pistols No for carry-on bags."
       },
       {
-        "question": "Can I bring blank rounds?",
-        "answer": "Blanks count as ammunition; follow your airline's checked-bag rules."
+        "question": "How do I pack a starter pistol in checked luggage?",
+        "answer": "Unload it, lock it in a hard-sided container and declare it to the airline at check-in, as TSA's Starter Pistols entry requires."
       },
       {
-        "question": "Is there a non-gun alternative?",
-        "answer": "Electronic starting systems avoid the firearm process altogether."
+        "question": "Can I bring blank cartridges for my starter pistol?",
+        "answer": "Blanks likely fall under TSA's Ammunition entry, which is No for carry-on and allows checked bags only if the airline permits it and the rounds are securely boxed."
+      },
+      {
+        "question": "Is a cap gun treated like a starter pistol?",
+        "answer": "Not exactly. TSA rates Cap Guns No for carry-on and Yes for checked bags, with no special instructions listed."
+      },
+      {
+        "question": "Are flare guns allowed in checked bags?",
+        "answer": "No. TSA rates Flare Guns No for both carry-on and checked bags."
       }
     ]
   },
@@ -348,9 +396,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, self-defense sprays with more than 2% tear gas are banned in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA prohibits self-defense sprays containing more than 2% by mass of tear gas (CS or CN) in both carry-on and checked baggage. Ordinary pepper spray has a separate checked-bag allowance with size limits.",
-    "packingTip": "Read the ingredient label; if it lists CS or CN tear gas, leave it at home.",
+    "shortAnswer": "No. Tear gas is banned from both carry-on and checked bags. Self-defense sprays with more than 2% tear gas by mass are prohibited, even in checked luggage.",
+    "tsaRuleDetail": "TSA rates Tear Gas No for carry-on bags and No for checked bags. Its entry says self-defense sprays containing more than 2% by mass of tear gas are prohibited in both carry-on and checked baggage, and TSA's pepper spray entry names the agents as CS or CN. Ordinary pepper spray follows a different rule, which is where travelers get confused. TSA rates Pepper Spray No for carry-on but Yes for checked bags: one 4 fl. oz. (118 ml) container of mace or pepper spray is permitted in checked baggage if it has a safety mechanism to prevent accidental discharge. The FAA's PackSafe chart limits this to one self defense spray per passenger. If a spray lists CS or CN, its tear gas content decides which rule applies. Above 2% tear gas by mass, the spray cannot fly in any bag.",
+    "packingTip": "Read the ingredient label before you pack any defensive spray. If it lists CS or CN tear gas above 2%, leave it at home; a pepper spray of 4 fl. oz. or less with a safety mechanism can go in a checked bag if your airline allows it.",
     "amazonKeyword": "personal safety alarm keychain",
     "relatedSlugs": [
       "pepper-spray",
@@ -359,16 +407,24 @@
     ],
     "faqs": [
       {
-        "question": "Is tear gas the same as pepper spray?",
-        "answer": "No. Tear gas is CS or CN; pepper spray is OC. TSA treats them differently."
+        "question": "Can I put tear gas in my checked luggage?",
+        "answer": "No. TSA rates Tear Gas No for checked bags as well as carry-on bags."
       },
       {
-        "question": "Can I check a mace spray?",
-        "answer": "Not if it has more than 2% tear gas by mass."
+        "question": "What is the tear gas limit in pepper spray for flights?",
+        "answer": "TSA prohibits self-defense sprays containing more than 2% by mass of tear gas (CS or CN) in both carry-on and checked baggage."
       },
       {
-        "question": "What's a safer alternative?",
-        "answer": "A personal safety alarm is allowed in carry-on."
+        "question": "Can I bring pepper spray on a plane?",
+        "answer": "Not in the cabin. One container of up to 4 fl. oz. (118 ml) with a safety mechanism is allowed in checked baggage."
+      },
+      {
+        "question": "Can I carry more than one pepper spray in checked bags?",
+        "answer": "No. The FAA PackSafe chart allows one self defense spray, not exceeding 118 ml (4 fluid ounces), per passenger in checked baggage only."
+      },
+      {
+        "question": "Will every airline accept pepper spray in checked bags?",
+        "answer": "Not necessarily. TSA recommends checking with your airline, since some may not allow the item in checked bags."
       }
     ]
   },
@@ -379,9 +435,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, hand grenades and realistic replicas of explosives are banned in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists hand grenades and realistic replicas of explosives as prohibited in both carry-on and checked baggage. TSA's civil penalty table lists inert hand grenades among items with fines and possible criminal referral.",
-    "packingTip": "Military souvenirs and grenade-shaped novelties should be shipped by a carrier after checking its rules, never flown.",
+    "shortAnswer": "No. Inert, replica and toy hand grenades are banned from both carry-on and checked bags. TSA prohibits replicas of explosives even if they cannot explode.",
+    "tsaRuleDetail": "TSA lists both Hand Grenades and Realistic Replicas of Explosives as No for carry-on bags and No for checked bags. Its Toy Guns and Weapons entry spells it out: replicas of explosives, such as hand grenades, are prohibited in checked and carry-on baggage. That likely covers inert training grenades, hollow display pieces and grenade-shaped novelties, whether or not they could ever explode, probably because a replica can look like a real device at the checkpoint. The rule is stricter than the one for replica guns: TSA rates Realistic Replicas of Firearms No for carry-on but Yes for checked bags, while explosive replicas are barred from every bag. Real explosive material is banned outright. Gun Powder is No in both bags, and the FAA says all fireworks, no matter how small, are forbidden. TSA officers can also prohibit any item they believe poses a security threat.",
+    "packingTip": "Leave grenade-shaped souvenirs, paperweights and training replicas at home or send them another way. If you collect militaria, look at each display piece before packing, since a checked bag is not an option for anything resembling an explosive.",
     "amazonKeyword": "military memorabilia shadow box",
     "relatedSlugs": [
       "blasting-caps",
@@ -390,16 +446,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a grenade-shaped paperweight?",
-        "answer": "No. TSA bans realistic replicas of explosives in both bags."
+        "question": "Can I put an inert grenade in my checked bag?",
+        "answer": "No. TSA rates Hand Grenades and Realistic Replicas of Explosives No for checked bags as well as carry-on bags."
       },
       {
-        "question": "What about a dummy training grenade?",
-        "answer": "Inert grenades are still banned and can bring civil penalties."
+        "question": "Is a toy grenade allowed on a plane?",
+        "answer": "No. TSA's Toy Guns and Weapons entry says replicas of explosives, such as hand grenades, are prohibited in checked and carry-on baggage."
       },
       {
-        "question": "Are grenade-shaped lighters okay?",
-        "answer": "No. They count as replicas of explosives."
+        "question": "Why can replica guns be checked but replica grenades cannot?",
+        "answer": "TSA rates Realistic Replicas of Firearms Yes for checked bags but rates Realistic Replicas of Explosives No in both bags. Its list does not explain the difference."
+      },
+      {
+        "question": "Can I bring a grenade-shaped keychain or belt buckle?",
+        "answer": "TSA has no separate entry for these, but they likely count as replicas of explosives, which are banned from both bags."
+      },
+      {
+        "question": "Are fireworks or gun powder allowed in checked luggage?",
+        "answer": "No. TSA rates Gun Powder No in both bags, and the FAA says all fireworks, no matter how small, are forbidden in carry-on and checked baggage."
       }
     ]
   },
@@ -410,9 +474,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No in carry-on; throwing stars can only go in checked bags where legal.",
-    "tsaRuleDetail": "TSA lists throwing stars as prohibited in carry-on and permitted in checked baggage. Several states restrict owning them, and sharp objects in checked bags should be wrapped to protect baggage handlers.",
-    "packingTip": "Wrap each star in cardboard and tape, and confirm they are legal in the state you are flying to.",
+    "shortAnswer": "No in carry-on. Throwing stars are allowed only in checked bags, and TSA says sharp objects there should be sheathed or securely wrapped to protect handlers.",
+    "tsaRuleDetail": "TSA rates Throwing Stars No for carry-on bags and Yes for checked bags, the same split it gives knives. For the checked bag, the entry says any sharp objects should be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors. Related martial arts gear follows the same pattern: TSA rates Martial Arts Weapons, Nunchucks, Kubatons and Brass Knuckles No for carry-on and Yes for checked bags. Dull metal or rubber training stars are a gray area, since TSA has no separate entry for them; they likely fall under Throwing Stars or Martial Arts Weapons and belong in a checked bag. A throwing knife has no entry either and likely falls under Knives. If a star ends up in a carry-on by mistake, officers have the discretion to prohibit any item they believe poses a security threat.",
+    "packingTip": "Stack the stars with a layer of cardboard or foam between each one, then tape the bundle or slide it into a hard case before it goes in your checked bag. Check jacket pockets before leaving for the airport.",
     "amazonKeyword": "rubber training shuriken set",
     "relatedSlugs": [
       "martial-arts-weapons",
@@ -421,16 +485,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I carry on a souvenir shuriken from Japan?",
-        "answer": "No. Throwing stars must be checked."
+        "question": "Can I bring a throwing star in my carry-on?",
+        "answer": "No. TSA rates Throwing Stars No for carry-on bags."
       },
       {
-        "question": "Are rubber training stars okay?",
-        "answer": "TSA's listing doesn't separate materials; check them to be safe."
+        "question": "How should I pack shuriken in checked luggage?",
+        "answer": "TSA says sharp objects in checked bags should be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors."
       },
       {
-        "question": "Are throwing stars legal in every state?",
-        "answer": "No. Some states ban them."
+        "question": "Are rubber or foam practice throwing stars allowed in carry-on?",
+        "answer": "TSA has no entry for training stars, so they likely fall under Throwing Stars or Martial Arts Weapons, both No for carry-on. Officers can also prohibit any item they believe poses a security threat."
+      },
+      {
+        "question": "Can I fly with nunchucks or other martial arts weapons?",
+        "answer": "Only in checked bags. TSA rates Martial Arts Weapons and Nunchucks No for carry-on and Yes for checked."
+      },
+      {
+        "question": "Is a throwing knife treated differently from a throwing star?",
+        "answer": "Likely not. TSA rates Knives No for carry-on and Yes for checked bags, the same as Throwing Stars."
       }
     ]
   },
@@ -441,9 +513,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, tobacco pipes and tobacco are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists tobacco pipes and tobacco as permitted in both carry-on and checked baggage. Lighters and matches for the pipe follow their own TSA limits, and smoking is not allowed on the plane.",
-    "packingTip": "Empty and clean the bowl before you pack so ash doesn't spill and the smell doesn't fill your bag.",
+    "shortAnswer": "Yes. TSA allows tobacco pipes and pipe tobacco in carry-on and checked bags. Lighters and matches have their own limits, and no matches may go in checked bags.",
+    "tsaRuleDetail": "TSA rates Tobacco Pipes Yes for carry-on bags and Yes for checked bags, and its Tobacco entry carries the same rating, so pipe tobacco in a pouch or tin can travel either way. Hookahs are also Yes in both bags. The rules tighten around what you light the pipe with. The FAA limits passengers to one lighter in carry-on or on their person, and TSA allows disposable and Zippo lighters in checked bags only without fuel, unless up to two fueled lighters are enclosed in a DOT approved case. One book of safety matches may go in your carry-on, but all matches are prohibited in checked baggage. Torch lighters are banned from both bags. A pipe tool with a small blade may fall under Knives, which is No for carry-on. Electronic pipes and vapes are allowed only in carry-on baggage.",
+    "packingTip": "Pack the pipe empty and cooled, in a pouch or case so ash and residue stay contained. Keep one lighter or one book of safety matches in your carry-on rather than the checked bag, and seal tobacco tins tightly.",
     "amazonKeyword": "leather pipe tobacco pouch",
     "relatedSlugs": [
       "cigars-travel-humidor",
@@ -452,16 +524,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring pipe tobacco in carry-on?",
-        "answer": "Yes. TSA lists tobacco as allowed in both bags."
+        "question": "Can I bring a tobacco pipe in my carry-on?",
+        "answer": "Yes. TSA rates Tobacco Pipes Yes for both carry-on and checked bags."
       },
       {
-        "question": "Can I bring a pipe lighter?",
-        "answer": "Check the lighter page; torch lighters are banned."
+        "question": "Is pipe tobacco allowed on a plane?",
+        "answer": "Yes. TSA's Tobacco entry is rated Yes for carry-on and checked bags, with no special instructions."
       },
       {
-        "question": "Are there customs limits on tobacco?",
-        "answer": "Yes. International trips can have duty-free limits."
+        "question": "Can I pack my pipe lighter in checked luggage?",
+        "answer": "Only if it has no fuel, or if up to two fueled lighters are enclosed in a DOT approved case. Otherwise keep one lighter in your carry-on or on your person."
+      },
+      {
+        "question": "Are matches allowed in checked bags?",
+        "answer": "No. TSA allows one book of safety matches as a carry-on item, but all matches are prohibited in checked baggage."
+      },
+      {
+        "question": "Can I bring a vape or electronic pipe?",
+        "answer": "Only in carry-on. TSA says electronic smoking devices are allowed only in carry-on baggage, with each lithium ion battery rated at no more than 100 Wh."
       }
     ]
   },
@@ -472,9 +552,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, waffle irons are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists waffle irons as permitted in both carry-on and checked baggage. Larger models must still meet the airline's size and weight limits for carry-on.",
-    "packingTip": "Clean off batter residue and wrap the cord around the base so it doesn't snag.",
+    "shortAnswer": "Yes. TSA lists waffle irons as allowed in carry-on and checked bags with no special rules, but a carry-on model should fit your airline's overhead bin or seat space.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates the Waffle Iron as Yes for carry-on bags and Yes for checked bags. The one practical limit for a carry-on is size: TSA says to check with the airline that the item will fit in the overhead bin or under the seat. Confusion usually comes from cast iron. TSA lists Cast Iron Cookware as No in carry-on and Yes in checked bags, and its Pots and Pans entry says cast iron skillets must go in checked baggage. A stovetop cast-iron waffle iron is likely treated as cast iron cookware, so plan to check it. Batter is another matter: TSA says foods that are liquids or gels must follow the 3-1-1 rule of 3.4 ounces (100 ml) per container in carry-on.",
+    "packingTip": "Let the plates cool and wipe off batter before packing. Wrap the cord around the base, and in a checked bag cushion the hinge with clothing.",
     "amazonKeyword": "mini waffle maker",
     "relatedSlugs": [
       "pancake-waffle-mix",
@@ -484,15 +564,23 @@
     "faqs": [
       {
         "question": "Can I bring a mini waffle maker in my carry-on?",
-        "answer": "Yes. TSA lists waffle irons as allowed."
+        "answer": "Yes. TSA's Waffle Iron entry is a plain Yes for carry-on bags, so a mini model can ride in your cabin bag as long as it meets your airline's size limits."
       },
       {
-        "question": "Is a stovetop cast-iron waffle iron different?",
-        "answer": "TSA lists cast iron cookware as not allowed in carry-on, so check that one."
+        "question": "Is a cast-iron stovetop waffle iron allowed in carry-on?",
+        "answer": "Likely not. TSA lists Cast Iron Cookware as No for carry-on and Yes for checked bags, so pack a cast-iron waffle iron in your checked suitcase."
       },
       {
-        "question": "Can I bring waffle mix too?",
-        "answer": "Dry mix is allowed; powders over 12 oz may get extra screening."
+        "question": "Can I bring waffle batter through airport security?",
+        "answer": "Only in small amounts. TSA says foods that are liquids or gels must follow the 3-1-1 rule, so batter in a carry-on must be 3.4 oz (100 ml) or less per container."
+      },
+      {
+        "question": "Can I pack waffle mix in my carry-on?",
+        "answer": "Yes, but TSA asks that powder-like substances over 12 oz (350 ml) be placed in a separate bin for X-ray screening, so a large bag of mix may need its own bin."
+      },
+      {
+        "question": "Can I put a waffle iron in my checked luggage?",
+        "answer": "Yes. TSA rates it Yes for checked bags with no special instructions, so it can travel in your suitcase."
       }
     ]
   },
@@ -503,9 +591,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, wallet chains are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists wallet chains as permitted in both carry-on and checked baggage. Metal chains can set off the walk-through metal detector, so take them off before screening.",
-    "packingTip": "Clip the chain to your wallet and drop both in the bin to avoid a pat-down.",
+    "shortAnswer": "Yes. TSA lists wallet chains as allowed in carry-on and checked bags. Unclipping it and putting it in a bin before screening likely helps avoid an alarm.",
+    "tsaRuleDetail": "Wallet Chains appear on TSA's What Can I Bring list with a plain Yes for carry-on bags and a plain Yes for checked bags, and the entry adds no special instructions. TSA's FAQ advises people to avoid clothes, shoes and jewelry with a high metal content, and to remove all items from their pockets before screening. A heavy steel chain clipped from a belt loop to a back pocket works against both tips, so it is smarter to unclip it and send it through the X-ray in a bin along with your wallet. Belts are covered by a separate Yes entry, and TSA PreCheck travelers do not need to remove belts or light jackets. Even for items rated Yes, TSA officers make the final decision on whether something is permitted into the secure area.",
+    "packingTip": "Unclip the chain and drop it in the bin together with your wallet, keys and coins. A long biker chain with a heavy clasp can simply ride in your carry-on bag.",
     "amazonKeyword": "biker wallet chain",
     "relatedSlugs": [
       "money-belt-neck-pouch",
@@ -514,16 +602,24 @@
     ],
     "faqs": [
       {
-        "question": "Do I have to take off my wallet chain at security?",
-        "answer": "Removing metal items helps you pass the metal detector."
+        "question": "Do I have to take off my wallet chain at TSA security?",
+        "answer": "TSA does not single out wallet chains, but its FAQ asks travelers to empty their pockets and avoid high-metal clothing and jewelry, so removing the chain likely helps avoid an alarm."
       },
       {
-        "question": "Can I wear it on the plane?",
-        "answer": "Yes. Wallet chains are allowed."
+        "question": "Can I wear a wallet chain on the plane?",
+        "answer": "Yes. Wallet Chains are rated Yes for carry-on, and nothing in the entry stops you from clipping it back on after screening."
       },
       {
-        "question": "Are heavy chains a weapon?",
-        "answer": "TSA lists wallet chains as allowed, but the officer has the final say."
+        "question": "Is a heavy biker wallet chain considered a weapon by TSA?",
+        "answer": "TSA's list rates wallet chains as allowed with no size note, though its FAQ says officers make the final decision on whether an item is permitted."
+      },
+      {
+        "question": "Can I pack a wallet chain in my checked bag?",
+        "answer": "Yes. The Wallet Chains entry is a plain Yes for checked bags, with no packing instructions attached."
+      },
+      {
+        "question": "Will a wallet chain set off the metal detector?",
+        "answer": "It can add to the risk, since TSA's FAQ tells travelers to avoid clothing and jewelry with a high metal content, and pat-down screening is used to resolve alarms."
       }
     ]
   },
@@ -573,9 +669,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, printer ink is allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists printer ink as permitted in both carry-on and checked baggage. Sealed cartridges are the easiest to screen, and the TSA officer has the final say on any item.",
-    "packingTip": "Keep cartridges in their sealed foil packs and inside a zip bag in case pressure changes cause a leak.",
+    "shortAnswer": "Yes. TSA lists printer ink as allowed in carry-on and checked bags with no stated size limit. Sealed cartridges are simplest; bottled refill ink is a liquid.",
+    "tsaRuleDetail": "TSA's What Can I Bring list includes a Printer Ink entry rated Yes for carry-on bags and Yes for checked bags, with no description or size limit attached. The entry does not separate cartridges from refill kits, though. Refill bottles hold free-flowing liquid, and TSA's 3-1-1 rule limits liquids in carry-on to containers of 3.4 ounces (100 ml) or less inside one quart-size bag, so an officer will likely apply that limit to loose bottles of ink. Toner is a different case. It has no entry of its own, but it is a powder, and TSA's powder entries say powder-like substances over 12 oz (350 ml) must be placed in a separate bin for X-ray screening, which likely applies to a large toner cartridge.",
+    "packingTip": "Leave cartridges in their sealed packs and put them in a zip-top bag in case one leaks. Carry refill ink bottles of 3.4 oz or less in your liquids bag, or pack bigger bottles in checked luggage.",
     "amazonKeyword": "printer ink refill kit",
     "relatedSlugs": [
       "portable-printer-thermal",
@@ -584,16 +680,24 @@
     ],
     "faqs": [
       {
-        "question": "Do ink cartridges count as liquids?",
-        "answer": "TSA lists printer ink as a plain Yes in carry-on."
+        "question": "Do printer ink cartridges count as liquids at TSA?",
+        "answer": "Sealed cartridges fall under TSA's Printer Ink entry, which is a plain Yes for carry-on with no 3.4 oz (100 ml) limit listed."
       },
       {
-        "question": "Can I bring toner cartridges?",
-        "answer": "Toner is a powder; large amounts may need separate screening."
+        "question": "Can I bring printer ink refill bottles in my carry-on?",
+        "answer": "Likely only in bottles of 3.4 oz (100 ml) or less, since TSA's 3-1-1 rule covers liquids in carry-on. Larger bottles can go in checked bags."
       },
       {
-        "question": "Will ink leak on the plane?",
-        "answer": "Sealed packs rarely leak, but a zip bag is cheap insurance."
+        "question": "Can I fly with toner cartridges?",
+        "answer": "TSA has no toner entry. Toner is a powder, and TSA asks that powder-like substances over 12 oz (350 ml) go in a separate bin for X-ray screening."
+      },
+      {
+        "question": "Can I take a portable printer on a plane?",
+        "answer": "Yes. TSA rates Printer as Yes in both bags and asks you to remove it from your carry-on and place it in a separate bin for X-ray screening."
+      },
+      {
+        "question": "Is there a limit on how many ink cartridges I can pack?",
+        "answer": "TSA's Printer Ink entry lists no quantity limit for either bag, though officers make the final decision on whether an item is permitted."
       }
     ]
   },
@@ -604,9 +708,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No in carry-on (except plastic or round-bladed butter knives); kitchen knives go in checked bags.",
-    "tsaRuleDetail": "TSA lists knives as prohibited in carry-on and permitted in checked baggage, except plastic or round-bladed butter knives. Sharp objects in checked bags should be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors.",
-    "packingTip": "Chefs should use a hard knife roll with blade guards and pack it in the middle of the checked suitcase.",
+    "shortAnswer": "No in carry-on. Kitchen and chef's knives must go in checked bags, sheathed or securely wrapped. Only plastic or round-bladed butter knives may be carried on.",
+    "tsaRuleDetail": "TSA rates Knives as No for carry-on bags and Yes for checked bags. The only carry-on exception is for knives with rounded blades and blunt edges without serration or teeth, such as butter knives, or plastic cutlery. A chef's knife, santoku, paring knife or bread knife does not meet that description, so it belongs in checked luggage however short the blade is. Meat Cleavers get the same No and Yes ratings. For checked bags, TSA says any sharp object should be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors. A few look-alike items trip people up. TSA's Multi-tools entry says multi-tools with knives of any length are prohibited in carry-on, and a Pocket Knife is No in carry-on as well. A ceramic blade has no entry of its own, so it is likely treated like any other knife. The final decision rests with the TSA officer on whether an item is allowed through the checkpoint.",
+    "packingTip": "Slide each blade into a guard or sheath, roll the set in a knife roll, and place it in the center of your checked suitcase between soft clothing so no edge faces outward.",
     "amazonKeyword": "chef knife roll bag",
     "relatedSlugs": [
       "meat-cleaver",
@@ -615,16 +719,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a butter knife in carry-on?",
-        "answer": "Yes, if it's plastic or has a round blade."
+        "question": "Can I bring a butter knife in my carry-on?",
+        "answer": "Yes, if it has a rounded blade and blunt edge without serration, or if it is plastic. TSA names butter knives and plastic cutlery as the exceptions to its knife ban."
       },
       {
-        "question": "Can culinary students carry knives on?",
-        "answer": "No. Kitchen knives must be checked."
+        "question": "Can culinary students carry their knife kit through security?",
+        "answer": "No. TSA's Knives entry has no exception for students or chefs, so a knife kit has to travel in checked baggage."
       },
       {
-        "question": "Do knives need blade guards?",
-        "answer": "TSA asks that sharp objects be sheathed or securely wrapped."
+        "question": "Do knives in checked luggage need a sheath?",
+        "answer": "TSA says sharp objects in checked bags should be sheathed or securely wrapped to prevent injury to baggage handlers and inspectors."
+      },
+      {
+        "question": "Can I bring a meat cleaver on a plane?",
+        "answer": "Only in checked bags. TSA lists Meat Cleavers as No for carry-on and Yes for checked, with the same sheathing advice as knives."
+      },
+      {
+        "question": "Is a small paring knife allowed in carry-on?",
+        "answer": "No. The Knives entry gives no length allowance; only rounded, blunt butter knives and plastic cutlery are excepted."
       }
     ]
   },
@@ -635,9 +747,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, lipstick is allowed in carry-on and checked bags and doesn't need to go in the liquids bag.",
-    "tsaRuleDetail": "TSA lists lipsticks as permitted in both carry-on and checked baggage. Solid bullet lipsticks are not liquids, unlike liquid lipsticks and lip glosses, which follow the 3-1-1 rule.",
-    "packingTip": "Keep bullets in a small hard case in hot climates so they don't melt or break in your bag.",
+    "shortAnswer": "Yes. TSA lists lipsticks as allowed in carry-on and checked bags with no size limit. Solid bullets skip the liquids bag; liquid lip colors likely follow 3.4 oz.",
+    "tsaRuleDetail": "Lipsticks are on TSA's What Can I Bring list as Yes for carry-on bags and Yes for checked bags, with no description and no 3.4 ounce note. Chapsticks have the same plain Yes rating. That plain rating matters, because many cosmetics are rated differently: Mascara and Foundation, for example, are allowed in carry-on only in containers of 3.4 oz (100 ml) or less. A classic bullet lipstick is a solid, so it does not need to go in your quart-size bag. Liquid lipstick and lip gloss have no entries of their own. TSA's 3-1-1 rule covers liquids, gels, aerosols, creams and pastes, so a wand-style liquid lip color or a squeeze tube of gloss is likely screened as a liquid and should go in the quart bag at 3.4 oz or less. Lip balm in a twist tube is close to a chapstick and likely passes the same way, while balm in a small pot is softer and may be treated as a cream.",
+    "packingTip": "Keep bullet lipsticks in a small case where they will not get crushed, and tuck liquid lipsticks and glosses into your quart-size liquids bag.",
     "amazonKeyword": "lipstick case with mirror",
     "relatedSlugs": [
       "lip-gloss",
@@ -646,16 +758,24 @@
     ],
     "faqs": [
       {
-        "question": "Does lipstick go in my quart bag?",
-        "answer": "Solid lipstick doesn't need to; liquid lipstick should."
+        "question": "Does lipstick have to go in my TSA quart bag?",
+        "answer": "Solid lipstick does not, since TSA rates Lipsticks a plain Yes with no 3.4 oz limit. Liquid lipstick is likely treated as a liquid and belongs in the bag."
       },
       {
-        "question": "Is there a limit on how many lipsticks?",
-        "answer": "TSA sets no limit for solid lipsticks."
+        "question": "Is liquid lipstick allowed in carry-on?",
+        "answer": "Likely yes in a container of 3.4 oz (100 ml) or less, because TSA's 3-1-1 rule covers liquids, gels, creams and pastes and liquid lipstick has no separate entry."
       },
       {
-        "question": "What about liquid matte lipstick?",
-        "answer": "Treat it as a liquid: 3.4 oz or less in carry-on."
+        "question": "How many lipsticks can I bring on a plane?",
+        "answer": "TSA's Lipsticks entry lists no quantity limit for carry-on or checked bags."
+      },
+      {
+        "question": "Can I bring lip gloss through security?",
+        "answer": "TSA has no lip gloss entry, but the 3-1-1 rule covers liquids and gels, so gloss likely belongs in your quart-size bag in a container of 3.4 oz (100 ml) or less."
+      },
+      {
+        "question": "Can I pack lipstick in checked luggage?",
+        "answer": "Yes. TSA rates Lipsticks as Yes for checked bags with no special instructions."
       }
     ]
   },
@@ -666,9 +786,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, makeup wipes are allowed in carry-on and checked bags with no liquid limit.",
-    "tsaRuleDetail": "TSA lists makeup wipes as permitted in both carry-on and checked baggage. Pre-moistened wipes are not counted as liquids, so they stay out of your quart-size bag.",
-    "packingTip": "Wipes save space compared with bottles of liquid remover in your 3-1-1 bag.",
+    "shortAnswer": "Yes. TSA lists makeup wipes as allowed in carry-on and checked bags with no 3.4 oz note, so packs of wipes likely do not need to go in your quart-size liquids bag.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Makeup Wipes as Yes for carry-on bags and Yes for checked bags, with no description and no size cap. Wet Wipes, Baby Wipes and Disinfecting Wipes carry the same plain Yes rating. Compare that with Makeup Remover, the liquid version of the same job: it is allowed in carry-on only in containers of 3.4 oz (100 ml) or less, and in checked bags TSA notes that the FAA limits the total amount of restricted medicinal and toiletry articles. Because the wipes entry has no 3.4 oz note, a full pack can likely ride in your carry-on outside the quart-size bag, so swapping a bottle of liquid remover for wipes frees room in that bag. Powder products are a third category: Powder Makeup is Yes in both bags, but TSA says powder-like substances over 12 oz (350 ml) must be placed in a separate bin for X-ray screening.",
+    "packingTip": "Keep the resealable sticker closed and put the pack in a zip bag so the wipes stay moist on long trips. A slim travel pack in your personal item makes it easy to freshen up before landing.",
     "amazonKeyword": "makeup remover cleansing towelettes",
     "relatedSlugs": [
       "makeup-remover",
@@ -677,16 +797,24 @@
     ],
     "faqs": [
       {
-        "question": "Do makeup wipes count toward 3-1-1?",
-        "answer": "No. TSA lists makeup wipes as a plain Yes."
+        "question": "Do makeup wipes count toward the TSA 3-1-1 liquids limit?",
+        "answer": "Likely not. TSA rates Makeup Wipes a plain Yes for carry-on with no 3.4 oz (100 ml) note, unlike liquid makeup remover."
       },
       {
-        "question": "Can I bring a big pack?",
-        "answer": "Yes. There's no size limit."
+        "question": "Can I bring a large pack of makeup wipes in my carry-on?",
+        "answer": "Yes. The Makeup Wipes entry lists no size or quantity limit for carry-on or checked bags."
       },
       {
-        "question": "What about liquid makeup remover?",
-        "answer": "That's limited to 3.4 oz per container in carry-on."
+        "question": "Is liquid makeup remover allowed in carry-on?",
+        "answer": "Yes, in containers of 3.4 oz (100 ml) or less, per TSA's Makeup Remover entry. Larger bottles go in checked bags, where FAA toiletry limits apply."
+      },
+      {
+        "question": "Are baby wipes and disinfecting wipes treated the same?",
+        "answer": "Yes. TSA lists Baby Wipes, Wet Wipes and Disinfecting Wipes as Yes for both carry-on and checked bags."
+      },
+      {
+        "question": "Do I need to take makeup wipes out of my bag at security?",
+        "answer": "TSA gives no removal instruction for wipes. Only 3-1-1 liquids go in the quart bag, and PreCheck travelers can leave even those inside."
       }
     ]
   },
@@ -696,10 +824,10 @@
     "category": "Electronics",
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, iPods and MP3 players are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists iPods as permitted in both carry-on and checked baggage. The built-in lithium battery is small, but keeping the device with you protects it from damage and theft.",
-    "packingTip": "Load playlists before the trip and pack wired headphones so you don't depend on the seatback system.",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes. TSA allows iPods and MP3 players in carry-on and checked bags. In checked luggage, a lithium-powered player must be completely powered off and protected.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates the iPod as Yes for carry-on bags and Yes for checked bags, with no description. MP3 players have no separate entry, but Cell Phones and Headphones carry the same plain Yes. The extra condition comes from the battery. If your player has a built-in rechargeable lithium battery, as iPods and most modern players likely do, TSA's entry for lithium batteries of 100 watt hours or less in a device applies: Yes in carry-on and Yes with special instructions in checked bags. The FAA says devices with lithium batteries should be carried in carry-on baggage, and when they are in checked baggage they must be completely powered off and protected to prevent unintentional activation or damage. A spare battery or power bank is different: spare lithium batteries must be carried on and cannot be checked. Older players that run on AA or AAA cells are covered by TSA's dry batteries entry, which is Yes in both bags.",
+    "packingTip": "Keep the player in your personal item. If it goes in a checked bag, switch it fully off, not just asleep, and wrap it in clothing so the buttons cannot be pressed.",
     "amazonKeyword": "mp3 player with bluetooth",
     "relatedSlugs": [
       "earbuds-headphones",
@@ -708,16 +836,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I use my iPod during the flight?",
-        "answer": "Yes, in airplane mode or as the crew allows."
+        "question": "Can I bring an iPod in my carry-on?",
+        "answer": "Yes. TSA's iPod entry is a plain Yes for carry-on, and the FAA says lithium-powered devices should travel in the cabin."
       },
       {
-        "question": "Do I need to take it out at security?",
-        "answer": "Small devices usually stay in the bag; officers may ask."
+        "question": "Can I pack an MP3 player in checked luggage?",
+        "answer": "Yes, but the FAA says lithium-powered devices in checked bags must be completely powered off and protected to prevent unintentional activation or damage."
       },
       {
-        "question": "Is an old iPod with a hard drive okay?",
-        "answer": "Yes. TSA lists iPods as allowed."
+        "question": "Do I need to take my iPod out of my bag at security?",
+        "answer": "TSA's iPod entry gives no removal instruction. Its separate-bin instruction appears on other entries, such as Laptops."
+      },
+      {
+        "question": "Can I bring a spare battery or power bank for my MP3 player?",
+        "answer": "Yes, in carry-on only. The FAA says spare lithium batteries, including power banks, must be carried on and cannot be checked."
+      },
+      {
+        "question": "What should I do if my MP3 player overheats on the plane?",
+        "answer": "The FAA says passengers should notify the flight crew immediately if a lithium battery or device is overheating, expanding, smoking or burning."
       }
     ]
   },
@@ -728,9 +864,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "No in carry-on; ammunition can go in checked bags if packed properly and your airline allows it.",
-    "tsaRuleDetail": "TSA prohibits ammunition in carry-on. In checked bags, small arms ammunition must be securely packed in fiber, wood or metal boxes or other packaging designed for it, and must be declared to the airline. It may travel in the same locked hard-sided case as an unloaded firearm, but never loaded in the firearm. Ask the airline about quantity limits and fees.",
-    "packingTip": "Keep rounds in the factory box inside your locked case, and confirm your airline's weight limit for ammunition.",
+    "shortAnswer": "No in carry-on. Ammunition may go only in checked bags, packed in fiber, wood or metal boxes or packaging made for ammo, and only if your airline allows it.",
+    "tsaRuleDetail": "TSA rates Ammunition as No for carry-on bags and Yes with special instructions for checked bags. Its FAQ states it plainly: firearms, ammunition and firearm parts are prohibited in carry-on baggage and may be transported in checked baggage only. In a checked bag, TSA says small arms ammunition must be securely packed in fiber, wood or metal boxes or other packaging specifically designed to carry small amounts of ammunition. The FAA backs this up and adds that ammunition clips and magazines must also be securely boxed so no ammunition is loose or exposed, and that loaded firearms are forbidden. Airlines set their own rules, so TSA tells travelers to check whether ammunition is allowed in checked bags and to ask the airline about limitations or fees. Gunpowder is a separate item: TSA lists Gun Powder, including black powder and percussion caps, as No in both bags. TSA also reminds travelers that laws on possessing firearms vary by local, state and international government.",
+    "packingTip": "Leave rounds in the factory box or a hard plastic ammo case with snug slots, and box any loaded magazines as well. Check your airline's own ammunition limits and fees before you pack.",
     "amazonKeyword": "plastic ammo box storage",
     "relatedSlugs": [
       "firearms-checked-bag",
@@ -739,16 +875,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring one bullet in my carry-on?",
-        "answer": "No. Ammunition is not allowed in carry-on in any amount."
+        "question": "Can I bring a single bullet in my carry-on?",
+        "answer": "No. TSA rates Ammunition as No for carry-on bags, and its FAQ says ammunition may be transported in checked baggage only."
       },
       {
-        "question": "Can loose rounds go in a zip bag?",
-        "answer": "No. TSA requires boxes or packaging designed for ammunition."
+        "question": "Can loose rounds go in a zip-top bag in checked luggage?",
+        "answer": "No. TSA requires small arms ammunition to be securely packed in fiber, wood or metal boxes or packaging designed for small amounts of ammunition."
       },
       {
-        "question": "How much ammo can I check?",
-        "answer": "TSA says to ask your airline about limitations or fees."
+        "question": "How much ammunition can I check on a flight?",
+        "answer": "TSA does not set the amount. It tells travelers to ask the airline about limitations or fees and to confirm the airline accepts ammunition at all."
+      },
+      {
+        "question": "Can I check loaded magazines?",
+        "answer": "The FAA says ammunition clips and magazines must be securely boxed so no ammunition is loose or exposed, and a loaded firearm is forbidden."
+      },
+      {
+        "question": "Is gunpowder allowed with ammunition?",
+        "answer": "No. TSA lists Gun Powder, including black powder and percussion caps, as not allowed in carry-on or checked bags."
       }
     ]
   },
@@ -759,9 +903,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Never in carry-on; firearms must be unloaded, locked in a hard-sided case, checked and declared to the airline.",
-    "tsaRuleDetail": "TSA allows firearms only as checked baggage: unloaded, packed in a locked hard-sided container and declared to the airline at the ticket counter. Locked cases that can be easily opened are not permitted, and only the passenger should keep the key or combination.",
-    "packingTip": "Use a hard case that cannot be pried open with the locks on, and arrive early to declare the firearm at the counter.",
+    "shortAnswer": "No in carry-on. Firearms may travel only in checked bags, unloaded, packed in a locked hard-sided container and declared to the airline at check-in.",
+    "tsaRuleDetail": "TSA rates Firearms as No for carry-on bags and Yes with special instructions for checked bags. The instructions are specific: a firearm carried in checked baggage must be unloaded, packed in a locked hard-sided container and declared to the airline at check-in. TSA's December 2021 guidance repeats that firearms must be unloaded, packed in a hard-sided locked case and packed separately from ammunition, and says the locked case should be taken to the airline check-in counter to be declared. Several look-alike items follow the same path. BB Guns and Pellet Guns are No in carry-on and Yes with special instructions in checked bags, and Realistic Replicas of Firearms are No in carry-on and Yes in checked bags. Mistakes are costly: TSA says civil penalties for bringing a handgun into a checkpoint can stretch into thousands of dollars, and a traveler who is a TSA PreCheck member will lose those privileges for a period of time.",
+    "packingTip": "Use a sturdy hard-sided case with working locks, unload and double-check the firearm at home, and allow extra time at the airport to declare it at the airline check-in counter.",
     "amazonKeyword": "locking hard pistol case for checked bag",
     "relatedSlugs": [
       "ammunition",
@@ -770,16 +914,24 @@
     ],
     "faqs": [
       {
-        "question": "What happens if I forget a gun in my carry-on?",
-        "answer": "TSA can impose civil penalties, and loaded firearms bring higher fines plus possible criminal referral."
+        "question": "What happens if I bring a gun to the TSA checkpoint by mistake?",
+        "answer": "TSA says civil penalties for bringing a handgun into a checkpoint can stretch into thousands of dollars, and a TSA PreCheck member caught with a gun loses PreCheck privileges for a period of time."
       },
       {
-        "question": "Do all airlines accept firearms?",
-        "answer": "TSA says to check with your airline first."
+        "question": "Do all airlines allow firearms in checked bags?",
+        "answer": "Not necessarily. TSA's Firearms entry tells travelers to check with the airline to see if it allows firearms in checked bags."
       },
       {
-        "question": "Do state gun laws still apply?",
-        "answer": "Yes. Laws vary by state and country, so check both ends of your trip."
+        "question": "Where do I declare a firearm at the airport?",
+        "answer": "At the airline check-in counter. TSA says the locked case should be taken there to be declared before it travels as checked baggage."
+      },
+      {
+        "question": "Can I fly with a BB gun or pellet gun in my carry-on?",
+        "answer": "No. TSA rates BB Guns and Pellet Guns as No for carry-on and Yes with special instructions for checked bags, subject to airline policy."
+      },
+      {
+        "question": "Do state and local gun laws still apply when I fly?",
+        "answer": "Yes. TSA reminds travelers to comply with firearm possession laws, which vary by local, state and international government."
       }
     ]
   },
@@ -790,9 +942,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "No in carry-on; frames, receivers, magazines, bolts and firing pins go only in checked bags.",
-    "tsaRuleDetail": "TSA prohibits firearm parts, including frames, receivers, magazines, clips, bolts and firing pins, in carry-on bags. They may be transported in checked bags, and TSA asks travelers to check whether the airline allows firearms. TSA now considers frames and receivers to be firearms under its civil enforcement program.",
-    "packingTip": "Pack spare magazines empty in your locked hard case, never loose in a carry-on pocket.",
+    "shortAnswer": "No in carry-on. Gun parts such as frames, receivers, magazines, clips, bolts and firing pins may travel only in checked bags, if your airline allows firearms.",
+    "tsaRuleDetail": "TSA's Parts of Guns and Firearms entry is No for carry-on bags and Yes with special instructions for checked bags. The wording is broad: firearm parts, including frames, receivers, magazines, clips, bolts and firing pins, are prohibited in carry-on but may be transported in checked bags. The TSA FAQ repeats the point, saying firearms, ammunition and firearm parts may travel in checked baggage only. A loaded magazine brings in a second rule from the FAA, which says ammunition clips and magazines must be securely boxed so no ammunition is loose or exposed. TSA tells owners to check whether the airline allows firearms in checked bags, and the same airline policy likely governs parts. Some gear is not a part at all: a Rifle Scope (Scope Only) and Holsters are both Yes in carry-on and checked bags. Firearm laws vary by local, state and international government, and the final decision rests with the TSA officer at the checkpoint.",
+    "packingTip": "Pack magazines and small parts inside your locked hard-sided case or a sturdy box in your checked bag, never in a jacket pocket or carry-on pouch. Unload magazines first, or box them as the FAA requires.",
     "amazonKeyword": "magazine pouch storage case",
     "relatedSlugs": [
       "firearms-checked-bag",
@@ -802,15 +954,23 @@
     "faqs": [
       {
         "question": "Can I bring an empty magazine in my carry-on?",
-        "answer": "No. Magazines are firearm parts and are not allowed in carry-on."
+        "answer": "No. TSA names magazines and clips among the firearm parts prohibited in carry-on, and the entry makes no exception for empty ones."
       },
       {
-        "question": "Is a receiver treated like a full gun?",
-        "answer": "Yes. TSA considers frames and receivers firearms for enforcement."
+        "question": "Can I check a gun barrel or slide by itself?",
+        "answer": "TSA introduces its parts list with the word including, so a barrel or slide is likely treated as a firearm part and belongs in checked baggage."
       },
       {
-        "question": "What about a gun cleaning kit?",
-        "answer": "Brushes and rods aren't firearm parts; check solvents and oils for flammable warnings and your airline's hazmat rules."
+        "question": "How should loaded magazines be packed in checked luggage?",
+        "answer": "The FAA says ammunition clips and magazines must be securely boxed so no ammunition is loose or exposed."
+      },
+      {
+        "question": "Is a rifle scope considered a gun part by TSA?",
+        "answer": "No. TSA lists Rifle Scope (Scope Only) as Yes for both carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring a holster in my carry-on?",
+        "answer": "Yes. TSA rates Holsters as Yes in both bags, but a spare magazine in a holster pouch is a firearm part and cannot stay in your carry-on."
       }
     ]
   },
@@ -821,9 +981,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, the Samsung Galaxy Note 7 is still banned in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists the Samsung Galaxy Note 7 as prohibited in both carry-on and checked baggage. The phone was recalled over battery fire risk. Other Galaxy Note models are not covered by this ban.",
-    "packingTip": "If you still have a Note 7, return it through Samsung's recall program rather than flying with it.",
+    "shortAnswer": "No. A federal emergency order bans the Samsung Galaxy Note7 on your person, in carry-on bags and in checked bags on flights to, from or within the US.",
+    "tsaRuleDetail": "TSA lists the Samsung Galaxy Note 7 as No for carry-on bags and No for checked bags. The ban comes from an emergency order issued by the U.S. Department of Transportation together with the FAA and the Pipeline and Hazardous Materials Safety Administration (PHMSA), which bans all Note7 smartphones from air transportation in the United States. It covers the phone carried on your person, packed in a carry-on and placed in a checked suitcase, on any flight to, from or within the country. The order lists no exception for a phone that is switched off or has a drained battery. The ban names the Note7 only. Other Galaxy Note models and other smartphones fall under TSA's Cell Phones entry, which reads Yes for both carry-on and checked bags.",
+    "packingTip": "Leave a Note 7 at home and travel with a different phone. If you fly with another Galaxy Note model, keep it in your carry-on, and if it has to go in a checked bag, power it completely off first.",
     "amazonKeyword": "samsung galaxy unlocked phone",
     "relatedSlugs": [
       "smartphone",
@@ -832,16 +992,24 @@
     ],
     "faqs": [
       {
-        "question": "Is the Galaxy Note 20 banned too?",
-        "answer": "No. TSA's ban names the Note 7 only."
+        "question": "Is the Galaxy Note 20 banned on planes too?",
+        "answer": "No. The emergency order names only the Samsung Galaxy Note7, and TSA's Cell Phones entry lists phones as allowed in carry-on and checked bags."
       },
       {
-        "question": "Why is the Note 7 still banned?",
-        "answer": "It was recalled over battery fires and remains on TSA's prohibited list."
+        "question": "Who banned the Note 7 from flights?",
+        "answer": "The U.S. Department of Transportation issued the emergency order together with the FAA and the Pipeline and Hazardous Materials Safety Administration."
       },
       {
-        "question": "Can I check it if it's powered off?",
-        "answer": "No. TSA bans it in checked bags as well."
+        "question": "Can I put a Note 7 in checked luggage if it is turned off?",
+        "answer": "No. TSA's entry says the device may not be transported on your person, in carry-on baggage or in checked baggage, and it gives no exception for a powered-off phone."
+      },
+      {
+        "question": "Does the Note 7 ban apply to international flights?",
+        "answer": "It applies to every flight to, from or within the United States, according to TSA's entry for the device."
+      },
+      {
+        "question": "Where should my other phone go when I fly?",
+        "answer": "The FAA says devices with lithium batteries should be carried in carry-on baggage, and any device packed in a checked bag must be completely powered off and protected from accidental activation."
       }
     ]
   },
@@ -852,9 +1020,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "NO",
-    "shortAnswer": "You can take medical oxygen through security to the gate, but cylinders are not allowed in the cabin or checked bags.",
-    "tsaRuleDetail": "TSA lets you bring personal medical oxygen cylinders through the checkpoint and into the gate area. The FAA considers them hazardous materials, so they are not allowed in the aircraft cabin, and they are not allowed in checked bags. Contact your airline about oxygen service; airlines are not required to provide it and many do not.",
-    "packingTip": "Ask your doctor about an FAA-approved portable oxygen concentrator for the flight itself.",
+    "shortAnswer": "Yes, with limits. TSA lets personal medical oxygen cylinders through the checkpoint to the gate, but they are not allowed in the plane cabin or in checked bags.",
+    "tsaRuleDetail": "TSA's entry for Medically Necessary Personal Oxygen reads Yes (Special Instructions) for carry-on bags and No for checked bags. In practice, you can bring your own oxygen cylinder through the screening checkpoint and into the gate area, but it cannot go onto the aircraft. TSA explains that the FAA classifies these cylinders as hazardous materials, so they are not permitted in the cabin, and the FAA PackSafe chart says passengers may not carry their own compressed or liquid oxygen in their bags. For oxygen during the flight, contact your airline for instructions on arranging oxygen service, since TSA notes that airlines are not required to provide it and many do not. Portable oxygen concentrators are a separate item: per the FAA, TSA says certain concentrators are permitted onboard and links to a list of models that meet FAA specifications for inflight use. Canned, flavored or recreational oxygen is different again: TSA lists it as No for both bags.",
+    "packingTip": "Decide in advance what will happen to your cylinder at the gate, since it cannot board with you. Contact your airline well before departure about oxygen service or about bringing a portable oxygen concentrator onboard.",
     "amazonKeyword": "oxygen tank carrying bag",
     "relatedSlugs": [
       "portable-oxygen-concentrator",
@@ -863,16 +1031,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I use my oxygen tank on the plane?",
-        "answer": "No. Medical oxygen cylinders are not allowed in the cabin under FAA rules."
+        "question": "Can I take my oxygen tank on the plane?",
+        "answer": "No. TSA says personal medical oxygen cylinders can go through screening to the gate area but are not permitted in the aircraft cabin, because the FAA classifies them as hazardous materials."
       },
       {
-        "question": "What should I use instead?",
-        "answer": "Many travelers use an FAA-approved portable oxygen concentrator."
+        "question": "Can I pack a medical oxygen cylinder in checked luggage?",
+        "answer": "No. TSA lists checked bags as No for medically necessary personal oxygen, and the FAA says passengers may not carry their own compressed or liquid oxygen."
       },
       {
-        "question": "Will the airline give me oxygen?",
-        "answer": "Airlines aren't required to provide oxygen service and many don't, so ask in advance."
+        "question": "Do airlines provide oxygen for passengers?",
+        "answer": "Not always. TSA notes that airlines are not required to provide oxygen service and many do not, so ask your airline early."
+      },
+      {
+        "question": "Is a portable oxygen concentrator allowed on a plane?",
+        "answer": "Certain models are. TSA lists Yes (Special Instructions) for both bags and names Inogen One, Sequal Eclipse and Airsep Lifestyle among the concentrators the FAA permits onboard."
+      },
+      {
+        "question": "Can I bring canned oxygen on a flight?",
+        "answer": "No. TSA lists recreational oxygen as No in both bags and says non-medically required, flavored or canned oxygen containers are prohibited."
       }
     ]
   },
@@ -883,9 +1059,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, water for babies is allowed in reasonable quantities in carry-on, even over 3.4 oz.",
-    "tsaRuleDetail": "TSA allows water for babies in reasonable quantities in carry-on bags. Remove it from your bag so it can be screened separately from your other belongings. It is also allowed in checked bags.",
-    "packingTip": "Bring sealed bottles of distilled water for formula and tell the officer at the start of screening.",
+    "shortAnswer": "Yes, with limits. Water for babies is allowed in carry-on in reasonable quantities, even over 3.4 oz (100 ml), but it must be screened apart from your other items.",
+    "tsaRuleDetail": "TSA's all-list entry for Water for Babies reads Yes (Special Instructions) for carry-on bags and Yes for checked bags. In a carry-on, water for babies is allowed in reasonable quantities, which sets it apart from ordinary liquids that must follow the 3-1-1 limit of 3.4 ounces (100 ml) per container in one quart-size bag. The special instruction is about screening: take the water out of your carry-on so it can be screened separately from the rest of your belongings. TSA's Baby Formula entry, which covers formula, breast milk, toddler drinks and baby food, adds that officers may need to test these liquids for explosives or concealed prohibited items, and that screening will never include placing anything into the liquid. That entry also asks you to inform the officer at the beginning of screening. In checked bags, water for babies is allowed with no special instructions.",
+    "packingTip": "Pack the baby's water in clear bottles near the top of your carry-on so you can lift them out quickly, and mention them to the officer before screening starts.",
     "amazonKeyword": "formula dispenser travel container",
     "relatedSlugs": [
       "baby-formula",
@@ -894,16 +1070,24 @@
     ],
     "faqs": [
       {
-        "question": "Is baby water exempt from 3-1-1?",
-        "answer": "Yes. TSA allows it in reasonable quantities in carry-on."
+        "question": "Does water for babies have to follow the 3-1-1 rule?",
+        "answer": "No. TSA allows water for babies in reasonable quantities in carry-on bags, while ordinary liquids are limited to 3.4 ounces (100 ml) per container."
       },
       {
-        "question": "Will TSA test the water?",
-        "answer": "Officers may need to screen it separately; tell them at the start."
+        "question": "Will TSA test my baby's water bottles?",
+        "answer": "Possibly. TSA's guidance for baby liquids such as formula says officers may need to test them for explosives or concealed prohibited items, but screening never includes placing anything into the liquid."
       },
       {
-        "question": "Does my baby need to be with me?",
-        "answer": "TSA's baby-liquid exemption is for traveling with a child; check the page for details."
+        "question": "Can I bring water to mix baby formula on a plane?",
+        "answer": "Yes. Water for babies is allowed in reasonable quantities in carry-on, and TSA's Baby Formula entry allows formula in quantities greater than 3.4 ounces too."
+      },
+      {
+        "question": "Do I have to tell the TSA officer about baby water?",
+        "answer": "TSA's entry says to remove the water from your carry-on for separate screening, and its baby formula guidance asks you to inform the officer at the beginning of screening."
+      },
+      {
+        "question": "Can I bring ice packs to keep baby bottles cold?",
+        "answer": "Yes. TSA allows ice packs, freezer packs and gel packs used to cool formula or breast milk in carry-on bags."
       }
     ]
   },
@@ -914,9 +1098,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, fresh meat and seafood are allowed, but carry-on ice must be frozen solid at screening.",
-    "tsaRuleDetail": "TSA lists fresh meat and seafood as allowed in carry-on with special instructions and in checked bags. Meat, seafood and other non-liquid foods are permitted in both bag types. If you use ice or ice packs in carry-on, they must be frozen solid when screened.",
-    "packingTip": "Ask the market to vacuum-seal the fish and pack it with frozen gel packs in a soft cooler.",
+    "shortAnswer": "Yes, with limits. Fresh meat and seafood are allowed in carry-on and checked bags, but any ice or ice packs must be completely frozen when you go through screening.",
+    "tsaRuleDetail": "TSA's entry for Fresh Meat and Seafood reads Yes (Special Instructions) for carry-on bags and Yes for checked bags. The food itself is not the problem: meat, seafood and other non-liquid foods are permitted in both bag types. If you pack fish or steaks in a cooler with ice or ice packs, the ice must be completely frozen when it is brought through screening. Ice that has partly melted and left liquid at the bottom of the container will not be permitted. Dry ice also works for frozen perishables, but TSA lists it as Check with Airline, and the FAA limits you to 5.5 pounds (2.5 kg) in a vented, marked package. A marinade or sauce packed with seafood is different, because TSA says foods that are liquids or gels must comply with the 3-1-1 rule in carry-on bags. On flights entering the US from abroad, CBP requires travelers to declare meats, and many fresh, dried and some canned meats are prohibited entry.",
+    "packingTip": "Freeze your ice packs solid overnight and add them to the cooler just before you leave for the airport. If it might thaw before screening, check the cooler instead.",
     "amazonKeyword": "fish market insulated tote",
     "relatedSlugs": [
       "frozen-food-meat",
@@ -925,16 +1109,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I fly home with fresh fish?",
-        "answer": "Yes. Keep ice frozen solid at screening if it's in carry-on."
+        "question": "Can I bring fresh fish on a plane in my carry-on?",
+        "answer": "Yes. TSA permits seafood in carry-on bags, but ice or ice packs in the cooler must be completely frozen when brought through screening."
       },
       {
-        "question": "What about dry ice?",
-        "answer": "Dry ice has FAA limits and airline rules; see the dry ice page."
+        "question": "What happens if my ice packs are partly melted at security?",
+        "answer": "TSA says ice or ice packs that are partially melted with liquid at the bottom of the container will not be permitted through the checkpoint."
       },
       {
-        "question": "Are there customs limits on meat?",
-        "answer": "International trips often restrict meat imports; check customs rules."
+        "question": "How much dry ice can I use to pack frozen meat?",
+        "answer": "The FAA limits you to 5.5 pounds (2.5 kg) of dry ice in a vented, marked package, and TSA notes that airline approval is required."
+      },
+      {
+        "question": "Can I bring meat back from another country?",
+        "answer": "Declare it. CBP requires travelers entering the US to declare meats, and many fresh, dried and some canned meats are prohibited entry."
+      },
+      {
+        "question": "Can I pack fresh meat in a checked suitcase?",
+        "answer": "Yes. TSA lists fresh meat and seafood as allowed in checked bags with no special instructions."
       }
     ]
   },
@@ -944,10 +1136,10 @@
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, texturizing spray is allowed in carry-on up to 3.4 oz, and in larger cans in checked bags.",
-    "tsaRuleDetail": "TSA lists aerosol hair texturizer as allowed in carry-on in containers of 3.4 oz (100 ml) or less, and in checked bags. Release buttons must be protected by caps to prevent accidental release.",
-    "packingTip": "Travel-size texture sprays fit in your quart bag; snap the cap on so the nozzle can't go off in transit.",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, with limits. Aerosol hair texturizer is allowed in carry-on up to 3.4 oz (100 ml), and checked cans can hold up to 17 fl oz (500 ml) each with the cap on.",
+    "tsaRuleDetail": "TSA's all-list entry for Hair Texturizer (aerosol) reads Yes (Less than or equal to 3.4oz/100 ml allowed) for carry-on bags and Yes for checked bags. In a carry-on, the can must be travel size and fit in your one quart-size bag of liquids, gels and aerosols. Checked bags allow bigger cans, but the same TSA entry repeats the FAA limits on medicinal and toiletry aerosols: each container may hold no more than 0.5 kg (18 ounces) or 500 ml (17 fluid ounces), and the total for all such items per person cannot exceed 2 kg (70 ounces) or 2 L (68 fluid ounces). That total is shared with hairspray, spray deodorant and other toiletry aerosols in your luggage. The button or nozzle must be protected by a cap or other suitable means to prevent accidental release. Spray paint and spray starch are look-alike cans that TSA lists as No for both carry-on and checked bags.",
+    "packingTip": "For a short trip, a travel-size can of 3.4 oz or less fits in your quart bag. If you check a full-size can, make sure it holds 17 fl oz (500 ml) or less and keep the cap firmly on.",
     "amazonKeyword": "travel size texturizing spray",
     "relatedSlugs": [
       "hairspray-mousse",
@@ -956,16 +1148,24 @@
     ],
     "faqs": [
       {
-        "question": "Is a texture spray the same as hairspray?",
-        "answer": "TSA lists them separately, but both follow the 3.4 oz carry-on limit."
+        "question": "Can I bring texturizing spray in my carry-on?",
+        "answer": "Yes, in an aerosol can of 3.4 ounces (100 ml) or less that fits in your one quart-size bag."
       },
       {
-        "question": "Can I check a full-size can?",
-        "answer": "Yes. TSA lists it as allowed in checked bags."
+        "question": "Is there a size limit for texture spray in checked luggage?",
+        "answer": "Yes. The FAA limits each toiletry aerosol to 500 ml (17 fluid ounces), with a total of 2 L (68 fluid ounces) per person for all such items."
       },
       {
-        "question": "Do aerosols need a cap?",
-        "answer": "TSA says release buttons must be protected by caps."
+        "question": "Does a texturizing spray need a cap to fly?",
+        "answer": "Yes. TSA says aerosol release devices must be protected by caps or other suitable means to prevent accidental release."
+      },
+      {
+        "question": "Is hair texturizer treated like hairspray at TSA?",
+        "answer": "Very nearly. Both have a 3.4 ounce (100 ml) carry-on limit, and both fall under the FAA limits on toiletry aerosols in checked bags."
+      },
+      {
+        "question": "Can I bring a full-size dry texture spray in my carry-on?",
+        "answer": "No, not if the can holds more than 3.4 ounces (100 ml); pack larger cans in your checked bag."
       }
     ]
   }
