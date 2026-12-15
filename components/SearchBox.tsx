@@ -2,7 +2,15 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import type { TravelItem, TsaStatus } from "@/lib/items";
+import type { TsaStatus } from "@/lib/items";
+
+export interface SearchEntry {
+  slug: string;
+  name: string;
+  category: string;
+  carryOnStatus: TsaStatus;
+  checkedStatus: TsaStatus;
+}
 
 function StatusBadge({ label, status }: { label: string; status: TsaStatus }) {
   const colors: Record<TsaStatus, string> = {
@@ -20,7 +28,7 @@ function StatusBadge({ label, status }: { label: string; status: TsaStatus }) {
   );
 }
 
-export default function SearchBox({ items }: { items: TravelItem[] }) {
+export default function SearchBox({ items }: { items: SearchEntry[] }) {
   const [query, setQuery] = useState("");
 
   const trimmed = query.trim().toLowerCase();

@@ -61,6 +61,9 @@ export default function RootLayout({
               <Link href="/about" className="hover:text-slate-900">
                 About
               </Link>
+              <Link href="/editorial-policy" className="hover:text-slate-900">
+                Editorial Policy
+              </Link>
               <Link href="/privacy-policy" className="hover:text-slate-900">
                 Privacy Policy
               </Link>

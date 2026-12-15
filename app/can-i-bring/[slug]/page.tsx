@@ -8,6 +8,7 @@ import {
   type TsaStatus,
 } from "@/lib/items";
 import { AMAZON_TAG, SITE_NAME, SITE_URL } from "@/lib/config";
+import { getOfficialSources } from "@/lib/sources";
 
 export const dynamicParams = false;
 
@@ -153,6 +154,8 @@ export default async function ItemPage({
     : [];
 
   const keyword = rawItem.amazonKeyword || `${item.name} travel essentials`;
+  const bothBanned = carryStatus === "NO" && checkedStatus === "NO";
+  const officialSources = getOfficialSources(item.categorySlug);
   const amazonUrl = `https://www.amazon.com/s?k=${encodeURIComponent(
     keyword
   )}&tag=${AMAZON_TAG}`;
@@ -243,7 +246,7 @@ export default async function ItemPage({
 
       <section className="bg-white border border-slate-200 rounded-xl p-6 space-y-3">
         <h2 className="text-xl font-bold text-slate-900">
-          Official TSA Rules for {item.name}
+          What the TSA Rules Say About {item.name}
         </h2>
         <p className="text-slate-700 leading-relaxed">{ruleDetailText}</p>
       </section>
@@ -260,8 +263,12 @@ export default async function ItemPage({
             rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center justify-center rounded-lg bg-amber-400 hover:bg-amber-500 text-slate-950 font-semibold px-5 py-3 text-sm transition shadow-sm"
           >
-            Shop TSA-Approved {item.name} Essentials on Amazon →
+            {bothBanned ? "Travel-friendly alternative on Amazon" : "Shop on Amazon"}: {keyword} →
           </a>
+          <p className="text-xs text-slate-500 mt-2">
+            Affiliate link: we may earn a small commission at no extra cost to you.{" "}
+            <Link href="/affiliate-disclosure" className="underline">Learn more</Link>.
+          </p>
         </div>
       </section>
 
@@ -285,6 +292,25 @@ export default async function ItemPage({
           </div>
         </section>
       )}
+
+      <section className="bg-white border border-slate-200 rounded-xl p-6 space-y-3">
+        <h2 className="text-xl font-bold text-slate-900">Official Sources</h2>
+        <p className="text-sm text-slate-700 leading-relaxed">
+          We check this page against the official government sources below. Rules can
+          change and the TSA officer at the checkpoint always makes the final decision,
+          so confirm on these pages before you fly.{" "}
+          <Link href="/editorial-policy" className="underline">How we research and update our guides</Link>.
+        </p>
+        <ul className="list-disc pl-5 space-y-1 text-sm">
+          {officialSources.map((src) => (
+            <li key={src.url}>
+              <a href={src.url} target="_blank" rel="noopener noreferrer" className="text-blue-700 underline">
+                {src.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       {relatedItems.length > 0 && (
         <section className="space-y-4 pt-4 border-t border-slate-200">

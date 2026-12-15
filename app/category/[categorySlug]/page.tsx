@@ -7,6 +7,7 @@ import {
   type TsaStatus,
 } from "@/lib/items";
 import { SITE_NAME, SITE_URL } from "@/lib/config";
+import { CATEGORY_INTROS, getOfficialSources } from "@/lib/sources";
 
 export const dynamicParams = false;
 
@@ -83,6 +84,22 @@ export default async function CategoryPage({
         <p className="text-slate-600">
           Browse all {items.length} {categoryName.toLowerCase()} items on{" "}
           {SITE_NAME} to see what is allowed in carry-on and checked luggage.
+        </p>
+        {CATEGORY_INTROS[categorySlug] && (
+          <p className="text-slate-700 leading-relaxed bg-white border border-slate-200 rounded-xl p-4">
+            {CATEGORY_INTROS[categorySlug]}
+          </p>
+        )}
+        <p className="text-sm text-slate-600">
+          Official sources:{" "}
+          {getOfficialSources(categorySlug).map((src, i) => (
+            <span key={src.url}>
+              {i > 0 && " · "}
+              <a href={src.url} target="_blank" rel="noopener noreferrer" className="text-blue-700 underline">
+                {src.label}
+              </a>
+            </span>
+          ))}
         </p>
       </header>
 
