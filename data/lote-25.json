@@ -981,9 +981,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, body armor is allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "TSA lists body armor as permitted in carry-on and checked baggage. Some states and countries restrict owning body armor, so check the laws at your destination.",
-    "packingTip": "Remove plates and pack them flat against the back panel of your bag to spread the weight.",
+    "shortAnswer": "Yes. TSA allows body armor in carry-on and checked bags, though officers make the final call. Weapons, magazines and sprays packed with it are barred from carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Body Armor as Yes for both carry-on and checked bags, and the entry says body armor is generally allowed in either. It also reminds travelers that even when an item is generally allowed, TSA officers make the final decision on whether it goes through the checkpoint. Firearms are No in carry-on and may go only in checked bags, unloaded, in a locked hard-sided container and declared to the airline at check-in. Firearm parts, including magazines and clips, are prohibited in carry-on but may be transported in checked bags. Pepper spray and other self-defense sprays are No in carry-on, while a checked bag may hold one 4 fl. oz. (118 ml) container with a safety mechanism. TSA's list covers airport screening only, not whether owning or bringing body armor into another country is legal, so check that separately before an international trip.",
+    "packingTip": "Empty every pouch on a vest or plate carrier before you pack it, since a forgotten magazine, knife or spray canister is not allowed in carry-on.",
     "amazonKeyword": "plate carrier travel bag",
     "relatedSlugs": [
       "first-aid-kit",
@@ -992,16 +992,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I wear body armor through the checkpoint?",
-        "answer": "It will need screening, so pack it instead."
+        "question": "Can I wear a bulletproof vest through airport security?",
+        "answer": "TSA's entry covers packing body armor and does not address wearing it. Its FAQ advises avoiding clothes with a high metal content at screening."
       },
       {
-        "question": "Are ceramic plates allowed?",
-        "answer": "Yes, as part of body armor."
+        "question": "Are ballistic plates allowed in a carry-on bag?",
+        "answer": "TSA has no separate entry for plates. Body Armor is rated Yes for carry-on and checked bags, so plates are likely screened as part of it."
       },
       {
-        "question": "Is body armor legal abroad?",
-        "answer": "Many countries restrict it. Check before international travel."
+        "question": "Can I leave magazines in my plate carrier pouches?",
+        "answer": "Not in carry-on. TSA says firearm parts, including magazines and clips, are prohibited in carry-on bags but may be transported in checked bags."
+      },
+      {
+        "question": "Can I bring a tactical helmet with my body armor?",
+        "answer": "Yes. TSA rates Helmets as allowed in both carry-on and checked bags with no special instructions."
+      },
+      {
+        "question": "Can I keep pepper spray in a vest pocket on a flight?",
+        "answer": "No. Self-defense sprays are not allowed in carry-on. A checked bag may hold one 4 fl. oz. (118 ml) container of mace or pepper spray with a safety mechanism to prevent accidental discharge."
       }
     ]
   },
@@ -1012,9 +1020,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Non-infectious specimens in preservative solution are allowed in both bags with special instructions: no more than 30 ml of free liquid in each inner package and 1 liter in the outer package.",
-    "tsaRuleDetail": "TSA lists non-infectious biological specimens in preservative solutions with special instructions for carry-on and checked baggage. There can be no more than 30 ml of free liquid solution in each inner packaging and no more than one liter in the entire outer package, following FAA rules.",
-    "packingTip": "Use leak-proof inner containers with absorbent material and label the outer package so officers know what they are screening.",
+    "shortAnswer": "Yes, with limits. Non-infectious specimens in preservative can fly in both bags with no more than 30 ml of free liquid per inner pack and 1 liter per outer package.",
+    "tsaRuleDetail": "TSA lists Biological specimens, non-infectious, in preservative solutions as Yes (Special Instructions) for both carry-on and checked bags. The entry says the FAA has limits on preservative solution: no more than 30 ml of free liquid solution in each inner packaging and no more than one liter in the entire outer package. The FAA PackSafe chart repeats those limits, names formaldehyde, ethanol, isopropanol and other alcohols as typical preservatives, and says the outer package should be marked Scientific research specimens, 49 CFR 173.4b applies. TSA's separate entry for formaldehyde solution under 10 percent says such solutions are not restricted as hazardous materials, allows them in carry-on at 3.4 oz (100 ml) or less, and still strongly encourages leak-proof packaging with absorbent material. Stronger solutions fall back under the specimen entry. TSA adds that full-strength formalin is typically 35 to 40 percent formaldehyde by volume.",
+    "packingTip": "Seal each specimen container inside its own plastic bag with absorbent material, measure the free liquid so no inner container tops 30 ml, and mark the outer box before you leave for the airport.",
     "amazonKeyword": "leak proof specimen transport bags",
     "relatedSlugs": [
       "first-aid-kit",
@@ -1023,16 +1031,24 @@
     ],
     "faqs": [
       {
-        "question": "Are infectious samples allowed?",
-        "answer": "No. Only non-infectious specimens are covered by this rule."
+        "question": "How much preservative liquid can each specimen container hold on a plane?",
+        "answer": "No more than 30 ml of free liquid solution per inner packaging, and no more than one liter in the whole outer package, under the FAA limits TSA cites."
       },
       {
-        "question": "Does formaldehyde count?",
-        "answer": "TSA lists formaldehyde solutions under 10% as allowed in carry-on in containers of 3.4 oz or less, and in checked bags with leak-proof, absorbent packaging strongly encouraged."
+        "question": "Can I bring formaldehyde in my carry-on?",
+        "answer": "Solutions under 10 percent formaldehyde are allowed in carry-on in containers of 3.4 oz (100 ml) or less, per TSA's formaldehyde entry. Stronger solutions follow the specimen limits."
       },
       {
-        "question": "Should I tell the officer?",
-        "answer": "Yes. It speeds up screening."
+        "question": "What label does a specimen package need for a flight?",
+        "answer": "The FAA PackSafe chart says the outer package should be marked Scientific research specimens, 49 CFR 173.4b applies."
+      },
+      {
+        "question": "Do specimens preserved in alcohol fall under this rule?",
+        "answer": "Yes. The FAA chart lists ethanol, isopropanol and other alcohols, along with formaldehyde, as examples of preservative solutions covered by these limits."
+      },
+      {
+        "question": "Is diluted formalin treated the same as formaldehyde?",
+        "answer": "TSA says full-strength formalin is typically 35 to 40 percent formaldehyde, so a solution under 25 percent formalin is under 10 percent formaldehyde and not restricted."
       }
     ]
   },
@@ -1082,9 +1098,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "NO",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "No, mercury thermometers are not allowed in carry-on. One small medical thermometer per passenger may go in checked bags in a protective case.",
-    "tsaRuleDetail": "TSA lists medical-clinical mercury thermometers as prohibited in carry-on. The FAA allows one small medical or clinical mercury thermometer per passenger for personal use in checked baggage only, and it must be in a protective case. Digital thermometers are not restricted.",
-    "packingTip": "Switch to a digital thermometer for travel. If you must bring a mercury one, use its hard case and pack it in your checked bag.",
+    "shortAnswer": "No for carry-on. The FAA allows one small medical or clinical mercury thermometer per passenger in checked bags only, and it must be inside a protective case.",
+    "tsaRuleDetail": "TSA rates Medical-Clinical Thermometer (Mercury) as No for carry-on and Yes (Special Instructions) for checked bags. The entry repeats the FAA limit: one small medical-clinical mercury thermometer per passenger, for personal use, in a checked bag only, and the thermometer must be in a protective case. The FAA PackSafe chart gives the same rule and marks it as not allowed in carry-on bags. Telling thermometers apart matters, because these limits cover only the mercury kind. TSA's tip says thermometers with a red line instead of silver are not mercury and are not restricted, and digital thermometers are also not restricted unless powered by lithium batteries. Mercury weather instruments fall under a different entry. Weather Barometer or Thermometer (Mercury) is Yes (Special Instructions) in carry-on and No in checked bags, and TSA says only a representative of a government weather bureau or similar agency may carry one.",
+    "packingTip": "If a digital or red-line thermometer will do, bring that instead. If you need the mercury one, keep it in its hard protective case and pack it in the middle of your checked bag, cushioned by clothing.",
     "amazonKeyword": "digital thermometer adult",
     "relatedSlugs": [
       "thermometer",
@@ -1093,16 +1109,24 @@
     ],
     "faqs": [
       {
-        "question": "How can I tell if my thermometer has mercury?",
-        "answer": "Silver liquid means mercury. Red or blue liquid thermometers are not mercury."
+        "question": "Can I bring a mercury fever thermometer in my carry-on?",
+        "answer": "No. TSA rates it No for carry-on. One per passenger may go in checked baggage inside a protective case."
       },
       {
-        "question": "Can I bring two mercury thermometers?",
-        "answer": "No. The limit is one per passenger, in checked bags."
+        "question": "How can I tell if my thermometer contains mercury?",
+        "answer": "TSA says thermometers with a red line instead of silver are not mercury and are not restricted."
       },
       {
-        "question": "Are weather barometers with mercury allowed?",
-        "answer": "They have separate FAA rules for weather bureau representatives."
+        "question": "Can I pack two mercury thermometers in checked luggage?",
+        "answer": "The FAA allows one small medical or clinical mercury thermometer per passenger for personal use, so a second one goes beyond that allowance."
+      },
+      {
+        "question": "Are digital thermometers allowed on planes?",
+        "answer": "Yes. TSA says digital thermometers are not restricted unless powered by lithium batteries, in which case the battery rules apply."
+      },
+      {
+        "question": "Can I fly with an old mercury barometer?",
+        "answer": "Only a representative of a government weather bureau or similar agency may carry one, in carry-on, and that person must tell the airline. TSA rates it No in checked bags."
       }
     ]
   },
