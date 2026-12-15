@@ -1,36 +1,6 @@
 # Fila de enriquecimento do P01 (ordem: mais impressoes no Search Console 3 meses, export 15/12/2026)
 # Paginas com menos de 160 palavras. Feitas em 11/12 e 15/12: 70 paginas (ondas 0, 1 e 2); 15/12 ondas 3 e 4: mais 59; noite 15-16/12: blocos de 30.
 # Ao terminar cada onda, apague as linhas feitas deste arquivo no mesmo commit.
-bb-guns
-black-jacks
-blasting-caps
-bottled-water
-camera-monopod
-cattle-prods
-compressed-air-guns-paintball
-external-medical-devices
-fertilizer
-flare-guns
-formaldehyde-solution
-fuel-cell-cartridges
-gun-shaped-lighters
-gunpowder-black-powder
-hookahs
-liquid-vitamins
-longboards
-magnets
-martial-arts-weapons
-nitroglycerin-pills
-non-spillable-wet-batteries
-nunchucks
-pellet-guns
-pencil-sharpeners
-prosthetics
-putty-balls
-portable-radio
-rainbow-flame-crystals
-realistic-replica-firearms
-recreational-oxygen
 rifle-scope
 rope
 sea-shells

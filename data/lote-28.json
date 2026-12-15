@@ -6,9 +6,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No in carry-on; flame color crystals are allowed only in checked bags.",
-    "tsaRuleDetail": "TSA lists rainbow flame crystals as prohibited in carry-on and permitted in checked baggage. TSA notes many flame crystals contain hazardous materials and tells travelers to check the product label for flammable contents or other hazards.",
-    "packingTip": "Keep the packets sealed in a zip bag in your checked suitcase, and read the label for hazard warnings first.",
+    "shortAnswer": "No in carry-on, yes in checked bags. TSA says many flame crystals contain hazmat, so they may travel only in checked luggage, and screening can still refuse them.",
+    "tsaRuleDetail": "Rainbow Flame Crystals have their own TSA entry: No for carry-on bags and Yes for checked bags. TSA explains that many flame crystals contain hazmat, which is why passengers may bring them only in checked luggage. Even that permission is not guaranteed. TSA says an item that is generally permitted may still face additional screening, or be kept out of checked baggage, if it triggers an alarm, appears to have been tampered with or poses other security concerns, and the final decision rests with the officer. TSA also tells passengers to check the product label for signs of flammable contents or other hazards. Related campfire supplies follow stricter rules. Strike-anywhere matches are No in both bags, while safety matches are limited to one book in carry-on and are not allowed in checked bags at all. The FAA's PackSafe chart bans camp stove fuels, including solid fuel tabs, from both carry-on and checked bags.",
+    "packingTip": "Keep the packets sealed in their original bag with the label visible, then place them in a zip bag inside your checked suitcase. Read the warning label first, and buy fresh packets at your destination if in doubt.",
     "amazonKeyword": "campfire color changing packets",
     "relatedSlugs": [
       "matches",
@@ -17,16 +17,24 @@
     ],
     "faqs": [
       {
-        "question": "What are rainbow flame crystals?",
-        "answer": "Chemical packets that turn a campfire or fireplace flame different colors."
+        "question": "Can I bring flame color packets in my carry-on?",
+        "answer": "No. TSA's Rainbow Flame Crystals entry is No for carry-on bags and says passengers may bring flame crystals only in checked baggage."
       },
       {
-        "question": "Can I bring Mystical Fire packets in my carry-on?",
-        "answer": "No. TSA allows flame crystals only in checked bags."
+        "question": "Why are flame crystals restricted on planes?",
+        "answer": "TSA says many flame crystals contain hazmat, and it asks passengers to check product labels for flammable contents or other hazards."
       },
       {
-        "question": "Why does the label matter?",
-        "answer": "TSA says many flame crystals contain hazmat, so check for flammable warnings."
+        "question": "Can TSA remove flame crystals from my checked bag?",
+        "answer": "Yes. TSA says even generally permitted items may not be allowed in checked baggage if they trigger an alarm, appear tampered with or pose other security concerns."
+      },
+      {
+        "question": "Can I pack matches with my campfire color packets?",
+        "answer": "Not in checked bags. TSA allows one book of safety matches in carry-on only, and strike-anywhere matches are not allowed in either bag."
+      },
+      {
+        "question": "Can I pack solid fuel tabs for my camp stove?",
+        "answer": "No. The FAA PackSafe chart lists camp stove fuels, including solid fuel tabs, as not allowed in carry-on or checked bags."
       }
     ]
   },
@@ -37,9 +45,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No in carry-on; realistic replica guns, including toy replicas, can only go in checked bags.",
-    "tsaRuleDetail": "TSA lists realistic replicas of firearms as prohibited in carry-on and permitted in checked baggage. TSA's firearms page says replica firearms, including firearm replicas that are toys, may be transported in checked baggage only. Replicas brought to the checkpoint can lead to a civil penalty.",
-    "packingTip": "Cosplayers should pack prop guns in checked luggage with a note, and use brightly colored props if possible.",
+    "shortAnswer": "No in carry-on, yes in checked bags. TSA bans realistic replica firearms from the cabin, and replica explosives such as grenades are banned from both bags.",
+    "tsaRuleDetail": "TSA's Realistic Replicas of Firearms entry is No for carry-on bags and Yes for checked bags, with a pointer to the guidelines for traveling with firearms. A convincing prop is likely hard to tell from a real gun on an X-ray image, which is likely part of the reason for the cabin ban. TSA's Toy Guns and Weapons entry draws the line for toys. Toys of this kind are generally permitted, though TSA recommends packing them in checked baggage, but squirt guns, Nerf guns, toy swords or other items that resemble realistic firearms or weapons are prohibited. TSA also recommends emptying water guns, which must follow the 3-1-1 liquids rule. Replicas of explosives, such as hand grenades, are prohibited in both checked and carry-on baggage, so an inert grenade prop cannot fly at all. Cap guns are No in carry-on and Yes in checked bags, flare guns are No in both bags, and starter pistols in checked bags must be unloaded, packed in a locked hard-sided container and declared to the airline. TSA officers also have discretion to prohibit any item through the screening checkpoint.",
+    "packingTip": "Pack film or cosplay props in your checked suitcase and keep them out of any bag you plan to carry on. Wrapping them in clothing protects fragile parts and keeps them from shifting.",
     "amazonKeyword": "cosplay prop storage case",
     "relatedSlugs": [
       "toy-guns-nerf-water-guns",
@@ -48,16 +56,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I carry on a prop gun for a costume?",
-        "answer": "Not if it looks realistic. TSA says replica firearms travel in checked bags only."
+        "question": "Can I bring a cosplay prop gun in my carry-on?",
+        "answer": "Not if it looks realistic. TSA's Realistic Replicas of Firearms entry is No for carry-on bags and Yes for checked bags."
       },
       {
-        "question": "Are bright plastic water guns okay?",
-        "answer": "TSA generally allows toy guns but says items resembling realistic firearms are prohibited in carry-on."
+        "question": "Are Nerf guns allowed on planes?",
+        "answer": "The Toy Guns and Weapons entry is Yes with special instructions for carry-on, but its text names Nerf guns among items that resemble realistic weapons and are prohibited, so pack them in checked baggage as TSA recommends."
       },
       {
-        "question": "Is a deactivated real gun a replica?",
-        "answer": "TSA's civil penalty table treats permanently inert firearms with replicas; follow firearms rules and ask your airline."
+        "question": "Can I pack a fake grenade in my checked bag?",
+        "answer": "No. TSA says replicas of explosives, such as hand grenades, are prohibited in both checked and carry-on baggage."
+      },
+      {
+        "question": "Can I fly with a cap gun?",
+        "answer": "Only in checked bags. TSA lists cap guns as No for carry-on and Yes for checked bags."
+      },
+      {
+        "question": "Can I take a starter pistol on a plane?",
+        "answer": "Only in checked bags. TSA says starter pistols must be unloaded, packed in a locked hard-sided container and declared to the airline."
       }
     ]
   },
@@ -68,9 +84,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, canned or flavored recreational oxygen is not allowed in carry-on or checked bags.",
-    "tsaRuleDetail": "TSA lists recreational oxygen as prohibited in both carry-on and checked baggage. TSA says non-medically required, flavored or canned oxygen containers are prohibited. Medical oxygen and approved oxygen concentrators follow separate rules.",
-    "packingTip": "Heading to high altitude? Buy canned oxygen in town after you land instead of flying with it.",
+    "shortAnswer": "No. TSA prohibits recreational, flavored and canned oxygen in both carry-on and checked bags. Only medically necessary oxygen follows a separate, limited process.",
+    "tsaRuleDetail": "TSA's Recreational Oxygen entry is No for carry-on bags and No for checked bags, and it states that non-medically required, flavored or canned oxygen containers are prohibited. The FAA agrees: its PackSafe chart says passengers may not carry their own compressed or liquid oxygen, and it names canned oxygen, recreational oxygen and flavored oxygen as prohibited. These cans can look like aerosols, but the FAA's aerosols page says canisters whose product is a compressed gas, such as canned oxygen, do not qualify as aerosols and cannot use the aerosol exception. Medical oxygen follows a separate path. TSA's Medically Necessary Personal Oxygen entry lets you bring personal oxygen cylinders through screening into the gate area, but not into the aircraft cabin, and tells you to contact your airline to arrange oxygen service, adding that airlines are not required to provide it. Portable oxygen concentrators are different again: the FAA notes that they do not contain or generate oxygen, and TSA says certain models are permitted onboard.",
+    "packingTip": "Use up or give away canned oxygen before your trip and buy it again at your destination if you want it there. If you need oxygen for a medical reason, contact your airline well before the flight.",
     "amazonKeyword": "altitude sickness acclimatization supplement",
     "relatedSlugs": [
       "portable-oxygen-concentrator",
@@ -79,16 +95,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Boost Oxygen to Denver?",
-        "answer": "No. Canned recreational oxygen is banned in both bags; buy it after you arrive."
+        "question": "Can I bring a can of oxygen for a high-altitude trip?",
+        "answer": "No. TSA's Recreational Oxygen entry prohibits canned oxygen in both carry-on and checked bags."
       },
       {
-        "question": "Is my medical oxygen banned too?",
-        "answer": "No. Medically necessary oxygen has its own TSA and airline rules."
+        "question": "Is canned oxygen considered an aerosol for flying?",
+        "answer": "No. The FAA says canisters whose product is a compressed gas, such as canned oxygen, do not qualify as aerosols."
       },
       {
-        "question": "Can I bring a pulse oximeter?",
-        "answer": "Yes. Small medical monitors are allowed."
+        "question": "Can I bring my medical oxygen tank through airport security?",
+        "answer": "Yes, as far as the gate. TSA says personal medical oxygen cylinders can pass through the checkpoint but are not permitted in the aircraft cabin."
+      },
+      {
+        "question": "Are portable oxygen concentrators allowed on planes?",
+        "answer": "Certain models are. TSA says the FAA permits certain portable oxygen concentrators onboard, and the FAA notes they concentrate oxygen from the surrounding air."
+      },
+      {
+        "question": "Do airlines have to provide oxygen during a flight?",
+        "answer": "No. TSA says airlines are not required to provide oxygen service and many do not."
       }
     ]
   },
