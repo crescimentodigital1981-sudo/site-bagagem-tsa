@@ -426,9 +426,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, lighter fluid and flammable fuel refills are strictly prohibited in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Under FAA and TSA hazardous materials rules, lighter fluid, butane fuel refills, and flammable liquids are strictly forbidden in both carry-on and checked baggage.",
-    "packingTip": "Never pack lighter fluid or fuel refill canisters in carry-on or checked bags.",
+    "shortAnswer": "No. Lighter fluid, butane refill cans and other fuels are banned from both carry-on and checked bags. One disposable or Zippo lighter may fly with you in the cabin.",
+    "tsaRuleDetail": "TSA's What Can I Bring list gives Lighter Fluid, Butane and Fuels the same ruling: not allowed in carry-on bags and not allowed in checked bags. The FAA treats flammable fuels as hazardous materials, and its PackSafe chart bars them from both bags, including containers and equipment with residual fuel. That is why a small refill can or a half-used bottle of lighter fluid gets refused even when it is sealed. The lighter itself is a separate case. TSA allows disposable and Zippo lighters in carry-on bags, and the FAA limits absorbed liquid and butane lighters to one per passenger, carried in the cabin or on your person. In checked bags, TSA allows disposable and Zippo lighters without fuel, and it notes a DOT exemption for up to two fueled lighters in a DOT-approved case. Torch lighters, the jet flame type, are banned from both bags, and lithium battery powered lighters are carry-on only.",
+    "packingTip": "Leave refill cans and lighter fluid at home and buy fuel after you land. If you carry a lighter, keep it in a pocket or your personal item rather than a roller bag that might get checked at the gate.",
     "amazonKeyword": "travel lighter case fireproof",
     "relatedSlugs": [
       "camping-stove-fuel",
@@ -437,12 +437,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I pack lighter fluid in checked luggage?",
-        "answer": "No. Lighter fluid and flammable fuel refills are prohibited in checked and carry-on bags."
+        "question": "Can I bring a butane refill canister on a plane?",
+        "answer": "No. TSA lists Butane as not allowed in carry-on or checked bags, and the FAA chart bars compressed gas fuel from both."
       },
       {
-        "question": "Are fuel refills allowed in carry-on bags?",
-        "answer": "No, they are not allowed anywhere on an aircraft."
+        "question": "Can I pack a Zippo lighter in my checked luggage?",
+        "answer": "Yes if it holds no fuel, according to TSA. A fueled one is allowed in checked bags only under a DOT exemption for up to two lighters in a DOT-approved case. Otherwise keep it with you, since the FAA allows one per passenger in carry-on or on your person."
+      },
+      {
+        "question": "What happens to my lighter if my carry-on is checked at the gate?",
+        "answer": "The FAA says any lighter in a carry-on that is checked at the gate or planeside must be removed and kept with you in the aircraft cabin."
+      },
+      {
+        "question": "Are torch lighters allowed on planes?",
+        "answer": "No. TSA lists torch lighters as not allowed in carry-on or checked bags, noting that their needle-like flame can reach 2,500 F."
+      },
+      {
+        "question": "Can I fly with a camp stove that once held fuel?",
+        "answer": "The FAA allows camping stoves only if they contain no residual fuel or vapors. It also notes that some airlines may refuse used camping equipment even after purging."
       }
     ]
   },

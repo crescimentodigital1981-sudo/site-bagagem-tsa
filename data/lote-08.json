@@ -789,9 +789,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, reusable lint brushes and wooden or plastic sweater combs are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA permits non-bladed garment care tools like lint brushes and cashmere sweater combs in carry-on and checked luggage.",
-    "packingTip": "A folding travel lint brush takes up less space than a paper roller and never runs out of sheets.",
+    "shortAnswer": "Yes. A reusable lint brush or sweater comb has no blade, liquid or battery, so it can go in carry-on and checked bags. Battery fabric shavers follow device battery rules.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no separate entry for lint brushes, lint rollers or sweater combs, but nothing about them falls into a restricted group. They hold no liquid, gel or aerosol, no battery and no cutting edge, so they likely screen like other everyday grooming items, such as a toothbrush, which TSA lists as allowed in both bags. The look-alike that confuses people is the electric fabric shaver, also sold as a sweater shaver or de-piller. TSA allows electric razors in carry-on and checked bags, and a fabric shaver probably gets similar treatment. If it runs on a rechargeable lithium battery, the FAA says the device should travel in carry-on baggage, and if checked it must be completely powered off and protected from accidental activation. Exposed blades are a different matter: TSA lists a safety razor with blades as not allowed in carry-on bags, so any de-piller with a loose razor edge belongs in checked luggage.",
+    "packingTip": "Keep the lint brush in an outer pocket to tidy a dark jacket after landing. Lock the switch on a battery fabric shaver, or pull its batteries, so it cannot turn on in the bag.",
     "amazonKeyword": "folding travel lint brush mini",
     "relatedSlugs": [
       "lint-roller",
@@ -800,12 +800,24 @@
     ],
     "faqs": [
       {
-        "question": "Are lint brushes allowed in carry-on luggage?",
-        "answer": "Yes, lint brushes and sweater combs are allowed in carry-on bags."
+        "question": "Can I bring a sticky lint roller in my carry-on?",
+        "answer": "Likely yes. TSA has no lint roller entry, but its 3-1-1 limit covers liquids, gels, aerosols, creams and pastes, and dry adhesive sheets are none of those."
       },
       {
-        "question": "Can I pack a lint brush in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Is an electric sweater shaver allowed on a plane?",
+        "answer": "Most likely yes. TSA allows electric razors in carry-on and checked bags, and the FAA says rechargeable lithium devices in checked bags must be completely powered off."
+      },
+      {
+        "question": "Can I pack spare batteries for a fabric shaver in checked luggage?",
+        "answer": "Regular AA and AAA batteries are allowed in both bags on TSA's list. Spare lithium batteries, however, must be carried on and cannot be checked under FAA rules."
+      },
+      {
+        "question": "Does a wooden sweater comb count as a sharp object?",
+        "answer": "TSA does not list sweater combs, and blunt teeth are not a blade. TSA does bar safety razors with blades from carry-on bags, so razor-edged de-pillers should be checked."
+      },
+      {
+        "question": "Do I need to take a lint brush out of my bag at security?",
+        "answer": "No special handling is listed for it. TSA suggests packing your bag in neat layers to help officers get a clear look and reduce the need for additional screening."
       }
     ]
   },
@@ -853,11 +865,11 @@
     "name": "UV Sun Umbrella & Travel Parasol",
     "category": "Travel Comfort & Sleep",
     "categorySlug": "travel-comfort-sleep",
-    "carryOnStatus": "YES",
+    "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, compact UV sun umbrellas and folding parasols are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows folding sun umbrellas and parasols in carry-on and checked luggage, subject to standard checkpoint inspection and airline cabin size limits.",
-    "packingTip": "Pick a lightweight folding UV umbrella that fits easily inside your daypack for sunny destinations.",
+    "shortAnswer": "Yes, with a note. TSA allows umbrellas, including UV sun umbrellas and folding parasols, in carry-on and checked bags. Check your airline for carry-on size limits.",
+    "tsaRuleDetail": "TSA's Umbrellas entry lists carry-on bags as Yes (Special Instructions) and checked bags as Yes. The special instruction is short: umbrellas are allowed in carry-on bags, and travelers should check with their airline for any size or weight restrictions. A compact UV umbrella or folding parasol is still an umbrella, so the same rating applies. Long golf or beach umbrellas are where the airline note matters, since carry-on size limits come from your carrier rather than TSA. Hands-free umbrella hats are not listed separately; as headwear they likely fall under Belts, Clothes and Shoes, which is Yes in both bags. A combination product that doubles as a hiking pole or walking stick is a different case. TSA rates Walking Sticks and Hiking Poles as No for carry-on and Yes for checked bags, so that kind of hybrid likely belongs in checked luggage. Sun gear often travels with sunscreen, which is limited to 3.4 oz (100 ml) per container in carry-on bags.",
+    "packingTip": "Slide a folded parasol along the side of your carry-on so it does not crush other items. Dry the canopy before packing, and check a tall beach umbrella if it will not fit your airline's carry-on size.",
     "amazonKeyword": "compact uv sun umbrella travel",
     "relatedSlugs": [
       "umbrella",
@@ -866,12 +878,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a UV sun umbrella in my carry-on?",
-        "answer": "Yes, folding UV umbrellas are allowed in carry-on luggage."
+        "question": "Can I bring a sun umbrella on a plane?",
+        "answer": "Yes. TSA's Umbrellas entry allows them in carry-on bags and rates checked bags as Yes."
       },
       {
-        "question": "Can a sun parasol go in checked luggage?",
-        "answer": "Yes, umbrellas and parasols are allowed in checked bags."
+        "question": "Is there a size limit for umbrellas in carry-on bags?",
+        "answer": "TSA's entry lists none, but it tells travelers to check with their airline for any size or weight restrictions."
+      },
+      {
+        "question": "Are umbrella hats allowed through airport security?",
+        "answer": "They are not listed separately. As headwear they likely fall under Belts, Clothes and Shoes, which TSA rates Yes in both bags."
+      },
+      {
+        "question": "Can I carry on an umbrella that doubles as a walking stick?",
+        "answer": "Likely not. TSA rates Walking Sticks and Hiking Poles as No for carry-on and Yes for checked bags."
+      },
+      {
+        "question": "Can I pack sunscreen with my parasol in a carry-on?",
+        "answer": "Yes, if each container is 3.4 oz (100 ml) or less and fits in your one quart-size liquids bag."
       }
     ]
   },

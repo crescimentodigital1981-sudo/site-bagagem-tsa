@@ -34,9 +34,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "DisplayPort cables and USB-C to DisplayPort adapters are permitted in both carry-on and checked baggage.",
-    "tsaRuleDetail": "Video cables and adapters are allowed in carry-on and checked bags. No special TSA quantity limit applies.",
-    "packingTip": "Bundle video cables with cable ties so they stay neat in your backpack. Pack both a cable and a compact adapter if you are presenting on external monitors.",
+    "shortAnswer": "Yes. DisplayPort cables and USB-C to DisplayPort adapters are allowed in carry-on and checked bags. TSA only asks that cords be packed carefully and wrapped.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no line for video cables, but cords are covered elsewhere. Extension Cord is rated Yes in carry-on and checked bags, with a note to pack electronics carefully and make sure all cords are wrapped. DisplayPort, Mini DisplayPort and USB-C adapters contain no battery, so the FAA lithium battery limits do not come into play for them. A USB-C hub or dock without a battery is just another adapter, but a power bank is not: TSA's Phone Chargers entry says portable chargers or power banks with a lithium ion battery must be packed in carry-on bags. A portable monitor with a built-in battery falls under the FAA guidance that lithium-battery devices should be carried in carry-on baggage and, if checked, completely powered off and protected. When you screen a laptop with your adapters, TSA asks you to place the laptop in a separate bin for X-ray screening, unless you are in TSA PreCheck.",
+    "packingTip": "Coil each cable loosely with a hook-and-loop tie and keep adapters together in a small zip pouch. Test the adapter with your own laptop before the trip so you are not stuck at a meeting.",
     "amazonKeyword": "usb c to displayport cable braided",
     "relatedSlugs": [
       "hdmi-cables",
@@ -46,12 +46,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring DisplayPort Cable & Adapter in my carry-on bag?",
-        "answer": "Yes. Video cables and adapters are allowed in carry-on and checked bags. No special TSA quantity limit applies."
+        "question": "Can I bring a DisplayPort cable in my carry-on?",
+        "answer": "Yes. TSA rates cords such as Extension Cord as Yes for carry-on and checked bags, with a tip to wrap all cords."
       },
       {
-        "question": "Can I pack DisplayPort Cable & Adapter in checked luggage?",
-        "answer": "Yes. DisplayPort cables and USB-C to DisplayPort adapters are permitted in both carry-on and checked baggage."
+        "question": "Is a USB-C to DisplayPort adapter allowed in checked luggage?",
+        "answer": "Yes. An adapter with no battery can go in either bag; TSA only asks that electronics be packed carefully."
+      },
+      {
+        "question": "Do I need to take cables out of my bag at TSA?",
+        "answer": "TSA's separate-bin instruction is for laptops, not cords. TSA officers still make the final decision on whether items are permitted."
+      },
+      {
+        "question": "Can I pack a USB-C hub with a built-in battery in checked bags?",
+        "answer": "Likely not, if the hub doubles as a power bank. TSA says portable chargers or power banks with a lithium ion battery must be packed in carry-on bags."
+      },
+      {
+        "question": "Can I bring a portable monitor with its DisplayPort cable?",
+        "answer": "Likely yes. TSA has no monitor entry, and the FAA says devices with lithium batteries should be carried in carry-on baggage and, if checked, completely powered off and protected."
       }
     ]
   },
@@ -674,9 +686,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Pre-moistened spot-cleaning stain wipes are permitted in carry-on and checked luggage.",
-    "tsaRuleDetail": "Individual stain-removing wipes are allowed in carry-on and checked bags. Keep packets sealed so the cleaning solution does not dry out.",
-    "packingTip": "Blot spills gently from the outside in rather than rubbing hard on delicate fabric. Test on an inconspicuous seam first.",
+    "shortAnswer": "Yes. Wrapped stain remover wipes likely travel like wet wipes, which TSA allows in both bags. Liquid stain pens and sprays face the 3.4 oz (100 ml) carry-on limit.",
+    "tsaRuleDetail": "TSA's What Can I Bring list allows wet wipes, disinfecting wipes, makeup wipes and baby wipes in both carry-on and checked bags, with no special instructions. Stain remover wipes are not named separately, but a single-use packet is likely the same kind of item: a moist towelette, not a container of free liquid. So the packets likely do not need to go in your quart-size liquids bag. The look-alikes are where travelers get caught. A liquid stain remover pen or bottle likely counts as a liquid, like liquid detergent, which TSA allows in carry-on bags only in containers of 3.4 oz (100 ml) or less. Powder or pellet detergent is allowed in both bags, but TSA says powder-like substances over 12 oz (350 ml) must go in a separate bin for screening. Aerosol stain sprays are the strictest case: the FAA forbids flammable aerosols that are not toiletries in both carry-on and checked baggage, so check the can for a flammable warning before packing it.",
+    "packingTip": "Tuck a few wipe packets into your personal item for in-flight coffee or food spills. Leave aerosol stain sprays at home and pick up a travel pen at your destination.",
     "amazonKeyword": "stain remover wipes travel pack",
     "relatedSlugs": [
       "stain-remover-pen",
@@ -686,12 +698,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Stain Remover Wipes in my carry-on bag?",
-        "answer": "Yes. Individual stain-removing wipes are allowed in carry-on and checked bags. Keep packets sealed so the cleaning solution does not dry out."
+        "question": "Do stain remover wipes have to go in my liquids bag?",
+        "answer": "Likely not. TSA lists wet wipes and disinfecting wipes as allowed in carry-on bags with no 3.4 oz limit, and sealed stain wipe packets likely fit that group."
       },
       {
-        "question": "Can I pack Stain Remover Wipes in checked luggage?",
-        "answer": "Yes. Pre-moistened spot-cleaning stain wipes are permitted in carry-on and checked luggage."
+        "question": "Can I bring a stain remover pen in my carry-on?",
+        "answer": "Likely yes, if it holds 3.4 oz (100 ml) or less and fits in your quart-size bag, the same limit TSA applies to liquid detergent."
+      },
+      {
+        "question": "Are aerosol stain remover sprays allowed on planes?",
+        "answer": "Not if they are flammable. The FAA forbids flammable non-toiletry aerosols in both carry-on and checked baggage."
+      },
+      {
+        "question": "Can I pack laundry detergent sheets or pods?",
+        "answer": "Dry sheets and pellets likely fall under TSA's powder or pellet detergent entry, allowed in both bags, with powders over 12 oz (350 ml) screened in a separate bin. Liquid-filled pods likely count as liquid detergent, limited to 3.4 oz in carry-on."
+      },
+      {
+        "question": "How many liquids bags can I bring for stain products?",
+        "answer": "TSA allows one quart-size, clear, zip-top bag per passenger for liquids, gels and aerosols, with each container at 3.4 oz or less."
       }
     ]
   },
@@ -700,11 +724,11 @@
     "name": "Compact Travel Umbrella",
     "category": "Personal & Gear",
     "categorySlug": "personal-gear",
-    "carryOnStatus": "YES",
+    "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Foldable compact umbrellas are allowed in both carry-on and checked luggage under TSA rules.",
-    "tsaRuleDetail": "Compact umbrellas are permitted in carry-on bags and checked luggage. Check airline carry-on sizing guidelines if carrying an umbrella separately from your bag.",
-    "packingTip": "Shake off excess rain and let the canopy air out before packing away. Lightweight mini umbrellas easily fit inside a tote or backpack.",
+    "shortAnswer": "Yes, with a note. TSA allows umbrellas in carry-on and checked bags, with special instructions to check your airline for any size or weight limits on carry-on items.",
+    "tsaRuleDetail": "TSA's Umbrellas entry reads Yes (Special Instructions) for carry-on bags and Yes for checked bags. The instruction is short: umbrellas are allowed in carry-on bags, and travelers should check with their airline for any size or weight restrictions. That is the only condition listed, and it concerns cabin space rather than security, so a folding umbrella that fits inside a backpack or tote is the easy case. A long umbrella carried on its own is more likely to raise a size question, and that is a matter for the airline, not TSA. TSA notes that officers make the final decision on whether an item is allowed into the secure area. Two look-alikes get different treatment. TSA lists Walking Sticks as not allowed in carry-on but allowed in checked bags. Umbrella strollers are allowed, but TSA says strollers, umbrella strollers included, must be screened by X-ray, and equipment too large for the machine gets a visual or physical inspection.",
+    "packingTip": "Let a wet umbrella dry open before you pack it, or slip it into a plastic sleeve so it does not soak your clothes. A compact model that fits inside your bag keeps it from becoming an extra item to carry.",
     "amazonKeyword": "compact travel umbrella windproof",
     "relatedSlugs": [
       "umbrella",
@@ -714,12 +738,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Compact Travel Umbrella in my carry-on bag?",
-        "answer": "Yes. Compact umbrellas are permitted in carry-on bags and checked luggage. Check airline carry-on sizing guidelines if carrying an umbrella separately from your bag."
+        "question": "Can I bring an umbrella through TSA security?",
+        "answer": "Yes. TSA allows umbrellas in carry-on bags and asks travelers to check with their airline for any size or weight restrictions."
       },
       {
-        "question": "Can I pack Compact Travel Umbrella in checked luggage?",
-        "answer": "Yes. Foldable compact umbrellas are allowed in both carry-on and checked luggage under TSA rules."
+        "question": "Does an umbrella count as a carry-on item?",
+        "answer": "TSA does not decide that. Its Umbrellas entry tells travelers to check with the airline, which sets carry-on size and weight limits."
+      },
+      {
+        "question": "Can I pack an umbrella in checked luggage?",
+        "answer": "Yes. TSA lists umbrellas as Yes for checked bags, with no extra instructions for that bag."
+      },
+      {
+        "question": "Is a walking stick allowed in carry-on like an umbrella?",
+        "answer": "No. TSA lists Walking Sticks as not allowed in carry-on and allowed in checked bags, which is a different ruling from umbrellas."
+      },
+      {
+        "question": "Can I bring an umbrella stroller through airport security?",
+        "answer": "Yes. TSA says strollers, including umbrella strollers, must be screened by X-ray, and equipment that does not fit gets a visual or physical inspection."
       }
     ]
   },

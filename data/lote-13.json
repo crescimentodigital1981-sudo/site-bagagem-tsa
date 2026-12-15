@@ -828,9 +828,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, parachute camping hammocks, tree straps, and carabiners are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows nylon hammocks, suspension straps, and carabiners in carry-on and checked luggage without restriction.",
-    "packingTip": "Stuff your hammock and straps into its attached compression sack—it weighs under a pound and fits in any daypack.",
+    "shortAnswer": "Yes. Camping hammocks and tree straps are allowed in carry-on and checked bags. TSA rates Rope and Sleeping Bag as Yes in both; tent stakes go in checked.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no hammock entry, so the closest matches are Rope and Sleeping Bag, both rated Yes for carry-on and checked bags. A nylon hammock with webbing tree straps is soft camping gear of the same kind, so it likely passes screening the same way. Carabiners are not listed either, which means the TSA officer decides if one looks unusual. The real risk is in the extras people pack with a hammock. Tent Spikes are No for carry-on and Yes for checked bags, and TSA asks that sharp objects in checked baggage be sheathed or securely wrapped to protect baggage handlers. Tent Poles are generally allowed in carry-on or checked bags. A full Tent is marked Check with Airline for both bags, so size rules come from your carrier. Knives other than plastic or round-bladed butter knives are not allowed in carry-on bags. If your hammock setup includes a rain tarp, move its stakes to your checked bag before you head to the airport.",
+    "packingTip": "Keep the hammock and straps in their stuff sack in your carry-on, but move tarp stakes and any camp knife to your checked bag, wrapped so they cannot cut a baggage handler.",
     "amazonKeyword": "ultralight camping hammock tree straps",
     "relatedSlugs": [
       "tent-sleeping-bag",
@@ -839,12 +839,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a camping hammock and carabiners in my carry-on?",
-        "answer": "Yes, hammocks, straps, and carabiners are allowed in carry-on bags."
+        "question": "Can I bring a camping hammock in my carry-on?",
+        "answer": "Yes. TSA has no hammock entry, but Rope and Sleeping Bag are rated Yes for carry-on and checked bags."
       },
       {
-        "question": "Can a hammock go in checked luggage?",
-        "answer": "Yes, it is allowed in checked bags."
+        "question": "Are carabiners allowed in carry-on luggage?",
+        "answer": "TSA does not list carabiners, so the officer decides. The TSA FAQ says officers make the final decision on items allowed into secure areas."
+      },
+      {
+        "question": "Can I bring tent stakes for my hammock tarp in a carry-on?",
+        "answer": "No. TSA rates Tent Spikes as No for carry-on and Yes for checked bags, sheathed or securely wrapped."
+      },
+      {
+        "question": "Are tent poles for a hammock tarp allowed on a plane?",
+        "answer": "Generally yes. TSA's Tent Poles entry says they are generally allowed in carry-on or checked bags."
+      },
+      {
+        "question": "Can I pack a full camping tent with my hammock?",
+        "answer": "TSA marks Tent as Check with Airline for both carry-on and checked bags, so your carrier sets the size rules. TSA also says tent stakes must be packed in checked bags."
       }
     ]
   },

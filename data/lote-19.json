@@ -102,17 +102,29 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Plug-in wireless charging pads without large internal batteries are allowed in both carry-on and checked bags.",
-    "packingTip": "Pack the charging pad along with a compatible wall plug or USB-C power adapter.",
+    "shortAnswer": "Yes. A flat wireless charging pad with no battery travels like any phone charger in carry-on or checked bags. Pads with a built-in power bank must stay in your carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list allows Phone Chargers in both carry-on and checked bags, and a plain Qi pad that draws power from a wall plug or USB port falls into that group. The confusion comes from look-alikes with a battery inside. Many travel chargers combine a wireless pad with a power bank, and TSA lists power banks as allowed in carry-on bags but not in checked bags. The FAA states that spare lithium batteries, including power banks and portable chargers, must be carried on and cannot be checked, and it asks passengers to tell the flight crew right away if a battery or device overheats. Batteries rated 100 watt-hours or less are allowed, those from 101 to 160 Wh need airline approval, and anything over 160 Wh is forbidden. Phones and other devices with installed lithium batteries can be checked only if they are completely powered off and protected from accidental activation. Whether you can use the pad in flight is up to your airline.",
+    "packingTip": "Wrap the cable loosely around the pad and keep it in your personal item so you can charge at the gate. If your pad has a built-in battery, never leave it in a bag that might be gate-checked.",
     "faqs": [
       {
-        "question": "Can I bring a wireless charging pad in my carry-on?",
-        "answer": "Yes, wireless charging pads are permitted in carry-on and checked luggage."
+        "question": "Can a wireless charger with a built-in battery go in checked luggage?",
+        "answer": "No. TSA lists power banks as not allowed in checked bags, and the FAA says spare lithium batteries, including portable chargers, must be carried on."
       },
       {
-        "question": "Does a charging pad count as a power bank?",
-        "answer": "No, a plug-in charging pad is not a battery pack unless it has a built-in battery."
+        "question": "What is the battery size limit for a charging pad with a power bank?",
+        "answer": "The FAA allows lithium batteries up to 100 Wh; batteries from 101 to 160 Wh need airline approval, and anything larger is forbidden."
+      },
+      {
+        "question": "Do I need to take a charging pad out of my bag at security?",
+        "answer": "TSA asks travelers to remove laptops for separate X-ray screening but lists no removal rule for phone chargers."
+      },
+      {
+        "question": "Can I use a wireless charger during the flight?",
+        "answer": "TSA rules cover screening only. In-flight use of electronics depends on your airline, so check with your airline."
+      },
+      {
+        "question": "How do I find the watt-hours of a charger battery?",
+        "answer": "The FAA says to multiply the volts (V) by the amp hours (Ah)."
       }
     ],
     "relatedSlugs": [
@@ -401,17 +413,29 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed empty through security; fill after screening.",
-    "tsaRuleDetail": "Foldable silicone or roll-up water bottles are permitted in carry-on and checked bags as long as they are completely empty when passing through TSA checkpoints.",
-    "packingTip": "Empty the bottle completely before security screening, then refill it at a drinking fountain or bottle station after passing through.",
+    "shortAnswer": "Yes, if it is empty at the checkpoint. TSA allows empty water bottles in carry-on and checked bags; water over 3.4 oz (100 ml) must be poured out before screening.",
+    "tsaRuleDetail": "TSA's What Can I Bring list includes Empty Water Bottle and allows it in both carry-on and checked bags. The catch is the water, not the bottle. Bottled water is limited to 3.4 oz (100 ml) in carry-on bags, the same 3-1-1 limit that covers other liquids, so a full bottle will be stopped at screening. TSA's guidance on empty drink containers says you may take them through the checkpoint and fill them afterward, which is exactly what a collapsible silicone bottle is built for. A frozen bottle is a separate case: TSA allows frozen liquid items through the checkpoint as long as they are frozen solid when presented for screening, and anything partially melted, slushy, or with liquid at the bottom must meet the 3-1-1 rule. Parents traveling with infants have an exception, since TSA allows water for babies in reasonable quantities in carry-on bags, screened separately. In checked bags, a full bottle has no TSA size limit.",
+    "packingTip": "Roll the empty bottle flat and clip it to your bag strap, then fill it at a water station once you are past security. Leave the cap off during screening so officers can see it is empty.",
     "faqs": [
       {
-        "question": "Can I bring a collapsible water bottle in my carry-on?",
-        "answer": "Yes, empty reusable bottles are allowed through TSA carry-on checkpoints and can be filled after security."
+        "question": "Can I bring a full water bottle through TSA?",
+        "answer": "Only up to 3.4 oz (100 ml). TSA lists bottled water as allowed in carry-on bags at that size or less, and in checked bags without that limit."
       },
       {
-        "question": "Can I pack it in checked luggage?",
-        "answer": "Yes, empty collapsible bottles are allowed in both carry-on and checked bags."
+        "question": "Can I bring a frozen water bottle through security?",
+        "answer": "Yes, if it is frozen solid at screening. TSA says partially melted or slushy items must meet the 3-1-1 liquids rule."
+      },
+      {
+        "question": "Are insulated tumblers allowed in carry-on bags?",
+        "answer": "Yes, when empty. TSA allows an empty coffee thermos in carry-on and checked bags and says you may fill drink containers after the checkpoint."
+      },
+      {
+        "question": "Can I bring extra water for my baby through security?",
+        "answer": "Yes. TSA allows water for babies in reasonable quantities in carry-on bags and asks you to remove it for separate screening."
+      },
+      {
+        "question": "Are glass water bottles allowed on planes?",
+        "answer": "Yes. TSA lists glass as allowed in both carry-on and checked bags, though any water inside still follows the 3.4 oz carry-on limit."
       }
     ],
     "relatedSlugs": [
@@ -497,17 +521,29 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Individually wrapped sterile gauze squares and wound pads are permitted in both carry-on and checked luggage.",
-    "packingTip": "Keep sterile gauze sealed in its original wrapper inside your first-aid pouch until needed.",
+    "shortAnswer": "Yes. Sterile gauze pads are dry and can go in carry-on and checked bags. Liquid antiseptic in a first-aid kit follows the 3.4 oz (100 ml) carry-on limit.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for gauze, bandages or first-aid kits. Gauze squares are dry cotton or synthetic pads with no blade or liquid, so they are likely allowed in both bags. The kit around them is where rules apply. Antiseptic, saline or ointment counts under the liquids rule in carry-on: 3.4 ounces (100 milliliters) or less per item, all in one quart-sized bag. TSA does allow larger amounts of medically necessary liquids and creams in reasonable quantities if you declare them. Scissors in the kit must be less than 4 inches from the pivot point to stay in a carry-on. If you are wearing a bandage or dressing, tell the officer before screening begins. In standard lanes it is subject to additional screening, such as a hand-held metal detector or an explosives trace test. In TSA PreCheck lanes, additional screening is required if the dressing alarms.",
+    "packingTip": "Keep gauze pads sealed in their wrappers in a small pouch with tape. Put the liquid items in your quart-size bag, since TSA says separating that bag from your carry-on helps screening.",
     "faqs": [
       {
-        "question": "Are sterile gauze pads allowed in carry-on bags?",
-        "answer": "Yes, gauze pads and bandages are allowed in carry-on and checked bags."
+        "question": "Can I bring a first aid kit on a plane?",
+        "answer": "Likely yes, as long as its liquids meet the 3.4 ounce (100 milliliter) carry-on limit and any scissors are less than 4 inches from the pivot point."
       },
       {
-        "question": "Do gauze pads count toward the liquid limit?",
-        "answer": "No, dry gauze pads are not liquids."
+        "question": "Do I need to tell TSA about a bandage or wound dressing I am wearing?",
+        "answer": "Yes. TSA asks you to inform the officer before screening begins if you have a bandage, compression sleeve or dressing."
+      },
+      {
+        "question": "Can I bring more than 3.4 oz of wound wash or antiseptic?",
+        "answer": "TSA allows larger amounts of medically necessary liquids in reasonable quantities, but you must declare them at the checkpoint for inspection."
+      },
+      {
+        "question": "Are medical scissors allowed in a carry-on first aid kit?",
+        "answer": "Yes, if the blades are less than 4 inches from the pivot point. TSA asks that sharp items in checked bags be sheathed or securely wrapped."
+      },
+      {
+        "question": "Are antiseptic wipes allowed in carry-on bags?",
+        "answer": "Yes. TSA lists Disinfecting Wipes as allowed in both carry-on and checked bags."
       }
     ],
     "relatedSlugs": [
@@ -525,17 +561,29 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Melatonin sleep gummies and chewables are permitted in both carry-on and checked baggage.",
-    "packingTip": "Store melatonin gummies in a cool spot rather than a hot car or direct sun so gummies do not clump together.",
+    "shortAnswer": "Yes. TSA allows vitamins, supplements and pills like melatonin gummies in carry-on and checked bags with no special instructions. Liquid melatonin is capped at 3.4 oz.",
+    "tsaRuleDetail": "Melatonin gummies are a solid supplement, and TSA's What Can I Bring list allows Vitamins, Supplements and Medications (Pills) in both carry-on and checked bags with no special instructions. TSA also says solid food items, not liquids or gels, can go in either bag, which covers chewables that look like candy. The look-alike that does face a limit is liquid melatonin. TSA lists liquid vitamins as allowed in carry-on bags only in containers of 3.4 oz (100 ml) or less, though checked bags have no such cap. TSA does not list a rule requiring the original bottle for supplements. Its medication guidance says all passenger items must undergo screening and recommends that medication be clearly labeled to help the process, so keeping gummies in the labeled jar can save questions. Medically required liquids can exceed the 3.4 oz limit if you declare them and remove them for separate screening. Rules in other countries differ from U.S. rules, so check your destination before an international trip.",
+    "packingTip": "Keep a few gummies in your personal item for a red-eye flight and the rest in the labeled jar. Store the jar away from direct heat so the gummies do not clump.",
     "faqs": [
       {
-        "question": "Can I bring melatonin gummies in my carry-on?",
-        "answer": "Yes, melatonin gummies and tablets are allowed in carry-on and checked bags."
+        "question": "Do melatonin gummies need to be in the original bottle?",
+        "answer": "TSA lists no such rule for supplements, but it recommends that medication be clearly labeled to make screening easier."
       },
       {
-        "question": "Are gummies treated as liquids by TSA?",
-        "answer": "No, gummy supplements are solid items rather than liquids."
+        "question": "Is liquid melatonin allowed in carry-on bags?",
+        "answer": "Yes, in containers of 3.4 oz (100 ml) or less. TSA lists liquid vitamins with that carry-on limit and no limit for checked bags."
+      },
+      {
+        "question": "How many melatonin gummies can I bring on a plane?",
+        "answer": "TSA lists vitamins and supplements as allowed in carry-on and checked bags and states no quantity limit. Packing an amount that fits your trip keeps screening simple."
+      },
+      {
+        "question": "Do gummies count as liquids at the TSA checkpoint?",
+        "answer": "No. TSA says solid food items, not liquids or gels, can be transported in either your carry-on or checked bags."
+      },
+      {
+        "question": "Can I bring liquid medicine over 3.4 oz for sleep?",
+        "answer": "If it is medically necessary, TSA allows larger amounts in reasonable quantities, but you must remove it from your bag for separate screening."
       }
     ],
     "relatedSlugs": [
@@ -593,17 +641,29 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Magnetic or clamp hat clips that attach a cap or sun hat to a backpack strap are permitted in carry-on and checked luggage.",
-    "packingTip": "Clip your hat to your backpack while walking through the airport so your hands stay free for tickets and bags.",
+    "shortAnswer": "Yes. Backpack hat clips, including magnetic and clamp styles, are allowed in carry-on and checked bags. TSA rates Magnets as Yes in both bags.",
+    "tsaRuleDetail": "TSA has no separate entry for hat clips, but its What Can I Bring list rates Magnets as Yes for carry-on and Yes for checked bags, and Belts, Clothes and Shoes get the same rating. A clip that holds a cap to a backpack strap is a small piece of clothing hardware, so it likely clears screening the same way. Wearing one is a different story. The TSA FAQ advises avoiding clothes and jewelry with a high metal content and emptying your pockets to reduce the chance of an alarm, so a clip on your jacket can slow you down. Some clips are built into a carabiner gate or a multi-tool body. TSA does not list plain carabiner shapes, but any clip with a blade falls under Knives, which is No for carry-on bags except plastic or round-bladed butter knives.",
+    "packingTip": "Clip your hat to the outside of your backpack before you reach the checkpoint so it goes through the X-ray with the bag. Take magnetic clips off your jacket first so you are not wearing extra metal through the scanner.",
     "faqs": [
       {
-        "question": "Are backpack hat clips allowed through TSA?",
-        "answer": "Yes, hat clips and bag hangers have no TSA restrictions."
+        "question": "Are magnetic hat clips allowed in carry-on luggage?",
+        "answer": "Yes. TSA's What Can I Bring list rates Magnets as allowed in both carry-on and checked bags."
       },
       {
-        "question": "Does the hat still count toward airline bag limits?",
-        "answer": "Airline policies vary on worn vs. attached items, so check airline rules if traveling light."
+        "question": "Will a metal hat clip set off the airport metal detector?",
+        "answer": "It can if you wear it. The TSA FAQ suggests avoiding clothing and jewelry with high metal content, so leave the clip on your bag for the X-ray."
+      },
+      {
+        "question": "Can a hat clip with a built-in blade go in a carry-on?",
+        "answer": "No. TSA's Knives entry is No for carry-on bags, so any clip with a blade other than a plastic or round-bladed butter knife belongs in checked luggage, sheathed or wrapped."
+      },
+      {
+        "question": "Can I pack spare hat clips in checked luggage?",
+        "answer": "Yes. Magnets and clothing accessories such as Belts, Clothes and Shoes are rated Yes for checked bags."
+      },
+      {
+        "question": "Is a carabiner-style hat clip allowed through TSA?",
+        "answer": "TSA does not list carabiners, so the officer decides. The TSA FAQ says officers make the final decision on what enters the secure area."
       }
     ],
     "relatedSlugs": [
@@ -729,17 +789,29 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Cozy knit or fleece travel socks with rubber grip soles are permitted in cabin and checked luggage.",
-    "packingTip": "Gripper travel socks keep your feet warm on cold flights and are handy for hotel room floors.",
+    "shortAnswer": "Yes. Non-slip travel socks and slipper socks are allowed in carry-on and checked bags. They fall under TSA's Belts, Clothes and Shoes entry, rated Yes for both.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry just for socks, but clothing falls under Belts, Clothes and Shoes, which is rated Yes in carry-on and Yes in checked bags. Rubber or silicone grip dots on the sole do not change that, since they are part of the garment. You can wear grip socks onto the plane or pack them, and TSA's only note on clothing is a suggestion to pack your bag in neat layers so officers get a clear look at it. Look-alike products raise more questions than plain socks. Heated socks and heated slippers run on batteries, and the FAA says devices with lithium batteries should be carried in carry-on baggage, while spare lithium batteries are always prohibited in checked baggage. Disposable warmers are simpler, because TSA rates Hand Warmers as Yes in both bags. At the checkpoint itself, TSA PreCheck travelers keep shoes and light jackets on, and TSA lets children 12 and under keep their shoes on. In other lanes, follow the officer's instructions.",
+    "packingTip": "Roll grip socks into an outer pocket of your carry-on so you can swap them on after boarding. Packing in neat layers, as TSA suggests, helps officers read your bag on the X-ray.",
     "faqs": [
       {
-        "question": "Can I wear non-slip travel socks on a plane?",
-        "answer": "Yes, travel socks are allowed in carry-on and checked bags and can be worn during flights."
+        "question": "Can I wear grippy socks through airport security?",
+        "answer": "Yes. Socks count as clothing, which TSA rates as allowed in both carry-on and checked bags."
       },
       {
-        "question": "Do I need to take shoes off at security?",
-        "answer": "Follow current TSA checkpoint instructions for footwear screening."
+        "question": "Do I have to take my shoes off at TSA if I wear travel socks?",
+        "answer": "TSA PreCheck travelers keep their shoes on, and children 12 and under can too. In other lanes, follow the officer's instructions."
+      },
+      {
+        "question": "Are battery heated socks allowed on a plane?",
+        "answer": "Yes, but the FAA says lithium battery devices should be carried in carry-on bags, and spare lithium batteries are always prohibited in checked baggage."
+      },
+      {
+        "question": "Can I pack slipper socks in checked luggage?",
+        "answer": "Yes. TSA's Belts, Clothes and Shoes entry is rated Yes for checked bags, with a tip to pack in neat layers."
+      },
+      {
+        "question": "Can I bring disposable toe or hand warmers with my socks?",
+        "answer": "Yes. TSA rates Hand Warmers as Yes for both carry-on and checked bags."
       }
     ],
     "relatedSlugs": [
@@ -757,17 +829,29 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Soft silk or satin sleep masks are permitted in both carry-on and checked baggage.",
-    "packingTip": "A smooth silk eye mask helps block overhead cabin lights without tugging on lashes or skin.",
+    "shortAnswer": "Yes. A silk or fabric sleep mask has no liquid, battery or blade, so it can go in carry-on and checked bags. Gel cooling masks likely follow frozen liquid rules.",
+    "tsaRuleDetail": "TSA's What Can I Bring list does not name sleep masks, but a silk or cotton eye cover is soft goods, like the pillows and blankets TSA allows in both carry-on and checked bags. Variations are what raise questions. A cooling eye mask filled with gel likely gets screened like a gel ice pack, which TSA allows through the checkpoint only if it is frozen solid when presented, and a slushy pack must meet the 3-1-1 liquids rule. Heated or Bluetooth eye masks run on batteries. If the battery is a rechargeable lithium type, the FAA says the device should travel in carry-on baggage, and if checked it must be completely powered off and protected from accidental activation. Do not mix up sleep masks with medical masks, which TSA lists as a separate item allowed in both bags. Eye drops are also separate and limited to 3.4 oz (100 ml) in carry-on bags.",
+    "packingTip": "Keep the mask in a small pouch in your personal item so it stays clean and is within reach once the cabin lights dim. Pair it with foam earplugs for a better chance of sleeping on overnight flights.",
     "faqs": [
       {
-        "question": "Are silk sleep masks allowed on airplanes?",
-        "answer": "Yes, sleep masks have no TSA restrictions in carry-on or checked bags."
+        "question": "Can I bring a gel eye mask through airport security?",
+        "answer": "It likely screens like a gel ice pack. TSA allows those only if they are frozen solid at screening; slushy packs must meet the 3-1-1 rule."
       },
       {
-        "question": "Can I pack it in my personal item?",
-        "answer": "Yes, keep it in a small pouch or outer pocket for easy access."
+        "question": "Are heated eye masks allowed on planes?",
+        "answer": "Yes, but lithium battery devices should go in carry-on bags under FAA guidance. If checked, they must be completely powered off and protected from activation."
+      },
+      {
+        "question": "Can I pack the power bank for a USB heated eye mask in checked luggage?",
+        "answer": "No. TSA lists power banks as allowed in carry-on bags only, and the FAA says spare lithium batteries cannot be checked."
+      },
+      {
+        "question": "Do eye drops for the flight have to go in my liquids bag?",
+        "answer": "Yes, unless medically necessary. TSA allows eye drops in carry-on bags in containers of 3.4 oz (100 ml) or less."
+      },
+      {
+        "question": "Can I pack a face mask with my sleep mask?",
+        "answer": "Yes. TSA lists medical masks as allowed in both carry-on and checked bags, with no special instructions."
       }
     ],
     "relatedSlugs": [
@@ -909,17 +993,29 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Allowed empty through TSA; liquid rules apply if filled.",
-    "tsaRuleDetail": "Enamel, stainless steel, or titanium camping mugs are permitted in carry-on and checked bags when empty.",
-    "packingTip": "Make sure your camp mug is empty before going through security, and clip it to your pack only if it will not snag.",
+    "shortAnswer": "Yes. Camp mugs are allowed in carry-on and checked bags. Any drink left inside counts as a liquid, capped at 3.4 oz (100 ml) in carry-on, so empty it first.",
+    "tsaRuleDetail": "TSA has no entry named camping mug, but its Coffee Thermos (empty) entry is rated Yes for carry-on and checked bags and says you may take empty drink containers through the checkpoint and fill them afterward. What matters is the contents. Coffee (Liquid) and Bottled Water are each limited to 3.4 oz (100 ml) in carry-on bags, so a mug with leftover coffee or water is treated as a liquid. The bigger source of confusion is the camp kit. Many mugs nest a stove, a fuel canister or utensils inside. TSA allows Camp Stoves in either bag only if they are empty of all fuel and cleaned. Utensils are rated Yes, but the entry adds that knives, except plastic or round-bladed butter knives, are not allowed in carry-on bags. A spoon or spork is fine; a folding blade is not. Unpack the kit at home and check each piece before you fly.",
+    "packingTip": "Dry the mug fully, then stuff it with socks or a buff so it does not rattle. Pull out any stove, fuel canister or folding knife nested inside before it goes in your carry-on.",
     "faqs": [
       {
-        "question": "Can I pack a metal camping mug in my carry-on?",
-        "answer": "Yes, empty camping mugs are allowed in carry-on and checked bags."
+        "question": "Can I bring a stainless steel camping mug through TSA?",
+        "answer": "Yes. TSA's Coffee Thermos (empty) entry says you may take empty drink containers through the checkpoint."
       },
       {
-        "question": "What if there is coffee or water inside at security?",
-        "answer": "Any liquid in a carry-on bag is subject to TSA liquid limits unless exempt."
+        "question": "Can I fill my camp mug with coffee after security?",
+        "answer": "Yes. TSA says empty drink containers can be filled after the checkpoint, so pour your drink airside."
+      },
+      {
+        "question": "Can I pack a camp mug with a backpacking stove nested inside?",
+        "answer": "Only if the stove is empty of all fuel and cleaned, which is TSA's condition for Camp Stoves in both carry-on and checked bags."
+      },
+      {
+        "question": "Is a mug set with a folding spork allowed in carry-on?",
+        "answer": "Yes. Utensils are rated Yes, but TSA says knives other than plastic or round-bladed butter knives are not allowed in carry-on bags."
+      },
+      {
+        "question": "Can I bring ground coffee for my camp mug?",
+        "answer": "Yes. TSA rates Coffee (Beans or Ground) as Yes in both bags, though officers may ask you to separate foods and powders."
       }
     ],
     "relatedSlugs": [

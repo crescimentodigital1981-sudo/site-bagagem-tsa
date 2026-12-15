@@ -916,11 +916,11 @@
     "name": "Breast Milk Cooler Bag & Freezer Packs",
     "category": "Baby & Kids Travel",
     "categorySlug": "baby-kids-travel",
-    "carryOnStatus": "YES",
+    "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, breast milk cooler bags and gel ice packs are allowed in carry-on—even if the ice packs are partially melted—when transporting breast milk.",
-    "tsaRuleDetail": "TSA exempts medically necessary and infant/breast milk cooling accessories from standard liquid rules. Ice packs, freezer packs, and frozen gel packs used to keep breast milk cool are allowed in carry-on even if partially thawed, subject to additional screening.",
-    "packingTip": "Inform the TSA officer at the start of the line that you have breast milk and ice packs for screening.",
+    "shortAnswer": "Yes, with screening steps. Breast milk cooler bags and ice or gel packs are allowed in carry-on even if melted or slushy. Tell the officer so they can inspect them.",
+    "tsaRuleDetail": "TSA treats breast milk as a medically necessary liquid, so amounts over 3.4 ounces (100 milliliters) are allowed in carry-on baggage and do not need to fit in a quart-sized bag. The exemption extends to cooling gear: ice packs, freezer packs, frozen gel packs and other accessories required to cool breast milk are allowed in carry-ons, and TSA's Gel Ice Packs entry adds that medically necessary packs in reasonable quantities are allowed whether melted or slushy, with or without breast milk present. Ordinary ice packs, by contrast, must be frozen solid at screening or meet 3-1-1 limits. Tell the officer at the start of screening and take the milk and packs out to be screened separately. If you do not want the milk X-rayed or opened, tell the officer. TSA says additional steps will be taken to resolve alarms, which can include extra screening of you and your carry-on. In checked bags, both breast milk and gel ice packs are listed as Yes.",
+    "packingTip": "Keep the milk and cold packs in one insulated bag you can lift out at the bin. Milk in bags or pouches may not fit TSA's bottle scanners, so you may be asked to open them.",
     "amazonKeyword": "insulated breast milk cooler bag ice pack",
     "relatedSlugs": [
       "breast-milk",
@@ -929,12 +929,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring melted ice packs in carry-on if I am carrying breast milk?",
-        "answer": "Yes. Ice packs used to cool breast milk are allowed in carry-on even if partially thawed, subject to extra screening."
+        "question": "Do breast milk ice packs have to be frozen solid at TSA?",
+        "answer": "No. TSA allows medically necessary gel ice packs in reasonable quantities even when melted or slushy; notify the officer for inspection."
       },
       {
-        "question": "Can I fly with breast milk without my baby?",
-        "answer": "Yes. TSA allows mothers to carry expressed breast milk and cooling packs through security even when traveling without their baby."
+        "question": "Can I bring freezer packs in my carry-on without any breast milk?",
+        "answer": "Yes, if they are for cooling breast milk. TSA allows these accessories in carry-on regardless of whether milk is present."
+      },
+      {
+        "question": "Can I fly with pumped breast milk without my baby?",
+        "answer": "Yes. TSA states that your child does not need to be present or traveling with you to bring breast milk."
+      },
+      {
+        "question": "Does breast milk in a cooler bag have to fit in my quart-size liquids bag?",
+        "answer": "No. Breast milk over 3.4 ounces (100 milliliters) is allowed in carry-on baggage and does not need to fit within a quart-sized bag."
+      },
+      {
+        "question": "Will the airport X-ray machine harm my breast milk?",
+        "answer": "TSA says its X-ray machines are not harmful to food or medicines. You can still ask that milk not be X-rayed, but expect additional screening steps."
       }
     ]
   }

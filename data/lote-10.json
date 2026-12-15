@@ -726,9 +726,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, asthma inhaler spacers and valved holding chambers are allowed in both carry-on and checked bags (keep them in carry-on with your inhaler).",
-    "tsaRuleDetail": "TSA allows asthma spacers, masks, and rescue inhalers in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Pack your spacer and inhaler together in a clean zip bag inside your personal item.",
+    "shortAnswer": "Yes. Inhaler spacers and holding chambers have no TSA entry but likely go in either bag. Medically necessary inhaler liquids over 3.4 oz are allowed if declared.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no separate entry for spacers or holding chambers. A spacer holds no liquid or battery, so it likely screens like any other carry-on item. The inhaler that fits into it has an entry: Inhalers are listed as Yes (Special Instructions) for carry-on and Yes for checked bags. The instruction is that TSA allows larger amounts of medically necessary liquids, gels, and aerosols in reasonable quantities for your trip, as long as you declare them to officers at the checkpoint for inspection. The usual mix-up is the nebulizer, which has its own entry with special instructions in both bags: it may stay in its carrying case for X-ray but may have to come out of the carry-on, and liquids used with it are exempt from the 3-1-1 rule in reasonable quantities. A nebulizer with a lithium battery should be carried in carry-on baggage.",
+    "packingTip": "Keep the spacer, mask and inhaler together in a small clear bag inside your personal item so you can reach them in flight. Tell the officer before screening if you also carry nebulizer liquids.",
     "amazonKeyword": "asthma inhaler spacer travel case",
     "relatedSlugs": [
       "inhaler",
@@ -737,12 +737,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring an asthma spacer through TSA carry-on?",
-        "answer": "Yes, inhaler spacers and holding chambers are allowed in carry-on bags."
+        "question": "Do I need to take my asthma spacer out of my bag at TSA?",
+        "answer": "TSA lists no removal rule for spacers. Medically necessary liquids over 3.4 ounces should come out of the carry-on for separate screening."
       },
       {
-        "question": "Should I pack my asthma spacer in carry-on or checked luggage?",
-        "answer": "Always keep your inhaler and spacer in your carry-on bag so you have immediate access during the flight."
+        "question": "Does my asthma inhaler need a prescription label to fly?",
+        "answer": "No. TSA recommends, but does not require, that medications be labeled."
+      },
+      {
+        "question": "Can I bring a nebulizer and a spacer in my carry-on?",
+        "answer": "Yes. TSA lists nebulizers as allowed in carry-on and checked bags with special instructions, and nebulizer liquids are exempt from the 3-1-1 rule in reasonable quantities."
+      },
+      {
+        "question": "Can I tell TSA about my asthma before screening?",
+        "answer": "Yes. TSA says you may inform the officer of your disability or medical condition verbally or by using a TSA Notification Card before screening begins."
+      },
+      {
+        "question": "Can I pack a spare spacer in checked luggage?",
+        "answer": "Likely yes. There is no spacer entry, but TSA allows inhalers in checked bags, and a spacer holds no liquid or battery."
       }
     ]
   },

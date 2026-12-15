@@ -1,36 +1,6 @@
 # Fila de enriquecimento do P01 (ordem: mais impressoes no Search Console 3 meses, export 15/12/2026)
 # Paginas com menos de 160 palavras. Feitas em 11/12 e 15/12: 70 paginas (ondas 0, 1 e 2); 15/12 ondas 3 e 4: mais 59; noite 15-16/12: blocos de 30.
 # Ao terminar cada onda, apague as linhas feitas deste arquivo no mesmo commit.
-lighter-fluid-fuel
-lint-brush-sweater-comb
-retractable-badge-reel-lanyard
-fabric-stain-wipe-packets
-instant-cold-compress-pack
-travel-pillow-lumbar-cushion
-wireless-charging-pad-flat
-collapsible-water-bottle-silicone
-melatonin-gummies-sleep
-silk-sleep-mask-eye-cover
-asthma-spacer-chamber
-breast-milk-cooler-bag
-retro-handheld-game-emulator
-boar-bristle-beard-brush
-saline-eye-wash-ampoules
-mini-umbrella-compact-travel
-honey-packets-single-serve
-packing-pouch-mesh-organizer
-footrest-ottoman-inflatable-kid
-gauze-pads-sterile-squares
-hat-clip-backpack-hanger
-travel-slipper-socks-grippy
-camp-mug-enamel-stainless
-umbrella-hat-sun-parasol
-dip-salsa-guacamole
-webcam-usb-camera
-camping-hammock-straps
-inflatable-seat-cushion-travel
-displayport-cable-adapter
-daily-vitamin-blister-pack
 portable-ssd-enclosure-case
 interdental-brushes-flossers
 beach-blanket-sand-free

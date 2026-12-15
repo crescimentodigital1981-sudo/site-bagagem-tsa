@@ -130,9 +130,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Pocket retro gaming handhelds run on internal lithium batteries and should be kept in carry-on bags with other personal electronics.",
-    "tsaRuleDetail": "Treat handheld emulators like other battery-powered electronics at security checkpoints. Avoid packing lithium-powered devices in checked bags where thermal events cannot be monitored.",
-    "packingTip": "Load games onto a microSD card ahead of time so you can play offline in flight mode. Pack a compact USB-C cable for topping up on long-haul flights.",
+    "shortAnswer": "Yes. Retro handheld game consoles are allowed in carry-on. In checked bags the lithium-powered device must be fully powered off and protected from activation.",
+    "tsaRuleDetail": "TSA has no entry for handheld or retro game consoles, but its rule for lithium batteries installed in a device covers them. That entry, Lithium batteries with 100 watt hours or less in a device, reads Yes for carry-on and Yes (Special Instructions) for checked bags. The FAA sets the condition: devices powered by lithium batteries should be carried in carry-on baggage, and a device in a checked bag must be completely powered off and protected to prevent unintentional activation or damage. Spare batteries are where travelers get caught: the FAA says spare lithium batteries are always prohibited in checked baggage and must be protected from damage and short circuit. TSA lists Power Banks as carry-on only too. Full-size consoles such as PlayStation and Xbox have their own entries, where TSA recommends packing expensive electronics in your carry-on.",
+    "packingTip": "Keep the console and any spare cells in your personal item, with spares in a case so the contacts cannot touch metal. If the console must be checked, switch it fully off instead of leaving it in sleep mode.",
     "amazonKeyword": "retro handheld game console travel pouch",
     "relatedSlugs": [
       "gaming-console",
@@ -142,12 +142,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Retro Handheld Game Console in my carry-on bag?",
-        "answer": "Yes. Treat handheld emulators like other battery-powered electronics at security checkpoints. Avoid packing lithium-powered devices in checked bags where thermal events cannot be monitored."
+        "question": "Do I have to take a handheld game console out of my bag at security?",
+        "answer": "TSA lists no removal rule for handhelds. The separate-bin instruction is on the Full Sized Video Game Consoles entry, so a handheld likely stays in the bag."
       },
       {
-        "question": "Can I pack Retro Handheld Game Console in checked luggage?",
-        "answer": "Yes, with limits. Pocket retro gaming handhelds run on internal lithium batteries and should be kept in carry-on bags with other personal electronics."
+        "question": "Can I bring spare batteries for my retro handheld?",
+        "answer": "Only in carry-on. The FAA allows rechargeable batteries of 0 to 100 Wh on passenger aircraft and says spare lithium batteries are always prohibited in checked baggage."
+      },
+      {
+        "question": "How do I find the watt-hour rating of my handheld's battery?",
+        "answer": "The FAA says to multiply volts by amp hours. For mAh, divide by 1,000 first, then multiply by the voltage."
+      },
+      {
+        "question": "Can I bring a power bank to charge my game console on the plane?",
+        "answer": "Yes, in carry-on only. TSA lists Power Banks as Yes for carry-on bags and No for checked bags."
+      },
+      {
+        "question": "Can I fly with a handheld console that has a swollen battery?",
+        "answer": "No. The FAA says damaged or recalled batteries must not be carried in carry-on or checked baggage unless the battery has been removed or otherwise made safe."
       }
     ]
   },
@@ -186,9 +198,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Wooden or plastic beard brushes with natural or synthetic bristles are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "Brushes without sharp metal combs or hidden blades pass TSA screening routinely. Pair any beard oil or balm with your liquids bag if carrying on.",
-    "packingTip": "Use a bristle cover or small draw-string bag to keep pocket lint off the bristles. A mini pocket brush saves space in a weekend dopp kit.",
+    "shortAnswer": "Yes. A boar bristle beard brush can go in carry-on and checked bags. Beard oil or balm in carry-on must be 3.4 oz (100 ml) or less and fit in a quart-size bag.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for hair brushes, combs or beard brushes. A wood or plastic brush has no blade, battery or liquid, so it likely clears screening in either bag. The products that travel with it draw more attention. Beard oil and balm fall under the liquids rule, which covers liquids, aerosols, gels, creams and pastes: in carry-on, each container must be 3.4 ounces (100 milliliters) or less, and all of them must fit in one quart-sized bag. Larger bottles can ride in checked luggage. Grooming kits are the look-alike problem. TSA allows electric razors and hair clippers in both bags, but a safety razor may go through the checkpoint only without its blade, and razor blades not in a cartridge are banned from carry-on. Grooming scissors must be less than 4 inches from the pivot point to stay in a carry-on.",
+    "packingTip": "Store the brush in a cloth sleeve to keep the bristles clean. Put travel-size beard oil and balm in your quart-size liquids bag, not loose in the dopp kit, so they are ready for the bin.",
     "amazonKeyword": "boar bristle beard brush travel",
     "relatedSlugs": [
       "beard-oil-balm",
@@ -198,12 +210,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Boar Bristle Beard Brush in my carry-on bag?",
-        "answer": "Yes. Brushes without sharp metal combs or hidden blades pass TSA screening routinely. Pair any beard oil or balm with your liquids bag if carrying on."
+        "question": "Can I bring beard oil in my carry-on?",
+        "answer": "Yes, in containers of 3.4 ounces (100 milliliters) or less that fit in your one quart-size liquids bag."
       },
       {
-        "question": "Can I pack Boar Bristle Beard Brush in checked luggage?",
-        "answer": "Yes. Wooden or plastic beard brushes with natural or synthetic bristles are allowed in both carry-on and checked bags."
+        "question": "Does beard balm count as a liquid for TSA?",
+        "answer": "Likely yes. TSA's liquids rule covers gels, creams and pastes as well as liquids, so a soft balm should go in the quart-size bag."
+      },
+      {
+        "question": "Can I bring a beard trimmer on a plane?",
+        "answer": "TSA lists Electric Razors and Hair Clippers as allowed in carry-on and checked bags, and a beard trimmer is likely treated the same way."
+      },
+      {
+        "question": "Are beard scissors allowed in carry-on?",
+        "answer": "Yes, if the blades are less than 4 inches from the pivot point. Longer scissors go in checked bags, sheathed or securely wrapped."
+      },
+      {
+        "question": "Can I bring a safety razor for my beard in my carry-on?",
+        "answer": "Only without the blade. TSA allows a safety razor through the checkpoint without its blade, and razor blades not in a cartridge must go in checked bags."
       }
     ]
   },
@@ -214,9 +238,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Sterile saline eye rinse vials follow standard TSA liquid rules unless declared as medically necessary eye care.",
-    "tsaRuleDetail": "Individual liquid vials count toward the 3.4 oz (100 ml) carry-on liquid limit unless exempt for medical need. Larger bottles can go in checked luggage.",
-    "packingTip": "Notify the TSA officer at the checkpoint if you are carrying medical eye rinses above 3.4 oz. Single-use plastic ampoules prevent leaks caused by cabin pressure changes.",
+    "shortAnswer": "Yes, with limits. Saline eye wash vials can fly in carry-on if each holds 3.4 oz (100 ml) or less and they fit in your quart-size bag. Checked bags take larger bottles.",
+    "tsaRuleDetail": "TSA has no entry for saline eye wash, so the closest match is its Eye Drops entry: Yes in carry-on when the container is 3.4 ounces (100 milliliters) or less, and Yes in checked bags. The limit applies per item, so a strip of single-use vials is fine as long as every vial is within the limit and they all fit in your one quart-sized bag with your other liquids, gels and creams. TSA also allows larger amounts of medically necessary liquids in reasonable quantities if you declare them to officers for inspection. Whether a large bottle of eye rinse qualifies is likely the officer's call. Contact lens solution is the look-alike most travelers ask about. It has its own entry: larger amounts may be brought as a medically necessary liquid if declared, yet TSA recommends placing contact lens solutions over 3.4 ounces in checked baggage.",
+    "packingTip": "Keep the vials in their original box or strip with the label showing, and put them in your quart-size liquids bag. If you carry a larger bottle for a medical need, take it out and tell the officer before screening starts.",
     "amazonKeyword": "sterile saline eye wash vials travel",
     "relatedSlugs": [
       "eye-drops",
@@ -226,12 +250,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Single-Use Saline Eye Wash Vials in my carry-on bag?",
-        "answer": "Yes, with limits. Individual liquid vials count toward the 3.4 oz (100 ml) carry-on liquid limit unless exempt for medical need. Larger bottles can go in checked luggage."
+        "question": "Are eye wash vials allowed through TSA security?",
+        "answer": "Yes. TSA's closest entry, Eye Drops, allows containers of 3.4 ounces (100 milliliters) or less in carry-on and allows eye drops in checked bags."
       },
       {
-        "question": "Can I pack Single-Use Saline Eye Wash Vials in checked luggage?",
-        "answer": "Yes. Sterile saline eye rinse vials follow standard TSA liquid rules unless declared as medically necessary eye care."
+        "question": "Do single-use saline vials have to go in my liquids bag?",
+        "answer": "Yes. TSA's liquids rule applies to each item and requires all carry-on liquids to fit in one quart-sized bag per passenger."
+      },
+      {
+        "question": "Can I bring a large bottle of saline eye rinse in my carry-on?",
+        "answer": "Possibly. TSA allows larger medically necessary liquids in reasonable quantities if declared, but whether eye rinse qualifies is likely the officer's call."
+      },
+      {
+        "question": "Is saline eye wash treated like contact lens solution?",
+        "answer": "Contact lens solution has its own entry. TSA allows larger amounts if declared, but recommends packing solutions over 3.4 ounces in checked baggage."
+      },
+      {
+        "question": "Does eye medication in my carry-on need a pharmacy label?",
+        "answer": "No. TSA recommends, but does not require, that medications be labeled, since a clear label helps the screening process."
       }
     ]
   },
@@ -662,9 +698,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "ID lanyards, neck straps, and retractable badge reels are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "Lanyards and badge reels pass through security in carry-on or checked luggage. Remove lanyards if wearing them through walk-through metal detectors or body scanners.",
-    "packingTip": "Keep conference or work badges clipped inside your bag until you arrive. Choose a quick-release buckle style for added convenience.",
+    "shortAnswer": "Yes. Badge reels and lanyards hold no blade, liquid or battery, so they can travel in carry-on or checked bags. Adults still need a REAL ID or other acceptable ID to fly.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no badge reel or lanyard entry, and a fabric strap, plastic clip and coiled cord fall into no restricted group. The closest listed item is the wallet chain, which TSA allows in carry-on and checked bags. Trouble starts only when a lanyard carries a tool. TSA prohibits multi-tools with knives of any length in carry-on bags, while multi-tools with scissors shorter than 4 inches may be carried on. A mini box cutter on a reel is also out, since TSA lists box cutters as not allowed in carry-on bags but allowed in checked ones. The badge itself is the other point of confusion. TSA requires travelers 18 and older to show a REAL ID-compliant license or another acceptable ID, such as a valid passport or U.S. military ID, so keep that card ready even if your work badge hangs on the same lanyard.",
+    "packingTip": "Take the lanyard off and drop it in your personal item before you reach the bins, so the cord does not tangle with your belongings. Keep your boarding ID in its own easy-to-reach pocket.",
     "amazonKeyword": "retractable badge reel lanyard",
     "relatedSlugs": [
       "business-cards-holder",
@@ -674,12 +710,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Retractable Badge Reel & Lanyard in my carry-on bag?",
-        "answer": "Yes. Lanyards and badge reels pass through security in carry-on or checked luggage. Remove lanyards if wearing them through walk-through metal detectors or body scanners."
+        "question": "Is a lanyard with a built-in multi-tool allowed in carry-on?",
+        "answer": "Not if the tool has a knife. TSA prohibits multi-tools with knives of any length in carry-on bags, while those with scissors under 4 inches may be carried on."
       },
       {
-        "question": "Can I pack Retractable Badge Reel & Lanyard in checked luggage?",
-        "answer": "Yes. ID lanyards, neck straps, and retractable badge reels are allowed in both carry-on and checked bags."
+        "question": "Are metal wallet chains allowed on planes?",
+        "answer": "Yes. TSA lists wallet chains as allowed in both carry-on and checked bags, with no special instructions."
+      },
+      {
+        "question": "Can a badge reel with a tiny box cutter go in my carry-on?",
+        "answer": "No. TSA lists box cutters as not allowed in carry-on bags, though they may go in checked luggage."
+      },
+      {
+        "question": "What ID do I need at the checkpoint if I wear a work badge?",
+        "answer": "TSA requires travelers 18 and older to show a REAL ID-compliant license or another acceptable ID, such as a valid passport or U.S. military ID."
+      },
+      {
+        "question": "What if I forget my ID but have my badge?",
+        "answer": "TSA says you may still be allowed to fly if it can confirm your identity with additional information. If your identity cannot be verified, you will not be allowed into the checkpoint."
       }
     ]
   },
@@ -730,9 +778,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Deflatable or foam travel seat cushions are permitted in carry-on and checked luggage.",
-    "tsaRuleDetail": "Seat cushions are allowed in cabin and checked baggage. Inflate only after boarding and deflate before landing if required by cabin crew.",
-    "packingTip": "Avoid over-inflating air cushions at high cabin altitude so they stay comfortable and supple. Keep floor aisles clear during takeoff and landing.",
+    "shortAnswer": "Yes. Inflatable and foam travel seat cushions are allowed in carry-on and checked bags. TSA rates Pillows as Yes in both bags with no special instructions.",
+    "tsaRuleDetail": "TSA has no seat cushion entry, but Pillows and Blankets are both rated Yes for carry-on and checked bags, and an inflatable or memory foam cushion is the same kind of soft comfort item. Cushions with a built-in electric pump look more like TSA's Air Mattress with Built-in Pump entry, which allows them in carry-on bags and tells travelers to check with their airline for any size or weight restrictions. If that pump runs on a lithium battery, the FAA says the device should be carried in carry-on baggage, and if it goes in a checked bag it must be completely powered off and protected from accidental activation. Gel-filled seat cushions are the look-alike that confuses people. TSA does not list them, so the officer decides how to screen one; the TSA FAQ says officers make the final decision on what enters the secure area. Using a cushion on your seat during the flight is not a TSA matter, so follow your airline's and crew's instructions.",
+    "packingTip": "Deflate the cushion fully and roll it flat in your carry-on. Once seated, inflate it partway rather than until it is hard, which keeps it more comfortable for a long flight.",
     "amazonKeyword": "inflatable travel seat cushion",
     "relatedSlugs": [
       "inflatable-neck-pillow",
@@ -742,12 +790,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Inflatable Travel Seat Cushion in my carry-on bag?",
-        "answer": "Yes. Seat cushions are allowed in cabin and checked baggage. Inflate only after boarding and deflate before landing if required by cabin crew."
+        "question": "Can I bring an inflatable seat cushion on a plane?",
+        "answer": "Yes. TSA has no cushion entry, but Pillows and Blankets are rated Yes for carry-on and checked bags."
       },
       {
-        "question": "Can I pack Inflatable Travel Seat Cushion in checked luggage?",
-        "answer": "Yes. Deflatable or foam travel seat cushions are permitted in carry-on and checked luggage."
+        "question": "Do I have to deflate my travel cushion at security?",
+        "answer": "Likely not. TSA's Pillows entry has no special instruction about deflating. Deflating simply saves room in your bag."
+      },
+      {
+        "question": "Is a gel seat cushion allowed in carry-on?",
+        "answer": "TSA does not list gel cushions, so the officer decides. The TSA FAQ says officers make the final decision on items allowed into secure areas."
+      },
+      {
+        "question": "Can I bring a cushion with a battery-powered pump?",
+        "answer": "Likely yes. TSA allows air mattresses with built-in pumps in carry-on bags, and the FAA says lithium-battery devices should be carried in carry-on baggage."
+      },
+      {
+        "question": "Can I use a seat cushion during the flight?",
+        "answer": "In-cabin use is not covered by TSA's list. Check with your airline and follow crew instructions."
       }
     ]
   },

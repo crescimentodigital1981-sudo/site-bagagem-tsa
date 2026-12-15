@@ -480,9 +480,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Salsa, queso, and dips in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; full-size jars must go in checked bags.",
-    "tsaRuleDetail": "TSA treats salsa, queso, bean dip, and creamy dips as liquids/gels under the 3-1-1 rule in carry-on luggage. Containers over 3.4 oz (100 ml) must be packed in checked bags.",
-    "packingTip": "Pack glass salsa jars inside a sealed zip bag wrapped in clothes inside your checked suitcase.",
+    "shortAnswer": "Yes, with limits. Salsa, queso, guacamole and dips must be 3.4 oz (100 ml) or less in carry-on and fit your quart bag. Larger jars go in checked bags.",
+    "tsaRuleDetail": "TSA rates Salsa and Sauces, Creamy Dips and Spreads, Hummus and Cheese (Creamy) the same way: carry-on bags Yes for containers of 3.4 oz (100 ml) or less, checked bags Yes. The TSA FAQ explains the reason: foods that are liquids, gels or aerosols must follow the 3-1-1 rule, which allows travel-size containers in one quart-size bag per passenger. Chunky salsa, guacamole and bean dip still spread or pour, so they count. The solid side of the snack is easier: Snacks are rated Yes in both bags because solid food items can go in either. For keeping dip cold, Gel Ice Packs pass the checkpoint only when frozen solid. Flying into the US from abroad adds a customs step. CBP requires travelers to declare fruits, vegetables and plant products, and penalties for undeclared prohibited items can reach $1,000 for a first offense with non-commercial quantities.",
+    "packingTip": "Buy single-serve salsa or guacamole cups of 3.4 oz or less for the plane. For full jars, tape each lid, seal the jar in a zip bag and wrap it in clothing in the middle of your checked suitcase.",
     "amazonKeyword": "leakproof glass jar travel protector",
     "relatedSlugs": [
       "hummus-guacamole",
@@ -491,12 +491,24 @@
     ],
     "faqs": [
       {
-        "question": "Does salsa count as a liquid for TSA?",
-        "answer": "Yes. Salsa and dips in carry-on must be 3.4 oz (100 ml) or less and fit in your quart-sized liquids bag."
+        "question": "Can I bring a jar of salsa in my carry-on?",
+        "answer": "Only if it is 3.4 oz (100 ml) or less. TSA's Salsa and Sauces entry allows larger jars in checked bags."
       },
       {
-        "question": "Can I pack jars of salsa in checked luggage?",
-        "answer": "Yes, full-size jars of salsa are allowed in checked bags."
+        "question": "Is guacamole considered a liquid by TSA?",
+        "answer": "Likely yes. TSA limits Creamy Dips and Spreads to 3.4 oz (100 ml) in carry-on, and its FAQ says gel-like foods follow the 3-1-1 rule."
+      },
+      {
+        "question": "Can I bring queso through airport security?",
+        "answer": "In small amounts. Cheese (Creamy) is limited to 3.4 oz (100 ml) in carry-on bags, while Cheese (Solid) is rated Yes in both bags."
+      },
+      {
+        "question": "Can I keep dip cold with an ice pack in my carry-on?",
+        "answer": "Yes, if the pack is frozen solid when presented for screening, which is TSA's condition for Gel Ice Packs."
+      },
+      {
+        "question": "Can I bring guacamole or avocados from Mexico into the US?",
+        "answer": "Declare them. CBP says peeled, halved and pitted avocados from Mexico are enterable if in liquid or vacuum-packed, subject to inspection."
       }
     ]
   },

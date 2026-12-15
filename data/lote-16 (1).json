@@ -322,9 +322,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Honey is considered a liquid/gel by TSA, so individual packets and jars count toward the 3.4 oz carry-on liquid limit.",
-    "tsaRuleDetail": "All honey packets and containers in carry-on bags must fit within the 3.4 oz (100 ml) liquid rule. Larger honey jars can be packed in checked baggage.",
-    "packingTip": "Group small honey sticks or packets together inside your liquids bag so they are easy to spot. Pack jars in checked bags inside a leak-proof bag.",
+    "shortAnswer": "Yes, with limits. Honey packets are fine in carry-on if each holds 3.4 oz (100 ml) or less and they fit in your quart-size bag. Larger jars can go in checked bags.",
+    "tsaRuleDetail": "TSA lists Honey as Yes for carry-on when the container is 3.4 ounces (100 milliliters) or less, and Yes for checked bags. The reason is texture. TSA's food guidance says foods that are liquids, gels or aerosols must comply with the 3-1-1 liquids rule, and honey pours and spreads. So each packet, stick or squeeze tube in a carry-on counts as a separate liquid item, and all of them need to fit in one quart-sized bag along with your toiletries. Crystallized or creamed honey looks firmer, but it still spreads, so it is likely screened as a gel too. By contrast, TSA's solid food entries let candy and other solid snacks go in either bag, while peanut butter, jam and jelly, and maple syrup carry the same 3.4 ounce carry-on cap as honey. All food must undergo x-ray screening.",
+    "packingTip": "Gather honey packets in your quart-size bag instead of scattering them in pockets, and press each one to check for leaks before packing. Bring a full jar home in your checked bag, sealed inside a plastic bag.",
     "amazonKeyword": "single serve honey packets box",
     "relatedSlugs": [
       "honey",
@@ -334,12 +334,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Single-Serve Honey Packets in my carry-on bag?",
-        "answer": "Yes, with limits. All honey packets and containers in carry-on bags must fit within the 3.4 oz (100 ml) liquid rule. Larger honey jars can be packed in checked baggage."
+        "question": "Do honey sticks count toward the TSA liquid limit?",
+        "answer": "Yes. Honey is listed at 3.4 ounces (100 milliliters) or less for carry-on, so each stick counts as a liquid item in your quart-size bag."
       },
       {
-        "question": "Can I pack Single-Serve Honey Packets in checked luggage?",
-        "answer": "Yes. Honey is considered a liquid/gel by TSA, so individual packets and jars count toward the 3.4 oz carry-on liquid limit."
+        "question": "Can I bring a jar of honey in my carry-on?",
+        "answer": "Only if the jar holds 3.4 ounces (100 milliliters) or less. Larger jars need to go in checked baggage, which TSA lists as Yes for honey."
+      },
+      {
+        "question": "Is honey considered a liquid by TSA?",
+        "answer": "Yes. TSA applies the 3-1-1 liquids rule to foods that are liquids, gels or aerosols, and its Honey entry carries the 3.4 ounce carry-on limit."
+      },
+      {
+        "question": "Can I take honey packets from a hotel breakfast through security?",
+        "answer": "Yes, as long as each is 3.4 ounces or less and they fit in your quart-size bag. TSA screens all food by x-ray."
+      },
+      {
+        "question": "Is there a size limit for honey in checked luggage?",
+        "answer": "TSA lists honey as Yes for checked bags and gives no size limit for that bag, so full-size jars can travel there."
       }
     ]
   },
@@ -473,10 +485,10 @@
     "category": "Health & Medications",
     "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Single-use or reusable cold packs can travel in luggage, subject to TSA rules on gels/liquids and ice packs.",
-    "tsaRuleDetail": "Non-exempt gel or liquid packs over 3.4 oz may face carry-on restrictions unless medically necessary. Solid frozen ice packs used to keep medication cool have specific TSA guidelines.",
-    "packingTip": "Place cold packs in checked bags if they are not needed for medical cooling during screening. Check the label before squeezing or activating chemical packs.",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, with conditions. TSA allows instant hot and cold packs in both bags, and the FAA permits squeeze-activated cold packs when carried for medical or first aid use.",
+    "tsaRuleDetail": "TSA's What Can I Bring list includes Instant Hot/Cold Packs and marks them allowed in carry-on and checked bags. The FAA adds a condition because many instant cold packs use ammonium nitrate: its PackSafe chart allows instant ice packs that are activated by force in carry-on or checked baggage when carried for medical purposes, such as the treatment of sporting injuries. Keep the pack sealed and unactivated until you need it. Reusable gel ice packs are a different item. TSA allows them through the checkpoint only if they are frozen solid when presented for screening, and a partially melted or slushy pack must meet the 3-1-1 liquids rule. Heat packs cause confusion too. The FAA says air-activated warmers made with carbon, charcoal and iron compounds are not regulated as hazardous materials and may go in either bag, while TSA lists gel heating pads as not allowed in carry-on bags but allowed in checked bags.",
+    "packingTip": "Pack one or two sealed cold packs in a first aid pouch in your personal item so you can reach them mid-trip. Do not squeeze or crack the pack before screening, since an activated pack holds liquid and may be screened like one.",
     "amazonKeyword": "instant cold compress pack medical",
     "relatedSlugs": [
       "ice-packs",
@@ -486,12 +498,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Instant Cold Compress Pack in my carry-on bag?",
-        "answer": "Yes, with limits. Non-exempt gel or liquid packs over 3.4 oz may face carry-on restrictions unless medically necessary. Solid frozen ice packs used to keep medication cool have specific TSA guidelines."
+        "question": "Are instant cold packs allowed in carry-on bags?",
+        "answer": "Yes. TSA lists Instant Hot/Cold Packs as allowed in carry-on bags, and the FAA allows ammonium nitrate ice packs carried for medical or first aid purposes."
       },
       {
-        "question": "Can I pack Instant Cold Compress Pack in checked luggage?",
-        "answer": "Yes. Single-use or reusable cold packs can travel in luggage, subject to TSA rules on gels/liquids and ice packs."
+        "question": "Can I bring a reusable gel ice pack through security?",
+        "answer": "Yes, if it is frozen solid when screened. TSA says partially melted or slushy packs must meet the 3-1-1 liquids rule."
+      },
+      {
+        "question": "Are disposable hand warmers allowed on planes?",
+        "answer": "Yes. The FAA says air-activated body warmers made with carbon, charcoal and iron compounds are not regulated as hazardous materials and may go in carry-on or checked bags."
+      },
+      {
+        "question": "Can I take a gel heating pad in my carry-on?",
+        "answer": "No. TSA lists Heating Pad (Gel) as not allowed in carry-on bags, but it is allowed in checked luggage."
+      },
+      {
+        "question": "Should I tell the officer about ice packs for my medication?",
+        "answer": "Yes. TSA's Gel Ice Packs entry asks you to notify the officer about medically necessary packs, and TSA says to place freezer packs for liquid medication in a bin separate from other property."
       }
     ]
   },
@@ -502,9 +526,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Solid daily multivitamin tablets, capsules, and gummies are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "Solid vitamins and supplements do not count toward the carry-on liquid limit. Gummy supplements are solid edibles rather than liquids.",
-    "packingTip": "Keep supplements in clearly labeled containers for peace of mind. Check international customs rules for specific herbal ingredients.",
+    "shortAnswer": "Yes. Vitamin tablets, capsules and blister packs are allowed in carry-on and checked bags. Liquid vitamins in carry-on must be 3.4 oz (100 ml) or less.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Vitamins, Supplements and Medications (Pills) as Yes for both carry-on and checked bags. Blister packs, daily strips and weekly organizers hold solid doses, so the 3-1-1 liquids rule does not apply to them. TSA's medical guidance says medications in pill or other solid forms must still undergo security screening, and TSA recommends, but does not require, labeling to make that easier. The look-alikes are the liquid and powder versions. Liquid Vitamins are limited to 3.4 oz (100 ml) in carry-on bags and go in your quart bag, while checked bags are rated Yes. If a liquid supplement is medically necessary, TSA allows larger amounts in reasonable quantities for your trip once you declare it at the checkpoint. Protein or energy powders over 12 oz (350 ml) must go in a separate bin for X-ray screening. Gummy vitamins are chewable solids. TSA has no gummy entry, but it says solid food items can go in either bag, so gummies likely screen the same way.",
+    "packingTip": "Keep a week of blister strips in your carry-on so a delayed suitcase does not leave you without doses. Leaving doses in the labeled foil makes them easy for an officer to identify.",
     "amazonKeyword": "daily multivitamin travel pack",
     "relatedSlugs": [
       "vitamins",
@@ -514,12 +538,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Daily Multivitamin Pack in my carry-on bag?",
-        "answer": "Yes. Solid vitamins and supplements do not count toward the carry-on liquid limit. Gummy supplements are solid edibles rather than liquids."
+        "question": "Do vitamins need to be in original bottles for TSA?",
+        "answer": "No. TSA recommends, but does not require, that medications be labeled to help the screening process."
       },
       {
-        "question": "Can I pack Daily Multivitamin Pack in checked luggage?",
-        "answer": "Yes. Solid daily multivitamin tablets, capsules, and gummies are allowed in both carry-on and checked bags."
+        "question": "Are gummy vitamins considered a liquid at airport security?",
+        "answer": "Likely not. TSA has no gummy entry, but it says solid food items (not liquids or gels) can go in carry-on or checked bags."
+      },
+      {
+        "question": "Can I bring liquid vitamins in my carry-on?",
+        "answer": "Yes, in containers of 3.4 oz (100 ml) or less inside your quart bag. TSA rates Liquid Vitamins as Yes for checked bags."
+      },
+      {
+        "question": "Can I bring protein powder with my vitamins?",
+        "answer": "Yes, but TSA says powders over 12 oz (350 ml) must go in a separate bin for X-ray and may need extra screening."
+      },
+      {
+        "question": "Can I put vitamin packs in a weekly pill organizer?",
+        "answer": "Yes. TSA rates Vitamins and Medications (Pills) as Yes in both bags, and labeling is recommended rather than required."
       }
     ]
   },
@@ -598,9 +634,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Zippered mesh pouches for cords, cosmetics, or small accessories are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Fabric and mesh organizer pouches have no TSA restrictions. Helpful for keeping small items grouped inside larger bags.",
-    "packingTip": "Use different colored pouches for electronics, snacks, and personal items. Mesh makes it easy to see what is inside at a glance.",
+    "shortAnswer": "Yes. Mesh zipper pouches can go in carry-on and checked bags. A mesh pouch does not replace the clear quart-size bag TSA requires for carry-on liquids.",
+    "tsaRuleDetail": "TSA does not list organizer pouches on its What Can I Bring page, and a fabric or mesh pouch has no blade, battery or liquid, so it is likely allowed in both bags. What matters is what goes inside. Carry-on liquids, gels, creams and pastes must be in containers of 3.4 ounces (100 milliliters) or less, held in one quart-sized, clear, plastic, zip-top bag per passenger. A mesh cosmetics pouch does not match that description, so plan on moving liquids into a proper quart bag. Power banks and spare lithium batteries must stay in carry-on, and TSA asks that laptops come out of the bag and go in a separate bin for X-ray screening. TSA PreCheck travelers do not need to remove laptops or 3-1-1 liquids. TSA also suggests packing in neat layers so officers can get a clear look at your bag and to reduce the need for additional screening.",
+    "packingTip": "Use one pouch for cords and chargers and keep the power bank in it, so the whole set stays in your carry-on. Pack a snack pouch near the top so it is easy to lift out.",
     "amazonKeyword": "mesh zipper travel pouches set",
     "relatedSlugs": [
       "packing-cubes",
@@ -610,12 +646,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Mesh Zipper Travel Pouch in my carry-on bag?",
-        "answer": "Yes. Fabric and mesh organizer pouches have no TSA restrictions. Helpful for keeping small items grouped inside larger bags."
+        "question": "Can I use a mesh pouch instead of a quart-size bag for liquids?",
+        "answer": "Likely not. TSA describes the liquids bag as a quart-sized, clear, plastic, zip-top bag, limited to one per passenger."
       },
       {
-        "question": "Can I pack Mesh Zipper Travel Pouch in checked luggage?",
-        "answer": "Yes. Zippered mesh pouches for cords, cosmetics, or small accessories are allowed in carry-on and checked bags."
+        "question": "Can I keep my power bank in a pouch in checked luggage?",
+        "answer": "No. TSA lists power banks as allowed in carry-on only, and the FAA says spare lithium batteries must be carried on and cannot be checked."
+      },
+      {
+        "question": "Should I put my laptop in an organizer pouch for TSA screening?",
+        "answer": "Accessories can stay grouped, but TSA asks that laptops come out of the bag and go in a separate bin for X-ray screening."
+      },
+      {
+        "question": "Are vacuum compression bags allowed in luggage?",
+        "answer": "Yes, with a caution. TSA says vacuum-sealed clothes bags are allowed but not encouraged, and officers may need to open them if they alarm."
+      },
+      {
+        "question": "Does packing in pouches help at the TSA checkpoint?",
+        "answer": "TSA suggests packing your bag in neat layers so officers can get a clear look and reduce the need for additional screening."
       }
     ]
   },
@@ -706,9 +754,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Compact lower-back lumbar cushions for seats and flights are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Lumbar cushions and back supports have no TSA restrictions. Keep in mind airline rules on extra loose items during boarding.",
-    "packingTip": "Position behind your lower back once seated to support posture. Choose a compressible cushion if packing inside a backpack.",
+    "shortAnswer": "Yes. TSA allows pillows in carry-on and checked bags, so a foam or inflatable lumbar cushion can fly with you. Heated models with lithium batteries follow FAA rules.",
+    "tsaRuleDetail": "Pillows appear on TSA's What Can I Bring list as allowed in both carry-on and checked bags, with no special instructions, and blankets get the same ruling. A memory foam or inflatable lumbar cushion likely fits that entry, so the real limit is space: whether it counts against your carry-on or personal item allowance is up to your airline. A few variations change the rules. A cushion with a built-in pump is likely treated like an air mattress with a built-in pump, which TSA allows in carry-on bags while telling travelers to check with the airline for size or weight limits. Gel-filled cushions are less clear, since TSA lists gel heating pads as not allowed in carry-on bags but allowed in checked ones. Electric heated or massaging cushions with a rechargeable lithium battery should travel in carry-on baggage, according to the FAA, and if checked they must be completely powered off and protected from accidental activation. TSA allows electric heating pads in both bags.",
+    "packingTip": "Strap the cushion to the outside of your carry-on handle or let the air out of an inflatable one so it fits under the seat. Keep a heated model in your carry-on with its battery switched off.",
     "amazonKeyword": "lumbar support pillow travel seat",
     "relatedSlugs": [
       "inflatable-seat-cushion-travel",
@@ -718,12 +766,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Lumbar Support Travel Cushion in my carry-on bag?",
-        "answer": "Yes. Lumbar cushions and back supports have no TSA restrictions. Keep in mind airline rules on extra loose items during boarding."
+        "question": "Does a lumbar pillow count as a personal item?",
+        "answer": "TSA allows pillows in carry-on bags, but bag counts are set by each airline. Check with your airline before you fly."
       },
       {
-        "question": "Can I pack Lumbar Support Travel Cushion in checked luggage?",
-        "answer": "Yes. Compact lower-back lumbar cushions for seats and flights are allowed in carry-on and checked bags."
+        "question": "Can I bring a heated back cushion on a plane?",
+        "answer": "Likely yes. TSA allows electric heating pads in carry-on and checked bags, and the FAA says lithium battery devices should travel in carry-on baggage."
+      },
+      {
+        "question": "Are gel seat cushions allowed through security?",
+        "answer": "TSA has no gel cushion entry, so its treatment is unclear. The closest entry, Heating Pad (Gel), is not allowed in carry-on bags but is allowed in checked bags, so checking a gel cushion is likely the safer choice."
+      },
+      {
+        "question": "Can I pack an inflatable lumbar pillow in my carry-on?",
+        "answer": "Yes. Pillows are allowed in carry-on bags, and TSA also allows air mattresses with built-in pumps in carry-on bags."
+      },
+      {
+        "question": "Can I compress my travel pillow in a vacuum bag?",
+        "answer": "TSA says vacuum-sealed clothes bags are allowed but not encouraged, and if they alarm, the officer may need to open them for inspection."
       }
     ]
   },
@@ -762,9 +822,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Inflatable footrest blocks used between seats are allowed through TSA, though some airlines restrict floor or seat-bridge devices.",
-    "tsaRuleDetail": "Deflated or inflated foot blocks are permitted by TSA in carry-on or checked bags. Airline policies vary on whether floor footrests are allowed in flight.",
-    "packingTip": "Check your specific airline's comfort-device policy before buying for a flight. Keep aisles clear so crew and neighboring passengers can pass safely.",
+    "shortAnswer": "Yes. TSA has no rule against inflatable footrest blocks in carry-on or checked bags, but using one on board is up to your airline, so check its policy first.",
+    "tsaRuleDetail": "Inflatable footrests do not appear on TSA's What Can I Bring list. A deflated vinyl or fabric block has no blade, battery or liquid, so it likely clears the checkpoint like other comfort items. The closest entries are Pillows and Blankets, both Yes for carry-on and checked bags. Air Mattress with Built-in Pump is Yes with special instructions for carry-on: it is allowed, but travelers should check with the airline for size or weight restrictions. The real question is use in flight: whether a child may rest on a block in front of the seat is an airline rule that TSA does not address. If the footrest comes with a battery-powered pump, the pump is the part to watch. The FAA says devices with lithium batteries should be carried in carry-on baggage, and spare lithium batteries are always prohibited in checked baggage.",
+    "packingTip": "Pack the footrest flat and deflated so it slides in beside a laptop sleeve, and inflate it only after boarding if your airline allows it. A hand pump or mouth valve avoids any battery question.",
     "amazonKeyword": "inflatable footrest block travel",
     "relatedSlugs": [
       "inflatable-toddler-airplane-bed",
@@ -774,12 +834,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Inflatable Footrest Block in my carry-on bag?",
-        "answer": "Yes. Deflated or inflated foot blocks are permitted by TSA in carry-on or checked bags. Airline policies vary on whether floor footrests are allowed in flight."
+        "question": "Are inflatable footrests allowed on planes?",
+        "answer": "Security is unlikely to be the issue, since pillows are Yes in both bags. In-flight use is set by each airline."
       },
       {
-        "question": "Can I pack Inflatable Footrest Block in checked luggage?",
-        "answer": "Yes. Inflatable footrest blocks used between seats are allowed through TSA, though some airlines restrict floor or seat-bridge devices."
+        "question": "Can I bring an electric air pump for a kids' footrest?",
+        "answer": "Likely yes, but keep it in carry-on if it has a lithium battery. The FAA says such devices should be carried on, and spare lithium batteries cannot be checked."
+      },
+      {
+        "question": "Is an inflatable footrest treated like an air mattress by TSA?",
+        "answer": "There is no footrest entry. TSA's closest listing, Air Mattress with Built-in Pump, is allowed in carry-on with a note to check airline size or weight limits."
+      },
+      {
+        "question": "Can I pack an inflatable footrest in checked luggage?",
+        "answer": "Likely yes. TSA has no footrest entry, but it lists comparable comfort items such as Pillows and Blankets as Yes for checked bags."
+      },
+      {
+        "question": "Does an inflatable footrest count as my child's carry-on item?",
+        "answer": "TSA does not set carry-on counts. Ask your airline, which sets size and weight limits."
       }
     ]
   },

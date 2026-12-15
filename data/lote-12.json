@@ -84,9 +84,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, USB webcams and clip-on video call lights are allowed in both carry-on and checked bags (keep battery-powered lights in carry-on).",
-    "tsaRuleDetail": "TSA permits webcams, tripods, and compact clip-on LED video lights in carry-on and checked luggage.",
-    "packingTip": "Slip a lens privacy cover over your webcam and pack it in your tech organizer pouch.",
+    "shortAnswer": "Yes. USB webcams and clip-on video lights are allowed in carry-on and checked bags. Keep rechargeable lights and spare lithium batteries in your carry-on.",
+    "tsaRuleDetail": "TSA has no entry for webcams, but similar gear is rated Yes in both carry-on and checked bags: Digital Cameras, Tripods, Selfie Stick and Camera Monopod. A plug-in USB webcam has no battery, so it likely screens like any small electronic accessory. TSA's note on Digital Cameras is about space rather than security: check with the airline to make sure carry-on items fit in the overhead bin or under the seat. Clip-on LED video lights and ring lights are where batteries come in. The FAA says devices with lithium batteries should be carried in carry-on baggage, and in checked bags they must be completely powered off and protected to prevent unintentional activation or damage. Spare lithium batteries, including power banks, must be carried in carry-on baggage only. If the webcam travels with a laptop, TSA asks you to remove the laptop and place it in a separate bin for X-ray screening, unless you are in TSA PreCheck. TSA's electronics entries also ask that all cords be wrapped.",
+    "packingTip": "Coil the USB cable and pack the webcam in a small padded pouch with its privacy cover on. Switch off any clip-on light and keep it, plus spare batteries, in your carry-on bag.",
     "amazonKeyword": "portable webcam clip on video light travel",
     "relatedSlugs": [
       "laptop",
@@ -95,12 +95,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring an external webcam in my carry-on bag?",
-        "answer": "Yes, webcams and clip-on lights are allowed in carry-on luggage."
+        "question": "Can I bring a webcam in my carry-on bag?",
+        "answer": "Yes. TSA has no webcam entry, but comparable items such as Digital Cameras and Tripods are rated Yes for carry-on and checked bags."
       },
       {
-        "question": "Can a webcam go in checked luggage?",
-        "answer": "Yes, webcams are allowed in checked bags."
+        "question": "Do I need to take my webcam out at airport security?",
+        "answer": "TSA's separate-bin instruction is for laptops, not small accessories. TSA officers still make the final decision on whether items are permitted."
+      },
+      {
+        "question": "Can a rechargeable clip-on video light go in checked luggage?",
+        "answer": "Yes, if completely powered off and protected from activation, but the FAA says lithium-battery devices should be carried in carry-on baggage."
+      },
+      {
+        "question": "Can I pack spare batteries for my ring light in checked bags?",
+        "answer": "No. The FAA says spare lithium metal and lithium ion batteries are always prohibited in checked baggage."
+      },
+      {
+        "question": "Can I bring a mini tripod for my webcam?",
+        "answer": "Yes. TSA rates Tripods as Yes in both carry-on and checked bags."
       }
     ]
   },
