@@ -630,9 +630,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Wrinkle releaser spray in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger bottles go in checked bags.",
-    "tsaRuleDetail": "TSA classifies fabric wrinkle releaser sprays as liquids under the 3-1-1 rule. Travel-size 3 oz spray bottles are allowed in carry-on inside your quart-sized bag, while full-size bottles must be checked.",
-    "packingTip": "Grab a 3 oz travel bottle of wrinkle releaser to refresh shirts and dresses without packing an iron.",
+    "shortAnswer": "Yes, with limits. Pump-spray wrinkle releaser in carry-on must be 3.4 oz (100 ml) or less in your quart bag. Bigger bottles go in checked bags. TSA bans Spray Starch.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for wrinkle releaser, so the general liquids rule covers the liquid in a pump bottle. TSA allows a quart-sized bag of liquids, aerosols, gels, creams and pastes in carry-on, limited to travel-sized containers of 3.4 ounces (100 milliliters) or less per item, and it says to pack containers larger than that in checked baggage. Spray Starch, a close cousin of wrinkle sprays, is rated No for carry-on and No for checked bags. The FAA lists spray starch and cooking spray among non-toiletry aerosols and says flammable aerosols that are not medicinal or toiletry articles are forbidden in both carry-on and checked baggage. A wrinkle product sold in a flammable aerosol can is likely treated the same way, while a trigger or pump bottle is simply a liquid.",
+    "packingTip": "Decant wrinkle releaser into a leak-proof travel spray bottle of 3.4 oz or less and put it in your quart bag. Seal a full-size pump bottle in a zip bag inside checked luggage.",
     "amazonKeyword": "travel size wrinkle releaser spray 3oz",
     "relatedSlugs": [
       "clothes-steamer",
@@ -641,12 +641,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring travel-size wrinkle releaser in my carry-on?",
-        "answer": "Yes, as long as the bottle is 3.4 oz (100 ml) or less and fits in your quart-sized liquids bag."
+        "question": "Can I bring Downy Wrinkle Releaser in my carry-on?",
+        "answer": "Only in a container of 3.4 oz (100 ml) or less that fits in your quart-sized liquids bag, because TSA has no specific entry and the liquids rule applies."
       },
       {
-        "question": "Can full-size wrinkle releaser go in checked luggage?",
-        "answer": "Yes, full-size bottles are allowed in checked bags."
+        "question": "Can I pack a full-size bottle of wrinkle releaser in checked luggage?",
+        "answer": "A pump bottle, yes. TSA says to pack liquids in containers larger than 3.4 oz or 100 ml in checked baggage."
+      },
+      {
+        "question": "Is aerosol spray starch allowed on a plane?",
+        "answer": "No. TSA rates Spray Starch No for both carry-on and checked bags, and the FAA lists spray starch among non-toiletry aerosols and forbids flammable ones in either bag."
+      },
+      {
+        "question": "Can I refill a travel spray bottle with wrinkle releaser for my carry-on?",
+        "answer": "Yes. TSA's limit is on the container, so a travel bottle that holds 3.4 oz (100 ml) or less is fine inside your quart bag."
+      },
+      {
+        "question": "What happens if my wrinkle spray alarms at the checkpoint?",
+        "answer": "TSA says any liquid, aerosol, gel, cream or paste that alarms during screening will require additional screening, which adds time at the belt."
       }
     ]
   },
@@ -762,9 +774,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, refillable travel perfume atomizers (usually 5 ml to 10 ml) are allowed in carry-on inside your quart liquids bag, and in checked bags.",
-    "tsaRuleDetail": "TSA allows refillable perfume atomizers in carry-on luggage as long as they hold 3.4 oz (100 ml) or less and are placed inside your single quart-sized clear liquids bag. Empty atomizers have no liquid restrictions.",
-    "packingTip": "Leave a tiny air gap at the top when filling an atomizer so cabin pressure changes do not cause leaks.",
+    "shortAnswer": "Yes, with limits. A filled perfume atomizer can go in carry-on if it holds 3.4 oz (100 ml) or less and sits in your quart bag. Perfume is also allowed in checked bags.",
+    "tsaRuleDetail": "TSA rates Perfume Yes in carry-on for containers of 3.4 oz (100 ml) or less, and Yes in checked bags. Refillable atomizers have no separate entry, so a filled one is treated as perfume in a travel container and belongs inside your quart-sized bag of liquids. The limit is on the container, not the amount inside, so a larger bottle that is half full still belongs in checked baggage. An empty atomizer holds no liquid, so it likely raises no 3-1-1 question. For checked luggage, TSA's Perfume entry lists the FAA limits on toiletry articles. Each container may hold no more than 0.5 kg (18 oz) or 500 ml (17 fl oz), and the total per person cannot exceed 2 kg (70 oz) or 2 L (68 fl oz).",
+    "packingTip": "Fill the atomizer at home, wipe the outside dry, and stand it upright in your quart bag. If you want your full bottle on the trip too, wrap it in a zip bag in checked luggage.",
     "amazonKeyword": "refillable travel perfume atomizer 5ml",
     "relatedSlugs": [
       "perfume",
@@ -773,12 +785,24 @@
     ],
     "faqs": [
       {
-        "question": "Are refillable perfume atomizers TSA-approved?",
-        "answer": "Yes. Standard 5 ml to 10 ml atomizers are well under the 3.4 oz limit and go inside your quart-sized liquids bag."
+        "question": "Can I bring a refillable perfume atomizer in my carry-on?",
+        "answer": "Yes, if it holds 3.4 oz (100 ml) or less and goes in your quart-sized liquids bag, the same rule TSA applies to perfume."
       },
       {
-        "question": "Can I pack a refillable atomizer in checked luggage?",
-        "answer": "Yes, atomizers are allowed in checked bags."
+        "question": "Can I take an empty perfume atomizer through security?",
+        "answer": "TSA has no entry for empty atomizers. With no liquid inside, the 3-1-1 rule likely does not apply."
+      },
+      {
+        "question": "How much perfume can I pack in checked luggage?",
+        "answer": "TSA's Perfume entry lists FAA limits of 0.5 kg (18 oz) or 500 ml (17 fl oz) per container and 2 kg (70 oz) or 2 L (68 fl oz) in total per person."
+      },
+      {
+        "question": "Can I carry a 4 oz perfume bottle that is half empty?",
+        "answer": "Not in carry-on. TSA limits travel containers to 3.4 oz (100 ml) or less per item, so pack the larger bottle in checked baggage."
+      },
+      {
+        "question": "Do several atomizers count against my quart bag?",
+        "answer": "Yes. Each one must fit in your quart-sized bag along with your other liquids, gels, aerosols, creams and pastes."
       }
     ]
   },
@@ -1062,9 +1086,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, foldable garment bags and suit carriers are allowed as carry-on or checked bags, subject to your airline's carry-on size limits.",
-    "tsaRuleDetail": "TSA allows garment bags through security checkpoints and in checked luggage. Whether a garment bag counts as your main carry-on depends on its folded dimensions and your airline's baggage rules.",
-    "packingTip": "Choose a convertible tri-fold garment bag that meets standard 22 x 14 x 9 inch carry-on dimensions.",
+    "shortAnswer": "Yes. TSA's list has no garment bag entry and rates clothes Yes in both bags, so a suit carrier can be carried on or checked. Your airline sets the carry-on size rules.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for garment bags or suit carriers. Its Belts, Clothes and Shoes entry is Yes for carry-on and checked bags, and it suggests packing in neat layers so officers get a clear view, which can reduce additional screening. The closest guide for a garment bag is TSA's Wedding Dress entry. It says you can bring a wedding dress through the checkpoint for screening and strongly recommends a garment-style bag or other packaging to protect it during screening. The same entry tells travelers to contact the airline about bringing and stowing the dress on board and how it fits carry-on limits. If the dress cannot fit through the X-ray machine, alternate screening is used and the garment bag will need to be opened. What goes inside still follows the usual rules: liquids in the pockets fall under 3-1-1.",
+    "packingTip": "Fold the garment bag so it slides through the X-ray tunnel, keep shoes and toiletries in their own pouches, and confirm your airline's carry-on dimensions before you leave home.",
     "amazonKeyword": "carry on foldable garment bag suit",
     "relatedSlugs": [
       "wedding-dress-suit",
@@ -1073,12 +1097,24 @@
     ],
     "faqs": [
       {
-        "question": "Does a garment bag count as a carry-on bag?",
-        "answer": "Yes, most airlines count a garment bag as your standard carry-on item if it meets cabin size limits."
+        "question": "Does a garment bag count as a carry-on?",
+        "answer": "TSA does not decide that. Its Wedding Dress entry tells travelers to contact the airline about stowing the dress on board and how it fits carry-on limits."
+      },
+      {
+        "question": "What if my garment bag does not fit through the airport X-ray machine?",
+        "answer": "TSA's Wedding Dress entry says that if a dress cannot fit through the checkpoint X-ray machine, alternate screening procedures will be used to clear it, and the garment bag will need to be opened."
       },
       {
         "question": "Can I check a garment bag as luggage?",
-        "answer": "Yes, garment bags can be checked, though a structured bag protects suits better."
+        "answer": "Yes. TSA rates clothing Yes for checked bags and has no entry that restricts the garment bag itself."
+      },
+      {
+        "question": "Can I fly with a wedding dress in a garment bag?",
+        "answer": "Yes. TSA rates wedding dresses Yes (Special Instructions) in both bags and strongly recommends a garment-style bag to protect the dress during screening."
+      },
+      {
+        "question": "Can I pack liquids in a garment bag's pockets?",
+        "answer": "In carry-on, only containers of 3.4 oz (100 ml) or less inside your quart-sized bag; larger containers belong in checked baggage."
       }
     ]
   }

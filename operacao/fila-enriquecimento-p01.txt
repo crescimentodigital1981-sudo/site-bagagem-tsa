@@ -1,36 +1,6 @@
 # Fila de enriquecimento do P01 (ordem: mais impressoes no Search Console 3 meses, export 15/12/2026)
 # Paginas com menos de 160 palavras. Feitas em 11/12 e 15/12: 70 paginas (ondas 0, 1 e 2); 15/12 ondas 3 e 4: mais 59; noite 15-16/12: blocos de 30.
 # Ao terminar cada onda, apague as linhas feitas deste arquivo no mesmo commit.
-compass-map-gps
-wrinkle-releaser-spray
-perfume-atomizer-empty
-garment-bag-foldable
-nutella-chocolate-spread
-coffee-grinder-manual
-collagen-creatine-powder
-energy-shot-5-hour
-playstation-xbox-console
-apple-airtag-battery-cr2032
-yoga-blocks-strap
-portable-door-lock-hotel
-baking-powder-flour-sugar
-calculator-graphing-ti84
-ethernet-cable-adapter
-phone-gimbal-tripod-grip
-kindle-page-turner-remote
-icyhot-biofreeze-roll-on
-wheelchair-mobility-aid
-fm-transmitter-car-bluetooth
-konjac-sponge-facial
-antacid-chewable-tablets
-portable-pill-vial-keychain
-baby-sun-hat-uv-infant
-car-dash-mount-magsafe
-action-cam-floating-grip
-detangling-hair-brush-wet
-cleansing-balm-solid-jar
-passport-cover-leather-fabric
-compression-bag-roll-up-travel
 contoured-3d-eye-mask
 silicone-earplugs-reusable
 baby-pacifier-clip-strap

@@ -34,9 +34,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Compact cigarette-lighter or USB-C FM transmitters for older vehicle stereos are permitted in both cabin and checked baggage.",
-    "tsaRuleDetail": "No special TSA quantity cap applies to standard low-power car audio transmitters. Any integrated backup battery is subject to standard lithium battery carriage rules.",
-    "packingTip": "Pack loose adapters inside a zippered tech pouch so they do not tangle with charging cords. Carry spare fuses for 12V plug transmitters in a small parts organizer.",
+    "shortAnswer": "Yes. Car FM Bluetooth transmitters are allowed in carry-on and checked bags; TSA rates similar gear like radios and GPS units Yes in both with no special limits.",
+    "tsaRuleDetail": "There is no TSA entry for FM transmitters, but the closest matches are straightforward. The Radio entry is rated Yes for carry-on and checked bags, with TSA noting you may transport this item in either. Navigation GPS units and Phone Chargers carry the same Yes and Yes rating, and a typical transmitter is a small plug that combines a radio broadcaster with USB charging ports. Most models plug into a car's 12V socket and likely have no battery of their own. A unit with a built-in rechargeable battery is a lithium device, which the FAA says should be carried in carry-on baggage and must be completely powered off and protected if checked. Watch for combo gadgets. A plug-in charger is fine in either bag, but TSA says portable chargers or power banks containing a lithium ion battery must be packed in carry-on bags, and Power Banks are rated No for checked luggage.",
+    "packingTip": "Wrap the transmitter and its USB-C cable together with a twist tie and store them in a tech pouch, so the metal plug does not scratch screens. Check that your rental car has a 12V socket before you rely on it.",
     "amazonKeyword": "car bluetooth fm transmitter usb c",
     "relatedSlugs": [
       "bluetooth-airplane-adapter",
@@ -46,12 +46,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Car FM Bluetooth Transmitter in my carry-on bag?",
-        "answer": "Yes. No special TSA quantity cap applies to standard low-power car audio transmitters. Any integrated backup battery is subject to standard lithium battery carriage rules."
+        "question": "Can I bring an FM transmitter in my carry-on bag?",
+        "answer": "Yes. TSA has no transmitter entry, but its Radio entry is Yes for carry-on and checked bags."
       },
       {
-        "question": "Can I pack Car FM Bluetooth Transmitter in checked luggage?",
-        "answer": "Yes. Compact cigarette-lighter or USB-C FM transmitters for older vehicle stereos are permitted in both cabin and checked baggage."
+        "question": "Can I pack an FM transmitter in checked luggage?",
+        "answer": "Yes. If it has a built-in rechargeable battery, the FAA says it must be completely powered off and protected from accidental activation in a checked bag."
+      },
+      {
+        "question": "Is a car phone charger allowed on a plane?",
+        "answer": "Yes. TSA rates Phone Chargers Yes in both bags, but chargers with a lithium ion battery inside, like power banks, must be packed in carry-on bags."
+      },
+      {
+        "question": "Can I bring a GPS unit for my rental car too?",
+        "answer": "Yes. TSA's Navigation GPS entry is rated Yes for both carry-on and checked bags."
+      },
+      {
+        "question": "Does TSA limit how many car gadgets I can pack?",
+        "answer": "The Radio, Navigation GPS and Phone Chargers entries list no quantity limit; your airline's bag size and weight rules still apply."
       }
     ]
   },
@@ -182,9 +194,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Dry or slightly damp plant-fiber konjac sponges are solid grooming items and do not count toward the 3-1-1 liquid limit when free of excess water.",
-    "tsaRuleDetail": "Squeeze out excess liquid before packing so the sponge is not treated as a liquid container. No blades or sharp hardware are involved.",
-    "packingTip": "Pack a breathable mesh pouch so the konjac sponge dries between hotel stays. Avoid sealing a wet sponge in an airtight bag for days to prevent mildew.",
+    "shortAnswer": "Yes. A konjac sponge is a solid grooming item allowed in carry-on and checked bags. Squeeze it out first, and keep face wash at 3.4 oz (100 ml) or less.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for konjac or other facial sponges, so the closest guide is how it treats solid toiletries. Soap (Bar), Deodorant (Solid) and Toothbrush are all listed as Yes for carry-on and checked bags with no special instructions. A dry or well-wrung sponge is not a liquid, gel or aerosol, so it likely falls in that same solid group. TSA's travel tips limit liquids, gels, aerosols, creams and pastes in carry-on bags to 3.4 ounces or less per container, all in one quart-sized, clear, zip-top bag. That covers the cleanser you use with the sponge, not the sponge itself. A sponge stored in a pouch of liquid is a different case, because that liquid would likely be screened under 3-1-1.",
+    "packingTip": "Let the sponge air-dry fully before you pack it, then carry it in a breathable mesh pouch. Keep your face wash in a travel bottle of 3.4 oz or less inside your liquids bag.",
     "amazonKeyword": "konjac facial sponge travel",
     "relatedSlugs": [
       "facial-roller-gua-sha",
@@ -194,12 +206,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Konjac Facial Sponge in my carry-on bag?",
-        "answer": "Yes. Squeeze out excess liquid before packing so the sponge is not treated as a liquid container. No blades or sharp hardware are involved."
+        "question": "Does a damp konjac sponge count as a liquid at TSA?",
+        "answer": "TSA has no specific entry for it, but the 3-1-1 rule targets liquids, gels, aerosols, creams and pastes, so a sponge with no water dripping out likely is not counted."
       },
       {
-        "question": "Can I pack Konjac Facial Sponge in checked luggage?",
-        "answer": "Yes. Dry or slightly damp plant-fiber konjac sponges are solid grooming items and do not count toward the 3-1-1 liquid limit when free of excess water."
+        "question": "Can I bring a konjac sponge in its wet storage pouch?",
+        "answer": "Any liquid in the pouch would likely need to meet the carry-on limit of 3.4 ounces or 100 milliliters per container."
+      },
+      {
+        "question": "Do I need to put my konjac sponge in the quart-size bag?",
+        "answer": "No. TSA's quart-sized, clear, zip-top bag is for liquids, gels, aerosols, creams and pastes, and a solid sponge is not one of those."
+      },
+      {
+        "question": "How much face wash can I bring in my carry-on with the sponge?",
+        "answer": "Each container must be 3.4 ounces (100 ml) or less, and all of them must fit in one quart-sized bag per passenger. Larger bottles can go in checked luggage."
+      },
+      {
+        "question": "Can I pack a konjac sponge in checked luggage?",
+        "answer": "Yes. Solid toiletries such as bar soap and toothbrushes are listed as Yes for checked bags, and a sponge has no battery, blade or fuel."
       }
     ]
   },
@@ -530,9 +554,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Solid chewable antacid tablets are permitted in both carry-on and checked luggage without the 3.4 oz liquid cap.",
-    "tsaRuleDetail": "Solid tablets and blister packs do not count toward the carry-on liquids bag. Liquid antacid suspension is subject to standard liquid rules unless medically exempt.",
-    "packingTip": "Keep tablets in their original labeled bottle or blister strip for clarity. Pack a small roll in your personal item for easy reach after meals.",
+    "shortAnswer": "Yes. Chewable antacid tablets are solid medication, so TSA allows them in carry-on and checked bags with no 3.4 oz limit. Liquid antacids follow liquid rules.",
+    "tsaRuleDetail": "TSA lists Medications (Pills) as Yes for carry-on bags and Yes for checked bags, and its travel tips state that medications in pill, liquid or other solid form are allowed but must undergo security screening. Chewable antacids fall in the solid group, so they do not go in your liquids bag, and the pill entry lists no size cap. The confusion comes from liquid antacid suspensions. TSA's Liquid Medications entry allows 3.4 oz (100 ml) or less in carry-on, and TSA also allows larger amounts of medically necessary liquids, gels and aerosols in reasonable quantities for your trip, as long as you declare them to the officer for inspection. TSA's travel tips add that liquid medication is not required to be in a plastic zip-top bag. TSA does not list a packaging requirement on the pill entry, but its FAQ recommends that medication be clearly labeled to make screening easier.",
+    "packingTip": "Keep a roll or blister strip in your personal item so you can reach it during the flight. Leaving the tablets in their labeled package makes them easy to identify if an officer asks.",
     "amazonKeyword": "chewable antacid tablets travel pack",
     "relatedSlugs": [
       "antacids-tums",
@@ -542,12 +566,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Chewable Antacid Tablets in my carry-on bag?",
-        "answer": "Yes. Solid tablets and blister packs do not count toward the carry-on liquids bag. Liquid antacid suspension is subject to standard liquid rules unless medically exempt."
+        "question": "Do antacid tablets need to go in the TSA liquids bag?",
+        "answer": "No. They are solid medication, and the quart-sized bag is only for liquids, gels, aerosols, creams and pastes."
       },
       {
-        "question": "Can I pack Chewable Antacid Tablets in checked luggage?",
-        "answer": "Yes. Solid chewable antacid tablets are permitted in both carry-on and checked luggage without the 3.4 oz liquid cap."
+        "question": "Is there a limit on how many antacid tablets I can bring on a plane?",
+        "answer": "TSA's Medications (Pills) entry lists no quantity condition for carry-on or checked bags, though all medication must still go through screening."
+      },
+      {
+        "question": "Can I bring liquid antacid suspension in my carry-on?",
+        "answer": "Yes, in containers of 3.4 oz (100 ml) or less. Larger medically necessary amounts are allowed if you declare them to the officer at the checkpoint."
+      },
+      {
+        "question": "Do my antacids need to be in the original bottle to fly?",
+        "answer": "TSA does not list that as a requirement, but it recommends that medication be clearly labeled to help the screening process, so the original package is the easiest choice."
+      },
+      {
+        "question": "Can I pack antacid tablets in checked luggage?",
+        "answer": "Yes. TSA rates pill medication as Yes for checked bags."
       }
     ]
   },
@@ -558,9 +594,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Small metal or plastic keychain pill containers are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Solid medications in small portable containers are permitted in cabin baggage. For controlled substances or international trips, carry original pharmacy labeling or documentation.",
-    "packingTip": "Check that the O-ring gasket is seated properly so moisture does not enter. Do not rely on a tiny vial for multi-week trips where you need full dosage info.",
+    "shortAnswer": "Yes. A keychain pill vial is allowed in carry-on and checked bags, and TSA lists pill medication as Yes for both. Keychains with a knife blade stay out of carry-ons.",
+    "tsaRuleDetail": "TSA has no entry for pill holders, but the pills inside fall under Medications (Pills), rated Yes for carry-on bags and Yes for checked bags. TSA's travel tips say medications in pill, liquid or other solid form are allowed but must undergo security screening, so the vial goes through the X-ray with your keys and pocket items. TSA also recommends that medication be clearly labeled to help the screening process. The keyring is where look-alike problems show up. TSA prohibits multi-tools with knives of any length in carry-on bags, and knives in general are No for carry-on and Yes for checked bags, except rounded-blade butter knives and plastic cutlery. A vial holding liquid medicine follows the 3.4 oz (100 ml) carry-on limit, though TSA allows larger medically necessary amounts when declared at the checkpoint.",
+    "packingTip": "Put only the doses you need for the day in the vial and keep the rest in labeled packaging in your bag. Check that the cap gasket is seated so moisture stays out.",
     "amazonKeyword": "waterproof keychain pill holder",
     "relatedSlugs": [
       "pill-organizer-weekly",
@@ -570,12 +606,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Keychain Pill Holder Vial in my carry-on bag?",
-        "answer": "Yes. Solid medications in small portable containers are permitted in cabin baggage. For controlled substances or international trips, carry original pharmacy labeling or documentation."
+        "question": "Will TSA take my keychain pill holder?",
+        "answer": "Not for the container itself. Pill medication is listed as Yes for carry-on bags, but the vial must pass through X-ray screening with your other items."
       },
       {
-        "question": "Can I pack Keychain Pill Holder Vial in checked luggage?",
-        "answer": "Yes. Small metal or plastic keychain pill containers are allowed in carry-on and checked bags."
+        "question": "Do pills in a keychain vial have to be labeled for TSA?",
+        "answer": "TSA lists no label requirement on its pill entry, but it recommends that medication be clearly labeled to make screening easier."
+      },
+      {
+        "question": "Can my keychain have a small knife if I carry a pill vial on it?",
+        "answer": "Not in carry-on. TSA prohibits multi-tools with knives of any length in carry-on bags, though they can be packed in checked bags."
+      },
+      {
+        "question": "Can I keep liquid medicine in a keychain vial?",
+        "answer": "Yes. TSA allows liquid medication in containers of 3.4 oz (100 ml) or less in carry-on bags, and larger medically necessary amounts must be declared."
+      },
+      {
+        "question": "Is a pill cutter allowed with my pill holder?",
+        "answer": "Yes. TSA lists Pill Cutter as Yes for both carry-on and checked bags."
       }
     ]
   },
@@ -906,9 +954,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Infant and toddler sun hats are permitted in carry-on bags, checked luggage, or worn by the child.",
-    "tsaRuleDetail": "Children's hats and clothing have no TSA restrictions. Remove hats if requested during security screening.",
-    "packingTip": "Pick a chin-strap hat for beach or stroller outings so wind does not blow it away. Pack it flat or lightly stuffed to keep the brim shape.",
+    "shortAnswer": "Yes. An infant sun hat is allowed in carry-on and checked bags or on the baby's head. TSA lets children 12 and under keep headwear on during screening.",
+    "tsaRuleDetail": "TSA treats hats as ordinary clothing. Its Belts, Clothes and Shoes entry is Yes for carry-on and Yes for checked bags, and the only note is a suggestion to pack in neat layers so officers get a clear look at your bag. TSA's page on traveling with children adds that kids 12 and under can leave their shoes, light jackets and headwear on during screening, so there is no need to wake a sleeping baby to remove a hat. If something needs a closer look, TSA says officers will consult parents or the traveling guardian about the best way to relieve any concerns. The items that travel with the hat are where rules apply. Sunscreen is limited to 3.4 oz (100 ml) per container in carry-on bags and is Yes in checked bags. Baby carriers are Yes for both bags, and TSA says strollers, baby carriers, car seats and backpacks must be screened by X-ray.",
+    "packingTip": "Let your child wear the hat through the airport, or pack it flat on top of clothes so the brim keeps its shape. Keep baby sunscreen in a 3.4 oz bottle in your liquids bag.",
     "amazonKeyword": "toddler sun hat uv protection",
     "relatedSlugs": [
       "baby-carrier",
@@ -918,12 +966,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Infant Sun Hat in my carry-on bag?",
-        "answer": "Yes. Children's hats and clothing have no TSA restrictions. Remove hats if requested during security screening."
+        "question": "Does my baby have to take off a sun hat at airport security?",
+        "answer": "No. TSA says children 12 and under can leave their shoes, light jackets and headwear on during screening."
       },
       {
-        "question": "Can I pack Infant Sun Hat in checked luggage?",
-        "answer": "Yes. Infant and toddler sun hats are permitted in carry-on bags, checked luggage, or worn by the child."
+        "question": "Can I bring baby sunscreen in my carry-on with the hat?",
+        "answer": "Yes, in containers of 3.4 oz (100 ml) or less inside your quart-sized liquids bag. Larger bottles can go in checked luggage."
+      },
+      {
+        "question": "Can I pack an infant sun hat in checked luggage?",
+        "answer": "Yes. TSA covers clothing under Belts, Clothes and Shoes, which is Yes for checked bags with no special instructions."
+      },
+      {
+        "question": "Does the baby carrier need to go through the X-ray?",
+        "answer": "Yes. TSA says strollers, baby carriers, car and booster seats and backpacks must be screened by X-ray."
+      },
+      {
+        "question": "What if my child's screening needs a closer look?",
+        "answer": "TSA says its officers will consult parents or the traveling guardian about the best way to relieve any concerns during a child's screening."
       }
     ]
   },

@@ -6,9 +6,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Magnetic and clamp phone mounts for vehicle vents, windshields, or dashboards are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Standard phone mounts without large batteries are permitted in both cabin and checked luggage. Keep small suction cups or brackets secured in a pouch.",
-    "packingTip": "Pack a replacement adhesive disc in case you are renting a car at your destination. Keep magnets away from unshielded magnetic-stripe cards just in case.",
+    "shortAnswer": "Yes. A magnetic car phone mount is allowed in carry-on and checked bags, and TSA lists magnets as Yes for both. A mount with a power bank stays in your carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Magnets as Yes for carry-on bags and Yes for checked bags, with no special instructions, and it has no separate row for car mounts. The FAA does set a ceiling for strongly magnetized material: a magnetic field of more than 0.00525 gauss measured 15 feet (4.5 m) from any surface of the package cannot fly. A phone mount is likely far below that level, though neither agency names mounts. The more common catch is power. A wireless charging mount that plugs into the car likely falls under Phone Chargers, which TSA lists as Yes for both bags. A mount or grip with its own lithium battery is different. TSA lists Power Banks as Yes for carry-on and No for checked bags, and the FAA says spare lithium batteries are always prohibited in checked baggage. If you check a device with an installed lithium battery, the FAA says it must be completely powered off and protected to prevent unintentional activation or damage.",
+    "packingTip": "Wrap the mount and its cable together in a small pouch in your carry-on so it is ready for a rental car. Bring a spare adhesive plate if your mount uses one.",
     "amazonKeyword": "magsafe car mount vent magnetic",
     "relatedSlugs": [
       "smartphone",
@@ -18,12 +18,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Magnetic Car Phone Mount in my carry-on bag?",
-        "answer": "Yes. Standard phone mounts without large batteries are permitted in both cabin and checked luggage. Keep small suction cups or brackets secured in a pouch."
+        "question": "Are magnets allowed through TSA security?",
+        "answer": "Yes. TSA lists Magnets as Yes for both carry-on and checked bags."
       },
       {
-        "question": "Can I pack Magnetic Car Phone Mount in checked luggage?",
-        "answer": "Yes. Magnetic and clamp phone mounts for vehicle vents, windshields, or dashboards are allowed in carry-on and checked bags."
+        "question": "Can I check a MagSafe car mount with a built-in battery?",
+        "answer": "Not if the battery works as a power bank. TSA lists power banks as No for checked bags, so keep a battery mount in your carry-on."
+      },
+      {
+        "question": "Is there any FAA limit on magnets in luggage?",
+        "answer": "Yes. The FAA says magnetized material with a field above 0.00525 gauss measured 15 feet (4.5 m) from the package cannot fly."
+      },
+      {
+        "question": "Can I bring a wireless charging car mount on a plane?",
+        "answer": "Yes. A plug-in charging mount likely falls under Phone Chargers, which TSA rates Yes for carry-on and checked bags."
+      },
+      {
+        "question": "What if the mount has a detachable battery pack?",
+        "answer": "Detach it and carry it on, since the FAA says spare lithium batteries, including power banks, must be carried on and cannot be checked."
       }
     ]
   },
@@ -74,9 +86,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Hollow waterproof floating grips for action cameras are allowed in carry-on and checked bags.",
-    "tsaRuleDetail": "Empty floating camera grips are permitted in cabin and checked luggage. Any lithium camera batteries must go in carry-on bags.",
-    "packingTip": "Unscrew the end cap slightly if packing in a sealed chamber to equalize pressure. Attach the wrist strap before heading into water activities.",
+    "shortAnswer": "Yes. A floating hand grip for an action camera is allowed in carry-on and checked bags. Spare lithium camera batteries must stay in your carry-on, never checked.",
+    "tsaRuleDetail": "TSA has no row for floating grips, but the closest entries are clear. Selfie Stick is listed as Yes for carry-on and Yes for checked bags, and Digital Cameras is Yes for both, with a note to check with your airline that carry-on items fit in the overhead bin or under the seat. An empty foam or hollow plastic grip with no blade, fuel or battery likely fits that group. The FAA names cameras among portable electronic devices with lithium batteries and says they should be carried in carry-on baggage. If the camera goes in a checked bag, it must be completely powered off and protected to prevent unintentional activation or damage. Spare lithium batteries are always prohibited in checked baggage, so if your grip has a storage compartment, take any spare battery out before checking it. The FAA limits spare rechargeable batteries to 100 Wh each, allows up to two larger 101 to 160 Wh spares with airline approval, and notes that many airlines may have stricter quantity and Wh limits.",
+    "packingTip": "Clip the grip to your camera case in your carry-on and keep spare batteries in a separate pouch with the terminals covered. Rinse and dry the grip after saltwater use before packing.",
     "amazonKeyword": "floating hand grip action camera",
     "relatedSlugs": [
       "action-camera",
@@ -86,12 +98,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Action Camera Floating Hand Grip in my carry-on bag?",
-        "answer": "Yes. Empty floating camera grips are permitted in cabin and checked luggage. Any lithium camera batteries must go in carry-on bags."
+        "question": "Can I put a GoPro floating grip in checked luggage?",
+        "answer": "Yes, as long as no spare lithium battery is stored inside it, since the FAA prohibits spare lithium batteries in checked bags."
       },
       {
-        "question": "Can I pack Action Camera Floating Hand Grip in checked luggage?",
-        "answer": "Yes. Hollow waterproof floating grips for action cameras are allowed in carry-on and checked bags."
+        "question": "Is a selfie stick allowed in carry-on bags?",
+        "answer": "Yes. TSA lists Selfie Stick as Yes for both carry-on and checked bags."
+      },
+      {
+        "question": "Can I check my action camera with the battery installed?",
+        "answer": "Yes, but the FAA says a device with a lithium battery in checked baggage must be completely powered off and protected from accidental activation."
+      },
+      {
+        "question": "How many spare action camera batteries can I bring?",
+        "answer": "The FAA limits spare rechargeable batteries to 100 Wh each, plus up to two 101 to 160 Wh spares with airline approval, and notes that many airlines may have stricter quantity and Wh limits, so check with your airline."
+      },
+      {
+        "question": "What should I do if my camera battery gets hot during the flight?",
+        "answer": "The FAA says passengers should notify the flight crew immediately if a lithium battery or device is overheating."
       }
     ]
   },
@@ -182,9 +206,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Flexible detangling hairbrushes are permitted in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Standard hairbrushes are allowed in carry-on and checked bags. No liquid limit applies to dry brushes.",
-    "packingTip": "Remove trapped hair before packing so the brush stays clean. Slip it inside a small bag if traveling with loose grooming items.",
+    "shortAnswer": "Yes. A detangling hair brush is allowed in carry-on and checked bags with no limits. Detangling spray or leave-in conditioner must be 3.4 oz (100 ml) in carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no row for hair brushes or combs. Similar grooming items it does list, such as Bobby Pins, Hair Dryers and Toothbrush, are all Yes for carry-on and Yes for checked bags with no special instructions, and a flexible plastic detangling brush with no blade, battery or liquid likely falls in the same group. Travelers more often run into trouble with what they use alongside the brush. Detangling sprays, leave-in conditioners and hair oils are liquids, and TSA's FAQ names shampoo and conditioner among the common items that must follow the 3-1-1 rule: travel-size containers of 3.4 ounces or 100 milliliters, all in one quart-size bag per passenger. Heated tools are another look-alike. TSA allows corded hair straighteners in both bags, but cordless straighteners with lithium batteries are allowed only in carry-on bags and are No for checked bags. A cordless heated brush likely follows the same battery rule.",
+    "packingTip": "Pull loose hair from the bristles before packing and slip the brush into a zip pouch with your other grooming tools. Put detangling spray in a travel bottle that fits your quart-size liquids bag.",
     "amazonKeyword": "flexible detangling hair brush travel",
     "relatedSlugs": [
       "hair-brush-comb",
@@ -194,12 +218,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Flexible Detangling Hair Brush in my carry-on bag?",
-        "answer": "Yes. Standard hairbrushes are allowed in carry-on and checked bags. No liquid limit applies to dry brushes."
+        "question": "Is a hair brush allowed in my carry-on bag?",
+        "answer": "Yes. TSA has no hair brush entry, but similar grooming items such as bobby pins and hair dryers are rated Yes for carry-on."
       },
       {
-        "question": "Can I pack Flexible Detangling Hair Brush in checked luggage?",
-        "answer": "Yes. Flexible detangling hairbrushes are permitted in both carry-on and checked luggage."
+        "question": "Can I bring detangling spray on a plane?",
+        "answer": "Yes, in carry-on containers of 3.4 oz (100 ml) or less inside your quart-sized bag, or in larger bottles in checked luggage."
+      },
+      {
+        "question": "Can I put a cordless heated brush in checked luggage?",
+        "answer": "Likely not. TSA lists cordless hair straighteners with lithium batteries as No for checked bags, and a battery heated brush likely follows the same rule."
+      },
+      {
+        "question": "Is a hair dryer allowed in carry-on bags?",
+        "answer": "Yes. TSA lists Hair Dryers as Yes for both carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring hair-cutting scissors with my brush?",
+        "answer": "Yes, in carry-on only if the blades are less than 4 inches from the pivot point. Longer scissors belong in checked bags."
       }
     ]
   },
@@ -210,9 +246,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Cleansing balms melt on contact with skin and are treated like creams/gels under TSA carry-on liquid limits.",
-    "tsaRuleDetail": "Jars over 3.4 oz (100 ml) must be placed in checked luggage rather than carry-on. Keep under 3.4 oz if fitting inside your quart-size carry-on liquids bag.",
-    "packingTip": "Choose a travel-size pot for short trips so it fits easily in your liquids pouch. Make sure the inner lid is tight so oil does not seep onto the rim.",
+    "shortAnswer": "Yes, with limits. TSA treats cleansing balm like a cream, so carry-on jars must be 3.4 oz (100 ml) or less in your liquids bag. Larger jars go in checked bags.",
+    "tsaRuleDetail": "Cleansing balm has no row of its own on TSA's What Can I Bring list, but it behaves like a cream: firm in the jar and spreadable on the skin. TSA lists Cream and Lotion as Yes in carry-on only in containers of 3.4 oz (100 ml) or less, and Yes in checked bags. TSA's travel tips put the limit at 3.4 ounces or less for liquids, gels, aerosols, creams and pastes, held in one quart-sized, clear, plastic, zip-top bag per passenger. A balm that spreads likely counts as a cream under that rule. Solid Makeup and Lipsticks are listed as Yes in carry-on with no size limit, and so is Soap (Bar), but those keep their shape in use, while a balm melts with skin heat and is closer to a cream. Because TSA sets the limit by container size, a larger jar that is only half full likely still does not qualify for carry-on.",
+    "packingTip": "Scoop a few days of balm into a small screw-top jar of 3.4 oz or less and put it in your liquids bag. In hot weather, set the jar upright in a zip bag in case it softens.",
     "amazonKeyword": "travel size cleansing balm makeup remover",
     "relatedSlugs": [
       "makeup-remover",
@@ -222,12 +258,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Solid Cleansing Balm in my carry-on bag?",
-        "answer": "Yes, with limits. Jars over 3.4 oz (100 ml) must be placed in checked luggage rather than carry-on. Keep under 3.4 oz if fitting inside your quart-size carry-on liquids bag."
+        "question": "Is cleansing balm considered a liquid by TSA?",
+        "answer": "TSA has no specific entry, but it applies the 3-1-1 limits to creams and pastes, and a spreadable balm likely falls under its Cream entry."
       },
       {
-        "question": "Can I pack Solid Cleansing Balm in checked luggage?",
-        "answer": "Yes. Cleansing balms melt on contact with skin and are treated like creams/gels under TSA carry-on liquid limits."
+        "question": "How big a cleansing balm jar can I take in my carry-on?",
+        "answer": "Each container must be 3.4 oz (100 ml) or less and fit with your other liquids in one quart-sized bag."
+      },
+      {
+        "question": "Can I pack a full-size cleansing balm in checked luggage?",
+        "answer": "Yes. TSA lists Cream as Yes for checked bags, with no size limit on the entry."
+      },
+      {
+        "question": "Is a solid makeup stick treated the same as a cleansing balm?",
+        "answer": "No. TSA lists Solid Makeup and Lipsticks as Yes for carry-on without a 3.4 oz limit, while creams carry that limit."
+      },
+      {
+        "question": "Do makeup remover wipes have a limit in carry-on?",
+        "answer": "No. TSA lists Makeup Wipes as Yes for both bags, while liquid makeup remover is limited to 3.4 oz in carry-on."
       }
     ]
   },
@@ -638,9 +686,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Leather, fabric, or vinyl passport covers are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Passport covers have no TSA restrictions. You may be asked to slide the passport out of its cover at checkpoints or border control.",
-    "packingTip": "Choose a slim cover that fits easily in a jacket or crossbody bag. Keep your boarding pass and ID together without overstuffing.",
+    "shortAnswer": "Yes. A passport cover or sleeve is allowed in carry-on and checked bags. Keep the passport itself with you, since TSA needs acceptable ID at the checkpoint.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no entry for passport covers or document sleeves, and leather, fabric and vinyl holders carry no battery, blade or liquid. The nearest listed accessory, Wallet Chains, is Yes for carry-on and checked bags. What matters is the document inside. TSA's FAQ says travelers must have a REAL ID or other acceptable form of identification, and it names a passport as an example. Its travel tips add that adult travelers 18 and over must show a valid federal or state-issued photo ID to pass the checkpoint. If your identity cannot be verified, TSA says you will not be allowed to enter the screening checkpoint. A thick cover may need to come off while your ID is checked; that is a practical step, not a written TSA rule. Covers with RFID shielding are likely treated the same as plain ones, since TSA lists no restriction on them.",
+    "packingTip": "Keep the covered passport in a zipped inner pocket of your personal item, not loose in a bin or seatback pocket. Tuck a boarding pass into the cover only if it still closes easily.",
     "amazonKeyword": "slim leather passport cover travel",
     "relatedSlugs": [
       "passport-holder-document-wallet",
@@ -650,12 +698,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Passport Cover & Sleeve in my carry-on bag?",
-        "answer": "Yes. Passport covers have no TSA restrictions. You may be asked to slide the passport out of its cover at checkpoints or border control."
+        "question": "Can a passport be used as ID at TSA?",
+        "answer": "Yes. TSA's FAQ names a passport as an example of acceptable identification alongside a REAL ID."
       },
       {
-        "question": "Can I pack Passport Cover & Sleeve in checked luggage?",
-        "answer": "Yes. Leather, fabric, or vinyl passport covers are allowed in both carry-on and checked luggage."
+        "question": "Can I pack my passport in checked luggage?",
+        "answer": "TSA lists no rule against it, but adults 18 and over must show valid photo ID at the checkpoint, so keep the passport you plan to use with you."
+      },
+      {
+        "question": "What happens if I leave my passport cover at the checkpoint?",
+        "answer": "TSA estimates that 90,000 to 100,000 items are left behind at checkpoints each month, and it directs travelers to lost and found to locate them."
+      },
+      {
+        "question": "Is an RFID-blocking passport sleeve allowed on planes?",
+        "answer": "Yes. TSA has no entry restricting passport holders, and the sleeve has no battery or blade."
+      },
+      {
+        "question": "Do TSA PreCheck members still need to show ID?",
+        "answer": "Yes. TSA's REAL ID page says that even if you have TSA PreCheck, you will still need a REAL ID or other acceptable form of ID."
       }
     ]
   },
@@ -664,11 +724,11 @@
     "name": "Roll-Up Travel Compression Bag",
     "category": "Personal & Gear",
     "categorySlug": "personal-gear",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Manual roll-up or zip compression bags for clothes are permitted in carry-on and checked bags.",
-    "tsaRuleDetail": "Clothing compression bags and packing organizers are allowed in all baggage. Remember that compressing clothes does not reduce the actual weight of your bag.",
-    "packingTip": "Weigh your packed bag with a luggage scale to avoid overweight airline fees. Roll knitwear gently so it stays neat.",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, with limits. Roll-up compression bags follow TSA's vacuum-sealed bag entry: allowed in carry-on and checked bags but not encouraged, and may be opened.",
+    "tsaRuleDetail": "TSA does not have a separate row for roll-up or zip compression bags. Its closest entry, Vacuum-sealed bags, reads Yes (Special Instructions) for both carry-on and checked bags, with a short note: vacuum-sealed clothes bags are allowed but not encouraged, and if they alarm, the TSA officer may need to open them for inspection. A roll-up bag that pushes air out through a one-way valve works much like a vacuum bag, so this page follows that entry for both bags, while zip compression cubes with no valve are likely closer to ordinary packing organizers. TSA also suggests packing your bag in neat layers so officers get a clear look and the need for additional screening goes down. Compression shrinks volume, not weight, and airlines set their own size and weight limits, so check with your airline before you pack a heavy suitcase. Liquids inside a compression bag still follow the 3-1-1 rule in carry-on: 3.4 oz (100 ml) containers in one quart-sized bag.",
+    "packingTip": "Pack so the bag can be opened and re-rolled quickly, and leave a little spare room in your suitcase in case an officer opens it. Weigh the suitcase at home before you leave.",
     "amazonKeyword": "roll up travel compression bags set",
     "relatedSlugs": [
       "packing-cubes",
@@ -678,12 +738,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Roll-Up Travel Compression Bag in my carry-on bag?",
-        "answer": "Yes. Clothing compression bags and packing organizers are allowed in all baggage. Remember that compressing clothes does not reduce the actual weight of your bag."
+        "question": "Are vacuum-sealed packing bags allowed by TSA?",
+        "answer": "Yes. TSA lists vacuum-sealed bags as allowed in carry-on and checked bags, though it says they are not encouraged."
       },
       {
-        "question": "Can I pack Roll-Up Travel Compression Bag in checked luggage?",
-        "answer": "Yes. Manual roll-up or zip compression bags for clothes are permitted in carry-on and checked bags."
+        "question": "Will TSA open my compression bag?",
+        "answer": "It can. TSA says that if a vacuum-sealed clothes bag alarms, the officer may need to open it for inspection."
+      },
+      {
+        "question": "Does a compression bag reduce my luggage weight?",
+        "answer": "No. Removing air shrinks the volume but not the weight, so your airline's weight limit still applies; check with your airline for its limit."
+      },
+      {
+        "question": "Can I put toiletries inside a compression bag in my carry-on?",
+        "answer": "Carry-on liquids must still be in 3.4 oz (100 ml) containers in one quart-sized bag, so keep them out of the compressed bag for easy screening."
+      },
+      {
+        "question": "How should I pack clothes to avoid extra screening?",
+        "answer": "TSA suggests packing your bag in neat layers to help officers get a clear look and reduce the need for additional screening."
       }
     ]
   },

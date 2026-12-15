@@ -138,9 +138,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Nutella and spreadable chocolate in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; standard jars must go in checked bags.",
-    "tsaRuleDetail": "TSA treats Nutella, chocolate spreads, and nut butters as spreadable gels/creams under the 3-1-1 rule. Mini travel packs of 3.4 oz (100 ml) or less are allowed in carry-on, while full-size jars must be packed in checked luggage.",
-    "packingTip": "Pack mini single-serve Nutella cups for carry-on snacks, or cushion full jars in checked bags.",
+    "shortAnswer": "Yes, with limits. TSA has no Nutella entry, but it limits spreads like peanut butter to 3.4 oz (100 ml) or less in carry-on. Full-size jars go in checked bags.",
+    "tsaRuleDetail": "TSA's list has no Nutella entry, but chocolate hazelnut spread matches two entries that do exist. Peanut Butter and Creamy Dips and Spreads are both rated Yes for carry-on in containers of 3.4 oz (100 ml) or less and Yes for checked bags. TSA's food FAQ says foods that are liquids, gels or aerosols must comply with the 3-1-1 liquids rule, and its liquids page covers creams and pastes too, so a spread counts. The look-alike case is solid chocolate. TSA rates Chocolate (Solid) Yes in both bags because solid food items can travel in either one, while Chocolate (liquid) carries the 3.4 oz carry-on limit. A cookie or wafer with a chocolate filling is likely screened as solid food, but a tub of the spread is not. Each single-serve cup counts as one container in your quart bag.",
+    "packingTip": "Seal a full jar in a zip bag and nest it in the middle of your checked suitcase, cushioned by clothes. For the cabin, put mini cups of 3.4 oz or less straight into your quart bag.",
     "amazonKeyword": "nutella mini cups travel pack",
     "relatedSlugs": [
       "peanut-butter",
@@ -149,12 +149,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a jar of Nutella in my carry-on bag?",
-        "answer": "Only if the jar is 3.4 oz (100 ml) or less and fits inside your quart-sized liquids bag; standard jars must be checked."
+        "question": "Can I bring a jar of Nutella in my carry-on?",
+        "answer": "Only if the container is 3.4 oz (100 ml) or less and fits in your quart-sized bag, the same rating TSA gives Peanut Butter and Creamy Dips and Spreads."
       },
       {
-        "question": "Can Nutella go in checked luggage?",
-        "answer": "Yes, full-size jars of Nutella are allowed in checked bags."
+        "question": "Does TSA count Nutella as a liquid?",
+        "answer": "For screening, yes. TSA's liquids rule covers gels, creams and pastes, and its Creamy Dips and Spreads entry carries the 3.4 oz (100 ml) carry-on limit."
+      },
+      {
+        "question": "Can I pack Nutella in checked luggage?",
+        "answer": "Yes. TSA rates Peanut Butter and Creamy Dips and Spreads Yes for checked bags, with no 3.4 oz limit listed there."
+      },
+      {
+        "question": "Can I bring Nutella and breadstick snack packs on a plane?",
+        "answer": "Likely yes in carry-on if each cup is 3.4 oz or less and goes in your quart bag; the breadsticks themselves are solid food, rated Yes in both bags."
+      },
+      {
+        "question": "Are chocolate bars treated the same as chocolate spread?",
+        "answer": "No. TSA rates Chocolate (Solid) Yes in carry-on and checked bags with no 3.4 oz limit, while liquid chocolate is held to 3.4 oz (100 ml) in carry-on."
       }
     ]
   },
@@ -699,9 +711,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, manual burr coffee grinders and travel coffee makers like AeroPress are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows manual coffee grinders, pour-over cones, and travel coffee presses in carry-on and checked luggage. Dense metal grinders may occasionally prompt a quick bag check.",
-    "packingTip": "Empty all loose coffee grounds before packing and tuck the hand crank inside the grinder body.",
+    "shortAnswer": "Yes. Manual coffee grinders and AeroPress-style brewers can go in carry-on and checked bags; TSA rates Coffee/Espresso Maker and ground coffee Yes in both bags.",
+    "tsaRuleDetail": "TSA's list has no grinder entry, but its Coffee/Espresso Maker entry is rated Yes for carry-on and Yes for checked bags, and a hand grinder or a plastic press like the AeroPress likely falls in the same family. Coffee (Beans or Ground) is also Yes in both bags. Brewed coffee in a flask is a liquid: Coffee (Liquid) is limited to 3.4 oz (100 ml) in carry-on, although TSA lets you take empty drink containers through the checkpoint and fill them afterward. Officers may ask you to separate beans or grounds, since foods and powders can clutter the X-ray image. Electric grinders with a spinning blade are a different case. TSA allows blenders in carry-on only if the blade has been removed, so a blade grinder could draw the same scrutiny, and checking it is the safer choice.",
+    "packingTip": "Brush out loose grounds, fold the crank handle into the grinder body, and keep your beans in one sealed bag on top so it is easy to lift out if an officer asks.",
     "amazonKeyword": "manual travel coffee grinder compact",
     "relatedSlugs": [
       "coffee-beans",
@@ -710,12 +722,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a manual coffee grinder in my carry-on?",
-        "answer": "Yes, manual burr coffee grinders and travel coffee presses are allowed in carry-on bags."
+        "question": "Can I bring a hand coffee grinder in my carry-on?",
+        "answer": "TSA has no grinder entry, but it rates Coffee/Espresso Maker and Coffee (Beans or Ground) Yes for carry-on, so a manual grinder likely clears screening."
       },
       {
-        "question": "Can a coffee grinder go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Can I fly with an AeroPress?",
+        "answer": "Very likely. A coffee press fits TSA's Coffee/Espresso Maker entry, which is rated Yes for carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring ground coffee through TSA security?",
+        "answer": "Yes. Coffee (Beans or Ground) is allowed in carry-on and checked bags, though officers may ask you to separate it for a clearer X-ray image."
+      },
+      {
+        "question": "Can I bring brewed coffee through the checkpoint?",
+        "answer": "Only 3.4 oz (100 ml) or less. TSA lets you bring an empty thermos or travel mug through and fill it after screening."
+      },
+      {
+        "question": "Is an electric blade grinder treated differently?",
+        "answer": "Possibly. TSA allows blenders in carry-on only with the blade removed, so a blade grinder may get similar treatment; packing it in checked bags avoids the question."
       }
     ]
   },
@@ -960,9 +984,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, creatine and collagen powders are allowed in carry-on and checked bags (powders over 12 oz / 350 ml in carry-on may undergo extra screening).",
-    "tsaRuleDetail": "TSA allows supplement powders like creatine monohydrate and collagen peptides in carry-on and checked luggage. Powder containers larger than 12 oz (350 ml) in carry-on may need to be placed in a separate bin for additional screening.",
-    "packingTip": "Keep creatine or collagen in labeled original travel tubs or single-serve stick packs to speed up security checks.",
+    "shortAnswer": "Yes. Creatine and collagen powders are allowed in carry-on and checked bags. In carry-on, powders over 12 oz (350 ml) must go in a separate bin for X-ray screening.",
+    "tsaRuleDetail": "TSA rates Protein or Energy Powders Yes for carry-on and Yes for checked bags, and Supplements is rated Yes in both as well. Creatine monohydrate and collagen peptides are supplement powders, so they fall under those entries. The condition is about screening, not a ban. TSA says powder-like substances greater than 12 oz (350 ml) must be placed in a separate bin for X-ray screening, they may require additional screening, and containers may need to be opened. For convenience, TSA encourages travelers to put non-essential powders over 12 oz in checked bags. The common trap is the ready-to-drink version. Once creatine or collagen is mixed in a shaker, it becomes a liquid, and liquids in carry-on are limited to containers of 3.4 oz (100 ml) or less in one quart-sized bag.",
+    "packingTip": "Portion doses into stick packs or small zip bags so your carry-on stays under 12 oz of powder, and bring the shaker bottle empty to fill with water after security.",
     "amazonKeyword": "creatine travel packs single serve",
     "relatedSlugs": [
       "protein-powder",
@@ -971,12 +995,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring creatine powder in my carry-on bag?",
-        "answer": "Yes, creatine and collagen powders are allowed in carry-on bags, though amounts over 12 oz (350 ml) may get extra screening."
+        "question": "Can I bring creatine powder in my carry-on?",
+        "answer": "Yes. TSA rates protein and energy powders Yes for carry-on, but powders over 12 oz (350 ml) must be placed in a separate bin for X-ray screening."
       },
       {
-        "question": "Should I keep creatine in its original container?",
-        "answer": "TSA does not strictly require it, but original labeled packaging or single-serve packets can reduce checkpoint delays."
+        "question": "Is there a limit on how much collagen powder I can fly with?",
+        "answer": "TSA's powder entry sets no maximum; it only requires powders over 12 oz (350 ml) in carry-on to be screened in a separate bin and encourages checking non-essential large amounts."
+      },
+      {
+        "question": "Will TSA open my creatine container?",
+        "answer": "It may. TSA says powders over 12 oz may require additional screening and containers may need to be opened."
+      },
+      {
+        "question": "Can I bring a shaker bottle with premixed creatine?",
+        "answer": "Only if it holds 3.4 oz (100 ml) or less. Bring the shaker empty instead, since TSA lets you take empty drink containers through and fill them afterward."
+      },
+      {
+        "question": "Can creatine and collagen go in checked luggage?",
+        "answer": "Yes. Both Protein or Energy Powders and Supplements are rated Yes for checked bags on TSA's list."
       }
     ]
   },
@@ -987,9 +1023,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, small 2 oz energy shots are allowed in carry-on inside your quart-sized liquids bag, and in checked bags.",
-    "tsaRuleDetail": "Because standard energy shots are about 1.93 fl oz (57 ml), they are under the 3.4 oz (100 ml) limit and allowed in carry-on luggage when placed inside your single quart-sized clear liquids bag.",
-    "packingTip": "Place energy shots inside your quart-sized liquids bag before reaching the X-ray belt.",
+    "shortAnswer": "Yes, with limits. Energy shots are liquids, so in carry-on each bottle must be 3.4 oz (100 ml) or less and fit in your quart bag. Checked bags can hold more.",
+    "tsaRuleDetail": "TSA's list has no entry for energy shots, but drinks are covered. Soda is rated Yes in carry-on only in containers of 3.4 oz (100 ml) or less, and Yes in checked bags. TSA's food FAQ adds that foods that are liquids, gels or aerosols must comply with the 3-1-1 liquids rule. That means each shot bottle must be travel size and must sit in your quart-sized bag with your toiletries. The limit is on the container size, not on how much is left inside. Shots that do not fit in your quart bag can go in checked baggage, where Soda carries no 3.4 oz limit. The look-alike that is easier to fly with is the powder version. TSA rates Protein or Energy Powders Yes in both bags, and only powders over 12 oz (350 ml) in carry-on need a separate bin.",
+    "packingTip": "Check how many shots fit in your quart bag next to your toiletries, then pack the rest of a multipack in checked luggage inside a zip bag in case a cap leaks.",
     "amazonKeyword": "energy shots travel pack 2oz",
     "relatedSlugs": [
       "soda-energy-drinks",
@@ -998,12 +1034,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring 5-Hour Energy shots in my carry-on?",
-        "answer": "Yes. Each bottle is under 3.4 oz (100 ml) and is allowed in carry-on inside your quart-sized liquids bag."
+        "question": "Can I bring 5-Hour Energy through TSA security?",
+        "answer": "Yes, if each bottle is 3.4 oz (100 ml) or less and fits in your quart-sized liquids bag, the same rule TSA applies to soda and other drinks."
       },
       {
-        "question": "Can I pack energy shots in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "How many energy shots can I take in my carry-on?",
+        "answer": "As many as fit in your quart-sized bag, since TSA limits each passenger to one quart-size bag of liquids, gels and aerosols."
+      },
+      {
+        "question": "Can I pack a full box of energy shots in checked luggage?",
+        "answer": "Yes. TSA rates drinks such as Soda Yes for checked bags, with no 3.4 oz limit listed there."
+      },
+      {
+        "question": "Are energy drink powders easier to fly with?",
+        "answer": "Yes. TSA rates Protein or Energy Powders Yes in both bags; only powders over 12 oz (350 ml) in carry-on need a separate bin."
+      },
+      {
+        "question": "Can I bring a can of energy drink through security?",
+        "answer": "Only if the can holds 3.4 oz (100 ml) or less, since TSA rates Soda that way for carry-on; larger cans belong in checked baggage."
       }
     ]
   }

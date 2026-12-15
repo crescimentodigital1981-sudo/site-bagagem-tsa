@@ -396,9 +396,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, compasses and handheld GPS units are allowed in carry-on and checked bags (keep spare loose lithium batteries in carry-on).",
-    "tsaRuleDetail": "TSA allows magnetic compasses and handheld GPS devices in carry-on and checked luggage. Keep any spare loose lithium batteries in carry-on baggage.",
-    "packingTip": "Pack a handheld GPS or compass in your daypack or outdoor gear pouch.",
+    "shortAnswer": "Yes. TSA allows a Navigation GPS in carry-on and checked bags. A lithium-powered unit in a checked bag must be fully off, and spare lithium batteries stay in carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Navigation GPS units Yes for carry-on bags and Yes for checked bags. The list has no entry for a magnetic compass, so a plain hand compass is not singled out. The battery is what adds conditions. The FAA says devices with lithium metal or lithium ion batteries should be carried in carry-on baggage, and that any such device in checked baggage must be completely powered off and protected to prevent unintentional activation or damage. Spare lithium batteries must be carried on, cannot be checked, and must be protected from damage and short circuit. Units that run on AA or AAA cells are simpler, since TSA's Dry batteries entry allows those in both bags. Watch for look-alike gear: a survival compass with a built-in blade falls under the Knives entry, which is No for carry-on.",
+    "packingTip": "Switch the GPS fully off, not to sleep mode, before it goes into a checked bag. Keep spare lithium cells in their retail packaging or a battery case inside your carry-on.",
     "amazonKeyword": "handheld gps compass outdoor travel",
     "relatedSlugs": [
       "tent-sleeping-bag",
@@ -407,12 +407,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a compass or handheld GPS in my carry-on?",
-        "answer": "Yes, compasses and handheld GPS units are allowed in carry-on bags."
+        "question": "Can I bring a handheld GPS through TSA security?",
+        "answer": "Yes. TSA lists Navigation GPS as allowed in carry-on bags, and the FAA recommends keeping lithium-powered devices in the cabin."
       },
       {
-        "question": "Can a handheld GPS go in checked luggage?",
-        "answer": "Yes, though spare loose lithium batteries should stay in carry-on."
+        "question": "Can I pack a GPS unit in checked luggage?",
+        "answer": "Yes, TSA allows it in checked bags, but the FAA requires a lithium-powered device in checked baggage to be completely powered off and protected from accidental activation."
+      },
+      {
+        "question": "Is a magnetic compass allowed on a plane?",
+        "answer": "TSA's What Can I Bring list has no compass entry, so it names no specific limit for one. A compass with a built-in blade would fall under the Knives entry, which is No for carry-on."
+      },
+      {
+        "question": "Where do spare batteries for my GPS go?",
+        "answer": "Spare lithium batteries go in carry-on only, protected from short circuit, per the FAA. Spare AA or AAA alkaline cells are allowed in both bags under TSA's Dry batteries entry."
+      },
+      {
+        "question": "Is there a size limit on lithium batteries in a GPS?",
+        "answer": "Yes. TSA limits lithium metal batteries to 2 grams of lithium each. Lithium ion batteries are limited to 100 Wh each, and the FAA allows spare lithium ion batteries of 101 to 160 Wh only with airline approval."
       }
     ]
   },

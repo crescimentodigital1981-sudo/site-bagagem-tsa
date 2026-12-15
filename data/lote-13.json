@@ -396,9 +396,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Muscle rub gels, creams, and roll-ons in carry-on must be 3.4 oz (100 ml) or less in your quart liquids bag; larger tubes go in checked bags.",
-    "tsaRuleDetail": "TSA classifies topical pain relief gels, creams, sprays, and roll-ons (like Biofreeze, Voltaren, or Bengay) under the 3-1-1 liquids rule in carry-on baggage. Most standard 3 oz roll-ons fit in carry-on, while larger sizes must be checked (unless declared as medically necessary).",
-    "packingTip": "Grab a 3 oz roll-on tube for carry-on trips so it fits right inside your quart-sized liquids bag.",
+    "shortAnswer": "Yes, with limits. Muscle rub gels, creams and roll-ons must be 3.4 oz (100 ml) or less in your carry-on liquids bag; larger tubes and jars can go in checked bags.",
+    "tsaRuleDetail": "TSA's Cream and Lotion entries are rated Yes for carry-on bags only in containers of 3.4 oz (100 ml) or less, and Yes for checked bags. Muscle rub gels, creams and roll-ons follow that 3-1-1 rule, in one quart-size bag per passenger. A larger tube may qualify as medication. TSA's Medications (Liquid) entry allows larger amounts of medically necessary liquids, gels, and aerosols in reasonable quantities for your trip, but you must declare them to officers at the checkpoint for inspection. Spray versions add an FAA layer. For medicinal and toiletry aerosols, each container may hold no more than 0.5 kg (18 oz) or 500 ml (17 fl oz), the total per person is capped at 2 kg (70 oz) or 2 L (68 fl oz), and the nozzle must be protected with a cap or other means. A gel heat pack is a separate case: TSA rates Heating Pad (Gel) No for carry-on and Yes for checked.",
+    "packingTip": "Choose a 3 oz roll-on or travel tube for carry-on trips and keep it in your quart bag. Seal it in a second zip bag, since menthol gels can leak and smell strong.",
     "amazonKeyword": "biofreeze roll on 3oz travel",
     "relatedSlugs": [
       "heating-patch-thermacare",
@@ -407,12 +407,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Biofreeze roll-on in my carry-on bag?",
-        "answer": "Yes, standard 3 oz (89 ml) roll-ons are under 3.4 oz and allowed in your quart-sized liquids bag."
+        "question": "Can I bring Biofreeze in my carry-on?",
+        "answer": "Yes, if the container is 3.4 oz (100 ml) or less and fits in your one quart-size liquids bag."
       },
       {
-        "question": "Can full-size muscle rub creams go in checked luggage?",
-        "answer": "Yes, larger tubes and sprays are allowed in checked bags."
+        "question": "Is Biofreeze spray allowed on a plane?",
+        "answer": "Yes. In carry-on it follows the 3.4 oz (100 ml) limit; the FAA caps medicinal aerosols at 500 ml (17 fl oz) per container and requires the nozzle to be protected, such as with a cap."
+      },
+      {
+        "question": "Can I bring a large tube of Voltaren gel through TSA?",
+        "answer": "Possibly. TSA allows larger amounts of medically necessary gels in reasonable quantities, but you must declare them at the checkpoint for inspection."
+      },
+      {
+        "question": "Do pain relief patches count as liquids at TSA?",
+        "answer": "Likely not. The 3-1-1 rule covers liquids, gels, aerosols, creams and pastes, so dry patches likely do not need to go in your quart bag."
+      },
+      {
+        "question": "Can full-size muscle rub go in checked luggage?",
+        "answer": "Yes. TSA rates Cream and Lotion Yes for checked bags."
       }
     ]
   },
@@ -540,9 +552,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, wheelchairs, walkers, and mobility aids are allowed through security and gate-checked free of charge (lithium mobility batteries have FAA rules).",
-    "tsaRuleDetail": "TSA screens wheelchairs, walkers, and mobility scooters at the checkpoint, and airlines transport mobility devices free of charge. If a power wheelchair or mobility scooter uses lithium-ion batteries, notify your airline in advance so they can verify battery watt-hour limits and safe handling.",
-    "packingTip": "Request wheelchair assistance with your airline at least 48 hours before departure and attach a clear instruction tag to power chairs.",
+    "shortAnswer": "Yes. Wheelchairs and walkers go through TSA screening and are allowed in both bags; powered chairs and scooters ride in the hold under FAA battery rules.",
+    "tsaRuleDetail": "TSA rates Wheelchairs, Walkers, Canes and Crutches Yes for carry-on and checked bags. At the checkpoint, TSA says walkers, crutches, canes and other mobility aids must undergo X-ray screening, and an officer will inspect any item that cannot fit through the X-ray. Some travelers may stay seated during screening. Powered devices follow a separate entry. TSA says battery powered wheelchairs and mobility devices are permitted through the checkpoint but not into the aircraft cabin. Lithium metal batteries are forbidden with these devices. TSA's entry says lithium-ion batteries must be removed from this type of device, with terminals protected, and carried in carry-on baggage only, and you must tell the airline where the battery is. The FAA limits a mobility aid's lithium-ion battery to 300 Wh and allows either one spare up to 300 Wh or two spares up to 160 Wh each. Advance arrangements with your airline may be necessary.",
+    "packingTip": "Tape a card to the chair with folding steps and the battery location, and carry any removable lithium battery in a protective pouch.",
     "amazonKeyword": "wheelchair travel tag medical equipment",
     "relatedSlugs": [
       "walking-cane-crutches",
@@ -551,12 +563,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I take my walker or wheelchair to the airplane gate?",
-        "answer": "Yes, you can use your wheelchair or walker to the gate and have it gate-checked free of charge."
+        "question": "Can I stay in my wheelchair during TSA screening?",
+        "answer": "In standard lanes you may remain seated if you are 75 or older. In TSA PreCheck lanes, anyone unable to stand or walk may stay seated."
       },
       {
-        "question": "Are lithium-battery mobility scooters allowed on planes?",
-        "answer": "Yes, subject to FAA watt-hour limits (typically up to 300 Wh for one battery or two 160 Wh batteries) and advance airline notification."
+        "question": "Will TSA X-ray my walker or cane?",
+        "answer": "Yes. TSA says walkers, crutches, canes and other mobility aids must undergo X-ray screening, and an officer inspects any aid too large for the machine."
+      },
+      {
+        "question": "Can my power wheelchair or mobility scooter come into the cabin?",
+        "answer": "No. TSA says battery powered wheelchairs and mobility devices may pass the checkpoint but are not permitted into the aircraft cabin."
+      },
+      {
+        "question": "What are the FAA battery limits for a lithium mobility scooter?",
+        "answer": "The battery may be up to 300 Wh, plus either one spare up to 300 Wh or two spares up to 160 Wh each, in carry-on baggage."
+      },
+      {
+        "question": "Are lithium metal batteries allowed in mobility devices?",
+        "answer": "No. TSA and the FAA both say lithium metal (non-rechargeable lithium) batteries are forbidden with wheelchairs and mobility devices."
       }
     ]
   },

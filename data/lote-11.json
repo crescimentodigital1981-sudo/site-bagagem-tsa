@@ -357,9 +357,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, dry flour, sugar, and baking mixes are allowed in carry-on and checked bags (powders over 12 oz / 350 ml in carry-on may undergo extra screening).",
-    "tsaRuleDetail": "TSA allows dry baking ingredients like flour, sugar, cocoa, and cake mixes in carry-on and checked luggage. Powder-like substances over 12 oz (350 ml) in carry-on may need to be placed in a separate bin for additional screening.",
-    "packingTip": "Pack large bags of flour or baking mixes in checked luggage to avoid carry-on powder screening delays.",
+    "shortAnswer": "Yes. Dry flour, sugar and baking mixes are allowed in carry-on and checked bags, but powders over 12 oz (350 ml) in a carry-on may need a separate X-ray bin.",
+    "tsaRuleDetail": "TSA's food FAQ says you may pack food in carry-on or checked bags, but all food must be X-rayed. Flour, sugar and cake mixes have no item page, but Spices (dry) and Salt are rated Yes in both bags, and TSA says solid food items can go in either bag. The powder policy is the catch. TSA's Protein or Energy Powders entry says powder-like substances greater than 12 oz. / 350 mL must be placed in a separate bin for X-ray screening. On flights to the US from international airports, TSA says such powders may require additional screening, and ones that cannot be resolved are disposed of. TSA suggests placing powders in your checked bag. Wet ingredients like vanilla extract and syrups are liquids, and TSA says those must comply with the 3-1-1 rule in carry-on bags. On flights arriving in the US, CBP requires travelers to declare plant products.",
+    "packingTip": "Double-bag flour and sugar in zip-top bags, keeping the original labeled package inside when you can, so a split bag does not coat your clothes. Large sacks belong in a checked suitcase.",
     "amazonKeyword": "airtight dry food travel storage bags",
     "relatedSlugs": [
       "pancake-waffle-mix",
@@ -368,12 +368,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring flour or sugar in my carry-on bag?",
-        "answer": "Yes, though powder quantities over 12 oz (350 ml) in carry-on may require extra TSA screening."
+        "question": "How much flour can I bring in my carry-on?",
+        "answer": "TSA sets no cap on flour. Powders over 12 oz. / 350 mL in carry-on go in a separate bin for X-ray, and on flights to the US from abroad, ones that cannot be resolved are disposed of."
       },
       {
-        "question": "Can baking mixes go in checked luggage?",
-        "answer": "Yes, dry baking mixes are allowed in checked bags."
+        "question": "Do I have to take flour or sugar out of my bag at security?",
+        "answer": "Possibly. Officers may ask you to separate foods and powders that clutter bags, and powders over 12 oz. / 350 mL go in a separate bin for X-ray."
+      },
+      {
+        "question": "Can I bring a boxed cake mix through TSA?",
+        "answer": "Yes. A dry boxed mix is solid food, which TSA says can go in carry-on or checked bags, though a box over 12 oz may be screened separately as a powder."
+      },
+      {
+        "question": "Can I bring vanilla extract with my baking supplies?",
+        "answer": "Only in containers of 3.4 oz (100 ml) or less in carry-on, under the 3-1-1 rule; larger bottles go in checked bags."
+      },
+      {
+        "question": "Can I bring flour into the US from another country?",
+        "answer": "Likely yes, if you declare it. CBP requires all travelers entering the United States to declare plant and animal products, and penalties for failing to declare prohibited agricultural products may reach $1,000 for a first offense."
       }
     ]
   },

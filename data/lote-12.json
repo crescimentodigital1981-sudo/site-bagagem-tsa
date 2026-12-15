@@ -240,9 +240,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, graphing calculators and scientific calculators are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows standard and graphing calculators in carry-on and checked luggage without restriction.",
-    "packingTip": "Slide the hard protective cover onto your graphing calculator before packing it in your backpack.",
+    "shortAnswer": "Yes. Graphing and scientific calculators such as the TI-84 are allowed in carry-on and checked bags; TSA rates similar electronics like tablets Yes in both.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no calculator entry, so the answer comes from comparable electronics. Tablets, Cell Phones and Navigation GPS units are all rated Yes for carry-on and checked bags with no special instructions. In standard lanes, TSA asks travelers to place personal electronics larger than a cell phone in bins for X-ray screening, so a graphing calculator may need its own bin. Calculators that run on AAA or button cells fall under the FAA's note that most dry alkaline batteries, including AAA and button cells, are allowed in both carry-on and checked bags, as long as they are protected from damage and short circuits. If your model has a built-in rechargeable lithium-ion battery, the FAA says devices like that should be carried in carry-on baggage, and in checked bags they must be completely powered off and protected from accidental activation. Spare lithium batteries are never allowed in checked bags.",
+    "packingTip": "Slide the hard cover on, switch the calculator off, and pack it flat in a laptop sleeve or folder so heavier items do not press on the screen. Spare AAA batteries can stay in their retail pack.",
     "amazonKeyword": "graphing calculator hard travel case",
     "relatedSlugs": [
       "pen-pencil",
@@ -251,12 +251,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a TI-84 graphing calculator in my carry-on?",
-        "answer": "Yes, graphing and scientific calculators are allowed in carry-on bags."
+        "question": "Can I bring a TI-84 calculator in my carry-on?",
+        "answer": "Yes. TSA has no calculator entry, but it rates similar handheld electronics such as tablets and cell phones Yes for carry-on bags."
       },
       {
-        "question": "Do I need to take a calculator out at TSA security?",
-        "answer": "No, calculators are small electronics and can stay inside your bag during screening."
+        "question": "Do I need to take my calculator out of my bag at TSA?",
+        "answer": "Possibly. In standard lanes, TSA asks travelers to place all personal electronics larger than a cell phone in bins for X-ray screening."
+      },
+      {
+        "question": "Can I pack a graphing calculator in checked luggage?",
+        "answer": "Yes. If it has a rechargeable lithium-ion battery, the FAA says to power it completely off and protect it from accidental activation or damage."
+      },
+      {
+        "question": "Can I bring spare calculator batteries on a plane?",
+        "answer": "Yes. The FAA allows most dry alkaline batteries, such as AAA and button cells, in both bags if protected from short circuits; spare lithium batteries must stay in carry-on."
+      },
+      {
+        "question": "Is a calculator with a lithium coin cell allowed?",
+        "answer": "Yes. TSA limits lithium metal batteries to 2 grams of lithium per battery, and a small coin cell in a calculator is likely well under that."
       }
     ]
   },
@@ -384,9 +396,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, Ethernet cables and USB-C network adapters are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows all networking cables and USB adapters in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Pack a slim flat Cat6 cable for fast, reliable wired internet in hotels.",
+    "shortAnswer": "Yes. Ethernet cables and USB-C Ethernet adapters are allowed in carry-on and checked bags; TSA only asks that you pack electronics with all cords wrapped.",
+    "tsaRuleDetail": "TSA does not list Ethernet cables or network adapters by name, but the closest entries are clear. Extension Cord is rated Yes for carry-on and checked bags, and TSA's note asks travelers to pack electronics carefully, making sure all cords are wrapped. Disassembled computer parts and external hard drives are also Yes in both bags, which likely covers a small USB-C dongle. A plain cable or adapter holds no battery, so FAA lithium rules do not apply. Confusion comes from what sits beside them in a tech pouch. A travel router or USB-C hub with a built-in battery counts as a lithium device: the FAA says those should ride in carry-on and must be fully powered off and protected in checked bags. A power bank is stricter still, since TSA rates Power Banks Yes for carry-on and No for checked bags. Laptops must come out of the bag into a separate bin for X-ray screening; TSA gives no such instruction for cables.",
+    "packingTip": "Coil the cable loosely with a hook-and-loop tie and keep it with the adapter in a small tech pouch. A short flat cable takes up little room and slides easily beside a laptop sleeve.",
     "amazonKeyword": "flat ethernet cable usb c adapter travel",
     "relatedSlugs": [
       "travel-router",
@@ -396,11 +408,23 @@
     "faqs": [
       {
         "question": "Are Ethernet cables allowed in carry-on bags?",
-        "answer": "Yes, Ethernet cables and adapters are allowed in carry-on and checked luggage."
+        "answer": "Yes. TSA's closest entry, Extension Cord, is rated Yes for carry-on with a note to keep all cords wrapped."
       },
       {
-        "question": "Can I pack Ethernet cables in checked bags?",
-        "answer": "Yes, they are allowed in checked bags."
+        "question": "Can I pack a long Ethernet cable in checked luggage?",
+        "answer": "Yes. Extension Cord is also Yes for checked bags, though TSA recommends packing expensive or fragile electronics in your carry-on."
+      },
+      {
+        "question": "Is a USB-C hub with an Ethernet port allowed through security?",
+        "answer": "Likely yes. A hub without a battery is like other computer parts, and TSA rates disassembled computer parts and external hard drives Yes in both bags."
+      },
+      {
+        "question": "Can I check a travel router that has a built-in battery?",
+        "answer": "Only if it is completely powered off and protected from accidental activation, as the FAA requires for lithium devices; spare lithium batteries are never allowed in checked bags."
+      },
+      {
+        "question": "Does an Ethernet adapter go in my 3-1-1 bag?",
+        "answer": "No. The 3-1-1 rule covers liquids, gels, aerosols, creams and pastes, not cables or electronics."
       }
     ]
   },
@@ -411,9 +435,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, smartphone gimbals like DJI Osmo Mobile are allowed in carry-on bags (keep built-in lithium battery gimbals in carry-on).",
-    "tsaRuleDetail": "TSA allows handheld smartphone stabilizers and gimbals in carry-on and checked luggage. Because gimbals contain rechargeable lithium batteries and delicate motors, carry-on baggage is recommended.",
-    "packingTip": "Fold the gimbal into its locked transport position inside a padded pouch.",
+    "shortAnswer": "Yes. Phone gimbals like the DJI Osmo are allowed in carry-on bags; in checked bags the FAA says a lithium-powered gimbal must be fully off and protected.",
+    "tsaRuleDetail": "TSA has no entry for gimbals, so the rating comes from close matches. Selfie Stick, Tripods and Digital Cameras are all rated Yes for carry-on and checked bags, and the Digital Cameras entry adds a reminder to check with your airline that carry-on items fit in the overhead bin. What sets a gimbal apart is its built-in rechargeable lithium battery. The FAA says devices with lithium batteries should be carried in carry-on baggage, and if they go in a checked bag they must be completely powered off and protected to prevent unintentional activation or damage. That condition is why the checked rating here is limited. A spare battery grip or power bank is treated differently from the gimbal itself: TSA says spare lithium batteries, including power banks, must be carried in carry-on baggage only. The FAA allows lithium-ion batteries up to 100 Wh, requires airline approval from 101 to 160 Wh, and forbids anything larger.",
+    "packingTip": "Lock the arms in the folded position, switch the gimbal off, and keep it in its case inside your carry-on. Pack any spare battery handle or power bank in the same bag, never in a checked suitcase.",
     "amazonKeyword": "smartphone gimbal hard travel case",
     "relatedSlugs": [
       "gimbal-stabilizer",
@@ -422,12 +446,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a DJI Osmo smartphone gimbal in my carry-on?",
-        "answer": "Yes, phone gimbals are allowed in carry-on luggage."
+        "question": "Can I bring a DJI Osmo gimbal in my carry-on?",
+        "answer": "Yes. TSA rates similar camera gear such as selfie sticks and tripods Yes for carry-on bags, and the FAA says lithium devices should travel in the cabin."
       },
       {
-        "question": "Can a smartphone gimbal go in checked luggage?",
-        "answer": "Yes, if powered off and protected, though carry-on is safer for the motors and battery."
+        "question": "Can I put a phone gimbal in checked luggage?",
+        "answer": "Yes, if it is completely powered off and protected from accidental activation or damage, which the FAA requires for lithium devices in checked bags."
+      },
+      {
+        "question": "Is a tripod leg or extension rod for my gimbal allowed?",
+        "answer": "Yes. TSA's Tripods entry is rated Yes for both carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack spare gimbal batteries in checked bags?",
+        "answer": "No. TSA says spare lithium ion and lithium metal batteries, including power banks, must be carried in carry-on baggage only."
+      },
+      {
+        "question": "What should I do if my gimbal overheats during the flight?",
+        "answer": "Tell the crew right away. The FAA says passengers should notify flight crew immediately if a lithium battery or device is overheating, expanding, smoking or burning."
       }
     ]
   },
@@ -633,9 +669,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Yes, wireless e-reader page turner remotes and clips are allowed in carry-on bags (keep small rechargeable remotes in carry-on).",
-    "tsaRuleDetail": "TSA allows RF and Bluetooth e-reader page turners in carry-on and checked luggage. Carry-on is recommended for small rechargeable battery gadgets.",
-    "packingTip": "Tuck the remote and clip into your Kindle sleeve so you can read hands-free under a flight blanket.",
+    "shortAnswer": "Yes. E-reader page turner remotes are allowed in carry-on bags; a rechargeable one in a checked bag must be powered off and protected, per FAA lithium rules.",
+    "tsaRuleDetail": "No TSA entry names page turner remotes, clips or e-reader stands. The nearest matches are rated Yes for both carry-on and checked bags: Tablets, Cell Phones and Remote Controlled Cars. The power source decides the details. A remote with a built-in rechargeable lithium battery falls under FAA guidance for portable electronic devices: it should be carried in carry-on baggage, and in a checked bag it must be completely powered off and protected to prevent unintentional activation or damage. That condition is why the checked rating here is limited. Remotes that run on AAA alkaline cells fit the FAA's note that most dry alkaline batteries are allowed in both bags if protected from damage and short circuits. Whether you can use a Bluetooth or RF remote during the flight is an airline question rather than a TSA one, so check with your airline.",
+    "packingTip": "Switch the remote off, or leave its battery pull-tab in, so a pressed button does not drain it mid-trip. Clip the remote to your e-reader case and keep both in your personal item.",
     "amazonKeyword": "kindle page turner remote travel",
     "relatedSlugs": [
       "tablet-ipad",
@@ -644,12 +680,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I use a Kindle page turner remote on an airplane?",
-        "answer": "Yes, RF and Bluetooth page turners are allowed through TSA and on board flights."
+        "question": "Can I bring a Kindle page turner remote through TSA?",
+        "answer": "Yes. TSA has no specific entry, but similar small electronics such as tablets and cell phones are rated Yes for carry-on bags."
       },
       {
-        "question": "Can a page turner go in checked luggage?",
-        "answer": "Yes, though carry-on is safer for small rechargeable electronics."
+        "question": "Can I use a Bluetooth page turner on the plane?",
+        "answer": "TSA's rules cover what passes the checkpoint, not in-flight use, so check with your airline about using Bluetooth or RF devices on board."
+      },
+      {
+        "question": "Can a rechargeable page turner go in checked luggage?",
+        "answer": "Yes, but the FAA says lithium devices in checked bags must be completely powered off and protected to prevent unintentional activation or damage."
+      },
+      {
+        "question": "Can I bring my Kindle in my carry-on?",
+        "answer": "Yes. TSA rates Tablets Yes for carry-on and checked bags, and the FAA lists tablets among devices that should travel in carry-on baggage."
+      },
+      {
+        "question": "Are spare coin batteries for the remote allowed?",
+        "answer": "Yes, in carry-on. TSA says spare lithium metal batteries must be carried in carry-on baggage only, and each is limited to 2 grams of lithium."
       }
     ]
   },

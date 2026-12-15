@@ -84,9 +84,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, full-size gaming consoles like PS5 and Xbox are allowed in carry-on and checked bags (carry-on is safer against rough handling).",
-    "tsaRuleDetail": "TSA allows home gaming consoles in carry-on and checked luggage. In standard security lanes, you may be asked to place large consoles in a separate bin for X-ray screening, similar to laptops.",
-    "packingTip": "Use a padded gaming console travel backpack in your carry-on and pack controllers and HDMI cables in separate pockets.",
+    "shortAnswer": "Yes. TSA rates PlayStation, Xbox and full-sized consoles Yes in carry-on and checked bags. Put the console in its own bin at screening; TSA suggests carrying it on.",
+    "tsaRuleDetail": "TSA's list has separate entries for Playstation, Xbox and Full Sized Video Game Consoles, and all three are rated Yes for carry-on and Yes for checked bags. The consoles entry asks you to place the console in a separate bin for X-ray screening, much like a laptop. The Playstation and Xbox entries ask you to wrap all cords. TSA recommends carry-on for expensive, fragile electronics and says to check with the airline that they fit in the overhead bin or under the seat. Wireless controllers bring in the battery rules. The FAA lists games among portable electronic devices with lithium batteries, says they should be carried in carry-on baggage, and requires any in checked bags to be completely powered off and protected from accidental activation. Spare lithium batteries and power banks are carry-on only; TSA rates Power Banks No for checked bags.",
+    "packingTip": "Wrap the HDMI and power cables, keep the controllers with you in the cabin, and pack the console at the top of your bag so you can lift it out quickly for its own bin.",
     "amazonKeyword": "ps5 xbox travel carrying case padded",
     "relatedSlugs": [
       "gaming-console",
@@ -95,12 +95,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a PS5 or Xbox in my carry-on bag?",
-        "answer": "Yes, full-size gaming consoles are allowed in carry-on luggage, provided the bag fits airline size limits."
+        "question": "Can I bring a PS5 in my carry-on?",
+        "answer": "Yes. TSA's Playstation entry is Yes for carry-on, and TSA recommends carrying expensive, fragile electronics with you rather than checking them."
       },
       {
-        "question": "Do I have to take my PS5 or Xbox out at TSA security?",
-        "answer": "In standard screening lanes, large electronics like gaming consoles usually need to be placed in a separate bin."
+        "question": "Do I have to take my Xbox out of my bag at airport security?",
+        "answer": "Yes. TSA's Full Sized Video Game Consoles entry says to place the console in a separate bin for X-ray screening."
+      },
+      {
+        "question": "Can I put a gaming console in checked luggage?",
+        "answer": "Yes, TSA allows it, though it recommends carry-on. Any lithium-powered controllers in checked bags must be completely powered off, per the FAA."
+      },
+      {
+        "question": "Can I bring extra controllers and a power bank for gaming?",
+        "answer": "Controllers can travel in either bag, but lithium-powered ones must be completely powered off in checked bags, per the FAA. The power bank must stay in carry-on; TSA rates Power Banks No for checked bags."
+      },
+      {
+        "question": "Will my airline let me carry a console bag on board?",
+        "answer": "TSA does not set that. Its Playstation entry tells you to check with the airline that the item fits in the overhead bin or under the seat."
       }
     ]
   },
@@ -187,11 +199,11 @@
     "name": "Coin Cell Batteries (CR2032 / Button Batteries)",
     "category": "Electronics",
     "categorySlug": "electronics",
-    "carryOnStatus": "YES",
+    "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Spare lithium coin cell batteries (like CR2032) must travel in carry-on bags with terminals protected; installed coin batteries are allowed in checked bags.",
-    "tsaRuleDetail": "Under FAA rules, spare loose lithium metal batteries—including CR2032 coin cells—must be packed in carry-on baggage in their original blister packaging or taped to prevent short circuits. Devices with coin cells already installed (like AirTags or watches) are allowed in checked bags.",
-    "packingTip": "Keep spare CR2032 batteries sealed in their factory blister card inside your carry-on.",
+    "shortAnswer": "Yes, with limits. Spare CR2032 coin cells ride in carry-on only, with terminals protected. The FAA allows bag trackers in checked bags up to 0.3 grams of lithium metal.",
+    "tsaRuleDetail": "Lithium coin cells such as the CR2032 are non-rechargeable lithium batteries of the kind the FAA lists for watches and small electronics. TSA's lithium battery entry says spare (uninstalled) lithium ion and lithium metal batteries must be carried in carry-on baggage only, and lithium metal batteries are limited to 2 grams of lithium per battery. The FAA adds that spare batteries must be protected from damage and short circuit. Retail packaging, a battery case, a plastic pouch or non-metallic tape over the terminals all work, per its chart. Batteries already inside a device follow different rules. TSA rates lithium batteries in a device Yes for checked bags with special instructions, and the FAA says devices in checked baggage must be completely powered off and protected from unintentional activation. Baggage location tracking devices, or bag tags, have their own FAA row: they are allowed in checked bags if they do not exceed 0.3 grams of lithium metal or 2.7 watt hours. An AirTag used to track a bag likely falls under that row.",
+    "packingTip": "Leave spare CR2032 cells on their original blister card, or put each one in a small plastic bag, and keep them in your carry-on away from loose coins and keys.",
     "amazonKeyword": "cr2032 lithium coin battery pack",
     "relatedSlugs": [
       "airtag-tracker",
@@ -200,12 +212,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I pack spare CR2032 coin batteries in checked luggage?",
-        "answer": "No. Spare loose lithium coin batteries must go in carry-on luggage in protective packaging."
+        "question": "Can I pack spare CR2032 batteries in checked luggage?",
+        "answer": "No. TSA and the FAA both say spare lithium metal batteries must be carried in carry-on baggage only."
       },
       {
-        "question": "Are AirTags with CR2032 batteries installed allowed in checked luggage?",
-        "answer": "Yes, devices with installed coin batteries are allowed in both checked and carry-on bags."
+        "question": "Can I put an AirTag in my checked bag?",
+        "answer": "Likely yes. The FAA allows baggage location tracking devices, or bag tags, in checked bags if they do not exceed 0.3 grams of lithium metal or 2.7 watt hours."
+      },
+      {
+        "question": "How do I protect coin batteries from short circuit?",
+        "answer": "The FAA lists retail packaging, a battery case or sleeve, a plastic bag or protective pouch, or non-metallic tape over the terminals."
+      },
+      {
+        "question": "Is there a size limit on lithium coin batteries for flights?",
+        "answer": "Yes. TSA limits lithium metal (non-rechargeable) batteries to 2 grams of lithium per battery."
+      },
+      {
+        "question": "Are alkaline button batteries treated the same as lithium coin cells?",
+        "answer": "No. The FAA lists button cells among dry batteries allowed in carry-on and checked bags, as long as the terminals are protected from short circuit."
       }
     ]
   },
@@ -567,9 +591,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, foam or cork yoga blocks and stretching straps are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows yoga blocks, straps, and lightweight exercise accessories in carry-on and checked luggage with no restrictions.",
-    "packingTip": "Pack lightweight EVA foam blocks instead of heavy cork blocks to save weight.",
+    "shortAnswer": "Yes. TSA lists foam yoga blocks and yoga mats as Yes for carry-on and checked bags, and its Rope entry, the closest match for a strap, is Yes in both too.",
+    "tsaRuleDetail": "TSA's What Can I Bring list rates Foam Yoga Blocks Yes for carry-on and checked bags, with no size or quantity note. The Yoga Mat entry carries the same rating. TSA has no entry for cork or bamboo blocks or for straps. Cork and bamboo blocks are solid props with no blade or point, so they will likely be screened like foam ones, though that is an inference. A cotton or nylon strap is closest to TSA's Rope entry, which is also Yes in both bags. A strap with a metal D-ring or cinch buckle may stand out on the X-ray image, and an officer may look inside the bag. Carry-on weight limits for heavy cork blocks are set by your airline, not TSA.",
+    "packingTip": "Lay the blocks flat at the bottom of your bag and wrap the strap around them so the buckle sits on top, so things stay tidy if an officer opens the bag.",
     "amazonKeyword": "lightweight foam yoga block strap set",
     "relatedSlugs": [
       "yoga-mat",
@@ -578,12 +602,24 @@
     ],
     "faqs": [
       {
-        "question": "Are yoga blocks allowed in carry-on bags?",
-        "answer": "Yes, foam and cork yoga blocks are allowed in carry-on and checked luggage."
+        "question": "Can I bring cork yoga blocks on a plane?",
+        "answer": "TSA's list names only foam yoga blocks, which are Yes in both bags. A cork block is a similar solid prop and is likely treated the same way."
       },
       {
-        "question": "Can I bring a stretching strap on a plane?",
-        "answer": "Yes, yoga and stretching straps are allowed in carry-on and checked bags."
+        "question": "Is a yoga strap with a metal buckle allowed in carry-on?",
+        "answer": "TSA has no strap entry, but its Rope entry is Yes for carry-on and checked bags. A metal D-ring is not a blade, though it may lead the officer to inspect the bag."
+      },
+      {
+        "question": "Can I bring a yoga block set in checked luggage?",
+        "answer": "Yes. Foam Yoga Blocks and Yoga Mat are both rated Yes for checked bags, and TSA lists no size or quantity limit."
+      },
+      {
+        "question": "Can I carry my yoga mat onto the plane with my blocks?",
+        "answer": "Yes. TSA rates the Yoga Mat entry Yes for carry-on bags; your airline decides whether it counts as an extra item."
+      },
+      {
+        "question": "Can I pack a massage tool with my yoga kit?",
+        "answer": "TSA's Massagers entry is Yes for carry-on and checked bags. If it runs on a built-in lithium battery, the FAA says it should ride in carry-on, and in checked bags it must be fully powered off and protected."
       }
     ]
   },
@@ -1023,9 +1059,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, portable hotel door locks and rubber doorstop alarms are allowed in both carry-on and checked bags.",
-    "tsaRuleDetail": "TSA allows compact metal or plastic portable door locks and doorstop alarms in carry-on and checked luggage without restriction.",
-    "packingTip": "Pack a lightweight portable door lock in your personal item for extra security in hotels or short-term rentals.",
+    "shortAnswer": "Yes. TSA has no specific entry for portable door locks or doorstop alarms, but similar items like clocks and AA or AAA batteries are rated Yes in both bags.",
+    "tsaRuleDetail": "TSA's list does not name portable door locks, door jammers or doorstop alarms, so there is no official rating. A portable lock is a small metal plate and latch with no blade or point, so it will likely pass like other everyday hardware, though that is an inference and not a TSA ruling. Doorstop alarms run on batteries, and TSA's Dry batteries entry for AA, AAA, C and D cells is Yes in both bags, provided batteries are protected from damage and short circuits. An alarm with a built-in lithium battery should go in carry-on, per the FAA, and must be fully powered off and protected if checked. The look-alike to watch is a safety gadget with pepper spray, which TSA rates No for carry-on.",
+    "packingTip": "Pack a doorstop alarm with its switch off, or take the battery out and cover the terminals, so it cannot start shrieking inside your bag.",
     "amazonKeyword": "portable hotel door lock travel security",
     "relatedSlugs": [
       "keychain-pepper-alarm-whistle",
@@ -1034,12 +1070,24 @@
     ],
     "faqs": [
       {
-        "question": "Are portable hotel door locks allowed through TSA carry-on?",
-        "answer": "Yes, portable door locks and doorstop alarms are allowed in carry-on bags."
+        "question": "Can I bring a door security bar in my carry-on?",
+        "answer": "TSA has no door bar entry. Its Crowbars entry is No for carry-on and Yes for checked, so a long, heavy metal bar is likely safer in a checked bag."
+      },
+      {
+        "question": "Do I have to remove the battery from a doorstop alarm to fly?",
+        "answer": "No. TSA rates Dry batteries Yes in both bags if they are protected from damage. If the alarm has a built-in lithium battery, the FAA requires it to be completely powered off in checked bags."
+      },
+      {
+        "question": "Can I bring a personal safety alarm with pepper spray?",
+        "answer": "Not in carry-on, where TSA rates pepper spray No. One 4 fl. oz. (118 ml) container is allowed in checked baggage if it has a safety mechanism to prevent accidental discharge."
+      },
+      {
+        "question": "Can TSA open my bag to look at a portable door lock?",
+        "answer": "Yes. TSA says its officers must be able to inspect baggage and contents when the need arises, and it places a Notice of Baggage Inspection in a checked bag it inspects."
       },
       {
         "question": "Can a portable door lock go in checked luggage?",
-        "answer": "Yes, they are allowed in checked bags."
+        "answer": "Very likely yes. The lock has no blade or fuel, and an alarm's AA or AAA cells are Yes in checked bags under TSA's Dry batteries entry."
       }
     ]
   },
