@@ -8773,9 +8773,9 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, blood glucose meters, test strips, lancing devices, and lancets are allowed in carry-on bags with no restrictions.",
-    "tsaRuleDetail": "TSA allows blood glucose monitors, test strip vials, lancets, lancing pens, and control solutions in carry-on luggage as essential diabetes supplies. Test strips and meters are solid medical items, and small control solution bottles are tiny (or medically exempt if declared). Always pack glucose monitoring supplies in your carry-on bag so they stay accessible and protected from extreme temperatures.",
-    "packingTip": "Store your glucometer, test strips, lancets, and fast-acting glucose tablets together in a dedicated zippered diabetic pouch in your carry-on.",
+    "shortAnswer": "Yes. TSA lists blood sugar test kits as allowed in carry-on and checked bags. Tell the TSA officer you have diabetes and are carrying your supplies with you.",
+    "tsaRuleDetail": "TSA's What Can I Bring list includes a blood sugar test kit entry, allowed in carry-on and checked bags. Its instruction is to notify the TSA officer that you have diabetes and are carrying your supplies with you. The same entry says insulin pumps and supplies must be accompanied by insulin, and insulin in any form or dispenser must be clearly identified. TSA does not list lancets or test strips by name; they are part of a test kit, so the kit entry is the one to reason from. Insulin is allowed in carry-on with special instructions: let officers know you have medically necessary liquids and place them in a bin separately for X-ray screening. Unused syringes are allowed when accompanied by injectable medication, and used syringes must be in a sharps disposal container or similar hard-surface container. If you wear a pump or continuous glucose monitor, tell the officer before screening; TSA advises asking the manufacturer whether the device can go through X-ray, a metal detector or advanced imaging. Devices with lithium batteries should be carried in carry-on.",
+    "packingTip": "Keep the meter, strips, lancets and insulin together in one clear pouch in your carry-on so you can hand everything over in a single bin. Pack extra strips in case of delays.",
     "amazonKeyword": "diabetic travel case organizer glucometer test strips",
     "relatedSlugs": [
       "insulin",
@@ -8785,16 +8785,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring lancets and a lancing device through TSA?",
-        "answer": "Yes, lancets and lancing devices are permitted in carry-on luggage for diabetes management."
+        "question": "Do test strips and lancets count toward the TSA liquids limit?",
+        "answer": "No. They are solid supplies covered by TSA's blood sugar test kit entry, which allows the kit in carry-on and checked bags."
       },
       {
-        "question": "Does a glucometer have to go through the X-ray machine?",
-        "answer": "You can place it in your carry-on for X-ray or ask TSA for a visual/hand inspection if preferred."
+        "question": "Can I bring juice for low blood sugar through security?",
+        "answer": "If juice is medically necessary for you, TSA's liquid medications entry allows larger amounts in reasonable quantities for your trip when declared at the checkpoint."
       },
       {
-        "question": "Should I keep test strips in my carry-on instead of checked bags?",
-        "answer": "Yes, keeping diabetes supplies in your carry-on avoids lost bags and cargo temperature extremes."
+        "question": "Should my CGM go through the airport body scanner?",
+        "answer": "TSA advises checking with the device manufacturer about X-ray, metal detector or advanced imaging screening, and telling the officer about the device first."
+      },
+      {
+        "question": "Can I bring used lancets or syringes home on the plane?",
+        "answer": "TSA allows used syringes in a sharps disposal container or similar hard-surface container; lancets are not listed by name, so pack them the same way."
+      },
+      {
+        "question": "Who can help with diabetes screening at the airport?",
+        "answer": "Call TSA Cares at (855) 787-2227 before your trip, or ask for a Passenger Support Specialist at the checkpoint."
       }
     ]
   },
@@ -9389,9 +9397,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, passport holders, boarding pass wallets, and travel document organizers are allowed through TSA and should always stay with you.",
-    "tsaRuleDetail": "TSA allows leather, nylon, or RFID-blocking passport covers and document wallets through all airport security checkpoints. You will normally slide your physical ID or passport out of any sleeve when handing it to the TSA officer for identity verification. Never pack passports or vital travel documents in checked luggage.",
-    "packingTip": "Keep your passport, printed itinerary/vaccinations if needed, and a pen inside a zippered travel document organizer in your personal item—and remove your ID from tight sleeves before reaching the checkpoint.",
+    "shortAnswer": "Yes. TSA's list has no entry restricting passport holders or document wallets, so any bag works. A valid passport works for domestic flights in place of REAL ID.",
+    "tsaRuleDetail": "TSA does not list passport holders or travel wallets by name, and its list has no entry restricting leather, fabric, zippers or RFID-blocking linings. What matters is what goes inside. USA.gov explains that if you do not upgrade your driver's license or state ID to a REAL ID, you can use a passport. The State Department says a passport card is valid for domestic air travel as an alternative to REAL ID, but it is not valid for international travel by air, so you need a passport book for flights abroad; the card works for land and sea entry from Canada, Mexico, Bermuda and some Caribbean destinations. Some document wallets have a built-in tracker or a small battery. Lithium battery rules apply to those: spare lithium batteries must be in carry-on, and lithium metal cells are limited to 2 grams of lithium each. Keep the holder in your personal item rather than checked luggage, since you will show your ID to the officer at the checkpoint.",
+    "packingTip": "Use one holder for your passport, boarding pass and a pen for arrival forms, and keep it in the same pocket every time. Store a photo of your passport ID page separately from the passport.",
     "amazonKeyword": "rfid passport holder travel document wallet organizer",
     "relatedSlugs": [
       "cash-currency",
@@ -9401,16 +9409,24 @@
     ],
     "faqs": [
       {
-        "question": "Do I need to take my passport out of its cover at TSA?",
-        "answer": "Yes, officers typically ask you to remove your ID or passport from its holder so they can scan or inspect it clearly."
+        "question": "Can I use my passport instead of a REAL ID for domestic flights?",
+        "answer": "Yes. USA.gov says that if you do not upgrade your license or state ID, you can use a passport."
       },
       {
-        "question": "Are RFID-blocking passport wallets allowed through security?",
-        "answer": "Yes, RFID-blocking wallets and sleeves are completely allowed on flights."
+        "question": "Can I fly within the US with a passport card?",
+        "answer": "Yes. The State Department says the passport card is valid for domestic air travel as an alternative to REAL ID."
       },
       {
-        "question": "Should I ever put my passport in checked baggage?",
-        "answer": "No—always keep your passport in your carry-on bag or on your person."
+        "question": "Can I use a passport card to fly to Mexico or Canada?",
+        "answer": "No. The State Department says the card is not valid for international travel by air; it works for land and sea entry."
+      },
+      {
+        "question": "Do RFID-blocking passport wallets cause problems at TSA?",
+        "answer": "TSA's list has no entry restricting RFID-blocking wallets, and you take your ID out to show the officer anyway."
+      },
+      {
+        "question": "Can I keep a tracker inside my document wallet?",
+        "answer": "Yes, but spare lithium batteries must stay in carry-on, and lithium metal cells are limited to 2 grams of lithium each."
       }
     ]
   },

@@ -396,9 +396,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Toy guns are allowed only in checked bags if they look realistic. Squirt guns and Nerf blasters that resemble real firearms are not allowed in carry-on.",
-    "tsaRuleDetail": "TSA generally permits toy weapons but recommends packing them in checked baggage. Squirt guns, Nerf guns, toy swords and other items that resemble realistic firearms or weapons are prohibited in the cabin, and officers have final say.",
-    "packingTip": "Pack toy blasters and foam darts in your child's checked suitcase, and keep a different toy in the backpack for the flight.",
+    "shortAnswer": "Yes, with limits. TSA allows most toy guns, but says Nerf guns, squirt guns and realistic-looking toys are prohibited, and it recommends checked bags for toy guns.",
+    "tsaRuleDetail": "TSA's entry for toy guns and weapons lists them as allowed in carry-on with special instructions and allowed in checked bags. TSA says these toys are generally permitted but recommends packing them in checked baggage. The key line is that squirt guns, Nerf guns, toy swords, or other items that resemble realistic firearms or weapons are prohibited. Realistic replicas of firearms have their own entry: not allowed in carry-on, allowed in checked bags. A brightly colored, obviously fake toy is the safer carry-on choice, but the officer decides what looks realistic, since TSA officers have the discretion to prohibit any item they believe poses a security threat. For water guns, TSA recommends emptying them, and any liquid must follow the 3-1-1 rule. Replicas of explosives, such as toy hand grenades, are prohibited in both carry-on and checked bags. Look-alikes are handled differently: foam toy swords are listed as not allowed in carry-on but allowed in checked bags, while TSA says you can pack a toy lightsaber in your carry-on or checked bag.",
+    "packingTip": "Pack toy blasters, foam darts and water guns in checked luggage to avoid a delay at the checkpoint. If a child needs a toy on board, choose one in bright colors that does not look like a weapon.",
     "amazonKeyword": "kids travel toy organizer",
     "relatedSlugs": [
       "kids-activity-tray-travel",
@@ -407,16 +407,24 @@
     ],
     "faqs": [
       {
-        "question": "Can my child carry a brightly colored water gun?",
-        "answer": "TSA says squirt guns that resemble realistic firearms are prohibited in carry-on. To avoid a problem, pack any water gun in a checked bag."
+        "question": "Can my child bring a Nerf gun in a carry-on bag?",
+        "answer": "No. TSA's toy guns entry names Nerf guns among prohibited items and recommends packing toy guns in checked baggage."
       },
       {
-        "question": "Are Nerf darts allowed in carry-on?",
-        "answer": "Darts alone are foam, but pack them with the blaster in checked luggage to keep things simple."
+        "question": "Are water guns allowed through TSA?",
+        "answer": "TSA names squirt guns among prohibited items and says water guns should be emptied and follow the 3-1-1 liquids rule, so checking them is simplest."
       },
       {
-        "question": "Can a toy gun go in my checked bag?",
-        "answer": "Yes. TSA allows toy guns in checked baggage, but realistic replicas of explosives, such as grenades, are prohibited in both bags."
+        "question": "Can I pack a realistic replica gun in checked luggage?",
+        "answer": "Yes. TSA lists realistic replicas of firearms as not allowed in carry-on but allowed in checked bags."
+      },
+      {
+        "question": "Are toy grenades allowed on a plane?",
+        "answer": "No. TSA says replicas of explosives, such as hand grenades, are prohibited in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring a toy lightsaber in my carry-on?",
+        "answer": "Yes. TSA says you can pack a toy lightsaber in your carry-on or checked bag."
       }
     ]
   },

@@ -513,9 +513,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Duty-free liquids over 3.4 oz are allowed in carry-on ONLY if sealed in an official tamper-evident bag (STEB) with receipt visible (within 48 hours for connecting flights).",
-    "tsaRuleDetail": "TSA allows duty-free liquids (such as alcohol or perfume) over 3.4 oz (100 ml) in carry-on baggage on connecting flights if they were purchased within the last 48 hours, remain sealed in a Security Tamper-Evident Bag (STEB) with the receipt inside, and pass bottle liquid screening. If a bottle cannot be screened (e.g., opaque/metallic bottles), it must go in checked luggage.",
-    "packingTip": "Do not open the sealed duty-free bag until you reach your final destination, especially if you have a connecting flight.",
+    "shortAnswer": "Yes, with limits. TSA's list has no duty-free entry: alcohol and perfume over 3.4 oz (100 ml) go in checked bags, where 24-70% alcohol is capped at 5 liters.",
+    "tsaRuleDetail": "TSA's complete What Can I Bring list has no separate entry for duty-free purchases or sealed duty-free bags, so the entries for the items themselves are the ones to follow. Alcoholic beverages and perfume are each listed as allowed in carry-on only in containers of 3.4 oz (100 ml) or less, and allowed in checked bags. TSA adds that mini bottles of alcohol in carry-on must fit comfortably in a single quart-sized bag. Under those entries, a full-size bottle from a duty-free shop is over the carry-on limit. If you plan to carry a sealed duty-free bag through a US checkpoint on a connecting flight, check TSA's liquids rule page or ask an officer before you fly, since the TSA officer makes the final decision. Checked bags have their own limits. TSA's alcohol entry says drinks with 24% alcohol or less are not limited in checked bags, while those over 24% and up to 70% are limited to 5 liters (1.3 gallons) per passenger and must be in unopened retail packaging. Perfume falls under the FAA's limit on medicinal and toiletry articles in checked bags. TSA also says to check with your airline before bringing any alcohol on board.",
+    "packingTip": "Keep the receipt with your bottles. If you collect and recheck your bags after customs, moving duty-free bottles into your checked suitcase, wrapped in clothing, avoids a problem at the checkpoint.",
     "amazonKeyword": "padded wine bottle travel bag",
     "relatedSlugs": [
       "wine",
@@ -524,12 +524,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring duty-free alcohol through TSA on a connecting flight?",
-        "answer": "Yes, if it is sealed in an official tamper-evident bag (STEB) with the receipt visible and purchased within 48 hours, provided it passes liquid screening."
+        "question": "Does TSA have a special rule for sealed duty-free bags?",
+        "answer": "TSA's complete What Can I Bring list has no duty-free entry; its alcohol and perfume entries limit carry-on containers to 3.4 oz (100 ml)."
       },
       {
-        "question": "What if my duty-free bottle is opaque or metallic?",
-        "answer": "Opaque, ceramic, or metallic bottles that cannot be screened by TSA liquid scanners must be placed in checked luggage."
+        "question": "Can I carry a large bottle of duty-free perfume in my carry-on?",
+        "answer": "Not under TSA's perfume entry, which allows 3.4 oz (100 ml) or less in carry-on; larger bottles are listed as allowed in checked bags."
+      },
+      {
+        "question": "Can I drink duty-free alcohol on the plane?",
+        "answer": "No. FAA regulations prohibit consuming alcohol on board unless it is served by a flight attendant."
+      },
+      {
+        "question": "How much perfume can I pack in checked luggage?",
+        "answer": "The FAA limits these toiletry articles to 2 kg (70 oz) or 2 L (68 fl oz) per person in checked bags, with each container 500 ml (17 fl oz) or less."
+      },
+      {
+        "question": "Is there a limit on duty-free liquor in checked bags?",
+        "answer": "Alcohol of 24% or less has no FAA limit. Bottles over 24% and up to 70% are limited to 5 liters per passenger in unopened retail packaging."
       }
     ]
   },
