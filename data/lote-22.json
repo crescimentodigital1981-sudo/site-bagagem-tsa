@@ -33,9 +33,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, a portable cassette player is allowed in both carry-on and checked luggage with no special TSA restrictions.",
-    "tsaRuleDetail": "Allowed in carry-on bags. Its compact size means it usually stays inside your bag during X-ray screening. Allowed in checked bags. If it uses standard AA alkaline batteries, you can leave them installed or pack them in either bag.",
-    "packingTip": "Remove any cassette tape from the player before flying so the tape ribbon does not snag or unspool. Pack spare AA batteries in their original retail packaging or a small plastic battery case. Keep wired headphones coiled in a pouch so the jack does not bend during transit.",
+    "shortAnswer": "Yes. A portable cassette player is allowed in carry-on and checked bags, like TSA's other personal audio players. Protect spare AA batteries from short circuits.",
+    "tsaRuleDetail": "TSA's list has no row for cassette players, but personal audio gear is rated Yes in both carry-on and checked bags: the iPod, headphones and speakers all appear that way. A tape player is the same kind of small electronic device, so it is very likely allowed. TSA recommends keeping expensive or fragile electronics in your carry-on, wrapping cords and removing cassettes from their devices. Power is where the rules differ. Many cassette players run on AA batteries, and TSA lists AA, AAA, C, D and 9-volt dry batteries as Yes in both bags. The FAA requires spare cells to be protected from damage and short circuits, for example in retail packaging, a battery case or with tape over the terminals. A rechargeable model with a lithium battery is a different case: the FAA says such devices should travel in carry-on, any placed in a checked bag must be completely powered off and protected from accidental activation, and spare lithium batteries are never allowed in checked baggage.",
+    "packingTip": "Eject the tape and store it in its case so the ribbon cannot snag, and pack spare AA cells in a plastic battery case. Keep the player in your carry-on with wired headphones coiled in a pouch.",
     "amazonKeyword": "portable cassette player travel case",
     "relatedSlugs": [
       "earbuds-headphones",
@@ -44,12 +44,24 @@
     ],
     "faqs": [
       {
-        "question": "Will airport X-ray scanners erase my cassette tapes?",
-        "answer": "No. Standard airport X-ray machines do not use strong magnetic fields and will not damage or erase magnetic cassette tapes."
+        "question": "Can I bring a portable tape player on a plane?",
+        "answer": "Yes. TSA's personal audio entries, such as the iPod and headphones, are allowed in carry-on and checked bags, and a cassette player is the same kind of device."
       },
       {
-        "question": "Can I use a cassette player during the flight?",
-        "answer": "Yes, portable audio players can be used during the flight with headphones, as long as you follow crew instructions during takeoff and landing."
+        "question": "Can I pack spare AA batteries for my cassette player?",
+        "answer": "Yes, in either bag. TSA lists dry batteries as allowed in both, and the FAA requires the terminals to be protected from short circuits."
+      },
+      {
+        "question": "Will airport X-rays damage my cassette tapes?",
+        "answer": "TSA's list has no tape entry; its only media warning covers undeveloped film, which it suggests carrying on or having hand-inspected."
+      },
+      {
+        "question": "Can I put a rechargeable cassette player in checked luggage?",
+        "answer": "Only if it is completely powered off and protected from accidental activation, and the FAA says lithium devices should go in carry-on."
+      },
+      {
+        "question": "Should my cassette player go in carry-on or checked?",
+        "answer": "TSA recommends packing expensive or fragile electronics in carry-on bags rather than checked ones."
       }
     ]
   },
@@ -58,11 +70,11 @@
     "name": "Handheld Metal Detector",
     "category": "Electronics",
     "categorySlug": "electronics",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, a handheld metal detector or pinpointer wand is permitted in both carry-on and checked baggage.",
-    "tsaRuleDetail": "Allowed in carry-on luggage, though its wand shape may prompt a quick manual inspection by a TSA officer at the checkpoint. Allowed in checked bags. Larger full-size metal detectors with long shafts should be disassembled and placed in checked luggage.",
-    "packingTip": "Remove the 9V or AA batteries before packing so the device cannot turn on and buzz inside your bag. Keep any digging trowels or sharp recovery tools in your checked luggage, never in your carry-on. Place the pinpointer near the top of your carry-on so security can inspect it quickly if needed.",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "TSA rates metal detectors 'Check with Airline' for both bags and says to check them because of their size. A pocket pinpointer is small, but confirm with your airline.",
+    "tsaRuleDetail": "TSA's list includes a Metal Detector entry, and it is not a plain Yes. Both carry-on and checked bags are marked Check with Airline, and the instructions say the item should travel in checked bags because of the size limits of screening bins and the space under the seat. TSA also tells travelers to check the airline's weight and size rules for checked luggage. The concern is bulk, not the electronics, so a compact pinpointer wand is likely a different case from a full detector with a long shaft and search coil. That is an inference, though, so confirm with your airline before carrying either on board. Batteries are simpler. AA, AAA and 9-volt dry cells are Yes in both bags, and the FAA requires the terminals to be protected from short circuits. Spare lithium batteries must ride in carry-on only. Digging tools are a separate item: TSA's Tools entry sends power tools and longer tools to checked bags.",
+    "packingTip": "Take the batteries out of the detector or pinpointer so it cannot switch on in your bag, and keep spares in retail packaging or a plastic case. Pack the shaft, coil and digging tools together in checked luggage.",
     "amazonKeyword": "padded travel bag for handheld metal detector",
     "relatedSlugs": [
       "battery-pack-aa-aaa",
@@ -71,12 +83,24 @@
     ],
     "faqs": [
       {
-        "question": "Are metal detecting digging tools allowed in carry-on?",
-        "answer": "No. Metal digging trowels, scoops with serrated edges, and long shafts must go in checked baggage."
+        "question": "Can I bring a metal detector on a plane?",
+        "answer": "TSA rates metal detectors 'Check with Airline' for both carry-on and checked bags and says they should be transported in checked bags."
       },
       {
-        "question": "Can I bring a full-size metal detector on a plane?",
-        "answer": "The control box and search coil can go in your carry-on, while the long metal shaft and digging accessories should be checked."
+        "question": "Can a pinpointer go in my carry-on?",
+        "answer": "Possibly. TSA's concern is size, so a small pinpointer may be accepted, but your airline and the checkpoint officer have the final say."
+      },
+      {
+        "question": "Can I pack 9-volt batteries for my detector?",
+        "answer": "Yes. TSA lists dry batteries, including 9-volt, as allowed in both bags, and the FAA requires the terminals to be protected from short circuits."
+      },
+      {
+        "question": "Are metal detecting digging tools allowed in carry-on?",
+        "answer": "Pack them in checked luggage to be safe; TSA's Tools entry allows only shorter tools in carry-on and sends longer ones to checked bags."
+      },
+      {
+        "question": "Can I check a metal detector with lithium batteries?",
+        "answer": "The FAA allows such a device in checked bags only if it is completely powered off and protected from activation, and spare lithium batteries must stay in carry-on."
       }
     ]
   },
@@ -165,9 +189,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, pressed powder eyeshadow palettes are allowed in both carry-on and checked bags and do not count as liquids.",
-    "tsaRuleDetail": "Allowed in carry-on luggage. Pressed powders do not need to be placed in your 3-1-1 quart-sized liquids bag. Allowed in checked bags, though pressed powder pans can shatter easily if your suitcase is tossed around.",
-    "packingTip": "Place a flat cotton pad or folded tissue inside the palette before closing it to cushion the powder pans. Pack fragile palettes in your carry-on bag rather than checked luggage to prevent broken shadows. Note that liquid or cream eyeshadows must follow the 3.4 oz (100 ml) liquid rule.",
+    "shortAnswer": "Yes. Pressed powder eyeshadow goes in carry-on or checked bags and stays out of the liquids bag. Only powder containers over 12 oz (350 ml) need a separate bin.",
+    "tsaRuleDetail": "TSA lists Powder Makeup and Solid Makeup as Yes in both carry-on and checked bags, so a pressed eyeshadow palette does not go in your quart-size liquids bag. The one powder rule at the checkpoint covers powder-like substances over 12 oz (350 ml) in carry-on: they must go in a separate bin for X-ray screening and may need extra screening or opening, and TSA suggests putting non-essential powders that large in checked bags. A typical palette is far smaller, so the rule is unlikely to affect it. The look-alikes are where travelers get caught. Cream eyeshadow, liquid shadow and liquid eyeliner are not powders. TSA lists liquid eye liners and creams at 3.4 oz (100 ml) or less in carry-on, inside the quart-size bag. Makeup remover has the same carry-on limit, while makeup wipes are allowed in both bags with no size limit listed. A palette with a built-in mirror is fine, since TSA rates mirrors Yes in both bags.",
+    "packingTip": "Lay a flat cotton pad over the pans before closing the palette so the shadows do not crack, and pack it flat in your carry-on where it is less likely to be crushed. Put cream or liquid shadows in your quart-size bag.",
     "amazonKeyword": "padded travel makeup case for eyeshadow palettes",
     "relatedSlugs": [
       "makeup-brushes",
@@ -176,12 +200,24 @@
     ],
     "faqs": [
       {
-        "question": "Does a pressed eyeshadow palette count toward the TSA powder limit?",
-        "answer": "No. The 12 oz (350 ml) powder screening rule applies to loose powders, and even large eyeshadow palettes contain far less than 12 oz."
+        "question": "Does a pressed eyeshadow palette go in the liquids bag?",
+        "answer": "No. TSA lists powder and solid makeup as allowed in carry-on outside the 3-1-1 bag."
       },
       {
-        "question": "Can I bring a palette with a built-in mirror in my carry-on?",
-        "answer": "Yes, compact mirrors built into makeup palettes are completely allowed in carry-on bags."
+        "question": "Does the TSA 12 oz powder rule apply to makeup?",
+        "answer": "It applies to powder-like substances over 12 oz (350 ml) in carry-on, which must go in a separate bin; a single palette is normally well under that."
+      },
+      {
+        "question": "Can I bring cream eyeshadow in my carry-on?",
+        "answer": "Yes, in a container of 3.4 oz (100 ml) or less inside your quart-size bag, since TSA lists creams with that limit."
+      },
+      {
+        "question": "Can I bring a palette with a mirror on a plane?",
+        "answer": "Yes. TSA lists mirrors as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack loose setting powder?",
+        "answer": "Yes. Powder makeup is allowed in both bags, but a container over 12 oz (350 ml) in carry-on gets screened in its own bin."
       }
     ]
   },
@@ -348,9 +384,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, factory-sealed freeze-dried camping meals are allowed in both carry-on and checked luggage on U.S. domestic flights.",
-    "tsaRuleDetail": "Allowed in carry-on bags. Because they are dry solid food pouches, they do not count as liquids. However, pouches containing flameless ration heaters (MREs) are prohibited. Allowed in checked luggage. For international flights, check destination customs rules regarding meat or dairy ingredients.",
-    "packingTip": "Keep meals in their original unopened foil pouches so TSA officers can easily identify the contents. Remove any chemical flameless heating packets before flying, as they are banned on airplanes. Place dense food pouches in an easy-to-reach compartment in case TSA wants to swab them.",
+    "shortAnswer": "Yes. Freeze-dried meal pouches count as solid food in carry-on and checked bags. MRE kits with flameless heaters are different, and some airlines refuse them in carry-on.",
+    "tsaRuleDetail": "TSA has no entry for freeze-dried meals, but its Solid Foods entry says food that is not a liquid or gel can travel in carry-on or checked bags, and a sealed pouch of dehydrated food fits that description. If a meal's contents are fine and powdery, TSA's powder rule could come into play: powder-like substances over 12 oz (350 ml) go in a separate bin and may get extra screening. The real look-alike is the MRE. TSA rates MREs Yes with special instructions for carry-on and Yes for checked bags, noting that some airlines do not allow MREs in carry-on because of the self-heating element. An FAA safety alert warns that flameless ration heaters release hydrogen gas and recommends that airlines and crews prevent passengers from activating them in flight.",
+    "packingTip": "Keep meals in sealed, labeled pouches grouped in one clear bag you can lift out if asked, and leave heater pads home unless your airline says yes.",
     "amazonKeyword": "freeze dried backpacking meals variety pack",
     "relatedSlugs": [
       "camping-stove",
@@ -359,12 +395,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring MRE heaters on a plane?",
-        "answer": "No. Flameless ration heaters (FRHs) contain magnesium and iron that react with water to create heat and hydrogen gas, so they are strictly prohibited in both carry-on and checked bags."
+        "question": "Can I bring an MRE heater on a plane?",
+        "answer": "TSA allows MREs in carry-on and checked bags, but notes some airlines bar them in carry-on because of the self-heating element. Ask your airline, and never activate one in flight."
       },
       {
         "question": "Do freeze-dried meals count as powders at TSA?",
-        "answer": "Usually no, because they contain chunkier dehydrated ingredients, though TSA officers may occasionally perform a quick secondary check on thick foil pouches."
+        "answer": "Only if the contents are powder-like. TSA sends powder-like substances over 12 oz (350 ml) to a separate bin for X-ray and possible extra screening."
+      },
+      {
+        "question": "Can I pack freeze-dried meals in checked luggage?",
+        "answer": "Yes. TSA allows solid foods in checked bags, and dry meal pouches are not a liquid or gel."
+      },
+      {
+        "question": "Can I bring freeze-dried meals with meat into the U.S.?",
+        "answer": "Declare them on arrival. CBP says many dried meats are prohibited, and undeclared prohibited items are confiscated, with fines up to $1,000 for a first offense."
+      },
+      {
+        "question": "Can I bring a camp stove to cook them?",
+        "answer": "Only if it is empty of all fuel and cleaned of vapors and residue; then TSA allows it in either bag."
       }
     ]
   },
@@ -648,9 +696,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, cigar cutters are generally allowed in both carry-on and checked luggage, though final approval at the checkpoint is always up to the TSA officer.",
-    "tsaRuleDetail": "Allowed in carry-on bags by TSA guidelines, but because guillotine cutters contain sharp enclosed blades, an individual officer can still disallow an expensive cutter. Allowed in checked luggage—this is the safest place for expensive stainless steel guillotine or V-cutters.",
-    "packingTip": "Pack high-end or sentimental cigar cutters in your checked suitcase so you never risk losing them at security. If flying carry-on only, bring an inexpensive plastic guillotine cutter or a simple cigar punch.",
+    "shortAnswer": "Yes. TSA lists cigar cutters as allowed in carry-on and checked bags, but it recommends checking them, and the officer at the checkpoint makes the final call.",
+    "tsaRuleDetail": "TSA's list rates Cigar Cutters as Yes for carry-on with special instructions and Yes for checked bags. The instructions say these cutters are generally permitted, yet TSA recommends packing them in checked baggage, and an officer can still refuse any item judged a security concern. That is why a pricey guillotine cutter is safer in a suitcase. Any sharp item in a checked bag should be sheathed or securely wrapped. The cutter is not the only part of a cigar kit with a rule. Cigars themselves are Yes in both bags. Disposable and Zippo-style lighters are allowed in carry-on, but TSA keeps fueled lighters out of checked bags except for up to two in an enclosed case that meets DOT requirements. Torch lighters and butane are banned from both bags. Do not confuse a cutter with a pocket knife, which TSA lists as No in carry-on. Scissors pass in carry-on only with blades under 4 inches from the pivot point.",
+    "packingTip": "If you fly carry-on only, bring a cutter you would not mind surrendering, or a small punch. Close the blade of a high-end cutter, put it in its pouch, and pack it in checked luggage with your cigars in a hard case.",
     "amazonKeyword": "stainless steel travel cigar punch keychain",
     "relatedSlugs": [
       "cigars-travel-humidor",
@@ -659,12 +707,24 @@
     ],
     "faqs": [
       {
-        "question": "Is a cigar punch safer for carry-on than a guillotine cutter?",
-        "answer": "Both are listed as permitted by TSA, though a small keychain cigar punch tends to draw less scrutiny than a double-blade guillotine."
+        "question": "Can I bring a cigar cutter in my carry-on?",
+        "answer": "Usually yes. TSA rates cigar cutters Yes for carry-on, but it recommends checked bags, and the checkpoint officer has the final say."
       },
       {
-        "question": "Can TSA confiscate my cigar cutter?",
-        "answer": "Yes, TSA officers always have final discretion on any item with a sharp blade, which is why checked baggage is safer for pricey cutters."
+        "question": "Can I pack a torch lighter with my cigar cutter?",
+        "answer": "No. TSA lists torch lighters and butane as prohibited in both carry-on and checked bags."
+      },
+      {
+        "question": "Is a cigar cutter treated like a pocket knife?",
+        "answer": "No. Cigar cutters have their own TSA entry, while pocket knives are No in carry-on and allowed only in checked bags."
+      },
+      {
+        "question": "How should I pack a cigar cutter in checked luggage?",
+        "answer": "TSA asks that sharp objects in checked bags be sheathed or securely wrapped, so keep the blade closed inside a pouch or case."
+      },
+      {
+        "question": "Can I bring cigars on a plane?",
+        "answer": "Yes. TSA lists cigars as allowed in both carry-on and checked bags."
       }
     ]
   },

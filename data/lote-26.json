@@ -6,9 +6,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "NO",
-    "shortAnswer": "Yes, live fish can go in your carry-on in water inside a clear container, but never in checked bags.",
-    "tsaRuleDetail": "TSA allows live fish in carry-on bags when they travel in water inside a clear, transparent container, and an officer inspects them at the checkpoint. Live fish are not allowed in checked baggage. Your airline may have its own live-animal policy.",
-    "packingTip": "Double-bag the fish in a breathable fish bag and set it inside a small clear tank or insulated box so the officer can see it without opening anything.",
+    "shortAnswer": "Yes, in carry-on only. TSA allows live fish in water in a clear, transparent container after an officer inspects it. Live fish are not allowed in checked bags.",
+    "tsaRuleDetail": "TSA lists Live Fish as Yes for carry-on and No for checked bags. The condition is that the fish travel in water in a clear, transparent container, and they are allowed only after inspection by a TSA officer, so the container likely needs to let the officer see the fish clearly. Live coral gets the same treatment: carry-on only, in water in a clear container, after inspection. Do not confuse either with live lobster, which TSA lists as 'check with airline' for carry-on and Yes for checked bags, in a clear, plastic, spill-proof container that an officer inspects visually. Other pets are a separate case. TSA says small pets may go through the checkpoint, tells travelers to check their airline's policy, and has the carrier go through the X-ray while the pet is screened outside it. TSA rules cover security only, so your airline may also set its own policy for live fish.",
+    "packingTip": "Double-bag the fish in clear fish bags with extra air, then set them in a clear container or open-top insulated box so the officer can see them without untying anything.",
     "amazonKeyword": "breathable fish transport bags",
     "relatedSlugs": [
       "live-crabs-crawfish",
@@ -18,15 +18,23 @@
     "faqs": [
       {
         "question": "Can I fly with a betta fish?",
-        "answer": "TSA allows live fish in water in a clear container in carry-on bags after inspection. Check your airline's pet rules before booking."
+        "answer": "Yes, in carry-on, in water in a clear, transparent container, after a TSA officer inspects it. Check your airline's pet rules too."
       },
       {
         "question": "Does the 3-1-1 rule apply to the fish water?",
-        "answer": "TSA lists live fish in water as allowed in carry-on, so the water travels with the fish. The officer still inspects the container."
+        "answer": "TSA lists live fish in water as allowed in carry-on, so the water appears to travel with the fish, but the officer still inspects the container."
       },
       {
         "question": "Can I put fish in my checked suitcase?",
         "answer": "No. TSA lists live fish as not allowed in checked bags."
+      },
+      {
+        "question": "Can I bring live coral for my aquarium?",
+        "answer": "Yes, in carry-on only, in water in a clear container, after inspection by a TSA officer."
+      },
+      {
+        "question": "Can I fly with a live lobster?",
+        "answer": "TSA says check with your airline for carry-on, where a lobster must be in a clear, plastic, spill-proof container for visual inspection. It is allowed in checked bags."
       }
     ]
   },

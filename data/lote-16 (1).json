@@ -1166,9 +1166,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Lightweight plastic tire levers for bicycle inner tubes are generally allowed in carry-on bags, while heavy metal tools belong in checked luggage.",
-    "tsaRuleDetail": "Plastic tire levers are usually permitted in cabin bags, whereas metal wrenches, pry tools, and sharp repair tools may be flagged. CO2 cartridges for bike inflators have strict TSA limits (max two per person with airline approval).",
-    "packingTip": "Put tire levers, patch kits, and multi-tools in checked luggage if you are checking a bike box. Verify CO2 cartridge rules with your airline before flying.",
+    "shortAnswer": "Yes. Plastic tire levers have no TSA restriction in carry-on. Wrenches or pliers over 7 inches must be checked, and CO2 cartridges are banned in both bags.",
+    "tsaRuleDetail": "TSA's list has no entry for tire levers. Plastic levers are short, blunt and bladeless, so they are well under the 7-inch line, measured end to end when assembled, that TSA's screwdriver and wrench entries use for carry-on tools. The rest of a flat-repair kit needs more thought. TSA lists bicycle pumps and bicycle chains as Yes in both bags, and multi-tools without blades as Yes too, but a multi-tool with a knife of any length must be checked. Wrenches and pliers longer than 7 inches are prohibited in carry-on, and crowbars are checked only. CO2 cartridges are the real trap: TSA lists them as not allowed in carry-on or checked bags, and TSA says you can only carry an empty compressed gas cylinder, clearly visible as empty, apart from personal medical oxygen. The bicycle itself is a 'check with airline' item on TSA's list, so ask your airline before you book a bike box.",
+    "packingTip": "Keep plastic levers, patches and a frame pump together in a small pouch in your carry-on, and buy CO2 cartridges at your destination instead of flying with them.",
     "amazonKeyword": "plastic bicycle tire levers set",
     "relatedSlugs": [
       "bicycle-bike-box",
@@ -1178,12 +1178,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Plastic Bike Tire Levers in my carry-on bag?",
-        "answer": "Yes. Plastic tire levers are usually permitted in cabin bags, whereas metal wrenches, pry tools, and sharp repair tools may be flagged. CO2 cartridges for bike inflators have strict TSA limits (max two per person with airline approval)."
+        "question": "Can I bring plastic tire levers in my carry-on bag?",
+        "answer": "Yes. They are short, bladeless tools, well under the 7-inch limit TSA applies to carry-on screwdrivers, wrenches and pliers."
       },
       {
-        "question": "Can I pack Plastic Bike Tire Levers in checked luggage?",
-        "answer": "Yes. Lightweight plastic tire levers for bicycle inner tubes are generally allowed in carry-on bags, while heavy metal tools belong in checked luggage."
+        "question": "Can I fly with CO2 cartridges for my bike inflator?",
+        "answer": "No. TSA lists CO2 cartridges as not allowed in carry-on or checked bags, and other compressed gas cylinders may fly only when visibly empty."
+      },
+      {
+        "question": "Is a bike multi-tool allowed in carry-on?",
+        "answer": "Only without a blade. TSA requires multi-tools with knives of any length to be packed in checked bags."
+      },
+      {
+        "question": "Can I bring a bike pump on a plane?",
+        "answer": "Yes. TSA lists bicycle pumps as allowed in carry-on and checked bags."
+      },
+      {
+        "question": "Can I pack tire levers in checked luggage?",
+        "answer": "Yes, and TSA lists the bicycle itself as 'check with airline', so confirm your airline's rules for the bike box."
       }
     ]
   }

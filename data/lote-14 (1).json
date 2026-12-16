@@ -4,11 +4,11 @@
     "name": "Portable Induction Heater",
     "category": "Electronics",
     "categorySlug": "electronics",
-    "carryOnStatus": "YES",
+    "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Battery-powered induction heating units used for heating small metal tips or concentrates are best kept in carry-on baggage because of lithium battery rules; if checked, the device must be fully switched off and protected from accidental activation.",
-    "tsaRuleDetail": "Lithium-ion cells must be packed in cabin bags rather than checked luggage. Power switches and safety locks should be engaged to prevent accidental activation.",
-    "packingTip": "Check watt-hour ratings before flying if the unit uses swappable high-drain cells. Keep the device in a rigid case so buttons cannot be pressed during security screening.",
+    "shortAnswer": "Carry-on is the safer choice. FAA rules require airline permission and an isolated heating element for battery heaters, and vaping devices are barred from checked bags.",
+    "tsaRuleDetail": "TSA's list has no induction heater entry, so FAA hazmat rules decide. Battery-powered heat-producing devices fall under 49 CFR 175.10(a)(14): they may go in checked or carry-on baggage only with the airline's permission, and the heating element, battery or another component such as a fuse must be isolated to prevent accidental activation. Each lithium ion battery is limited to 100 Wh, or 2 grams of lithium for lithium metal. The look-alike is a heater used with a vaporizer. The FAA's electronic smoking device rule, 49 CFR 175.10(a)(19), covers vaporizers and vape pens: they must stay on your person or in carry-on, may not be recharged on board, and are not allowed in checked bags. A heater sold as a vaporizer accessory may be treated the same way. TSA also notes that marijuana and certain cannabis-infused products remain illegal under federal law.",
+    "packingTip": "Carry the heater in a hard case in your carry-on with the power lock on or the battery out and its terminals taped.",
     "amazonKeyword": "portable induction heater travel case",
     "relatedSlugs": [
       "power-bank",
@@ -18,12 +18,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring Portable Induction Heater in my carry-on bag?",
-        "answer": "Yes. Lithium-ion cells must be packed in cabin bags rather than checked luggage. Power switches and safety locks should be engaged to prevent accidental activation."
+        "question": "Can I put a battery induction heater in checked luggage?",
+        "answer": "Only with airline permission and with the heating element isolated, under 49 CFR 175.10(a)(14). If it is used as part of a vaporizer, FAA vape rules forbid checked bags."
       },
       {
-        "question": "Can I pack Portable Induction Heater in checked luggage?",
-        "answer": "Yes, with limits. Battery-powered induction heating units used for heating small metal tips or concentrates are best kept in carry-on baggage because of lithium battery rules; if checked, the device must be fully switched off and protected from accidental activation."
+        "question": "Do I need my airline's permission for a portable heater?",
+        "answer": "Yes. The FAA's PackSafe page says battery-powered heat-producing devices need the airline's OK in both carry-on and checked bags."
+      },
+      {
+        "question": "What is the battery limit for a portable induction heater?",
+        "answer": "Each lithium ion battery may be rated up to 100 Wh, and each lithium metal battery may hold up to 2 grams of lithium."
+      },
+      {
+        "question": "What if I take the battery out?",
+        "answer": "The FAA says a device with its battery fully removed is not restricted as hazardous material. The loose battery must go in carry-on, protected from short circuits."
+      },
+      {
+        "question": "How do I stop a vaporizer heater from turning on in my bag?",
+        "answer": "The FAA lists removing the battery, using a protective case or using a locking cover on the button as ways to prevent accidental activation."
       }
     ]
   },

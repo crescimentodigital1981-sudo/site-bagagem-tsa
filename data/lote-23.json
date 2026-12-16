@@ -6,9 +6,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, cricket bats are not allowed in carry-on bags. Pack your bat in checked luggage.",
-    "tsaRuleDetail": "TSA lists cricket bats as prohibited in the cabin and allowed in checked baggage. Sports equipment that could be swung as a bludgeon, such as bats and clubs, has to travel in the hold.",
-    "packingTip": "Slide the bat into a padded cricket kit bag and fill the gaps with pads and gloves so the blade cannot shift and crack the toe.",
+    "shortAnswer": "No. TSA lists cricket bats as not allowed in carry-on bags but allowed in checked bags, the same rule it applies to baseball bats, golf clubs and hockey sticks.",
+    "tsaRuleDetail": "TSA lists Cricket Bats as No for carry-on and Yes for checked bags. Its baseball bat entry explains the reasoning: sports equipment that can be used as a bludgeon, such as bats and clubs, is prohibited in the cabin of the plane. The same answer appears for golf clubs, hockey sticks and lacrosse sticks, which are all checked only. The entry gives no size exception, so a junior or souvenir bat is likely treated the same way. The rest of a cricket kit is a different story. TSA's list has no entry for cricket balls, pads or batting gloves, but it lists basketballs, baseballs and soccer balls, helmets and sports cleats as Yes in both bags, so most of your other gear is likely fine in a carry-on. Whether a full kit bag counts as standard or sports baggage, and what it costs to check, is set by each airline.",
+    "packingTip": "Slide the bat into a padded kit bag and pack pads and gloves around the blade so it cannot shift in the hold and crack the toe.",
     "amazonKeyword": "padded cricket kit bag wheels",
     "relatedSlugs": [
       "baseball-glove-cleats",
@@ -18,15 +18,23 @@
     "faqs": [
       {
         "question": "Can I carry a cricket bat as my personal item?",
-        "answer": "No. A cricket bat is not allowed past the checkpoint, even as a personal item. It must be checked."
+        "answer": "No. TSA lists cricket bats as not allowed in carry-on, so the bat must be checked however you carry it to the airport."
       },
       {
-        "question": "Can I bring cricket balls and gloves in my carry-on?",
-        "answer": "Balls, gloves and pads are not on TSA's prohibited list, so they can usually go in your carry-on. Only the bat must be checked."
+        "question": "Can I bring cricket balls and pads in my carry-on?",
+        "answer": "Likely yes. TSA has no entry for them but lists other sports balls, helmets and cleats as allowed in carry-on."
+      },
+      {
+        "question": "Why are cricket bats banned from the cabin?",
+        "answer": "TSA says sports equipment that can be used as a bludgeon, such as bats and clubs, is prohibited in the cabin of the plane."
+      },
+      {
+        "question": "Is a mini souvenir cricket bat allowed in carry-on?",
+        "answer": "Probably not. TSA's cricket bat entry gives no size exception, so plan to check it."
       },
       {
         "question": "Will my airline charge extra for a cricket bag?",
-        "answer": "Many airlines treat a cricket kit bag as standard or sports baggage. Check size and fee rules with your airline before you fly."
+        "answer": "Size and fee rules for sports equipment are set by each airline, so check yours before you fly."
       }
     ]
   },
@@ -76,9 +84,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
-    "shortAnswer": "No, propane tanks and cylinders are not allowed in carry-on or checked bags, even small camping canisters.",
-    "tsaRuleDetail": "TSA prohibits propane in both carry-on and checked baggage. A camp stove itself can travel only if it is empty of all fuel and cleaned so no fuel vapors or residue remain. Buy fuel at your destination instead.",
-    "packingTip": "Plan to buy propane at an outdoor store near your destination, and pack only the empty, cleaned stove in your bag.",
+    "shortAnswer": "No. TSA bans propane and butane from carry-on and checked bags, and that includes small camp stove canisters. Buy fuel at your destination and fly with an empty stove.",
+    "tsaRuleDetail": "TSA rates Propane and Butane as No in both carry-on and checked bags, and the same applies to fire extinguishers and other compressed gas cylinders, small compressed gas cartridges, gas torches and lighter fluid. The FAA's concern is fire: all forms of camp stove fuel, including compressed fuel canisters, liquid fuels and solid fuel tabs, are forbidden in both bags. TSA's entry for small compressed gas cartridges describes one narrow opening: a cylinder must be visibly empty with the regulator valve fully disconnected so the officer can confirm it holds nothing, and a sealed cylinder is refused even if its gauge reads empty. Whether an empty propane cylinder gets through is up to the officer and your airline, so do not count on it. The stove itself can fly. TSA lists camp stoves as allowed in both bags only if they are empty of all fuel and cleaned so no vapors or residue remain, and the FAA warns that some airlines refuse used camping equipment that once held fuel, even when purged.",
+    "packingTip": "Pack the stove clean and dry, with the burner wiped and the fuel line aired out, and leave every canister at home. Look up an outdoor store near your arrival airport so you can buy fuel on the way.",
     "amazonKeyword": "camp stove carry case",
     "relatedSlugs": [
       "camping-stove-fuel",
@@ -88,15 +96,23 @@
     "faqs": [
       {
         "question": "Can I fly with an empty propane cylinder?",
-        "answer": "TSA allows an empty compressed gas cylinder only if the regulator valve is fully removed so the officer can see inside. Sealed cylinders are refused even if the gauge reads empty."
+        "answer": "Do not count on it. TSA's compressed gas cartridge entry accepts only visibly empty cylinders with the regulator valve fully disconnected, and sealed ones are refused even if the gauge reads empty."
       },
       {
         "question": "Can I bring my camping stove?",
-        "answer": "Yes, if it is completely empty of fuel and cleaned so no vapors remain. Otherwise it will be stopped."
+        "answer": "Yes, if it is empty of all fuel and cleaned so no fuel vapors or residue remain; some airlines still refuse stoves that once held fuel."
       },
       {
-        "question": "What about butane canisters?",
-        "answer": "Fuel canisters for stoves are treated as flammable gas and are not allowed. Buy them at your destination."
+        "question": "Are butane canisters allowed in checked bags?",
+        "answer": "No. TSA lists butane as prohibited in both bags, and the FAA forbids compressed camp stove fuel canisters in both."
+      },
+      {
+        "question": "Can I bring solid fuel tablets for a backpacking stove?",
+        "answer": "No. The FAA forbids all forms of camp stove fuel, solid fuel tabs included, in carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring a small propane torch?",
+        "answer": "No. TSA lists gas torches as prohibited in both carry-on and checked bags."
       }
     ]
   },
@@ -341,9 +357,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "No, engine-powered tools are not allowed in carry-on. They can be checked only if completely purged of fuel and your airline agrees.",
-    "tsaRuleDetail": "TSA does not allow engines or engine-powered equipment in carry-on bags. Equipment completely purged of fuel may be accepted in checked baggage if your airline allows it. Equipment with any residual fuel is prohibited in both.",
-    "packingTip": "Drain the tank, run the engine dry and let it air out before you pack it, then call your airline to confirm it will accept the item.",
+    "shortAnswer": "No for carry-on. Engine-powered tools may go in checked bags only if completely purged of fuel, residue and vapors, and only if your airline agrees to take them.",
+    "tsaRuleDetail": "TSA has two entries for this gear. Engines and engine-powered equipment with residual fuel are No in both carry-on and checked bags. Equipment that has been completely purged of fuel is still No in carry-on, and Check with Airline for checked bags. Purged means free of all liquid or gaseous fuel, including residue and vapors, and TSA warns that some airlines refuse equipment that ever held fuel, purged or not. The reason is fire risk. The FAA forbids gasoline and other flammable fuels in both bags, along with containers, equipment and engine parts that hold residual fuel or fuel vapors. That covers gas tools such as chainsaws and leaf blowers. Battery-powered versions follow different rules: TSA's Power Tools entry sends the tool itself to checked bags, while spare lithium batteries must ride in carry-on only, as 49 CFR 175.10(a)(18) requires. Camp stoves are a related case, allowed only when emptied of all fuel and cleaned so no vapors or residue remain.",
+    "packingTip": "Call your airline first, since many refuse fuel-powered gear. If it agrees, drain the tank, run the engine until it stops, let it air out until no fuel smell remains, and pack it in checked luggage with the chain or blade covered.",
     "amazonKeyword": "chainsaw carrying case",
     "relatedSlugs": [
       "drill-power-tools",
@@ -353,15 +369,23 @@
     "faqs": [
       {
         "question": "Can I check a used leaf blower?",
-        "answer": "Only if it has been completely purged of fuel and your airline accepts it. Any leftover fuel means it is prohibited."
+        "answer": "Only if it is completely purged of fuel, residue and vapors and your airline agrees; TSA rates purged equipment Check with Airline and fueled equipment No."
       },
       {
-        "question": "What does purged of fuel mean?",
-        "answer": "No fuel, vapors or residue left in the tank or lines. Many travelers drain, run dry and air out the engine."
+        "question": "What does 'completely purged of fuel' mean?",
+        "answer": "TSA defines it as no liquid or gaseous fuel left in the equipment, including residue and vapors."
       },
       {
-        "question": "Are battery-powered chainsaws different?",
-        "answer": "Yes. They follow battery rules instead of engine rules. Spare lithium batteries go in your carry-on."
+        "question": "Are battery-powered chainsaws treated differently?",
+        "answer": "Yes. They are not engine-powered, so TSA's power tool rules apply, and spare lithium batteries must travel in carry-on only."
+      },
+      {
+        "question": "Can I fly with an empty gas can?",
+        "answer": "Only if it holds no residual fuel or vapors. The FAA forbids containers with residual fuel or fuel vapors in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I bring my camp stove instead?",
+        "answer": "Yes, if it is emptied of all fuel and cleaned so no vapors or residue remain; the fuel itself is banned in both bags."
       }
     ]
   },

@@ -1059,9 +1059,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Vape devices and disposable vapes MUST go in carry-on only (never checked); liquid vape juice bottles in carry-on must be 3.4 oz (100 ml) or less in your liquids bag.",
-    "tsaRuleDetail": "FAA rules prohibit all battery-powered vaping devices and disposable e-cigarettes in checked baggage—they must be carried in the cabin. Liquid e-juice bottles and pre-filled pods in carry-on must comply with the 3-1-1 rule (3.4 oz or less in your quart-sized bag); larger e-liquid bottles can go in checked bags.",
-    "packingTip": "Store pods and e-liquid bottles in a sealed zip bag inside your liquids pouch because cabin pressure changes can cause pods to leak.",
+    "shortAnswer": "Vapes and pod devices go in carry-on only, never checked. E-liquid bottles and pods are limited to 3.4 oz (100 ml) in carry-on; bigger bottles can be checked.",
+    "tsaRuleDetail": "TSA lists Electronic Cigarettes and Vaping Devices as allowed only in carry-on baggage and not allowed in checked bags. The FAA rule behind it covers vape pens, atomizers and other electronic nicotine delivery systems: they must travel on your person or in carry-on, recharging them on board is not permitted, and you must take effective measures to prevent accidental activation of the heating element. Each battery may not exceed 100 Wh for lithium ion or 2 grams of lithium for lithium metal, and spare batteries also stay in carry-on with the terminals protected from short circuit. The liquid is a separate entry. TSA lists E-liquids as allowed in carry-on only in containers of 3.4 oz (100 ml) or less, and Yes in checked bags. Pre-filled pods and cartridges hold e-liquid, so it is safest to put them in your quart-size bag. Airlines may limit how many devices one passenger can carry, so check with yours.",
+    "packingTip": "Keep the device in a hard case or use its lock so the coil cannot fire, and seal pods and e-liquid bottles in a small zip bag inside your quart bag.",
     "amazonKeyword": "vape pod leakproof travel pouch",
     "relatedSlugs": [
       "vape-e-cigarette",
@@ -1070,12 +1070,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring disposable vapes (Elf Bar / Geek Bar) in my carry-on?",
-        "answer": "Yes—in fact, disposable vapes contain lithium batteries and MUST go in your carry-on bag, never in checked luggage."
+        "question": "Can I bring disposable vapes in my carry-on?",
+        "answer": "Yes. A disposable vape is a battery-powered vaping device, so the FAA requires it to travel on your person or in carry-on, never in checked bags."
       },
       {
-        "question": "Do vape pods need to go in my TSA liquids bag?",
-        "answer": "Yes, liquid-filled pods and e-juice bottles under 3.4 oz should go inside your quart-sized clear liquids bag."
+        "question": "Do vape pods need to go in my liquids bag?",
+        "answer": "Likely yes. TSA limits e-liquids in carry-on to containers of 3.4 oz (100 ml) or less, and pods hold e-liquid."
+      },
+      {
+        "question": "Can I pack a large bottle of vape juice in checked luggage?",
+        "answer": "Yes. TSA lists e-liquids as allowed in checked bags, but the device itself must stay in your carry-on."
+      },
+      {
+        "question": "Can I charge my vape on the plane?",
+        "answer": "No. The FAA says recharging these devices and their batteries on board the aircraft is not permitted."
+      },
+      {
+        "question": "How many vapes can I bring on a plane?",
+        "answer": "TSA and the FAA tell passengers to check with their airline on any limit on the number of devices carried for personal use."
       }
     ]
   }

@@ -150,9 +150,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, single-use exfoliating foot peel mask booties are allowed in both carry-on and checked bags, and standard packets are well under the 3.4 oz carry-on liquid limit.",
-    "tsaRuleDetail": "Allowed in carry-on luggage. Because foot peel booties contain liquid exfoliating serum inside sealed pouches, place the packet inside your 3-1-1 quart-sized liquids bag. Allowed in checked bags in unlimited quantities.",
-    "packingTip": "Keep the foil pouch flat inside your 3-1-1 liquids bag so it does not get punctured by sharp toiletries. Most single-pair foot peel packets contain around 1.2 to 1.5 fl oz (35–45 ml) of serum, easily clearing the 3.4 oz rule.",
+    "shortAnswer": "Allowed, but carry-on packs count as gels: each must be 3.4 oz (100 ml) or less and fit in your quart bag. Checked bags carry no TSA size limit for them.",
+    "tsaRuleDetail": "TSA has no entry for foot peel masks, so the closest guide is how it handles creams and lotions: both are allowed in carry-on only in containers of 3.4 oz (100 ml) or less, and both are listed as Yes for checked bags. The booties come filled with an exfoliating gel or serum, so treat each sealed pack as a gel container and place it in your one quart-size bag. The FAA's PackSafe chart likewise notes that toiletries are limited to 100 ml (3.4 oz) containers at the TSA checkpoint. Do not confuse the booties with makeup wipes, which TSA lists as allowed in both bags with no size limit, or with a dry pumice stone or foot file, which holds no liquid at all. If a pack is larger than 3.4 oz, or your quart bag is already full, move the extra packs to checked luggage.",
+    "packingTip": "Lay the sealed packs flat in your quart bag away from razors and nail tools, and leave them unopened until you use them, since an opened bootie leaks serum.",
     "amazonKeyword": "clear quart size toiletry bag",
     "relatedSlugs": [
       "sheet-face-mask",
@@ -161,12 +161,24 @@
     ],
     "faqs": [
       {
-        "question": "Do foot peel masks count as liquids at TSA?",
-        "answer": "Yes. Unlike dry wipes, foot peel booties hold pooled liquid serum inside the plastic socks and should go in your quart-sized liquids bag."
+        "question": "Do foot peel masks count as a liquid at TSA?",
+        "answer": "Likely yes. The booties hold a gel or serum, and TSA limits creams and lotions in carry-on to containers of 3.4 oz (100 ml) or less."
       },
       {
-        "question": "Can I bring multiple foot mask packets in my carry-on?",
-        "answer": "Yes, as long as each sealed packet is 3.4 oz (100 ml) or less and they all fit comfortably inside your single quart-sized bag."
+        "question": "Can I bring several foot peel packs in my carry-on?",
+        "answer": "Yes, if each pack is 3.4 oz (100 ml) or less and they all fit in your single quart-size bag with your other liquids."
+      },
+      {
+        "question": "Can I pack foot peel masks in checked luggage?",
+        "answer": "Yes. TSA lists creams and lotions as allowed in checked bags with no 3.4 oz limit, so spare packs can go in your suitcase."
+      },
+      {
+        "question": "Are makeup wipes limited the same way?",
+        "answer": "No. TSA lists Makeup Wipes as allowed in carry-on and checked bags with no size limit, unlike gel-filled booties."
+      },
+      {
+        "question": "Do I have to take foot peel packs out of my bag at security?",
+        "answer": "TSA says PreCheck travelers may be able to keep 3-1-1 liquids in their bag. In a standard lane, follow the officer's directions for your quart bag."
       }
     ]
   },
@@ -216,9 +228,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, eyelash glue is allowed in both carry-on and checked luggage—standard tubes are tiny (around 0.25 oz) and easily pass the 3.4 oz TSA liquid rule.",
-    "tsaRuleDetail": "Allowed in carry-on bags as long as the tube is 3.4 oz (100 ml) or smaller and placed inside your quart-sized 3-1-1 liquids bag. Allowed in checked bags with no size limit.",
-    "packingTip": "Tighten the cap firmly and place the small tube inside a mini zip bag within your 3-1-1 pouch so pressure changes do not make it ooze. Magnetic eyeliner and lash kits are also allowed—just place the liquid magnetic eyeliner in your liquids bag.",
+    "shortAnswer": "Yes. Liquid eyelash glue can go in carry-on in a tube of 3.4 oz (100 ml) or less inside your quart-size liquids bag, and it can also travel in checked luggage.",
+    "tsaRuleDetail": "TSA's list has no separate entry for eyelash glue, so the closest guide is how it treats liquid cosmetics. Liquid eye liners, for example, are allowed in carry-on only in containers of 3.4 oz (100 ml) or less and are Yes in checked bags. Lash adhesive is a liquid or gel, so it follows the 3-1-1 rule: each container 3.4 oz or smaller, all of them in one quart-size bag. A lash glue tube is far below that size, so the real requirement is simply putting it in the bag. In checked luggage, cosmetics such as nail polish, lotion and makeup remover fall under the FAA limit on toiletries in 49 CFR 175.10(a)(1): no more than 500 ml (17 fl oz) per container and 2 L (68 fl oz) in total per person. A salon-size bottle of lash glue would likely be held to the same limits. The items that skip the liquids bag are solid: TSA lists solid makeup, powder makeup and makeup wipes as Yes in both bags, and tweezers are allowed in carry-on too.",
+    "packingTip": "Tighten the nozzle cap and keep the tube upright in a small zip bag inside your quart-size liquids bag. Bring glue remover in a 3.4 oz (100 ml) bottle, or switch to makeup wipes, which do not count as liquids.",
     "amazonKeyword": "travel false eyelash organizer case glue slot",
     "relatedSlugs": [
       "false-eyelashes",
@@ -228,11 +240,23 @@
     "faqs": [
       {
         "question": "Does eyelash glue have to go in my TSA liquids bag?",
-        "answer": "Yes. Even though the tube is very small, liquid eyelash adhesive is still a liquid/gel and belongs in your quart-sized 3-1-1 bag."
+        "answer": "Yes. It is a liquid or gel, so TSA's 3-1-1 rule applies: 3.4 oz (100 ml) or less per container, packed in your one quart-size bag."
       },
       {
         "question": "Can I bring eyelash glue remover in my carry-on?",
-        "answer": "Yes, as long as the remover bottle or gel tube is 3.4 oz (100 ml) or less."
+        "answer": "Yes, in a container of 3.4 oz (100 ml) or less, since TSA lists makeup remover with that carry-on limit."
+      },
+      {
+        "question": "Are false eyelashes allowed through TSA?",
+        "answer": "Likely yes. Strip lashes are solid, and TSA lists solid makeup as allowed in both bags; only the glue needs to go in the liquids bag."
+      },
+      {
+        "question": "Is there a limit on lash glue in checked bags?",
+        "answer": "Cosmetic liquids in checked bags fall under the FAA toiletry limit of 500 ml (17 fl oz) per container and 2 L (68 fl oz) in total per person."
+      },
+      {
+        "question": "Can I bring liquid eyeliner with my lash glue?",
+        "answer": "Yes. TSA lists liquid eyeliner at 3.4 oz (100 ml) or less in carry-on, so both go in the same quart-size bag."
       }
     ]
   },
@@ -282,9 +306,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, beef tallow and ghee are treated as spreadable pastes/liquids by TSA, so carry-on jars must be 3.4 oz (100 ml) or less, while full-size jars must go in checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags only in containers of 3.4 oz (100 ml) or smaller that fit inside your quart-sized 3-1-1 liquids bag. Allowed in checked bags in any size—wrap glass jars tightly in bubble wrap and seal them inside a zip-top bag.",
-    "packingTip": "Remember that TSA applies the 3-1-1 rule to anything spreadable or meltable, including tallow, lard, ghee, and butter. Single-serve squeeze packets of ghee (under 3.4 oz) are the easiest way to travel carry-on only.",
+    "shortAnswer": "Limited. Ghee and beef tallow spread like butter, so carry-on jars must be 3.4 oz (100 ml) or less in your liquids bag. Bigger jars belong in checked luggage.",
+    "tsaRuleDetail": "TSA's list has no row for ghee, tallow, lard or butter, so the answer comes from how it treats similar foods. Peanut butter, creamy dips and spreads, cream, and oils are all limited to 3.4 oz (100 ml) in carry-on and allowed in checked bags. TSA also warns that officers may ask travelers to separate foods that clutter a bag or block a clear X-ray image. Ghee and soft tallow spread like butter and melt in a warm bag, so they likely count as liquids or gels at the checkpoint. Cooking spray is a different case, rated No in both bags. Tallow sold as a skin balm is a toiletry rather than food. TSA's Lotion entry applies the 3.4 oz carry-on limit, and in checked bags the FAA caps toiletries under 49 CFR 175.10(a)(1) at 500 ml (17 fl oz) per container and 2 L (68 fl oz) in total. Flying into the U.S. adds customs: the USDA lets butter and butter oil enter from any country, while CBP says many meat byproducts are prohibited, which may include tallow.",
+    "packingTip": "For carry-on, spoon ghee into a leakproof 3.4 oz (100 ml) container and put it in your quart-size bag. Seal a full jar in a zip-top bag and wrap glass in clothing before packing it in checked luggage.",
     "amazonKeyword": "padded bottle protector sleeves glass jars luggage",
     "relatedSlugs": [
       "butter-margarine",
@@ -293,12 +317,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a 16 oz jar of whipped beef tallow in my carry-on?",
-        "answer": "No. Whether used for cooking or skincare, whipped tallow balm over 3.4 oz (100 ml) will be confiscated at carry-on security."
+        "question": "Can I bring a 16 oz jar of beef tallow in my carry-on?",
+        "answer": "No. As a spreadable product it falls under the 3.4 oz (100 ml) carry-on limit, so a large jar belongs in checked luggage."
       },
       {
         "question": "Is ghee considered a liquid by TSA?",
-        "answer": "Yes, clarified butter and ghee are classified as spreadable liquids/gels under TSA carry-on rules."
+        "answer": "TSA has no ghee entry, but spreads, oils and creams are limited to 3.4 oz (100 ml) in carry-on, so ghee likely is too."
+      },
+      {
+        "question": "Can I bring tallow skin balm in checked luggage?",
+        "answer": "Yes, within the FAA toiletry limits of 500 ml (17 fl oz) per container and 2 L (68 fl oz) in total per person."
+      },
+      {
+        "question": "Can I bring ghee into the U.S. from abroad?",
+        "answer": "Likely. The USDA lists butter and butter oil as allowed from any country, but declare it so a CBP inspector can decide."
+      },
+      {
+        "question": "Can I bring cooking spray to grease pans?",
+        "answer": "No. TSA lists cooking spray as prohibited in both carry-on and checked bags."
       }
     ]
   },
@@ -375,9 +411,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, packaged shelf-stable mochi and fresh daifuku mochi are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags because mochi is a solid food. Frozen mochi ice cream is only allowed in carry-on if it remains completely frozen solid at the checkpoint. Allowed in checked bags—carry-on is better for delicate gift boxes of fresh mochi so they do not get squished.",
-    "packingTip": "Keep souvenir mochi boxes upright inside your carry-on tote so the soft rice cakes hold their shape. If bringing mochi from Japan back to the U.S., sweet red bean or fruit mochi is generally fine—just declare all food to U.S. Customs.",
+    "shortAnswer": "Yes. Mochi and daifuku are solid foods, so they can go in carry-on or checked bags. Mochi ice cream is different, since frozen items must be frozen solid at screening.",
+    "tsaRuleDetail": "Mochi has no entry of its own on TSA's list, but Solid Foods and Pies and Cakes are Yes in both carry-on and checked bags, and a filled rice cake is a solid food. Officers may still ask you to take food out of a carry-on if it clutters the bag or blocks the X-ray image. The look-alikes are frozen and spreadable treats. TSA lists ice cream at 3.4 oz (100 ml) or less in carry-on, and frozen items pass only if they are frozen solid at screening; if they are partly melted, slushy or have liquid at the bottom, they must meet the 3-1-1 rule. Ice packs follow the same test. A separate tub of sweet bean paste is likely treated as a spread, and spreads such as jam and creamy dips are capped at 3.4 oz in carry-on. Flying home from abroad, declare all food and agricultural products to CBP; the USDA says declared items bring no penalty even if an inspector refuses them.",
+    "packingTip": "Keep boxed mochi upright in a rigid container near the top of your carry-on so it is not crushed and is easy to pull out if an officer asks. Pack mochi ice cream in a cooler with frozen-solid ice packs.",
     "amazonKeyword": "hard shell travel snack container box",
     "relatedSlugs": [
       "baked-goods-pie-cake",
@@ -386,12 +422,24 @@
     ],
     "faqs": [
       {
-        "question": "Does mochi with red bean paste count as a liquid?",
-        "answer": "No. Sweet bean paste (anko) inside mochi is considered a solid baked/confectionery food by TSA."
+        "question": "Does mochi with red bean filling count as a liquid?",
+        "answer": "A filled mochi is a solid food, but a separate container of bean paste is likely treated as a spread, which is limited to 3.4 oz (100 ml) in carry-on."
       },
       {
         "question": "Can I bring mochi ice cream on a plane?",
-        "answer": "Only if it is frozen rock-solid inside a small cooler when you pass through TSA; once it starts melting, TSA treats it as a liquid."
+        "answer": "TSA lists ice cream at 3.4 oz (100 ml) or less in carry-on and requires frozen items to be frozen solid at screening, so larger boxes are safer in checked bags."
+      },
+      {
+        "question": "Can I use ice packs to keep mochi cold?",
+        "answer": "Yes, if the ice packs are frozen solid at screening; partly melted or slushy packs must meet the 3-1-1 rule."
+      },
+      {
+        "question": "Can I bring mochi back from Japan?",
+        "answer": "Declare it. Travelers entering the U.S. must declare all agricultural products to CBP, and an inspector decides whether each item can enter."
+      },
+      {
+        "question": "Will TSA make me take mochi out of my bag?",
+        "answer": "Possibly. Officers may ask you to separate foods that clutter a carry-on or block a clear X-ray image."
       }
     ]
   },
@@ -753,9 +801,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, an oversized travel shawl, pashmina, or cashmere wrap is completely allowed in carry-on bags and can be worn on the plane without counting as a separate bag.",
-    "tsaRuleDetail": "Allowed in carry-on luggage or draped over your shoulders. If you wear a bulky shawl through the TSA body scanner, an officer may ask you to remove it temporarily. Allowed in checked bags with no restrictions.",
-    "packingTip": "Roll your shawl into a small cotton dust bag so it doubles as a soft lumbar pillow when you do not need it as a blanket. Take it off and place it in a bin at TSA security just like a light jacket to avoid a pat-down.",
+    "shortAnswer": "Yes. TSA lists clothing and blankets as allowed in carry-on and checked bags with no special rules. A bulky wrap may go in the bin; heated wraps follow battery rules.",
+    "tsaRuleDetail": "A shawl, pashmina or cashmere wrap is clothing to TSA. Both Belts, Clothes and Shoes and Blankets are rated Yes for carry-on and checked bags with no special instructions, so you can wear it on board or pack it. At the checkpoint, TSA notes that PreCheck travelers do not need to remove light jackets, which implies travelers in standard lanes usually do; an oversized wrap will likely be treated the same way, so plan to fold it into a bin. The look-alike is a heated wrap or heated shawl. TSA points heated jackets and sweaters to FAA battery rules. A lithium battery pack you detach from the wrap becomes a spare battery under those rules, and spare lithium batteries must travel in carry-on only. Whether a worn wrap counts as a personal item is airline policy, not TSA's.",
+    "packingTip": "Tuck the shawl in the top of your personal item so you can pull it out at the checkpoint and again once the cabin cools.",
     "amazonKeyword": "lightweight merino wool travel shawl blanket wrap",
     "relatedSlugs": [
       "travel-blanket",
@@ -764,12 +812,24 @@
     ],
     "faqs": [
       {
-        "question": "Does a travel wrap count as a personal item?",
-        "answer": "No. Clothing items like coats, scarves, and travel wraps worn over your body do not count toward your airline carry-on limit."
+        "question": "Do I have to take off my shawl at TSA?",
+        "answer": "Likely, in a standard lane. TSA says PreCheck travelers do not need to remove light jackets, so elsewhere plan to put a bulky wrap in the bin."
       },
       {
-        "question": "Are cashmere travel wraps warmer than airline blankets?",
-        "answer": "Yes, a lightweight cashmere or merino wool wrap packs smaller than fleece and provides much better warmth on cold flights."
+        "question": "Can I pack a cashmere wrap in a vacuum bag?",
+        "answer": "Yes, though TSA says vacuum-sealed clothes bags are allowed but not encouraged, and an officer may open one that alarms."
+      },
+      {
+        "question": "Can I bring a heated shawl with a battery pack?",
+        "answer": "Yes. TSA points heated garments to FAA battery rules, and once you detach a lithium pack it is a spare battery, which must stay in carry-on."
+      },
+      {
+        "question": "Does a travel wrap count as a personal item?",
+        "answer": "TSA does not set bag allowances, so this is your airline's rule. Check the carrier's carry-on policy before you fly."
+      },
+      {
+        "question": "Is an electric travel blanket allowed on a plane?",
+        "answer": "Yes. TSA rates Electric Blankets and regular Blankets as allowed in both carry-on and checked bags."
       }
     ]
   },
@@ -975,9 +1035,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, bicycle helmets are allowed in both carry-on and checked luggage, and carry-on is strongly recommended so the protective foam is not cracked by baggage handlers.",
-    "tsaRuleDetail": "Allowed in carry-on bags. You can clip it to your backpack or pack it inside your carry-on suitcase—just make sure it fits within your airline's bag dimensions. Allowed in checked bags, but heavy suitcases stacked on top can cause invisible micro-cracks in the EPS impact foam.",
-    "packingTip": "Stuff rolled socks, cycling jerseys, or gloves inside the hollow dome of the helmet so you do not waste packing space. If your helmet has a built-in rechargeable rear LED light, keep it in your carry-on bag.",
+    "shortAnswer": "Yes. TSA lists helmets as allowed in carry-on and checked bags with no special instructions. Size limits come from your airline, and lighted helmets follow battery rules.",
+    "tsaRuleDetail": "TSA rates Helmets, and Football Helmets, Yes for both carry-on and checked bags with no special instructions, so road, mountain and kids' bike helmets all qualify. TSA sets no size limit. Whether a full-face helmet fits in the overhead bin or counts toward your bag allowance is your airline's rule. The look-alikes are smart helmets. Helmets with built-in LED lights, turn signals or crash sensors contain batteries. If the battery is lithium, 49 CFR 175.10(a)(18) lets the helmet go in either bag but requires it to be completely switched off and protected from accidental activation in checked baggage. A detachable spare battery, or a power bank used to charge the helmet, must travel in carry-on. Other cycling gear is simple: TSA lists Bicycle Pumps and Bicycle Chains as allowed in both bags, while Bicycles themselves are marked Check with Airline.",
+    "packingTip": "Stuff socks or gloves inside the helmet shell and pack it at the top of your carry-on. Switch off and unclip any rechargeable light before screening.",
     "amazonKeyword": "padded travel helmet storage bag bicycle helmet",
     "relatedSlugs": [
       "bicycle-bike-box",
@@ -986,12 +1046,24 @@
     ],
     "faqs": [
       {
-        "question": "Does a bike helmet clipped to my backpack count as an extra bag?",
-        "answer": "Some strict gate agents may ask you to fit the helmet inside your carry-on or personal item during boarding, so leave space or use a soft tote."
+        "question": "Can I bring a bike helmet in my carry-on?",
+        "answer": "Yes. TSA rates Helmets as allowed in carry-on and checked bags with no special instructions."
       },
       {
-        "question": "Are full-face mountain bike helmets allowed in carry-on?",
-        "answer": "Yes, as long as the helmet fits in the overhead bin and meets your airline's carry-on size limits."
+        "question": "Does a helmet count as a carry-on item?",
+        "answer": "TSA does not set bag allowances, so it depends on your airline. If space is tight, pack the helmet inside your carry-on or personal item."
+      },
+      {
+        "question": "Can I bring a helmet with a rechargeable light?",
+        "answer": "Yes. In a checked bag the light must be fully off and protected, and spare lithium batteries or power banks stay in carry-on."
+      },
+      {
+        "question": "Can I bring a bike pump on a plane?",
+        "answer": "Yes. TSA lists Bicycle Pumps as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Can I fly with my bicycle?",
+        "answer": "TSA marks Bicycles as Check with Airline for both carry-on and checked baggage, so the airline's sports equipment rules decide."
       }
     ]
   },
@@ -1041,9 +1113,9 @@
     "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "YES",
-    "shortAnswer": "No, folding camp chairs with aluminum pole frames (even ultralight Helinox-style chairs) are usually not allowed in carry-on luggage and should be packed in checked bags.",
-    "tsaRuleDetail": "Typically not allowed in carry-on bags. Because the shock-corded metal legs resemble tent poles and can be viewed as blunt objects, TSA officers frequently reject them at security. Allowed in checked luggage—ultralight backpacking chairs pack down small and fit easily inside any checked suitcase.",
-    "packingTip": "Always pack folding camp chairs in your checked bag rather than risking confiscation at the TSA checkpoint. Wrap the zippered chair pouch inside a towel or jacket so the aluminum pole ends do not poke through the bag.",
+    "shortAnswer": "Pack it in checked luggage. TSA has no camp chair entry, its officers make the final call on metal-framed gear, and hiking poles are already checked only.",
+    "tsaRuleDetail": "TSA's list has no entry for folding or backpacking chairs, which is why this page plays it safe and rates them No for carry-on. The closest TSA entries disagree. Tent poles, the closest match to a sectioned chair frame, are generally allowed in carry-on or checked bags, but TSA adds that its officers make the final decision on whether an item gets through. Hiking poles, another metal tube item, are listed as not allowed in carry-on and allowed in checked bags. With no clear rule and a real chance of being turned away at the checkpoint, checked luggage avoids the problem. Accessories follow their own entries. Tent stakes must be packed in checked bags, camp stoves are allowed only if completely emptied of fuel and cleaned so no vapor or residue remains, and an air mattress with a built-in pump is allowed in carry-on, subject to your airline's size and weight limits.",
+    "packingTip": "Pack the chair's pole frame inside your checked suitcase with the fabric seat wrapped around it, and keep tent stakes in the same bag, since TSA requires stakes to be checked.",
     "amazonKeyword": "ultralight packable folding camp chair checked luggage",
     "relatedSlugs": [
       "tent-poles",
@@ -1052,12 +1124,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring a Helinox Chair Zero in my carry-on?",
-        "answer": "Even though it is tiny and lightweight, TSA officers often treat shock-corded aluminum chair frames like tent poles and prohibit them in carry-on—pack it in checked luggage."
+        "question": "Can I bring a Helinox-style ultralight chair in my carry-on?",
+        "answer": "It is a gamble. TSA has no camp chair entry and its officers decide, so checking the chair is the safer choice."
       },
       {
-        "question": "Are inflatable air loungers allowed in carry-on?",
-        "answer": "Yes! Frameless inflatable nylon air loungers have no metal poles and are completely allowed in carry-on luggage."
+        "question": "Are tent poles allowed in carry-on?",
+        "answer": "TSA says tent poles are generally allowed in carry-on or checked bags, though officers make the final decision."
+      },
+      {
+        "question": "Can I bring tent stakes in my carry-on?",
+        "answer": "No. TSA says tent stakes must be packed in checked bags."
+      },
+      {
+        "question": "Can I fly with a camp stove?",
+        "answer": "Yes, in either bag, but only if it is completely emptied of fuel and cleaned so no vapor or residue remains."
+      },
+      {
+        "question": "Is an air mattress with a built-in pump allowed in carry-on?",
+        "answer": "Yes. TSA allows it in carry-on, but check your airline's size and weight limits."
       }
     ]
   }

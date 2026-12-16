@@ -45,9 +45,9 @@
     "categorySlug": "electronics",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, guitar effects pedals and compact pedalboards are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags. Because metal stompboxes and dense wiring look unusual on an X-ray screen, TSA officers often swab or inspect them manually. Allowed in checked luggage—use a hard-shell flight case with foam padding if checking a full pedalboard.",
-    "packingTip": "Remove 9V batteries from pedals before packing to prevent accidental drainage or leaking. Wrap patch cables and power supplies neatly in a separate pouch so the X-ray image is easy for TSA to read. Arrive 10 minutes early if carrying a wired pedalboard in your carry-on in case of a quick secondary check.",
+    "shortAnswer": "Yes. Guitar effects pedals and pedalboards can go in carry-on or checked bags. Expect a possible hand inspection, and keep spare lithium batteries in carry-on.",
+    "tsaRuleDetail": "TSA's list has no separate pedal entry, but the gear around it is covered. Guitars are allowed in both bags with special instructions: all musical instruments are screened, and those carried on get a physical inspection at the checkpoint. A pedalboard is not an instrument, but a board full of metal boxes and cables may well be opened too. TSA asks you to tell the officer if gear needs special care and handling. Extension cords and phone chargers are allowed in both bags, and TSA asks travelers to wrap cords and pack electronics carefully. Batteries are where the real rules sit. Standard 9-volt cells fall under TSA's dry battery entry, allowed in both bags, and the FAA requires their terminals to be protected from short circuits. Power banks are carry-on only, and any lithium-powered device placed in a checked bag must be completely powered off and protected from accidental activation. If you lock a checked case, use a TSA-recognized lock, since TSA says other locks may have to be cut if officers need to open the bag.",
+    "packingTip": "Take 9-volt batteries out of each pedal and store them in a plastic case or with taped terminals. Coil patch cables in a separate pouch, and keep the pedalboard near the top of your carry-on so an officer can lift it out.",
     "amazonKeyword": "padded travel gig bag guitar effects pedalboard",
     "relatedSlugs": [
       "guitar-musical-instrument",
@@ -56,12 +56,24 @@
     ],
     "faqs": [
       {
-        "question": "Will TSA flag a guitar pedalboard in my carry-on?",
-        "answer": "Sometimes yes, because metal boxes connected by wires can trigger a manual inspection, but they are completely legal and cleared quickly."
+        "question": "Will TSA inspect a pedalboard in my carry-on?",
+        "answer": "It may. A TSA officer can open a carry-on and remove an item for a closer look, and carry-on instruments always get a physical inspection."
       },
       {
-        "question": "Can I bring a pedalboard power supply brick in carry-on?",
-        "answer": "Yes, standard AC power supplies and isolated power bricks are allowed in both carry-on and checked bags."
+        "question": "Can I bring a pedalboard power supply in carry-on?",
+        "answer": "A plug-in supply with no battery is like the cords and chargers TSA allows in both bags, but a lithium power bank is carry-on only."
+      },
+      {
+        "question": "How should I pack 9-volt batteries for pedals?",
+        "answer": "The FAA requires the terminals to be protected from short circuits, for example in retail packaging, a battery case or with non-metallic tape over the ends."
+      },
+      {
+        "question": "Can I check a pedalboard with a built-in lithium battery?",
+        "answer": "Only if the device is completely powered off and protected from activation; spare lithium batteries must stay in carry-on."
+      },
+      {
+        "question": "Should I lock a checked pedalboard case?",
+        "answer": "Use a TSA-recognized lock or leave it unlocked, since TSA says other locks may have to be cut when officers need to open a checked bag."
       }
     ]
   },
@@ -321,9 +333,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, caviar is treated as a spreadable gel/liquid by TSA, so carry-on tins must be 3.4 oz (100 ml) or smaller, while larger tins must go in checked luggage.",
-    "tsaRuleDetail": "Allowed in carry-on bags only if each tin or jar is 3.4 oz (100 ml) or less and fits inside your quart-sized 3-1-1 liquids bag. Allowed in checked bags in larger quantities. Pack it in an insulated pouch with frozen gel packs to keep it cold.",
-    "packingTip": "If bringing a frozen ice pack in your carry-on to keep caviar chilled, the ice pack must be completely frozen solid at the TSA checkpoint. For international flights into the U.S., check U.S. Fish and Wildlife Service limits (often 125 grams per person for sturgeon caviar).",
+    "shortAnswer": "Keep carry-on caviar tins at 3.4 oz (100 ml) or less in your quart bag and check larger tins. Abroad, 125 g of sturgeon caviar is the no-permit limit.",
+    "tsaRuleDetail": "TSA has no caviar entry, so officers decide how to treat a tin of roe, and two TSA entries point different ways. Fresh meat and seafood are allowed in carry-on as non-liquid food, while creamy dips and spreads are limited to 3.4 oz (100 ml) or less. Soft, wet roe is closer to a spread, so a tin of 3.4 oz or less in your quart bag is the safe carry-on choice, which is why this page shows Limited. TSA also says canned foods may need extra screening and suggests packing them in checked bags. To keep caviar cold in the cabin, ice and gel ice packs must be frozen solid at screening. Crossing a U.S. border adds a wildlife rule: the U.S. Fish and Wildlife Service limits sturgeon and paddlefish caviar carried as a personal effect to 125 grams without CITES permits, and travelers over that amount risk seizure of their entire supply.",
+    "packingTip": "Pack small tins in an insulated pouch with gel packs frozen solid, and keep the label showing species and weight with the tin if you are crossing a border.",
     "amazonKeyword": "small insulated travel cooler pouch ice packs",
     "relatedSlugs": [
       "ice-packs",
@@ -333,11 +345,23 @@
     "faqs": [
       {
         "question": "Does TSA consider caviar a liquid?",
-        "answer": "Yes. Because caviar is soft and spreadable, TSA enforces the 3.4 oz (100 ml) carry-on liquid rule."
+        "answer": "TSA has no caviar entry, but creamy spreads are limited to 3.4 oz (100 ml) in carry-on, so treating soft roe the same way avoids trouble."
       },
       {
-        "question": "Can I bring a mother-of-pearl caviar spoon in my carry-on?",
-        "answer": "Yes, small blunt mother-of-pearl or plastic caviar spoons are completely allowed in carry-on bags."
+        "question": "How much caviar can I bring into the United States?",
+        "answer": "The Fish and Wildlife Service allows 125 grams of sturgeon or paddlefish caviar as a personal effect without CITES permits; more needs permits."
+      },
+      {
+        "question": "Can I use ice packs to keep caviar cold in my carry-on?",
+        "answer": "Yes, if they are frozen solid at screening. TSA rejects partly melted packs with liquid at the bottom of the container."
+      },
+      {
+        "question": "Can I pack caviar with dry ice?",
+        "answer": "The FAA allows up to 5.5 lb (2.5 kg) of dry ice with airline approval, in a package that is not airtight."
+      },
+      {
+        "question": "Should large caviar tins go in checked luggage?",
+        "answer": "Yes. TSA suggests checking canned foods, and creamy spreads are listed as allowed in checked bags with no 3.4 oz limit."
       }
     ]
   },
@@ -348,9 +372,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "No, a prepared cup of boba tea is a liquid over 3.4 oz and cannot go through TSA security, though dry uncooked tapioca pearls and boba tea purchased after security are allowed.",
-    "tsaRuleDetail": "Prepared boba drinks are not allowed through the TSA checkpoint. Dry, uncooked boba pearls and powdered milk tea mixes are allowed in carry-on bags. Sealed, commercially bottled boba drinks or dry boba kits can be packed in checked luggage.",
-    "packingTip": "Finish your boba tea before entering the security line, or buy one at an airport terminal cafe after clearing TSA. If bringing home dry tapioca pearls or instant boba kits, keep them in their factory-sealed bags.",
+    "shortAnswer": "A cup of prepared boba is a liquid, so it cannot pass screening if over 3.4 oz (100 ml). Dry tapioca pearls and dry tea are allowed in carry-on and checked bags.",
+    "tsaRuleDetail": "TSA's list has no boba entry, but its drink entries settle the question. Juices, liquid coffee and bottled water are allowed in carry-on only in containers of 3.4 oz (100 ml) or less, so a full cup of milk tea with pearls has to be finished or tossed before the checkpoint. Cooked pearls sitting in syrup are wet food, and TSA's entry for wet pet food states that wet food must follow the 3-1-1 liquids rule, so treat pearls in syrup the same way. Dry ingredients are different. TSA lists dry tea bags and loose tea as Yes in both bags, and solid foods that are not liquids or gels can go in carry-on or checked bags, so uncooked tapioca pearls and powdered milk tea mixes travel easily. TSA also lets you take an empty drink container through the checkpoint and fill it afterward, which covers a reusable boba cup.",
+    "packingTip": "Pack dry pearls and milk tea powder in their sealed bags in your carry-on, keep large powder packs easy to pull out for X-ray, and fill your reusable boba cup after security.",
     "amazonKeyword": "stainless steel boba straw set",
     "relatedSlugs": [
       "reusable-straws-metal",
@@ -359,12 +383,24 @@
     ],
     "faqs": [
       {
-        "question": "Can I bring cooked boba pearls without the tea through TSA?",
-        "answer": "Cooked pearls packed in syrup or liquid are subject to the 3.4 oz liquid rule, so keep them in checked luggage or under 3.4 oz."
+        "question": "Can I bring boba tea through TSA security?",
+        "answer": "Not a full cup. TSA limits drinks such as juice and liquid coffee to 3.4 oz (100 ml) in carry-on."
+      },
+      {
+        "question": "Can I bring cooked boba pearls without the tea?",
+        "answer": "Treat pearls in syrup as wet food, which TSA says follows the 3-1-1 rule, so carry only 3.4 oz (100 ml) or less. Larger amounts can be checked."
+      },
+      {
+        "question": "Are dry tapioca pearls allowed in carry-on?",
+        "answer": "Yes. TSA allows solid foods that are not liquids or gels in carry-on and checked bags."
       },
       {
         "question": "Can I bring boba tea bought inside the airport onto the plane?",
-        "answer": "Yes! Any beverage purchased past the TSA security checkpoint is allowed on board the aircraft."
+        "answer": "A drink bought after the checkpoint is not screened there, so the 3.4 oz limit does not apply to it; onboard rules are your airline's."
+      },
+      {
+        "question": "Do I need to take milk tea powder out of my bag?",
+        "answer": "Only if it is more than 12 oz (350 ml). TSA says larger powders go in a separate bin and may need extra screening."
       }
     ]
   },
@@ -585,9 +621,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, poker chips are allowed in both carry-on and checked luggage, though heavy clay or metal-core sets often trigger a quick TSA bag check.",
-    "tsaRuleDetail": "Allowed in carry-on bags. Dense stacks of clay or composite poker chips look like solid dark cylinders on X-ray scanners, so TSA frequently inspects them. Allowed in checked bags—watch your suitcase weight limit, as a 300-chip aluminum case can weigh over 10 pounds.",
-    "packingTip": "Pack poker chips near the top of your carry-on so a TSA officer can easily open the case without unpacking your clothes. Wrap the latch of an aluminum poker case with a luggage strap if checking it so it does not pop open in transit.",
+    "shortAnswer": "Yes. Poker chips can go in carry-on or checked bags, since TSA's list does not restrict them. A full case is dense, so an officer may open it for a closer look.",
+    "tsaRuleDetail": "TSA's list has no entry for poker chips or playing cards, and nothing in a standard set falls into a restricted group: chips, cards and a dealer button have no blade, battery, fuel or liquid. Comparable small items such as small toy cars and putty balls are Yes in both bags, so a chip set is very likely allowed. Screening is the practical issue. A stacked case is dense, and TSA says officers may ask you to separate items that clutter a bag or obstruct a clear X-ray image; an officer can also open a carry-on to remove an item for inspection. Packing the case where it is easy to reach makes that quicker, and TSA officers make the final decision at the checkpoint. If the case locks, use a TSA-compatible lock in checked luggage, because TSA says other locks may have to be cut if officers need to open the bag. Not every game item is so simple: TSA lists the Magic 8 Ball as No in carry-on and Yes in checked bags, likely because of the liquid inside.",
+    "packingTip": "Pack the chip case near the top of your carry-on so it can come out quickly if an officer asks. In checked luggage, strap the case shut and weigh the bag, since a full set adds noticeable weight against your airline's limit.",
     "amazonKeyword": "compact 100 piece travel poker chip set",
     "relatedSlugs": [
       "playing-cards-board-games",
@@ -596,12 +632,24 @@
     ],
     "faqs": [
       {
-        "question": "Why does TSA check poker chips?",
-        "answer": "Clay and metal-insert chips are very dense and block X-ray beams, requiring officers to visually verify what is inside the case."
+        "question": "Why does TSA check poker chip cases?",
+        "answer": "Dense stacks can block a clear X-ray image, and TSA says officers may ask you to separate items that obstruct the view."
       },
       {
-        "question": "Can I bring a deck of playing cards with my poker chips?",
-        "answer": "Yes, playing cards and dealer buttons are completely allowed in both carry-on and checked bags."
+        "question": "Can I bring playing cards on a plane?",
+        "answer": "TSA's list has no playing card row, and cards contain nothing restricted, so they are very likely allowed in both bags."
+      },
+      {
+        "question": "Can I lock a poker chip case in checked luggage?",
+        "answer": "Use a TSA-recognized lock; TSA says other locks may have to be cut when officers need to open a checked bag."
+      },
+      {
+        "question": "Is a Magic 8 Ball allowed with my game night kit?",
+        "answer": "Not in carry-on. TSA lists it as No for carry-on and Yes for checked bags."
+      },
+      {
+        "question": "Who decides if my poker set can go through security?",
+        "answer": "The TSA officer at the checkpoint makes the final decision on whether an item is allowed."
       }
     ]
   },
@@ -822,9 +870,9 @@
     "categorySlug": "baby-kids-travel",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, kids ride-on suitcases (such as Trunki or JetKids BedBox) are allowed through TSA as carry-on luggage, though some airlines restrict using the bed-extension feature on board.",
-    "tsaRuleDetail": "Allowed through TSA security as a carry-on bag if it meets your airline's dimensions. Your child must step off so the suitcase can go through the X-ray belt. Allowed in checked luggage if you prefer not to carry it in the cabin.",
-    "packingTip": "Check your specific airline's policy before flying if you plan to use a ride-on suitcase as an in-flight leg rest or bed, as some carriers prohibit seat-extending devices. Pack lightweight toys and snacks inside so your child can comfortably pull or ride it through the terminal.",
+    "shortAnswer": "Yes. A ride-on suitcase goes through screening like any carry-on, so your child steps off before the X-ray belt. Cabin size and in-flight bed use are airline rules.",
+    "tsaRuleDetail": "TSA's list has no entry for ride-on suitcases. Without a battery, a ride-on case is ordinary luggage, so it will likely ride the X-ray belt like any other carry-on bag while your child walks through. Trunki lists its case at 46 x 21 x 31 cm, 1.7 kg (3.8 lb) and 18 liters for ages 3 and up, says it is designed to fit in the cabin on many major airlines, and recommends checking with your airline. The look-alike is a case that converts into an in-flight bed, such as the JetKids BedBox. Stokke says that even on airlines on its list the crew has the final say on the day, that it may be used on window or middle seats only, never the aisle, and that it must be stowed for taxi, takeoff, landing and turbulence.",
+    "packingTip": "Pack it light enough for your child to pull, and ask the airline about bed use before you fly, not at the gate.",
     "amazonKeyword": "kids ride on carry on suitcase",
     "relatedSlugs": [
       "inflatable-toddler-airplane-bed",
@@ -833,12 +881,24 @@
     ],
     "faqs": [
       {
-        "question": "Are JetKids BedBox suitcases allowed on U.S. airlines?",
-        "answer": "They are allowed as carry-on luggage, but several airlines (including United and Delta on certain aircraft) restrict deploying the bed extension during flight—always verify before booking."
+        "question": "Does my child have to get off the ride-on suitcase at security?",
+        "answer": "Likely yes. A ride-on case is screened like any other carry-on bag on the X-ray belt, so your child walks through the checkpoint on foot."
       },
       {
-        "question": "Does a kids ride-on suitcase count as my child's carry-on?",
-        "answer": "Yes, if your child has their own ticketed seat, it counts as their carry-on bag."
+        "question": "Is a Trunki allowed as cabin baggage?",
+        "answer": "Trunki says its 46 x 21 x 31 cm case is designed to fit in the cabin on many major airlines, but it recommends confirming with your airline."
+      },
+      {
+        "question": "Can my child sleep on a JetKids BedBox during the flight?",
+        "answer": "Only if the crew allows it on that flight. Stokke says the crew has the final say and the box must be stowed during taxi, takeoff, landing and turbulence."
+      },
+      {
+        "question": "Can I check a ride-on suitcase?",
+        "answer": "Yes. A model with no battery is ordinary luggage and can be checked like any suitcase."
+      },
+      {
+        "question": "Are motorized or electric ride-on suitcases allowed?",
+        "answer": "The FAA says baggage with lithium batteries must be carried on unless the battery is removed, with an exception only for very small batteries of 2.7 Wh or less."
       }
     ]
   },

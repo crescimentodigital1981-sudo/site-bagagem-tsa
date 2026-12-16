@@ -84,9 +84,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Fresh or frozen seafood is allowed in carry-on and checked bags if packed with frozen-solid ice packs (no loose wet ice; dry ice follows 5.5 lb FAA limits).",
-    "tsaRuleDetail": "TSA allows fresh or frozen meat and seafood in carry-on and checked luggage. If using gel ice packs in carry-on, they must be completely frozen solid at screening; loose melted ice is not allowed. Dry ice is limited to 5.5 lbs (2.5 kg) per passenger in a properly vented package with airline approval.",
-    "packingTip": "Use a leakproof insulated cooler bag and check your airline's live-seafood or dry-ice rules before flying.",
+    "shortAnswer": "Yes. Fresh or frozen seafood can fly in carry-on or checked bags. Carry-on ice packs must be frozen solid, and dry ice is capped at 5.5 lb (2.5 kg) per person.",
+    "tsaRuleDetail": "TSA lists Fresh Meat and Seafood and Frozen Food as Yes in both carry-on and checked bags, with special instructions for carry-on. Ice or ice packs must be completely frozen when brought through screening; if they are partially melted and have any liquid at the bottom of the container, TSA says they will not be permitted. Cooked seafood with no liquid is a plain Yes in both bags. Dry ice is the other common coolant. Federal rules at 49 CFR 175.10(a)(10) and the FAA cap it at 2.5 kg (5.5 lb) per person, require airline permission, and require a package that vents carbon dioxide; in checked bags it must be marked 'Dry ice' or 'Carbon dioxide, solid' with the net weight. TSA's seafood entry says five pounds, so plan for the lower figure. Live lobster is its own case: Check with Airline for carry-on and Yes for checked, in a clear, plastic, spill-proof container that an officer inspects visually. Seafood brought from abroad must be declared to CBP, though the USDA leaves most seafood imports to other agencies.",
+    "packingTip": "Pack seafood in a leakproof cooler with ice packs that are frozen solid when you reach security, and drain any meltwater first. If you use dry ice, leave the cooler able to vent and ask your airline in advance.",
     "amazonKeyword": "leakproof insulated travel cooler bag",
     "relatedSlugs": [
       "frozen-food-meat",
@@ -96,11 +96,23 @@
     "faqs": [
       {
         "question": "Can I bring frozen fish or shrimp in my carry-on bag?",
-        "answer": "Yes, as long as it is packed securely and any gel ice packs are frozen solid during TSA screening."
+        "answer": "Yes, if any ice or ice packs are completely frozen at screening; TSA does not permit partially melted ice packs with liquid at the bottom."
       },
       {
-        "question": "Can I use dry ice to pack seafood on a plane?",
-        "answer": "Yes, up to 5.5 lbs (2.5 kg) of dry ice is allowed per passenger in a vented container, subject to airline approval and labeling."
+        "question": "How much dry ice can I use to pack seafood?",
+        "answer": "Up to 2.5 kg (5.5 lb) per person under FAA rules, with airline permission and a vented package; TSA's seafood entry cites five pounds."
+      },
+      {
+        "question": "Can I fly with a live lobster?",
+        "answer": "Yes in checked bags; for carry-on, check with your airline and use a clear, plastic, spill-proof container for visual inspection."
+      },
+      {
+        "question": "Can I bring cooked crab or shrimp?",
+        "answer": "Yes. TSA lists cooked meat and seafood with no liquid as allowed in both carry-on and checked bags."
+      },
+      {
+        "question": "Do I need to declare seafood when entering the U.S.?",
+        "answer": "Yes. Travelers must declare agricultural and wildlife products, and the USDA says most seafood is regulated by the Fish and Wildlife Service or FDA rather than by USDA."
       }
     ]
   },

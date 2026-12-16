@@ -85,7 +85,7 @@
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, with limits. Carry-on bottles must be 3.4 oz (100 ml) or less in your quart bag. Checked bottles are capped at 500 ml (17 fl oz) each and 2 L (68 fl oz) in total.",
-    "tsaRuleDetail": "Micellar water has no separate TSA entry, but TSA lists Makeup Remover as allowed in carry-on only in containers of 3.4 oz (100 ml) or less. That matches the 3-1-1 rule: liquids, gels, aerosols, creams and pastes of 3.4 ounces or less, all packed in one quart-size, clear, plastic, zip-top bag, with one bag per passenger placed in the screening bin. A full-size bottle therefore belongs in checked luggage, but TSA rates makeup remover Yes (Special Instructions) there, because the FAA limits the total amount of medicinal and toiletry articles in checked baggage: 2 kg (70 oz) or 2 L (68 fl oz) in total per person, and no more than 0.5 kg (18 oz) or 500 ml (17 fl oz) per container. The same limits appear in the federal hazmat rule at 49 CFR 175.10(a)(1)(i), and they are why this page shows Limited for checked bags too. Pre-moistened wipes are a handy alternative, because TSA lists Makeup Wipes as allowed in both carry-on and checked bags with no size limit. Cleansing creams and balms follow the same 3.4 oz carry-on rule as micellar water, since TSA lists Cream with that limit.",
+    "tsaRuleDetail": "Micellar water has no separate TSA entry, but TSA lists Makeup Remover as allowed in carry-on only in containers of 3.4 oz (100 ml) or less. That matches the 3-1-1 rule: TSA lets passengers bring a quart-sized bag of liquids, aerosols, gels, creams and pastes through the checkpoint as long as each item is 3.4 ounces or less, and each passenger can bring only one such bag. A full-size bottle therefore belongs in checked luggage, but TSA rates makeup remover Yes (Special Instructions) there, because the FAA limits the total amount of medicinal and toiletry articles in checked baggage: 2 kg (70 oz) or 2 L (68 fl oz) in total per person, and no more than 0.5 kg (18 oz) or 500 ml (17 fl oz) per container. The same limits appear in the federal hazmat rule at 49 CFR 175.10(a)(1), and they are why this page shows Limited for checked bags too. Pre-moistened wipes are a handy alternative, because TSA lists Makeup Wipes as allowed in both carry-on and checked bags with no size limit. Cleansing creams and balms follow the same 3.4 oz carry-on rule as micellar water, since TSA lists Cream with that limit.",
     "packingTip": "Pour micellar water into a leakproof travel bottle of 3.4 oz (100 ml) or less and put it in your quart-size bag. Seal any full-size bottle in a plastic bag before packing it in checked luggage.",
     "amazonKeyword": "travel size micellar water bottle",
     "relatedSlugs": [
@@ -104,7 +104,7 @@
       },
       {
         "question": "Does micellar water have to go in my quart-size bag?",
-        "answer": "Yes. Under TSA's 3-1-1 rule, carry-on liquids of 3.4 oz or less go in one quart-size, clear, zip-top bag, and each passenger gets one bag."
+        "answer": "Yes. Under TSA's 3-1-1 rule, carry-on liquids of 3.4 oz or less go in one quart-sized bag, and each passenger can bring only one bag."
       },
       {
         "question": "How much micellar water can I pack in checked luggage?",
@@ -747,9 +747,9 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, engagement rings and gifts are allowed in carry-on and checked bags—keep valuable rings in carry-on and leave gifts unwrapped in case TSA inspects them.",
-    "tsaRuleDetail": "TSA allows jewelry and gifts in carry-on and checked luggage, but officers may have to unwrap gift-wrapped packages if an item triggers an alarm during X-ray screening. Keep engagement rings in your carry-on and discreetly ask for a private screening if traveling with a surprise.",
-    "packingTip": "Use a gift bag with tissue paper instead of taped wrapping paper so security can inspect it without ruining the presentation.",
+    "shortAnswer": "Yes. Engagement rings and gifts are allowed in carry-on and checked bags. Keep the ring with you, and pack gifts unwrapped in case an officer has to open them.",
+    "tsaRuleDetail": "TSA lists Jewelry as Yes in both carry-on and checked bags, but its own advice is to keep valuables with you rather than in a checked suitcase, and you can ask for private screening. That matters for a ring you plan to propose with: if the ring box gets a closer look, private screening keeps the moment away from your partner. Gifts follow the rule for whatever is inside them. TSA asks travelers to pack gifts unwrapped or in gift bags to speed screening of both carry-on and checked bags, because if a gift sets off an alarm, officers must resolve it and make sure the item is not dangerous or prohibited. Gift bags, boxes, or wrapping at your destination avoid that. Contents still count: perfume, wine or a snow globe is a liquid, and TSA says larger liquid items belong in checked bags, while solid treats such as chocolates may go in carry-on. A wedding dress can be screened too, and TSA strongly suggests a garment bag, which may need to be opened if the dress does not fit the X-ray machine.",
+    "packingTip": "Keep the ring box inside your carry-on rather than in a pocket, since TSA asks travelers to empty their pockets before screening. Pack paper and tape in your suitcase and wrap gifts after you land.",
     "amazonKeyword": "slim engagement ring box travel",
     "relatedSlugs": [
       "jewelry-watches",
@@ -759,11 +759,23 @@
     "faqs": [
       {
         "question": "Can I bring wrapped gifts in my carry-on bag?",
-        "answer": "TSA allows wrapped gifts, but recommends leaving them unwrapped or using gift bags because officers may need to open them during inspection."
+        "answer": "Yes, but TSA recommends unwrapped gifts or gift bags, because officers must resolve any alarm a gift causes and make sure it is not dangerous or prohibited."
       },
       {
-        "question": "How do I carry an engagement ring through TSA without ruining the surprise?",
-        "answer": "Keep it in your carry-on bag (not checked) and you can discreetly slip a note to the TSA officer asking for a private check if needed."
+        "question": "How do I get an engagement ring through TSA without ruining the surprise?",
+        "answer": "Keep it in your carry-on and ask for private screening, which TSA offers to travelers carrying valuables."
+      },
+      {
+        "question": "Should I put jewelry in checked luggage?",
+        "answer": "TSA allows it, but advises keeping valuables with you rather than in checked bags."
+      },
+      {
+        "question": "Can I bring a bottle of wine as a gift in my carry-on?",
+        "answer": "Only if it is 3.4 oz (100 ml) or less, since TSA lists wine bottles with that carry-on limit; pack a full bottle in checked luggage."
+      },
+      {
+        "question": "Can I carry a wedding dress onto the plane?",
+        "answer": "TSA can screen it and suggests a garment bag; check your airline's policy on where the dress can ride in the cabin."
       }
     ]
   },
