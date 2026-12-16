@@ -975,7 +975,7 @@
       },
       {
         "question": "Does a CPAP count toward my carry-on allowance?",
-        "answer": "TSA does not set bag allowances, so ask your airline how it counts a CPAP case."
+        "answer": "Likely not. The DOT rule at 14 CFR 382.121 says airlines must not count assistive devices against carry-on limits; it does not name CPAPs, so confirm with your airline."
       }
     ]
   },
@@ -6014,8 +6014,8 @@
     "categorySlug": "health-medications",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, medical compression socks, stockings, and calf sleeves are allowed worn on your legs, in carry-on bags, and in checked luggage.",
-    "tsaRuleDetail": "TSA allows all graduated compression socks, maternity compression stockings, and athletic calf sleeves through airport security with zero restrictions. Many doctors recommend wearing 15–20 mmHg compression socks on flights longer than four hours to support healthy circulation and reduce ankle swelling. They will not trigger metal detectors, though heavy zippers on specialty compression sleeves may occasionally prompt a quick visual check.",
+    "shortAnswer": "Yes. Compression socks and stockings count as clothing, which TSA rates Yes in carry-on and checked bags, and you can keep them on your legs through screening.",
+    "tsaRuleDetail": "TSA's What Can I Bring list has no separate entry for compression socks or stockings. They are worn as clothing, and TSA rates Belts, Clothes and Shoes Yes for carry-on bags and Yes for checked bags, so a spare pair can go in either bag. Athletic calf sleeves are not named either. The closest TSA entry is Support Braces (Knee, Ankle, Wrist, Back), also rated Yes in both bags, so a sleeve is likely treated the same way. TSA lists no rule that asks you to take compression socks off at the checkpoint. Its disabilities and medical conditions page says you may voluntarily remove a support brace or support appliance before screening and submit it for X-ray, and that in standard lanes a support brace that alarms must be removed for X-ray screening. If you need a pat-down, TSA says it can require removing items such as shoes, belts or light jackets. You can tell the officer about a medical condition verbally, with the TSA Notification Card or with medical documentation, and TSA Cares at (855) 787-2227 can help if you call 72 hours before your trip. Whether you should wear compression socks on a flight is a question for your doctor, not a TSA rule.",
     "packingTip": "Put your compression socks on before boarding—not in a cramped airplane seat—and pack a fresh spare pair in your carry-on for your return flight.",
     "amazonKeyword": "graduated flight compression socks 15-20 mmhg travel",
     "relatedSlugs": [
@@ -6027,15 +6027,23 @@
     "faqs": [
       {
         "question": "Do I have to take off compression socks at TSA security?",
-        "answer": "No. TSA has no rule asking you to remove compression socks. Shoes are a separate question: TSA PreCheck travelers do not need to remove them, and a pat-down can require removing items such as shoes, belts or light jackets."
+        "answer": "No. TSA lists no rule asking you to remove compression socks, though TSA says a pat-down can require removing items such as shoes, belts or light jackets."
       },
       {
         "question": "Can I bring zippered compression socks through airport security?",
-        "answer": "Yes, zippered compression socks are allowed, though metal zippers can occasionally prompt a brief pat-down."
+        "answer": "Yes. TSA rates Belts, Clothes and Shoes Yes in carry-on and checked bags and has no separate entry for zippered socks."
       },
       {
         "question": "When should I put on flight compression socks?",
-        "answer": "Put them on at home or at the gate before boarding so your legs are supported before sitting for hours."
+        "answer": "TSA sets no rule on timing, so you can put them on at home and wear them through screening, since TSA rates clothes Yes for carry-on."
+      },
+      {
+        "question": "Are calf sleeves treated like knee braces at TSA?",
+        "answer": "Likely. TSA rates Support Braces (Knee, Ankle, Wrist, Back) Yes in carry-on and checked bags, and in standard lanes a brace that alarms must be removed for X-ray."
+      },
+      {
+        "question": "How can I tell TSA about a circulation condition?",
+        "answer": "Tell the officer verbally, show the TSA Notification Card or give medical documentation. TSA Cares at (855) 787-2227 asks for a call 72 hours before your trip."
       }
     ]
   },
@@ -6107,7 +6115,7 @@
       },
       {
         "question": "Can I ask TSA for help before my trip?",
-        "answer": "Yes. TSA Cares can be reached at (855) 787-2227, and TSA asks travelers to contact it at least 72 hours before departure."
+        "answer": "Yes. TSA Cares can be reached at (855) 787-2227 or through its online form, and TSA advises contacting it 72 hours before your trip."
       }
     ]
   },
@@ -6574,9 +6582,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Limited. TSA allows tools 7 inches or shorter, measured end to end when assembled, in carry-on. Longer tools, power tools, hammers and drills must be checked.",
-    "tsaRuleDetail": "TSA's Tools entry reads Yes (Special Instructions) for carry-on and checked bags. It says tools 7 inches or shorter, measured from end to end when assembled, may be allowed in carry-on baggage, while power tools and all tools longer than 7 inches, measured the same way, are prohibited in carry-on baggage and must be packed in checked bags. The Screwdrivers entries use the same 7 inch line: screwdrivers shorter than 7 inches are Yes in both bags, and longer ones are No in carry-on and Yes in checked. Some tools are checked only, however short they are. TSA rates Hammers, Drills and Drill Bits, Crowbars and Saws, including cordless portable power saws, No in carry-on and Yes in checked bags, and says box cutters must be placed in checked bags with or without blades. For tools powered by lithium batteries, TSA points to FAA rules. The FAA says to remove the battery and pack it in your carry-on while checking the tool, and a battery-powered tool can be checked only if it is completely powered off and protected from accidental activation, such as in the manufacturer's hard case, while still meeting the watt-hour limits. Spare lithium batteries must be carried on and cannot be checked; rechargeable batteries of up to 100 Wh are allowed, and 101 to 160 Wh need airline approval. The final decision rests with the TSA officer.",
-    "packingTip": "Measure each screwdriver, wrench or hex-key set from end to end, with any bit or extension attached, before you pack. Anything over 7 inches, and any hammer, drill or saw, goes in your checked bag.",
+    "shortAnswer": "Limited. TSA allows general tools 10 inches or shorter in carry-on, but screwdrivers, wrenches and pliers only up to 7 inches. Power tools must be checked.",
+    "tsaRuleDetail": "TSA's general Tools entry reads Yes (Special Instructions) for carry-on and checked bags. It says tools 10 inches or shorter, measured from end to end when assembled, may be allowed in carry-on baggage, while power tools and longer tools must be packed in checked bags. Screwdrivers, wrenches and pliers have their own entries with a stricter 7 inch line: screwdrivers shorter than 7 inches are Yes in both bags and longer ones are No in carry-on, and the Wrenches/Pliers entry says tools longer than 7 inches are prohibited in carry-on and must be checked. So a 9 inch tool that is not a screwdriver, wrench or pliers may pass under the general rule, but a 9 inch wrench may not. Some tools are checked only, however short they are. TSA rates Hammers, Drills and Drill Bits, Crowbars and Saws, including cordless portable power saws, No in carry-on and Yes in checked bags, and says box cutters must be placed in checked bags with or without blades. For tools powered by lithium batteries, TSA points to FAA rules. The FAA says to remove the battery and pack it in your carry-on while checking the tool, and a battery-powered tool can be checked only if it is completely powered off and protected from accidental activation, such as in the manufacturer's hard case, while still meeting the watt-hour limits. Spare lithium batteries must be carried on and cannot be checked; rechargeable batteries of up to 100 Wh are allowed, and 101 to 160 Wh need airline approval. The final decision rests with the TSA officer.",
+    "packingTip": "Measure each tool from end to end, with any bit or extension attached, before you pack. Screwdrivers, wrenches and pliers over 7 inches, other tools over 10 inches, and any hammer, drill or saw go in your checked bag.",
     "amazonKeyword": "mini ratchet screwdriver travel kit",
     "relatedSlugs": [
       "pocket-knife",
@@ -6599,7 +6607,7 @@
       },
       {
         "question": "How does TSA measure a tool's length?",
-        "answer": "From end to end when assembled. A tool that is 7 inches or shorter measured that way may be allowed in carry-on."
+        "answer": "From end to end when assembled. General tools may be allowed in carry-on up to 10 inches measured that way, while screwdrivers, wrenches and pliers stop at 7 inches."
       },
       {
         "question": "Can a small power tool go in my carry-on?",
@@ -8774,7 +8782,7 @@
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes. TSA lists blood sugar test kits as allowed in carry-on and checked bags. Tell the TSA officer you have diabetes and are carrying your supplies with you.",
-    "tsaRuleDetail": "TSA's What Can I Bring list includes a blood sugar test kit entry, allowed in carry-on and checked bags. Its instruction is to notify the TSA officer that you have diabetes and are carrying your supplies with you. The same entry says insulin pumps and supplies must be accompanied by insulin, and insulin in any form or dispenser must be clearly identified. TSA does not list lancets or test strips by name; they are part of a test kit, so the kit entry is the one to reason from. Insulin is allowed in carry-on with special instructions: let officers know you have medically necessary liquids and place them in a bin separately for X-ray screening. Unused syringes are allowed when accompanied by injectable medication, and used syringes must be in a sharps disposal container or similar hard-surface container. If you wear a pump or continuous glucose monitor, tell the officer before screening; TSA advises asking the manufacturer whether the device can go through X-ray, a metal detector or advanced imaging. Devices with lithium batteries should be carried in carry-on.",
+    "tsaRuleDetail": "TSA's What Can I Bring list includes a blood sugar test kit entry, allowed in carry-on and checked bags. Its instruction is to notify the TSA officer that you have diabetes and are carrying your supplies with you. The same entry says insulin pumps and supplies must be accompanied by insulin, and insulin in any form or dispenser must be clearly identified. TSA does not list lancets or test strips by name; they are part of a test kit, so the kit entry is the one to reason from. Insulin is allowed in carry-on with special instructions: let officers know you have medically necessary liquids and place them in a bin separately for X-ray screening. Unused syringes are allowed when accompanied by injectable medication, and used syringes must be in a sharps disposal container or similar hard-surface container. If you wear a pump or continuous glucose monitor, tell the officer before screening; TSA's External Medical Devices entry advises consulting the manufacturer on whether the device can pass through X-ray, a metal detector or advanced imaging. Devices with lithium batteries should be carried in carry-on.",
     "packingTip": "Keep the meter, strips, lancets and insulin together in one clear pouch in your carry-on so you can hand everything over in a single bin. Pack extra strips in case of delays.",
     "amazonKeyword": "diabetic travel case organizer glucometer test strips",
     "relatedSlugs": [
@@ -8802,7 +8810,7 @@
       },
       {
         "question": "Who can help with diabetes screening at the airport?",
-        "answer": "Call TSA Cares at (855) 787-2227 before your trip, or ask for a Passenger Support Specialist at the checkpoint."
+        "answer": "Call TSA Cares at (855) 787-2227 at least 72 hours before your trip. TSA says you may also request the services of a TSA Passenger Support Specialist."
       }
     ]
   },

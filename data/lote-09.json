@@ -513,9 +513,9 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, with limits. TSA's list has no duty-free entry: alcohol and perfume over 3.4 oz (100 ml) go in checked bags, where 24-70% alcohol is capped at 5 liters.",
-    "tsaRuleDetail": "TSA's complete What Can I Bring list has no separate entry for duty-free purchases or sealed duty-free bags, so the entries for the items themselves are the ones to follow. Alcoholic beverages and perfume are each listed as allowed in carry-on only in containers of 3.4 oz (100 ml) or less, and allowed in checked bags. TSA adds that mini bottles of alcohol in carry-on must fit comfortably in a single quart-sized bag. Under those entries, a full-size bottle from a duty-free shop is over the carry-on limit. If you plan to carry a sealed duty-free bag through a US checkpoint on a connecting flight, check TSA's liquids rule page or ask an officer before you fly, since the TSA officer makes the final decision. Checked bags have their own limits. TSA's alcohol entry says drinks with 24% alcohol or less are not limited in checked bags, while those over 24% and up to 70% are limited to 5 liters (1.3 gallons) per passenger and must be in unopened retail packaging. Perfume falls under the FAA's limit on medicinal and toiletry articles in checked bags. TSA also says to check with your airline before bringing any alcohol on board.",
-    "packingTip": "Keep the receipt with your bottles. If you collect and recheck your bags after customs, moving duty-free bottles into your checked suitcase, wrapped in clothing, avoids a problem at the checkpoint.",
+    "shortAnswer": "Yes, with limits. Duty-free liquids over 3.4 oz (100 ml) may stay in carry-on on a US-bound connection if the retailer sealed them in a tamper-evident bag with receipt.",
+    "tsaRuleDetail": "TSA's complete What Can I Bring list has no separate entry for duty-free purchases, but TSA's liquids rule covers them. TSA allows duty-free liquids over 3.4 oz (100 ml) in carry-on bags when they were purchased internationally and you are traveling to the United States with a connecting flight, the retailer packed them in a transparent, secure, tamper-evident bag, the bag shows no signs of tampering when presented for screening, and the original receipt is present. TSA's travel tips add that the purchase must have been made within 48 hours. Outside that case, the entries for the items themselves are the ones to follow. Alcoholic beverages and perfume are each listed as allowed in carry-on only in containers of 3.4 oz (100 ml) or less, and allowed in checked bags. TSA adds that mini bottles of alcohol in carry-on must fit comfortably in a single quart-sized bag. Under those entries, a full-size bottle that is not in a qualifying sealed bag is over the carry-on limit, and the TSA officer makes the final decision. Checked bags have their own limits. TSA's alcohol entry says drinks with 24% alcohol or less are not limited in checked bags, while those over 24% and up to 70% are limited to 5 liters (1.3 gallons) per passenger and must be in unopened retail packaging. Perfume falls under the FAA's limit on medicinal and toiletry articles in checked bags. TSA also says to check with your airline before bringing any alcohol on board.",
+    "packingTip": "Keep the receipt with your bottles and leave the tamper-evident bag sealed until you reach your final destination. If you collect and recheck your bags after customs, moving the bottles into your checked suitcase, wrapped in clothing, avoids a problem at the checkpoint.",
     "amazonKeyword": "padded wine bottle travel bag",
     "relatedSlugs": [
       "wine",
@@ -525,11 +525,11 @@
     "faqs": [
       {
         "question": "Does TSA have a special rule for sealed duty-free bags?",
-        "answer": "TSA's complete What Can I Bring list has no duty-free entry; its alcohol and perfume entries limit carry-on containers to 3.4 oz (100 ml)."
+        "answer": "Yes. TSA allows duty-free liquids over 3.4 oz (100 ml) in carry-on if bought internationally on a trip to the US with a connecting flight and sealed by the retailer in a tamper-evident bag with the receipt."
       },
       {
         "question": "Can I carry a large bottle of duty-free perfume in my carry-on?",
-        "answer": "Not under TSA's perfume entry, which allows 3.4 oz (100 ml) or less in carry-on; larger bottles are listed as allowed in checked bags."
+        "answer": "Only in a sealed duty-free bag on a connection into the US. Otherwise TSA's perfume entry allows 3.4 oz (100 ml) or less in carry-on, and larger bottles are listed as allowed in checked bags."
       },
       {
         "question": "Can I drink duty-free alcohol on the plane?",
