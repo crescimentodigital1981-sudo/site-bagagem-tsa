@@ -197,8 +197,8 @@
   {
     "slug": "spray-paint-aerosol",
     "name": "Spray Paint & Flammable Aerosols",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
     "shortAnswer": "No. Spray paint and other flammable non-toiletry aerosols are banned in both carry-on and checked bags. Only toiletry and medicinal aerosols get size limits instead.",
@@ -275,8 +275,8 @@
   {
     "slug": "jewelry-rings-necklaces",
     "name": "Jewelry (Rings, Necklaces, Watches)",
-    "category": "Travel Comfort & Sleep",
-    "categorySlug": "travel-comfort-sleep",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes. TSA allows jewelry in carry-on and checked bags, but advises keeping valuable pieces with you rather than in checked luggage. You can ask for private screening.",

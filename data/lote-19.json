@@ -566,7 +566,7 @@
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes. TSA lists knee and other support braces as allowed in carry-on and checked bags. You can wear an elastic knee sleeve through screening or remove it for X-ray.",
-    "tsaRuleDetail": "Support Braces (Knee, Ankle, Wrist, Back) have their own entry on TSA's What Can I Bring list, rated Carry On Bags: Yes and Checked Bags: Yes. An elastic sleeve is not named separately but is likely covered as a simpler brace. Wearing one through the checkpoint is covered on TSA's disabilities and medical conditions page. It says you may voluntarily remove a support brace or support appliance before screening and submit it for X-ray screening. In standard lanes, if your support brace alarms, it must be removed for X-ray screening. You may tell the officer about your condition verbally or with the TSA Notification Card, and you can request assistance in advance by contacting TSA Cares. Related recovery gear has its own entries: a TENS unit is Yes in both bags, gel ice packs must be frozen solid at the checkpoint unless medically necessary, and gel heating pads are carry-on No.",
+    "tsaRuleDetail": "Support Braces (Knee, Ankle, Wrist, Back) have their own entry on TSA's What Can I Bring list, rated Carry On Bags: Yes and Checked Bags: Yes. An elastic sleeve is not named separately but is likely covered as a simpler brace. Wearing one through the checkpoint is covered on TSA's disabilities and medical conditions page. It says you may voluntarily remove a support brace or support appliance before screening and submit it for X-ray screening. In standard lanes, if your support brace alarms, it must be removed for X-ray screening. You may tell the officer about your condition verbally or with the TSA Notification Card, and you can request assistance in advance by contacting TSA Cares. Related recovery gear has its own entries: a TENS unit is Yes with special instructions in both bags (TSA asks you to place it in a screening bin), gel ice packs must be frozen solid at the checkpoint unless medically necessary, and gel heating pads are carry-on No.",
     "packingTip": "Wear the sleeve on travel day if you need it for long walks through the terminal, and keep a spare in your carry-on. Mention it to the officer before screening starts if it has any metal parts.",
     "faqs": [
       {
@@ -579,7 +579,7 @@
       },
       {
         "question": "Can I bring a TENS unit for knee pain on a plane?",
-        "answer": "Yes. TSA lists TENS units as allowed in carry-on and checked bags, and the FAA says any spare lithium batteries must stay in carry-on."
+        "answer": "Yes. TSA rates TENS units Yes (Special Instructions) in carry-on and checked bags and asks you to place the unit in a screening bin. The FAA says any spare lithium batteries must stay in carry-on."
       },
       {
         "question": "Can I bring an ice pack for my knee through TSA?",

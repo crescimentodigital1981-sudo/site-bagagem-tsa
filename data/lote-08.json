@@ -83,9 +83,9 @@
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, with limits. Micellar water in carry-on must be in bottles of 3.4 oz (100 ml) or less inside your quart-size bag. Full-size bottles go in checked bags.",
-    "tsaRuleDetail": "Micellar water has no separate TSA entry, but TSA lists Makeup Remover as allowed in carry-on only in containers of 3.4 oz (100 ml) or less. That matches the 3-1-1 rule: liquids, gels, aerosols, creams and pastes of 3.4 ounces or less, all packed in one quart-size, clear, plastic, zip-top bag, with one bag per passenger placed in the screening bin. A full-size bottle therefore belongs in checked luggage, where TSA sets no 3.4 oz limit for makeup remover. TSA's makeup remover entry does point to FAA limits on toiletries in checked bags: 2 kg (70 oz) or 2 L (68 fl oz) in total per person, and no more than 0.5 kg (18 oz) or 500 ml (17 fl oz) per container. Pre-moistened wipes are a handy alternative, because TSA lists Makeup Wipes as allowed in both carry-on and checked bags with no size limit. Cleansing creams and balms follow the same 3.4 oz carry-on rule as micellar water, since TSA lists Cream with that limit.",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, with limits. Carry-on bottles must be 3.4 oz (100 ml) or less in your quart bag. Checked bottles are capped at 500 ml (17 fl oz) each and 2 L (68 fl oz) in total.",
+    "tsaRuleDetail": "Micellar water has no separate TSA entry, but TSA lists Makeup Remover as allowed in carry-on only in containers of 3.4 oz (100 ml) or less. That matches the 3-1-1 rule: liquids, gels, aerosols, creams and pastes of 3.4 ounces or less, all packed in one quart-size, clear, plastic, zip-top bag, with one bag per passenger placed in the screening bin. A full-size bottle therefore belongs in checked luggage, but TSA rates makeup remover Yes (Special Instructions) there, because the FAA limits the total amount of medicinal and toiletry articles in checked baggage: 2 kg (70 oz) or 2 L (68 fl oz) in total per person, and no more than 0.5 kg (18 oz) or 500 ml (17 fl oz) per container. The same limits appear in the federal hazmat rule at 49 CFR 175.10(a)(1)(i), and they are why this page shows Limited for checked bags too. Pre-moistened wipes are a handy alternative, because TSA lists Makeup Wipes as allowed in both carry-on and checked bags with no size limit. Cleansing creams and balms follow the same 3.4 oz carry-on rule as micellar water, since TSA lists Cream with that limit.",
     "packingTip": "Pour micellar water into a leakproof travel bottle of 3.4 oz (100 ml) or less and put it in your quart-size bag. Seal any full-size bottle in a plastic bag before packing it in checked luggage.",
     "amazonKeyword": "travel size micellar water bottle",
     "relatedSlugs": [
@@ -108,7 +108,7 @@
       },
       {
         "question": "How much micellar water can I pack in checked luggage?",
-        "answer": "TSA sets no 3.4 oz limit on makeup remover in checked bags, but its entry cites FAA toiletry caps of 2 L (68 fl oz) per person and 500 ml (17 fl oz) per container."
+        "answer": "Up to 500 ml (17 fl oz) per container and 2 L (68 fl oz) of toiletries in total per person. TSA's makeup remover entry cites these FAA limits, so a 1-liter refill bottle is too big."
       },
       {
         "question": "Is cleansing balm or cold cream limited too?",
@@ -474,8 +474,8 @@
     "categorySlug": "travel-comfort-sleep",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes. TSA lists clothes and shoes as allowed in carry-on and checked bags. In standard lanes you remove your shoes for X-ray; TSA PreCheck travelers usually do not.",
-    "tsaRuleDetail": "TSA's What Can I Bring list shows belts, clothes and shoes as allowed in both carry-on and checked bags, and suggests packing your bag in neat layers so officers get a clear look and fewer bags need extra screening. In the standard screening lane, TSA's travel checklist tells passengers to remove their shoes and place them directly on the X-ray belt, so wearing easily removable shoes helps. TSA PreCheck travelers do not need to remove shoes, belts or light jackets. Shoes with built-in electronics, such as heated boots, follow the FAA lithium battery rules. TSA lists sports cleats as allowed in both bags, while shoe or snow spikes must go in checked bags. The TSA officer at the checkpoint always makes the final decision.",
+    "shortAnswer": "Yes. TSA lists clothes and shoes as allowed in carry-on and checked bags. TSA PreCheck travelers and children 12 and under can keep their shoes on at screening.",
+    "tsaRuleDetail": "TSA's What Can I Bring list shows belts, clothes and shoes as allowed in both carry-on and checked bags, and suggests packing your bag in neat layers so officers get a clear look and fewer bags need extra screening. Whether you take your shoes off is a screening question, not a packing rule. TSA PreCheck travelers do not need to remove shoes, laptops, 3-1-1 liquids, belts or light jackets, and TSA says children 12 and under can leave their shoes, light jackets and headwear on during screening. In July 2025 TSA published an announcement titled 'DHS to End Shoes-Off Travel Policy', so the old rule that every adult in a standard lane removes their shoes may no longer apply at your checkpoint. A pat-down can still require removing items such as shoes, belts or light jackets, so follow the officer's instructions. Shoes with built-in electronics, such as heated boots, follow the FAA lithium battery rules. TSA lists sports cleats as allowed in both bags, while shoe or snow spikes must go in checked bags. The TSA officer at the checkpoint always makes the final decision.",
     "packingTip": "Wear your heaviest pair on the plane, stuff socks inside the shoes in your bag, and put them in a shoe bag so dirt doesn't touch your clothes.",
     "amazonKeyword": "waterproof travel shoe bags set",
     "relatedSlugs": [
@@ -486,7 +486,7 @@
     "faqs": [
       {
         "question": "Do I have to take my shoes off at TSA?",
-        "answer": "In the standard lane, yes. TSA PreCheck travelers do not need to remove shoes."
+        "answer": "TSA PreCheck travelers and children 12 and under can keep their shoes on, and in July 2025 TSA announced the end of its shoes-off policy. Follow the officer's instructions, since a pat-down can still require removing shoes."
       },
       {
         "question": "Can I pack boots in my carry-on?",

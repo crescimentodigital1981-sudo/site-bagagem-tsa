@@ -158,8 +158,8 @@
   {
     "slug": "fireworks-sparklers",
     "name": "Fireworks, Sparklers & Flares",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
     "shortAnswer": "No. Fireworks, sparklers, party poppers and flares are banned from carry-on and checked bags. The FAA says all fireworks, no matter how small, are forbidden.",
@@ -238,11 +238,11 @@
     "name": "E-Bike & Hoverboard Batteries",
     "category": "Electronics",
     "categorySlug": "electronics",
-    "carryOnStatus": "NO",
+    "carryOnStatus": "LIMITED",
     "checkedStatus": "NO",
-    "shortAnswer": "No, in most cases. FAA rules forbid lithium batteries over 160 Wh in both bags, and spare batteries over 100 Wh need airline approval and can never be checked.",
-    "tsaRuleDetail": "E-bike batteries fall under FAA lithium battery limits, not a TSA item rule. The FAA says rechargeable batteries of 0 to 100 Wh are allowed on passenger aircraft, 101 to 160 Wh require approval from the air carrier, and batteries exceeding 160 Wh are forbidden. Spare lithium batteries must be carried on and cannot be checked, and TSA lists lithium batteries with more than 100 watt hours as No for checked bags. Neither agency lists e-bike batteries by name, but many e-bike packs likely exceed 160 Wh, and a pack over that limit cannot fly in either bag; that is why this page is marked No. Hoverboards are a separate case. TSA says hoverboards are allowed through the checkpoint and marks them Check with Airline, and the FAA lists them as recreational vehicles that need airline approval above 100 Wh and are prohibited above 160 Wh. TSA rates Bicycles as Check with Airline too.",
-    "packingTip": "Read the label on the battery pack before you book. If it shows more than 160 Wh, it cannot fly, so plan to rent an e-bike at your destination or look into other shipping options.",
+    "shortAnswer": "Limited. A removed e-bike battery is a spare: carry-on only, up to 100 Wh, or 101 to 160 Wh with airline approval. Over 160 Wh, it cannot fly in any bag.",
+    "tsaRuleDetail": "E-bike batteries fall under FAA lithium battery limits rather than a TSA item rule, and neither agency lists e-bike batteries by name. The FAA says rechargeable batteries of 0 to 100 Wh are allowed on passenger aircraft, those of 101 to 160 Wh require approval from the air carrier, and batteries exceeding 160 Wh are forbidden. A battery taken off the bike is a spare battery, and the FAA says spare lithium batteries must be carried on and cannot be checked, with a limit of two spares of 101 to 160 Wh. TSA's entry for Lithium batteries with more than 100 watt hours matches this: Yes (Special Instructions) in carry-on and No in checked bags. That is why this page shows Limited for carry-on and No for checked: a pack can fly only in the cabin and only within the 160 Wh ceiling, so read the Wh rating before you plan around it. Hoverboards are a related case. TSA says hoverboards are allowed through the checkpoint but rates them Check with Airline. The FAA chart for portable recreational vehicles powered by lithium ion batteries, such as hoverboards, says airline approval is required for any battery over 100 Wh, a device with a battery over 160 Wh is prohibited as carry-on or checked baggage, and the airline may refuse the devices or limit them to carry-on. TSA rates Bicycles as Check with Airline too. The FAA also notes that many airlines may have stricter limits than these.",
+    "packingTip": "Read the Wh rating on the battery label before you book. If it is over 160 Wh it cannot fly, so plan to rent an e-bike at your destination. If it is 160 Wh or less, carry it in the cabin with the terminals covered.",
     "amazonKeyword": "bike frame bag travel accessories",
     "relatedSlugs": [
       "lithium-battery-over-160wh",
@@ -260,7 +260,7 @@
       },
       {
         "question": "Can I bring a 150 Wh spare battery on a plane?",
-        "answer": "Only in carry-on and with airline approval. TSA allows up to two spares of 101 to 160 Wh."
+        "answer": "Only in carry-on and with airline approval. The FAA and TSA allow up to two spare batteries of 101 to 160 Wh."
       },
       {
         "question": "Are hoverboards banned on flights?",
@@ -269,6 +269,10 @@
       {
         "question": "Can I fly with my bicycle if I remove the battery?",
         "answer": "TSA lists Bicycles as Check with Airline for both bags, so the bike is up to your airline, while the removed battery follows FAA limits."
+      },
+      {
+        "question": "Why is the carry-on answer Limited and not No?",
+        "answer": "Because a battery of 160 Wh or less can fly in carry-on under FAA rules, with airline approval above 100 Wh. Larger packs are forbidden in both bags."
       }
     ]
   },
@@ -470,8 +474,8 @@
   {
     "slug": "lighter-fluid-fuel",
     "name": "Lighter Fluid & Fuel Refills",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
     "shortAnswer": "No. Lighter fluid, butane refill cans and other fuels are banned from both carry-on and checked bags. One disposable or Zippo lighter may fly with you in the cabin.",

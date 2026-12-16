@@ -2,8 +2,8 @@
   {
     "slug": "maple-syrup-agave",
     "name": "Maple Syrup & Agave Nectar",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, with limits. Maple syrup and agave nectar in carry-on must be 3.4 oz (100 ml) or less per container. Larger bottles are allowed in checked bags.",
@@ -111,9 +111,9 @@
     "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Up to 5.5 lbs (2.5 kg) of dry ice is allowed in carry-on or checked bags with airline approval, provided the container is vented to release gas.",
-    "tsaRuleDetail": "Under FAA and TSA hazardous materials rules, passengers may carry up to 5.5 lbs (2.5 kg) of dry ice in carry-on or checked baggage to refrigerate perishables. The package must allow carbon dioxide gas to vent (never airtight), checked bags must be marked 'Dry Ice' with net weight, and airline approval is required.",
-    "packingTip": "Never seal dry ice in an airtight thermos or zip bag—it can burst. Always notify your airline at check-in.",
+    "shortAnswer": "Limited. TSA rates dry ice Check with Airline in both bags. TSA and the FAA give the same cap: 5.5 lb (2.5 kg) per person for perishables, vented, with airline approval.",
+    "tsaRuleDetail": "TSA lists Dry Ice as Check with Airline for both carry-on and checked bags. Its entry says the FAA limits you to 5.5 pounds of dry ice that is properly packaged (the package is vented) and marked, that airline approval is required, and it points travelers to the FAA website. The FAA gives the same limit in metric. Its PackSafe chart covers carbon dioxide, solid (dry ice) of 2.5 kg (5.5 lbs) or less when used to pack perishables, and the federal hazmat rule at 49 CFR 175.10(a)(10) says quantities may not exceed 2.5 kg (5.5 pounds) per person when used to pack perishables, with the approval of the operator. So TSA and the FAA agree: 5.5 pounds, or 2.5 kg, per person. Packaging matters as much as weight. The FAA says the package must not be airtight and must allow the release of carbon dioxide gas. In checked baggage, the package must be marked 'Dry ice' or 'Carbon dioxide, solid' and marked with the net quantity of dry ice, or an indication that it is 2.5 kg (5.5 lbs) or less. Because the airline must approve it in both carry-on and checked bags, ask your carrier before you pack. If you only need to keep food cold, regular ice is simpler: TSA allows frozen items through the checkpoint as long as they are frozen solid when presented for screening, and anything partially melted or slushy must meet the 3-1-1 liquids requirements.",
+    "packingTip": "Use a cooler or box that is not airtight, never a sealed thermos or zip bag. If it goes in checked baggage, write 'Dry ice' and the net weight on the outside, and get airline approval before your trip.",
     "amazonKeyword": "insulated shipping cooler box vented",
     "relatedSlugs": [
       "seafood-lobster-frozen",
@@ -123,19 +123,31 @@
     "faqs": [
       {
         "question": "How much dry ice can I bring on a plane?",
-        "answer": "FAA rules allow up to 5.5 lbs (2.5 kg) of dry ice per passenger in carry-on or checked luggage with airline approval."
+        "answer": "Up to 2.5 kg (5.5 pounds) per person, used to pack perishables, with airline approval. TSA's entry and the FAA give the same 5.5 pound figure."
+      },
+      {
+        "question": "Is the dry ice limit 5 pounds or 5.5 pounds?",
+        "answer": "5.5 pounds. TSA's Dry Ice entry says the FAA limits you to 5.5 pounds, and the FAA chart and 49 CFR 175.10(a)(10) give 2.5 kg (5.5 lbs)."
       },
       {
         "question": "Does dry ice need special packaging for flights?",
-        "answer": "Yes. The container must be vented so carbon dioxide gas can escape, and checked packages must be labeled with the net weight of dry ice."
+        "answer": "Yes. The FAA says the package must not be airtight and must allow the release of carbon dioxide gas."
+      },
+      {
+        "question": "How do I label dry ice in checked baggage?",
+        "answer": "Mark the package 'Dry ice' or 'Carbon dioxide, solid' and show the net quantity of dry ice, or an indication that it is 2.5 kg (5.5 lbs) or less."
+      },
+      {
+        "question": "Do I need airline approval for dry ice?",
+        "answer": "Yes. TSA rates dry ice Check with Airline, and the FAA says airline approval is required in both carry-on and checked bags."
       }
     ]
   },
   {
     "slug": "nutella-chocolate-spread",
     "name": "Nutella & Chocolate Spread",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, with limits. TSA has no Nutella entry, but it limits spreads like peanut butter to 3.4 oz (100 ml) or less in carry-on. Full-size jars go in checked bags.",
@@ -512,8 +524,8 @@
   {
     "slug": "dip-salsa-guacamole",
     "name": "Salsa, Dip & Queso",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, with limits. Salsa, queso, guacamole and dips must be 3.4 oz (100 ml) or less in carry-on and fit your quart bag. Larger jars go in checked bags.",
@@ -1019,8 +1031,8 @@
   {
     "slug": "energy-shot-5-hour",
     "name": "Energy Shots (5-Hour Energy)",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, with limits. Energy shots are liquids, so in carry-on each bottle must be 3.4 oz (100 ml) or less and fit in your quart bag. Checked bags can hold more.",

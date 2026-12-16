@@ -158,8 +158,8 @@
   {
     "slug": "soy-sauce-teriyaki",
     "name": "Soy Sauce & Teriyaki Sauce",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, with limits. Soy and teriyaki sauce are allowed in carry-on only in containers of 3.4 oz (100 ml) or less in your quart bag. Bigger bottles go in checked bags.",
@@ -548,8 +548,8 @@
   {
     "slug": "applesauce-pouches",
     "name": "Applesauce Pouches & Fruit Cups",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
+    "category": "Food & Drink",
+    "categorySlug": "food-drink",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, with limits. Applesauce pouches and fruit cups count as gels in carry-on, so each must be 3.4 oz (100 ml) or less unless it is baby or toddler food.",

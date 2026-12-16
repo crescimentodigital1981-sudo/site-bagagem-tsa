@@ -782,8 +782,8 @@
   {
     "slug": "spray-starch",
     "name": "Spray Starch",
-    "category": "Toiletries & Grooming",
-    "categorySlug": "toiletries-grooming",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
     "shortAnswer": "No. TSA bans spray starch from carry-on and checked bags. The FAA lists it as a non-toiletry aerosol, a group banned when flammable, so buy a can after you land.",
@@ -938,8 +938,8 @@
   {
     "slug": "spillable-car-battery",
     "name": "Spillable Car Battery",
-    "category": "Electronics",
-    "categorySlug": "electronics",
+    "category": "Sports, Tools & Outdoor",
+    "categorySlug": "sports-tools-outdoor",
     "carryOnStatus": "NO",
     "checkedStatus": "NO",
     "shortAnswer": "No. Spillable batteries like standard car batteries are banned from carry-on and checked bags. The only TSA exception is a battery installed in a wheelchair.",
@@ -1133,8 +1133,8 @@
   {
     "slug": "vacuum-sealed-bags",
     "name": "Vacuum-Sealed Clothes Bags",
-    "category": "Travel Comfort & Sleep",
-    "categorySlug": "travel-comfort-sleep",
+    "category": "Personal & Gear",
+    "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, with limits. Vacuum-sealed clothes bags are allowed in carry-on and checked bags, but TSA does not encourage them, since officers may need to open them.",

@@ -944,11 +944,11 @@
     "name": "CPAP Machine",
     "category": "Health & Medications",
     "categorySlug": "health-medications",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, CPAP machines are allowed in carry-on bags, do not count toward your airline carry-on limit, and should always be carried in the cabin.",
-    "tsaRuleDetail": "TSA permits CPAP, BiPAP, and APAP machines through all airport security checkpoints. Under US Department of Transportation regulations, a CPAP machine in its own travel case is classified as an assistive medical device and does not count against your airline's carry-on or personal item allowance. At standard TSA checkpoints, you will usually need to remove the main CPAP unit from its carrying case and place it in a separate screening bin (you may place it inside a clear plastic bag to keep it sanitary), while masks and tubing can remain in the case. Always empty the humidifier water chamber before screening.",
-    "packingTip": "Attach a bright medical equipment luggage tag to your CPAP bag so gate agents immediately recognize it as an exempt medical device. Pack a clear gallon zip-top bag inside the case to slip the machine into before placing it in the airport security bin.",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, with special instructions. TSA allows CPAP machines in carry-on and checked bags, but the unit may need to come out for X-ray, and battery models belong in carry-on.",
+    "tsaRuleDetail": "TSA's entry for Nebulizers, CPAPs, BiPAPs, and APAPs reads Yes (Special Instructions) for both carry-on and checked bags, so this page shows Limited. In standard screening lanes, the machine, facemask and tubing may remain in their carrying case for X-ray screening, but the device may be required to be removed from the carry-on. In TSA PreCheck lanes they may remain in the carrying case, and in the carry-on, for X-ray screening. TSA's CPAP FAQ is stricter: it says the machine must be removed from its carrying case for X-ray screening, while facemasks and tubing may stay in the case, so be ready to take it out. The same FAQ says you may provide a clear plastic bag to place the device in before it goes through the X-ray. Liquids associated with nebulizers are exempt from the 3-1-1 liquids rule in reasonable quantities; the entry does not mention CPAP humidifier water by name. The stricter part of the answer comes from battery rules. TSA's entry says devices containing lithium metal or lithium ion batteries should be carried in carry-on baggage and points to FAA regulations. The FAA PackSafe rules for portable electronic devices with lithium batteries then apply: in checked baggage the device must be completely powered off and protected to prevent unintentional activation or damage, and spare lithium batteries, power banks included, must be carried on and cannot be checked. Rechargeable batteries of up to 100 Wh are allowed, 101 to 160 Wh need airline approval, and anything over 160 Wh is forbidden.",
+    "packingTip": "Pack the CPAP, mask and tubing in their own case near the top of your carry-on, with a clear plastic bag ready in case the officer asks you to take the machine out. Keep any battery pack in your carry-on too.",
     "amazonKeyword": "cpap medical equipment luggage tag travel bag",
     "relatedSlugs": [
       "prescription-medication",
@@ -958,16 +958,24 @@
     ],
     "faqs": [
       {
-        "question": "Does a CPAP machine count as my personal item or carry-on?",
-        "answer": "No. On US flights, a CPAP machine carrying only medical equipment flies free as an exempt medical device in addition to your carry-on and personal item."
+        "question": "Does my CPAP have to come out of my bag at TSA?",
+        "answer": "Plan on it. TSA's CPAP FAQ says the machine must come out of its carrying case for X-ray, while the mask and tubing may stay in. TSA's item entry is looser and lets PreCheck travelers keep it in the case and the bag."
       },
       {
-        "question": "Can I bring distilled water for my CPAP through TSA?",
-        "answer": "Yes, medically necessary distilled water over 3.4 oz is allowed in carry-on bags if declared to TSA officers for additional screening."
+        "question": "Can I put my CPAP in a plastic bag for screening?",
+        "answer": "Yes. TSA says you may provide a clear plastic bag to place the device in before it goes through the X-ray."
       },
       {
-        "question": "Should I check my CPAP machine?",
-        "answer": "No. Airlines strongly advise carrying CPAP machines in the cabin to prevent damage or loss in checked baggage."
+        "question": "Can I pack my CPAP in checked luggage?",
+        "answer": "TSA allows it with special instructions but says battery-powered units should be carried on. If you do check one, the FAA requires a lithium-powered device to be completely powered off and protected."
+      },
+      {
+        "question": "Can I check a spare CPAP battery?",
+        "answer": "No. The FAA says spare lithium batteries must be carried on and cannot be checked, and batteries of 101 to 160 Wh need airline approval."
+      },
+      {
+        "question": "Does a CPAP count toward my carry-on allowance?",
+        "answer": "TSA does not set bag allowances, so ask your airline how it counts a CPAP case."
       }
     ]
   },
@@ -5907,7 +5915,7 @@
     "faqs": [
       {
         "question": "Do I have to take off compression socks at TSA security?",
-        "answer": "No, only shoes need to be removed in standard lanes; compression socks stay right on your feet."
+        "answer": "No. TSA has no rule asking you to remove compression socks. Shoes are a separate question: TSA PreCheck travelers do not need to remove them, and a pat-down can require removing items such as shoes, belts or light jackets."
       },
       {
         "question": "Can I bring zippered compression socks through airport security?",
@@ -5956,11 +5964,11 @@
     "name": "TENS Unit & Muscle Stimulator",
     "category": "Health & Medications",
     "categorySlug": "health-medications",
-    "carryOnStatus": "YES",
-    "checkedStatus": "YES",
-    "shortAnswer": "Yes, TENS units, EMS muscle stimulators, and sticky electrode pads are allowed in both carry-on and checked luggage.",
-    "tsaRuleDetail": "TSA allows transcutaneous electrical nerve stimulation (TENS) units, lead wires, and adhesive electrode gel pads in both carry-on and checked bags. Even though electrode pads have a thin adhesive gel layer, they are solid medical supplies and do not count toward your 3-1-1 liquids limit. Because many modern TENS devices use rechargeable lithium-ion batteries, keeping the unit in your carry-on bag is strongly recommended.",
-    "packingTip": "Turn your TENS unit completely off, wrap the lead wires neatly, and store the device with sealed backup electrode pads inside a hard-shell EVA case in your carry-on bag.",
+    "carryOnStatus": "LIMITED",
+    "checkedStatus": "LIMITED",
+    "shortAnswer": "Yes, with special instructions. TSA allows TENS units in carry-on and checked bags but asks you to put the unit in a screening bin. Spare lithium cells stay in carry-on.",
+    "tsaRuleDetail": "TSA's TENS unit entry reads Yes (Special Instructions) for both carry-on and checked bags, which is why this page shows Limited rather than a plain Yes. The entry says TENS (transcutaneous electrical nerve stimulation) units are allowed in both carry-on and checked bags. To help you get through security more efficiently, TSA asks you to remove the TENS unit from your carry-on bag and put it in the screening bin so the officer can get a clear view of it. If your doctor has told you that your specific unit should not go through an X-ray, tell the TSA officer so they can conduct alternate screening. TSA does not list EMS muscle stimulators or electrode pads separately, so they are likely screened the same way as the TENS unit they belong to. The battery rules come from the FAA. Portable electronic devices containing lithium batteries should be carried in carry-on baggage, and if one is packed in checked baggage it must be completely powered off and protected to prevent unintentional activation or damage. Spare lithium batteries, including power banks, must be carried on and cannot be checked. Rechargeable batteries of up to 100 Wh are allowed, while 101 to 160 Wh need approval from the airline. The final decision rests with the TSA officer at the checkpoint.",
+    "packingTip": "Keep the TENS unit, lead wires and sealed electrode pads together in one case near the top of your carry-on, so you can lift the unit into a bin in one move. Switch it fully off before packing and keep any spare battery in your carry-on.",
     "amazonKeyword": "portable rechargeable tens unit travel hard case",
     "relatedSlugs": [
       "heating-pad",
@@ -5970,16 +5978,24 @@
     ],
     "faqs": [
       {
+        "question": "Is a TENS unit allowed in my carry-on?",
+        "answer": "Yes. TSA rates TENS units Yes (Special Instructions) in carry-on and checked bags and asks you to take the unit out of your bag and place it in a screening bin."
+      },
+      {
+        "question": "Does my TENS unit have to go through the X-ray?",
+        "answer": "Usually. If your doctor has told you that your specific unit should not be X-rayed, tell the TSA officer, who can conduct alternate screening."
+      },
+      {
+        "question": "Can I pack a TENS unit in checked luggage?",
+        "answer": "Yes. If it runs on a lithium battery, the FAA says it must be completely powered off and protected from accidental activation, and spare batteries must stay in your carry-on."
+      },
+      {
         "question": "Do TENS electrode gel pads count as liquids at TSA?",
-        "answer": "No, sticky electrode pads are exempt from the 3.4 oz liquids rule and can stay in your TENS case."
+        "answer": "TSA has no separate entry for electrode pads. They are solid adhesive pads rather than a liquid in a container, so the 3-1-1 rule likely does not apply, but the officer makes the final call."
       },
       {
-        "question": "Can I wear and use a TENS unit during a flight?",
-        "answer": "Remove the unit and wires before walking through TSA security; during the flight, battery-powered TENS units are generally permitted if turned off during takeoff and landing."
-      },
-      {
-        "question": "Will TSA flag the wires of a TENS unit on X-ray?",
-        "answer": "Coiling the wires neatly in a clear pouch or case helps officers identify it quickly as a medical device."
+        "question": "Can I ask TSA for help before my trip?",
+        "answer": "Yes. TSA Cares can be reached at (855) 787-2227, and TSA asks travelers to contact it at least 72 hours before departure."
       }
     ]
   },
@@ -6438,9 +6454,9 @@
     "categorySlug": "personal-gear",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "Hand tools like screwdrivers, wrenches, and pliers measuring 7 inches or shorter are allowed in carry-on bags; longer tools, hammers, and saws must be checked.",
-    "tsaRuleDetail": "TSA allows basic hand tools—specifically screwdrivers, wrenches, hex keys, and pliers—in carry-on luggage only if they measure 7 inches (18 cm) or less in total length. Any tool longer than 7 inches, as well as all hammers, drills, drill bits, saws, crowbars, and utility box cutters of any length, are strictly prohibited in carry-on bags and must be packed in checked luggage. Cordless power tool lithium batteries must always be removed and carried in your cabin bag (up to 100 Wh, or up to two 101–160 Wh batteries with airline approval).",
-    "packingTip": "Measure your travel screwdriver or bike hex-key set from end to end before packing—keeping a compact under-7-inch bit driver in a roll pouch avoids losing tools at security.",
+    "shortAnswer": "Limited. TSA allows tools 7 inches or shorter, measured end to end when assembled, in carry-on. Longer tools, power tools, hammers and drills must be checked.",
+    "tsaRuleDetail": "TSA's Tools entry reads Yes (Special Instructions) for carry-on and checked bags. It says tools 7 inches or shorter, measured from end to end when assembled, may be allowed in carry-on baggage, while power tools and all tools longer than 7 inches, measured the same way, are prohibited in carry-on baggage and must be packed in checked bags. The Screwdrivers entries use the same 7 inch line: screwdrivers shorter than 7 inches are Yes in both bags, and longer ones are No in carry-on and Yes in checked. Some tools are checked only, however short they are. TSA rates Hammers, Drills and Drill Bits, Crowbars and Saws, including cordless portable power saws, No in carry-on and Yes in checked bags, and says box cutters must be placed in checked bags with or without blades. For tools powered by lithium batteries, TSA points to FAA rules. The FAA says to remove the battery and pack it in your carry-on while checking the tool, and a battery-powered tool can be checked only if it is completely powered off and protected from accidental activation, such as in the manufacturer's hard case, while still meeting the watt-hour limits. Spare lithium batteries must be carried on and cannot be checked; rechargeable batteries of up to 100 Wh are allowed, and 101 to 160 Wh need airline approval. The final decision rests with the TSA officer.",
+    "packingTip": "Measure each screwdriver, wrench or hex-key set from end to end, with any bit or extension attached, before you pack. Anything over 7 inches, and any hammer, drill or saw, goes in your checked bag.",
     "amazonKeyword": "tsa compliant mini ratchet screwdriver tool kit under 7 inch",
     "relatedSlugs": [
       "pocket-knife",
@@ -6451,15 +6467,23 @@
     "faqs": [
       {
         "question": "Can I bring a small eyeglass screwdriver in my carry-on?",
-        "answer": "Yes, mini eyeglass and electronics screwdrivers are well under the 7-inch limit and pass security easily."
+        "answer": "Yes. TSA lists screwdrivers shorter than 7 inches as Yes in carry-on, and tiny eyeglass and electronics drivers are well under that."
       },
       {
         "question": "Are cordless drills allowed in checked luggage?",
-        "answer": "Yes, the drill body and drill bits must go in checked luggage, while the removable lithium battery pack must go in your carry-on bag."
+        "answer": "Yes. TSA rates Drills and Drill Bits No in carry-on and Yes in checked bags, and the FAA says to remove the lithium battery and carry it in your cabin bag."
       },
       {
         "question": "Can I bring a tape measure in my carry-on bag?",
         "answer": "Yes, standard retractable tape measures are allowed in both carry-on and checked luggage."
+      },
+      {
+        "question": "How does TSA measure a tool's length?",
+        "answer": "From end to end when assembled. A tool that is 7 inches or shorter measured that way may be allowed in carry-on."
+      },
+      {
+        "question": "Can a small power tool go in my carry-on?",
+        "answer": "No. TSA's Tools entry says power tools are prohibited in carry-on baggage and must be packed in checked bags, whatever their length."
       }
     ]
   },
