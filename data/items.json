@@ -229,9 +229,9 @@
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
+    "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, perfume and cologne bottles of 3.4 oz (100 ml) or less are allowed in carry-on bags, while larger bottles must be packed in checked luggage.",
-    "tsaRuleDetail": "Perfume and cologne are classified as liquids under the TSA 3-1-1 rule. Many standard retail fragrance bottles are sold in 3.4 oz (100 ml) or 1.7 oz (50 ml) sizes, which means they are allowed in your carry-on as long as they fit comfortably inside your single quart-sized clear plastic bag. Larger bottles (such as 4.2 oz / 125 ml or 6.7 oz / 200 ml) must go in your checked luggage. Under FAA hazardous materials rules for checked bags, medicinal and toiletry aerosols or alcohol-based perfumes are limited to 18 oz (500 ml) per container and 68 oz (2 liters) total per passenger.",
+    "tsaRuleDetail": "Perfume and cologne are classified as liquids under the TSA 3-1-1 rule. Many standard retail fragrance bottles are sold in 3.4 oz (100 ml) or 1.7 oz (50 ml) sizes, which means they are allowed in your carry-on as long as they fit comfortably inside your single quart-sized clear plastic bag. Larger bottles (such as 4.2 oz / 125 ml or 6.7 oz / 200 ml) must go in your checked luggage. Under FAA hazardous materials rules for checked bags, medicinal and toiletry articles such as perfume are limited to 18 oz (0.5 kg) or 17 fl oz (500 ml) per container and 70 oz (2 kg) or 68 fl oz (2 L) in total per passenger.",
     "packingTip": "Instead of risking a broken glass designer bottle in your luggage, pump a few days' worth of your fragrance into a compact 5 ml refillable travel atomizer that takes up almost zero space in your liquids bag and slips easily into a protective pouch.",
     "amazonKeyword": "perfume travel case leak proof",
     "relatedSlugs": [
@@ -261,9 +261,9 @@
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
+    "checkedStatus": "LIMITED",
     "shortAnswer": "Solid stick deodorant is allowed in carry-on bags with no size limit, while gel, roll-on, and aerosol spray deodorants must be 3.4 oz (100 ml) or less.",
-    "tsaRuleDetail": "TSA treats deodorant differently depending on its formula and consistency. Standard solid stick deodorants, powder sticks, and mineral crystal deodorants are not liquids and can be packed in your carry-on bag in any size without taking up space in your quart-sized liquids bag. However, gel, cream, liquid roll-on, and aerosol spray antiperspirants are all subject to the 3-1-1 rule—they must be in containers of 3.4 oz (100 ml) or smaller for carry-on. Full-size aerosol sprays and gels up to 18 oz (500 ml) are permitted in checked luggage as long as spray nozzles have protective caps.",
+    "tsaRuleDetail": "TSA treats deodorant differently depending on its formula and consistency. Standard solid stick deodorants, powder sticks, and mineral crystal deodorants are not liquids and can be packed in your carry-on bag in any size without taking up space in your quart-sized liquids bag. However, gel, cream, liquid roll-on, and aerosol spray antiperspirants are all subject to the 3-1-1 rule—they must be in containers of 3.4 oz (100 ml) or smaller for carry-on. Full-size aerosol sprays up to 18 oz (0.5 kg) or 17 fl oz (500 ml) are permitted in checked luggage as long as spray nozzles have protective caps.",
     "packingTip": "Switch to a solid stick deodorant whenever you travel carry-on only so you save valuable room inside your quart-sized clear liquids bag for essential items like sunscreen, contact lens solution, toothpaste, or perfume. Keep the cap snapped tight to prevent smudges.",
     "amazonKeyword": "travel size solid deodorant",
     "relatedSlugs": [
@@ -293,9 +293,9 @@
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
+    "checkedStatus": "LIMITED",
     "shortAnswer": "Liquid, lotion, and spray sunscreens must be 3.4 oz (100 ml) or less in carry-on bags, while solid sunscreen sticks and full-size checked bottles are allowed.",
-    "tsaRuleDetail": "Sunscreen lotions, creams, oils, gels, and aerosol sprays all fall under the TSA 3-1-1 liquids rule for carry-on luggage. Every bottle, tube, or spray can in your carry-on must be labeled 3.4 oz (100 ml) or smaller and fit comfortably inside your single quart-sized clear plastic bag. Remember that TSA measures the printed bottle size, not how much lotion remains inside. Solid wax-based sunscreen sticks and dry mineral powder sunscreens are not classified as liquids and have no size restriction in carry-on bags. Full-size sunscreen bottles and capped aerosol cans are allowed in checked baggage.",
+    "tsaRuleDetail": "Sunscreen lotions, creams, oils, gels, and aerosol sprays all fall under the TSA 3-1-1 liquids rule for carry-on luggage. Every bottle, tube, or spray can in your carry-on must be labeled 3.4 oz (100 ml) or smaller and fit comfortably inside your single quart-sized clear plastic bag. Remember that TSA measures the printed bottle size, not how much lotion remains inside. Solid wax-based sunscreen sticks and dry mineral powder sunscreens are not classified as liquids and have no size restriction in carry-on bags. Full-size sunscreen bottles and capped aerosol cans are allowed in checked baggage, up to 18 oz (0.5 kg) or 17 fl oz (500 ml) per container.",
     "packingTip": "Pack a solid facial sunscreen stick in your carry-on for quick reapplication and save your 3.4 oz liquid slots for body lotion—or buy a full-size bottle after you land if you are flying carry-on only for a week-long beach vacation.",
     "amazonKeyword": "travel size sunscreen 3oz",
     "relatedSlugs": [
@@ -1289,9 +1289,9 @@
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
+    "checkedStatus": "LIMITED",
     "shortAnswer": "Aerosol spray dry shampoo must be 3.4 oz (100 ml) or less in carry-on bags, while non-aerosol powder dry shampoo has no liquid limit.",
-    "tsaRuleDetail": "TSA regulates dry shampoo based on whether it is an aerosol spray or a loose powder. Standard aerosol spray cans of dry shampoo fall under the 3-1-1 liquids and aerosols rule, meaning carry-on cans must be 3.4 oz (100 ml) or smaller and fit inside your quart-sized clear bag. Full-size aerosol dry shampoo cans are allowed in checked luggage up to 18 oz (500 ml) per can, provided the spray nozzle is protected by a cap. Non-aerosol dry shampoo powders are exempt from the liquid limit, though containers over 12 oz (350 ml) require extra screening.",
+    "tsaRuleDetail": "TSA regulates dry shampoo based on whether it is an aerosol spray or a loose powder. Standard aerosol spray cans of dry shampoo fall under the 3-1-1 liquids and aerosols rule, meaning carry-on cans must be 3.4 oz (100 ml) or smaller and fit inside your quart-sized clear bag. Full-size aerosol dry shampoo cans are allowed in checked luggage up to 18 oz (0.5 kg) or 17 fl oz (500 ml) per can, provided the spray nozzle is protected by a cap. Non-aerosol dry shampoo powders are exempt from the liquid limit, though containers over 12 oz (350 ml) require extra screening.",
     "packingTip": "Choose a travel-size 1.6 oz aerosol dry shampoo can or switch to a non-aerosol powder shaker bottle so you can refresh your hair after a long flight without sacrificing space in your liquids bag.",
     "amazonKeyword": "non aerosol travel dry shampoo powder",
     "relatedSlugs": [
@@ -1307,7 +1307,7 @@
       },
       {
         "question": "Are aerosol dry shampoos allowed in checked luggage?",
-        "answer": "Yes, toiletry aerosols up to 18 oz (500 ml) per container are permitted in checked bags as long as the cap covers the nozzle."
+        "answer": "Yes, toiletry aerosols up to 18 oz (0.5 kg) or 17 fl oz (500 ml) per container are permitted in checked bags as long as the cap covers the nozzle."
       },
       {
         "question": "Does powder dry shampoo have to go in my liquids bag?",
@@ -1906,8 +1906,8 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
     "checkedStatus": "LIMITED",
-    "shortAnswer": "Nail polish bottles of 3.4 oz (100 ml) or less are allowed in carry-on bags, while flammable acetone removers face strict limits.",
-    "tsaRuleDetail": "TSA allows standard nail polish bottles in carry-on luggage as long as each bottle is 3.4 oz (100 ml) or less and fits inside your quart-sized clear liquids bag—most retail nail polish bottles are around 0.5 oz (15 ml) and easily qualify. However, nail polish removers—especially acetone-based removers—are regulated as flammable liquids under FAA hazardous materials rules, with strict limits on container size and total volume in carry-on and checked bags. Non-flammable or pre-moistened acetone-free remover pads are a much simpler alternative.",
+    "shortAnswer": "Nail polish and remover must be 3.4 oz (100 ml) or less in carry-on. In checked bags, each container is capped at 17 fl oz (500 ml).",
+    "tsaRuleDetail": "TSA allows standard nail polish bottles in carry-on luggage as long as each bottle is 3.4 oz (100 ml) or less and fits inside your quart-sized clear liquids bag—most retail nail polish bottles are around 0.5 oz (15 ml) and easily qualify. TSA lists nail polish remover with the same 3.4 oz (100 ml) carry-on limit. In checked bags, polish and remover count as restricted toiletry articles: each container is capped at 18 oz (0.5 kg) or 17 fl oz (500 ml), and your restricted toiletries together at 70 oz (2 kg) or 68 fl oz (2 L). Non-flammable or pre-moistened acetone-free remover pads are a much simpler alternative.",
     "packingTip": "Pack your small nail polish bottles inside a padded pouch inside your quart-sized bag and swap liquid acetone remover for individually wrapped acetone-free nail polish remover pads.",
     "amazonKeyword": "acetone free nail polish remover pads travel",
     "relatedSlugs": [
@@ -1923,7 +1923,7 @@
       },
       {
         "question": "Is acetone nail polish remover allowed on an airplane?",
-        "answer": "Flammable liquid removers like acetone are restricted by FAA hazardous materials rules; check current FAA limits or use acetone-free pads."
+        "answer": "Yes, with limits. TSA lists nail polish remover as allowed in carry-on at 3.4 oz (100 ml) or less, and in checked bags at up to 17 fl oz (500 ml) per container."
       },
       {
         "question": "Can I bring gel nail polish and a mini LED lamp in carry-on?",
@@ -4529,9 +4529,9 @@
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
+    "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, shaving cream and gel are allowed in carry-on bags in cans or tubes of 3.4 oz (100 ml) or less, and full-size cans are allowed in checked bags.",
-    "tsaRuleDetail": "Aerosol shaving foam, pressurized shaving gel cans, and squeezable shave creams all fall under the TSA 3-1-1 liquids and aerosols rule. In carry-on bags, every can or tube must be 3.4 oz (100 ml) or smaller and fit comfortably inside your quart-sized clear plastic bag. In checked luggage, FAA allows full-size aerosol shaving cans up to 18 oz (500 ml) per container as long as a protective cap covers the spray nozzle. Solid shaving soap bars have no carry-on liquid limits.",
+    "tsaRuleDetail": "Aerosol shaving foam, pressurized shaving gel cans, and squeezable shave creams all fall under the TSA 3-1-1 liquids and aerosols rule. In carry-on bags, every can or tube must be 3.4 oz (100 ml) or smaller and fit comfortably inside your quart-sized clear plastic bag. In checked luggage, FAA allows full-size aerosol shaving cans up to 18 oz (0.5 kg) or 17 fl oz (500 ml) per container as long as a protective cap covers the spray nozzle. Solid shaving soap bars have no carry-on liquid limits.",
     "packingTip": "Pick up a 2.5 oz travel-size shaving gel can or pack a compact solid shave soap stick so you get a clean shave on the road without sacrificing half your quart-sized liquids bag.",
     "amazonKeyword": "travel size shaving cream 2.5oz",
     "relatedSlugs": [
@@ -4626,7 +4626,7 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, manual and heated eyelash curlers, false eyelashes, and small lash glue tubes are allowed in both carry-on and checked luggage.",
+    "shortAnswer": "Yes. Eyelash curlers and false eyelashes are allowed in carry-on and checked bags. Lash glue is a liquid, so it follows the 3.4 oz (100 ml) carry-on limit.",
     "tsaRuleDetail": "TSA allows standard metal eyelash curlers, magnetic lashes, strip eyelashes, and eyelash extension tweezers in both carry-on and checked bags. Tiny tubes of liquid eyelash adhesive (typically 0.25 oz / 7 ml) are well below the 3.4 oz (100 ml) limit and should simply be tucked inside your quart-sized clear liquids bag. Battery-powered heated eyelash curlers with lithium batteries are safest in your carry-on bag.",
     "packingTip": "Store your false eyelashes inside a slim magnetic lash travel case and place your tiny lash glue tube inside your clear liquids bag so delicate bands never get crushed in transit.",
     "amazonKeyword": "false eyelash travel storage case with mirror",
@@ -4753,7 +4753,7 @@
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
+    "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, bug spray and mosquito repellent bottles of 3.4 oz (100 ml) or less are allowed in carry-on bags; insect repellent wipes have no liquid limit.",
     "tsaRuleDetail": "TSA allows liquid pump-spray and non-flammable aerosol insect repellents (such as DEET or picaridin) in carry-on bags as long as each container is 3.4 oz (100 ml) or less and fits inside your quart-sized clear liquids bag. Larger bottles and capped personal care aerosols up to 18 oz are allowed in checked luggage, provided they are not classified as hazardous pesticides or flammable insecticides. Individually wrapped mosquito repellent wipes and wristbands are exempt from carry-on liquid limits.",
     "packingTip": "Pack individually wrapped DEET or picaridin insect repellent wipes in your carry-on backpack for tropical or camping trips—they never leak, take almost zero space, and skip the 3-1-1 liquids bag.",
@@ -4850,8 +4850,8 @@
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "YES",
     "checkedStatus": "YES",
-    "shortAnswer": "Yes, single-use sheet face masks and hydrogel under-eye patches are allowed in carry-on and checked bags, while liquid mud masks follow the 3.4 oz rule.",
-    "tsaRuleDetail": "TSA generally treats flat, individually sealed fabric sheet masks and dry hydrogel under-eye patches like wet wipes rather than pourable liquids, allowing you to pack them in your carry-on bag easily. However, jars or tubes of clay masks, peel-off gel masks, or overnight sleeping masks are classified as liquids/gels and must be 3.4 oz (100 ml) or less in carry-on luggage. If a sheet mask packet feels unusually heavy with pooled serum, tucking it in your quart-sized bag avoids any officer debate.",
+    "shortAnswer": "Yes, most likely. TSA has no entry for sheet masks or under-eye patches. Wipes are allowed in both bags, while jars of mask follow the 3.4 oz rule.",
+    "tsaRuleDetail": "TSA has no entry for sheet masks or under-eye patches. The closest items on its list are wet wipes and makeup wipes, which are allowed in both bags. However, jars or tubes of clay masks, peel-off gel masks, or overnight sleeping masks are classified as liquids/gels and must be 3.4 oz (100 ml) or less in carry-on luggage. If a sheet mask packet feels unusually heavy with pooled serum, tucking it in your quart-sized bag avoids any officer debate.",
     "packingTip": "Slip two hydrating sheet masks and a pair of under-eye gel patches into your personal item for long-haul flights so your skin feels refreshed right before landing.",
     "amazonKeyword": "hydrating sheet face mask travel",
     "relatedSlugs": [
@@ -4863,7 +4863,7 @@
     "faqs": [
       {
         "question": "Do sheet face masks have to go in my TSA liquids bag?",
-        "answer": "Usually no—flat sheet masks are treated like wipes, though placing very serum-heavy packets in your liquids bag guarantees zero hassle."
+        "answer": "TSA does not say. Flat masks are closest to wipes, which stay out of the bag, but a packet with pooled serum is safer inside your liquids bag."
       },
       {
         "question": "Can I bring a jar of clay face mask in my carry-on?",
@@ -4880,11 +4880,11 @@
     "name": "Eyebrow Razor & Dermaplaning Tool",
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "NO",
+    "carryOnStatus": "LIMITED",
     "checkedStatus": "YES",
-    "shortAnswer": "No, single-blade eyebrow razors and dermaplaning tools with exposed blades are generally prohibited in carry-on bags and should go in checked luggage.",
-    "tsaRuleDetail": "TSA prohibits exposed single-edge razor blades, straight razors, and box-cutter-style blades in carry-on luggage. Because most plastic eyebrow trimmers and facial dermaplaning wands feature a long exposed metal blade, TSA officers frequently confiscate them at security checkpoints. To avoid losing them, pack dermaplaning tools and eyebrow razors in your checked luggage with their plastic blade covers snapped on—or bring battery-powered rotary facial trimmers in your carry-on instead.",
-    "packingTip": "Leave exposed-blade dermaplaning wands in checked luggage or switch to a lipstick-sized electric eyebrow trimmer for carry-on-only trips so security never confiscates your grooming tools.",
+    "shortAnswer": "TSA has no entry for eyebrow or dermaplaning razors. Disposable razors are allowed in carry-on, but blades not in a cartridge are not. Checked is the safe choice.",
+    "tsaRuleDetail": "TSA does not list eyebrow razors or dermaplaning tools by name. Two nearby entries point in different directions: disposable razors are allowed in carry-on and checked bags, while box cutters and razor blades not in a cartridge are prohibited in carry-on. A plastic brow razor with an open blade sits between the two, so the officer at the checkpoint decides. To avoid losing it, pack dermaplaning tools and eyebrow razors in your checked luggage with their plastic blade covers snapped on—or bring battery-powered rotary facial trimmers in your carry-on instead.",
+    "packingTip": "Leave exposed-blade dermaplaning wands in checked luggage or switch to a lipstick-sized electric eyebrow trimmer for carry-on-only trips so there is no open blade to question.",
     "amazonKeyword": "electric painless eyebrow trimmer lipstick size travel",
     "relatedSlugs": [
       "razor",
@@ -4895,11 +4895,11 @@
     "faqs": [
       {
         "question": "Can I bring plastic Tinkle eyebrow razors in my carry-on?",
-        "answer": "TSA often confiscates eyebrow razors because the metal blade is exposed; pack them in checked luggage to be safe."
+        "answer": "TSA has no entry for them. Disposable razors are allowed, but blades not in a cartridge are not, so a checked bag is the safe choice."
       },
       {
         "question": "Are electric facial hair trimmers allowed in carry-on bags?",
-        "answer": "Yes, battery-powered rotary facial and eyebrow trimmers have enclosed blades and are completely allowed in carry-on bags."
+        "answer": "Yes, battery-powered rotary facial and eyebrow trimmers are allowed. TSA lists electric razors and hair clippers as Yes for both bags."
       },
       {
         "question": "Can I bring a metal dermaplaning scalpel in checked luggage?",
@@ -4913,7 +4913,7 @@
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
     "carryOnStatus": "LIMITED",
-    "checkedStatus": "YES",
+    "checkedStatus": "LIMITED",
     "shortAnswer": "Yes, body mist and fragrance sprays of 3.4 oz (100 ml) or less are allowed in carry-on bags, while standard 8 oz retail bottles must be checked.",
     "tsaRuleDetail": "TSA classifies body mists, hair perfumes, and aerosol body sprays (like Bath & Body Works, Sol de Janeiro, or Axe) as liquids and aerosols under the 3-1-1 rule. Standard 8 oz (236 ml) body mist bottles are far too large for carry-on luggage—even if nearly empty—and must be packed in checked bags. For cabin travel, use mini travel sprays of 3.4 oz (100 ml) or less that fit inside your single quart-sized clear plastic bag.",
     "packingTip": "Decant your favorite full-size body mist into a 2 oz or 3 oz fine-mist travel atomizer bottle or buy a dedicated mini travel spray so you can freshen up after landing without checking a bag.",
@@ -5040,7 +5040,7 @@
     "name": "Pumice Stone & Foot File",
     "category": "Toiletries & Grooming",
     "categorySlug": "toiletries-grooming",
-    "carryOnStatus": "LIMITED",
+    "carryOnStatus": "YES",
     "checkedStatus": "YES",
     "shortAnswer": "Yes, pumice stones and emery foot files are allowed in carry-on bags, while metal callus shavers with razor blades must go in checked luggage.",
     "tsaRuleDetail": "TSA permits natural lava pumice stones, sandpaper-style foot files, and electric battery-powered callus rollers in both carry-on and checked luggage. However, metal pedicure callus shavers or corn planes that contain a sharp razor blade are strictly prohibited in carry-on bags and must be packed in checked luggage. Foot scrubs and thick heel balms follow the 3.4 oz (100 ml) carry-on liquid rule.",

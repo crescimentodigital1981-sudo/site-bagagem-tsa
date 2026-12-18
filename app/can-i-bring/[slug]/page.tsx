@@ -9,6 +9,7 @@ import {
 } from "@/lib/items";
 import { AMAZON_TAG, SITE_NAME, SITE_URL } from "@/lib/config";
 import { getOfficialSources } from "@/lib/sources";
+import { TOILETRIES_SLUG } from "@/lib/toiletries-hub";
 
 export const dynamicParams = false;
 
@@ -249,6 +250,18 @@ export default async function ItemPage({
           What the TSA Rules Say About {item.name}
         </h2>
         <p className="text-slate-700 leading-relaxed">{ruleDetailText}</p>
+        {item.categorySlug === TOILETRIES_SLUG && (
+          <p className="text-slate-700 leading-relaxed">
+            Packing more than one product?{" "}
+            <Link
+              href={`/category/${TOILETRIES_SLUG}`}
+              className="text-blue-700 underline"
+            >
+              Check any container size in our toiletries and liquids chart
+            </Link>
+            .
+          </p>
+        )}
       </section>
 
       <section className="bg-blue-50 border border-blue-200 rounded-xl p-6 space-y-4">

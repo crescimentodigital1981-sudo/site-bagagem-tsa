@@ -8,6 +8,8 @@ import {
 } from "@/lib/items";
 import { SITE_NAME, SITE_URL } from "@/lib/config";
 import { CATEGORY_INTROS, getOfficialSources } from "@/lib/sources";
+import ToiletriesHub from "@/components/ToiletriesHub";
+import { TOILETRIES_SLUG } from "@/lib/toiletries-hub";
 
 export const dynamicParams = false;
 
@@ -28,6 +30,15 @@ export async function generateMetadata({
 
   const categoryName = items[0].category;
   const url = `${SITE_URL}/category/${categorySlug}`;
+
+  if (categorySlug === TOILETRIES_SLUG) {
+    return {
+      title: "TSA Toiletries and Liquids Rules: Carry-On & Checked Chart",
+      description:
+        "Carry-on liquids must be 3.4 oz (100 ml) or less in one quart bag. Check your container size and see the rule for shampoo, razors, makeup and more.",
+      alternates: { canonical: url },
+    };
+  }
 
   return {
     title: `${categoryName} — TSA Rules for Planes`,
@@ -64,6 +75,10 @@ export default async function CategoryPage({
 
   if (items.length === 0) {
     notFound();
+  }
+
+  if (categorySlug === TOILETRIES_SLUG) {
+    return <ToiletriesHub items={items} />;
   }
 
   const categoryName = items[0].category;
